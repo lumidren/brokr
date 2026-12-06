@@ -58,3 +58,4 @@ pub struct Finding {
     pub remediation: String,
     pub references: Vec<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
+    pub location: Option<Location>,
