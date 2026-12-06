@@ -215,3 +215,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
         return Some(HelloResult::Rejected(format!("alert {} ({})", buf[6], alert_text(buf[6]))));
     }
     if ty != 0x16 {
+        return Some(HelloResult::Rejected(format!("unexpected record type {ty}")));
