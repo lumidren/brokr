@@ -42,3 +42,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - 53 retained messages examined; values redacted
           fix: Never publish secrets over MQTT; rotate what was exposed and clear the retained message (publish an empty retained payload).
 
+ HIGH     BRK-TLS-001  Plaintext listener reachable
