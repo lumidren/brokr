@@ -110,3 +110,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     }
     None
 }
+
