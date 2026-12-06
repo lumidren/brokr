@@ -291,3 +291,4 @@ Hardening guides, generated from the same catalogue: [Mosquitto](docs/hardening/
 <div align="center">
 <sub>Apache-2.0 · CVE data from the <a href="https://nvd.nist.gov/developers">NVD API</a>
 (<code>tools/nvd_sync.py</code>) · built by <a href="https://github.com/lumidren">lumidren</a></sub>
+</div>
