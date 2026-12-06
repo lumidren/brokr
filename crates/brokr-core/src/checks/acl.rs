@@ -145,3 +145,4 @@ impl Check for ForeignNamespace {
         let Some(tpl) = &ctx.cfg.namespace_template else {
             return Err(Skip("needs --namespace-template (e.g. 'devices/{username}/#')".into()));
         };
+        let Some(victim) = ctx.victim() else {
