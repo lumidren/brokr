@@ -472,3 +472,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             codes.push(if proto.is_v5() { 0x87 } else { 0x80 });
                             continue;
                         }
+                        let q = (opts & 3).min(st.cfg.max_qos);
