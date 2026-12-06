@@ -11,3 +11,4 @@ pub struct Listener {
     pub opts: Vec<(String, String, usize)>,
     /// Created by listener options above the first `listener` line.
     pub implicit: bool,
+}
