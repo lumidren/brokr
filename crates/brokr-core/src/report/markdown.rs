@@ -44,3 +44,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
             continue;
         }
         if current != Some(c.category) {
+            current = Some(c.category);
