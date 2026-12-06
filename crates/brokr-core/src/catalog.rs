@@ -291,3 +291,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Hygiene,
         active: false,
+        catches: "Retained payloads read during the scan contain credentials, keys or tokens (pattern match or high entropy). Output is redacted.",
