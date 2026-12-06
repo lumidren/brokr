@@ -161,3 +161,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-LINT-010` | high | lint | `node.cookie = emqxsecretcookie`, `dashboard.default_password = public` |
 
 Per-broker fixes and references: [docs/checks.md](docs/checks.md). The table, the docs, the SARIF
+rules and the hardening guides all come from one [catalogue](crates/brokr-core/src/catalog.rs),
