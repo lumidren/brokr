@@ -35,3 +35,4 @@ impl SuiteClass {
     pub fn label(self) -> &'static str {
         match self {
             SuiteClass::Null => "NULL encryption",
+            SuiteClass::Export => "EXPORT-grade",
