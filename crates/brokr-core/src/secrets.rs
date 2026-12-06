@@ -80,3 +80,4 @@ fn looks_benign(v: &str) -> bool {
         || l.starts_with("${")
 }
 
+/// Scan one payload. Binary payloads are scanned as lossy UTF-8.
