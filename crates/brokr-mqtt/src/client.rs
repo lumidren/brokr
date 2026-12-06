@@ -90,3 +90,4 @@ impl SubscribeOutcome {
             SubscribeOutcome::Disconnected(None) => "connection closed by broker".into(),
             SubscribeOutcome::Timeout => "no SUBACK before timeout".into(),
         }
+    }
