@@ -408,3 +408,4 @@ impl Ctx {
         purpose: &str,
         ident: Option<&Identity>,
         client_id: &str,
+        cert: CertSel,
