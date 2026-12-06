@@ -194,3 +194,4 @@ pub fn lint_process_env() -> Vec<Finding> {
             f.location = None;
             f
         })
+        .collect()
