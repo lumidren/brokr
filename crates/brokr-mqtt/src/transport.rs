@@ -240,3 +240,4 @@ async fn tls_inner(
         }
     }
     let inner = WebPkiServerVerifier::builder_with_provider(Arc::new(roots), provider.clone())
+        .build()
