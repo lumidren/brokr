@@ -117,3 +117,4 @@ pub fn parse(text: &str) -> Conf {
                 port: val.clone(),
                 bind: None,
                 line: i + 1,
+                opts: Vec::new(),
