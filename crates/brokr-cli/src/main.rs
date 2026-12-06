@@ -207,3 +207,4 @@ struct LintArgs {
     #[arg(long)]
     kind: Option<String>,
     /// Also lint the EMQX_* variables of the current environment.
+    #[arg(long)]
