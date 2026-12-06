@@ -406,3 +406,4 @@ impl Ctx {
     pub async fn session(
         &self,
         purpose: &str,
+        ident: Option<&Identity>,
