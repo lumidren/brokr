@@ -228,3 +228,4 @@ struct ChecksArgs {
     /// Print the catalogue as a Markdown table.
     #[arg(long)]
     markdown: bool,
+}
