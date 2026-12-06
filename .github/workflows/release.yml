@@ -46,3 +46,4 @@ jobs:
         run: |
           bin=target/${{ matrix.target }}/release/brokr
           "$bin" --version
+          "$bin" checks > /dev/null
