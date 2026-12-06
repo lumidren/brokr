@@ -23,3 +23,4 @@ use rustls_pki_types::{CertificateDer, PrivateKeyDer};
 #[command(
     name = "brokr",
     version,
+    about = "Audit MQTT brokers you own or are authorized to test, and lint their configs.",
