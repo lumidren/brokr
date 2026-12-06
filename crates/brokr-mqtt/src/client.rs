@@ -55,3 +55,4 @@ impl ConnectOptions {
 /// Outcome of a CONNECT attempt.
 #[derive(Debug)]
 pub enum ConnectOutcome {
+    /// The broker answered with CONNACK (accepted or refused).
