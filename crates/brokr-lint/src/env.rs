@@ -25,3 +25,4 @@ fn assign_re() -> &'static Regex {
     // `EMQX_X=v`, `export EMQX_X=v`, `- EMQX_X=v`, `EMQX_X: v`, `"EMQX_X": v`, `- name: EMQX_X`
     R.get_or_init(|| {
         Regex::new(r#"^\s*(?:-\s*)?(?:export\s+)?(?:name:\s*)?["']?(EMQX_[^\s"'=:]+)["']?\s*(?:[:=]\s*(.*))?$"#)
+            .expect("regex")
