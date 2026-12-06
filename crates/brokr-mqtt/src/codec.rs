@@ -681,3 +681,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             let mut filters = Vec::new();
             while r.remaining() > 0 {
                 filters.push(r.str()?);
+            }
