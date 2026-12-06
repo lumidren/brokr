@@ -98,3 +98,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
                         "Override the whole map in one valid variable: {parent}='{{\"{key}\": \"...\"}}' (include every other key of that map too)."
                     ))
                     .at(file, v.line),
+            );
