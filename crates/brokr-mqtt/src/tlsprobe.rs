@@ -4,3 +4,4 @@
 //! tested the way sslscan and testssl.sh do it: send one hand-built ClientHello that offers only
 //! what is being tested, read the ServerHello (or alert), and hang up. No key exchange happens.
 
+use std::time::Duration;
