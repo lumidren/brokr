@@ -205,3 +205,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "`acl_file` with `pattern read devices/%u/#` (no `topic read #`), or dynsec roles with narrow `subscribePattern` ACLs.",
         emqx: "Authorization source with `{deny, all, subscribe, [{eq, \"#\"}]}` and `authorization.no_match = deny`.",
         hivemq: "File RBAC permissions scoped to `devices/${{clientid}}/#` instead of `#`.",
+        references: &[CWE862, EMQX_AUTHZ, MOSQ_CONF],
