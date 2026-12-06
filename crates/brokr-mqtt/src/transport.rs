@@ -248,3 +248,4 @@ async fn tls_inner(
         (Some(k), false) => {
             let signer = provider
                 .key_provider
+                .load_private_key(k.as_ref().clone_key())
