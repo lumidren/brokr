@@ -231,3 +231,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
         let lineno = i + 1;
         if compact.starts_with("{allow,all}") {
             out.push((
+                Finding::new("BRK-LINT-003")
