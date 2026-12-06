@@ -185,3 +185,4 @@ mod tests {
         assert_eq!(res[0]["ruleIndex"], 1);
         assert_eq!(res[0]["level"], "error");
         assert_eq!(res[0]["locations"][0]["physicalLocation"]["artifactLocation"]["uri"], "brokr/broker.example-8883");
+        assert_eq!(res[1]["locations"][0]["physicalLocation"]["region"]["startLine"], 3);
