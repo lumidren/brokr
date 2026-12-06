@@ -165,3 +165,4 @@ impl FakeBroker {
                 });
             }
         });
+        FakeBroker { addr, state, task }
