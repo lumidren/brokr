@@ -225,3 +225,4 @@ to the workflow that ran the scan. Fingerprints ignore timings and counts, so a 
 alert instead of duplicating it. CI tests the action's download path on Linux, macOS and Windows.
 
 ## 🔧 Under the hood
+
