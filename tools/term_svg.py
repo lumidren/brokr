@@ -59,3 +59,4 @@ def spans(line):
 def main(src, dst):
     lines = open(src, encoding="utf-8").read().rstrip("\n").split("\n")
     cmd, out = lines[0], lines[1:]
+    width_chars = max(len(l) for l in lines) + 2
