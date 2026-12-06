@@ -189,3 +189,4 @@ mod tests {
     }
 
     #[test]
+    fn anchor_and_stable_fingerprints() {
