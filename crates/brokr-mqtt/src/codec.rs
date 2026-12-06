@@ -437,3 +437,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
         Packet::PingReq => vec![0xC0, 0],
         Packet::PingResp => vec![0xD0, 0],
         Packet::Disconnect(d) => {
+            let mut b = Vec::new();
