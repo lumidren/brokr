@@ -105,3 +105,4 @@ impl<'a> P<'a> {
             if c == b'\n' {
                 break;
             }
+            self.bump();
