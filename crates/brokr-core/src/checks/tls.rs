@@ -4,3 +4,4 @@ use async_trait::async_trait;
 use brokr_mqtt::client::{Client, ConnectOptions, ConnectOutcome};
 use brokr_mqtt::tlsprobe::{self, HelloResult, SuiteClass};
 use brokr_mqtt::transport::CertProblem;
+use brokr_mqtt::ws::{self, WsResult};
