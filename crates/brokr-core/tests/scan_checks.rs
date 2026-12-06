@@ -193,3 +193,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
     // Assigned Client Identifier in the CONNACK.
     let cfg = FakeConfig {
         allow_anonymous: false,
+        users: vec![("alice".into(), "pw-a".into()), ("bob".into(), "pw-b".into())],
