@@ -137,3 +137,4 @@ impl Check for WeakCiphers {
         let broken = [
             SuiteClass::Null,
             SuiteClass::Export,
+            SuiteClass::Anonymous,
