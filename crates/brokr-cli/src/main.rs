@@ -389,3 +389,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         };
         let Some(f) = Format::parse(f) else {
             return fail(format!("--write: unknown format {f:?}"));
+        };
