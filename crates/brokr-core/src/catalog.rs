@@ -298,3 +298,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Clear with an empty retained publish; restrict reads with File RBAC.",
         references: &[CWE312, CWE798],
     },
+    CheckInfo {
