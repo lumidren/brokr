@@ -43,3 +43,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
         Ok(WsResult::Upgraded(status))
     } else {
         Ok(WsResult::Http(status))
+    }
