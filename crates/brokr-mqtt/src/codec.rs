@@ -619,3 +619,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
 
 /// Decode one packet whose fixed header and body are fully contained in `buf`.
 ///
+/// `proto` selects the MQTT 5 layout for everything but CONNECT, which carries its own level.
