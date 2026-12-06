@@ -598,3 +598,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
     let will = if flags & 0x04 != 0 {
         let wprops = if protocol.is_v5() { r.props()? } else { Properties::new() };
         let topic = r.str()?;
+        let payload = r.bin()?;
