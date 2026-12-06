@@ -826,3 +826,4 @@ mod tests {
     #[test]
     fn connack_v5_properties() {
         let p = Packet::ConnAck(ConnAck {
+            session_present: false,
