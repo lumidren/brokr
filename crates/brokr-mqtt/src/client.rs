@@ -364,3 +364,4 @@ impl Client {
                         while let Ok(Some(p)) = self.recv_until(until).await {
                             match p {
                                 Packet::PubComp(c) if c.packet_id == id => break,
+                                Packet::Publish(p) => self.stash(p),
