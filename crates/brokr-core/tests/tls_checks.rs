@@ -43,3 +43,4 @@ async fn hardened_tls_has_no_findings() {
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
     c.expect_mtls = true;
+    let r = scan(c, &["BRK-TLS-*"]).await;
