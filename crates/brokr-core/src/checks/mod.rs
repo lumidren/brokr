@@ -36,3 +36,4 @@ mod tests {
     #[test]
     fn every_scan_check_is_catalogued() {
         let ids: Vec<&str> = super::all().iter().map(|c| c.id()).collect();
+        for id in &ids {
