@@ -457,3 +457,4 @@ pub fn id_matches(pattern: &str, id: &str) -> bool {
             (Some(b'?'), Some(_)) => rec(&p[1..], &s[1..]),
             (Some(a), Some(b)) if a.eq_ignore_ascii_case(b) => rec(&p[1..], &s[1..]),
             _ => false,
+        }
