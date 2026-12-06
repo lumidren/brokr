@@ -126,3 +126,4 @@ pub enum HelloResult {
     /// Alert, close, or a ServerHello for a different version than offered.
     Rejected(String),
 }
+
