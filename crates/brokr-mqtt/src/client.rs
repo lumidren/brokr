@@ -140,3 +140,4 @@ pub struct Client {
     pub closed: Option<Option<Disconnect>>,
     pub connack: Option<ConnAck>,
     inbox_limit: usize,
+}
