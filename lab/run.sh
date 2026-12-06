@@ -89,3 +89,4 @@ seed_tls() {
 }
 for p in 11883 31883 51883; do
   seed_plain "$p" config/alice "$CONFIG"
+  seed_plain "$p" site/3/wifi "$SECRET"
