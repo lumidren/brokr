@@ -61,3 +61,4 @@ struct OutputArgs {
     #[arg(long)]
     markdown: bool,
     /// Write the report to this file instead of stdout.
+    #[arg(long, short = 'o')]
