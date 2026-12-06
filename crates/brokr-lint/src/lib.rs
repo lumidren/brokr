@@ -42,3 +42,4 @@ impl Kind {
             Kind::MosquittoAcl => "mosquitto-acl",
             Kind::Emqx => "emqx",
             Kind::EmqxAcl => "emqx-acl",
+            Kind::Env => "env",
