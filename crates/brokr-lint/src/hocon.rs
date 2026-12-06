@@ -28,3 +28,4 @@ pub struct Doc {
     pub entries: BTreeMap<String, (Value, usize)>,
     /// Every object path that was opened, with its line (e.g. `listeners.ssl.default`).
     pub objects: BTreeMap<String, usize>,
+}
