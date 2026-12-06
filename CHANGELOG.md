@@ -9,3 +9,4 @@ First release.
   credentials withheld over plaintext or unverified TLS unless `--insecure`.
 - `brokr lint`: offline rules for `mosquitto.conf`, Mosquitto ACL files, `emqx.conf`, EMQX
   `acl.conf` and `EMQX_*` environment overrides in `.env`, compose, Kubernetes and Helm files.
+- Output as a terminal table, JSON, SARIF 2.1.0 or Markdown; `--write FORMAT=PATH` for several at
