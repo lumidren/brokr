@@ -428,3 +428,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`authorization { no_match = deny, deny_action = disconnect }`.",
         hivemq: "Not applicable.",
         references: &[EMQX_AUTHZ, CWE1188],
+    },
