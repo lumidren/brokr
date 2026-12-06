@@ -257,3 +257,4 @@ fn parse_client_hello(b: &[u8]) -> Option<(u16, Vec<u16>)> {
 }
 
 fn server_hello(version: u16, cipher: u16) -> Vec<u8> {
+    let mut body = version.to_be_bytes().to_vec();
