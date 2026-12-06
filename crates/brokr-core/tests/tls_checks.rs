@@ -125,3 +125,4 @@ async fn expiring_soon_is_medium_and_chain_recorded() {
 
 #[tokio::test]
 async fn self_signed_untrusted() {
+    let b = FakeBroker::start(with_tls(TestPki::self_signed(&["localhost"]))).await;
