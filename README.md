@@ -164,3 +164,4 @@ Per-broker fixes and references: [docs/checks.md](docs/checks.md). The table, th
 rules and the hardening guides all come from one [catalogue](crates/brokr-core/src/catalog.rs),
 and CI fails if they drift.
 
+</details>
