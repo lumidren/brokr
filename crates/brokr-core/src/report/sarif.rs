@@ -20,3 +20,4 @@ fn level(s: Severity) -> &'static str {
         Severity::Low | Severity::Info => "note",
     }
 }
+
