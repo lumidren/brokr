@@ -116,3 +116,4 @@ async fn expiring_soon_is_medium_and_chain_recorded() {
     c.record_chain = Some(path.clone());
     let r = scan(c, &["BRK-TLS-005"]).await;
     let f = finding(&r, "BRK-TLS-005");
+    assert_eq!(f.severity, Severity::Medium);
