@@ -308,3 +308,4 @@ mod tests {
     fn bad_lab_config() {
         let f = lint(include_str!("../../../lab/mosquitto/bad/mosquitto.conf"), "mosquitto.conf", None);
         assert_eq!(
+            ids(&f),
