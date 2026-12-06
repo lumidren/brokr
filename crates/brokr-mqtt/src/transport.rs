@@ -209,3 +209,4 @@ pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Res
     let rec = record.lock().unwrap_or_else(|p| p.into_inner());
     let mut info = HandshakeInfo {
         chain: rec.chain.clone(),
+        problems: rec.problems.clone(),
