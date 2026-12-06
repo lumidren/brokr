@@ -50,3 +50,4 @@ def main(out, golden_dir):
             failures.append(f"{b}: scan ids differ; missing {missing}, unexpected {extra}")
             for s in r["skipped"]:
                 if s["id"] in missing:
+                    print(f"::warning title={b} {s['id']} skipped::{s['reason']}")
