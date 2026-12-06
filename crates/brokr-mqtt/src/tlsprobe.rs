@@ -112,3 +112,4 @@ pub fn version_name(v: u16) -> &'static str {
     match v {
         0x0300 => "SSL 3.0",
         TLS10 => "TLS 1.0",
+        TLS11 => "TLS 1.1",
