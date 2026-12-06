@@ -86,3 +86,4 @@ jobs:
           cargo deny --locked check 2>&1 | tee deny.log
       - name: annotate
         if: failure()
+        shell: bash
