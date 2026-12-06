@@ -5,3 +5,4 @@ use std::fmt::Write;
 
 use crate::catalog::{Category, CATALOG};
 use crate::model::{Report, Severity};
+
