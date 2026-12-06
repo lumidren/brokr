@@ -102,3 +102,4 @@ impl Range {
             return format!("affects up to {e}");
         }
         if let Some(e) = &self.exact {
+            return format!("affects {e}");
