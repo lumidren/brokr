@@ -44,3 +44,4 @@ impl ConnectOptions {
             properties: Properties::new(),
         }
     }
+
