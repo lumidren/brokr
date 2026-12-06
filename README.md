@@ -218,3 +218,4 @@ The action downloads the release binary, **verifies it against `SHA256SUMS`**, r
 Markdown report to the job summary and uploads SARIF, and only *then* fails the job if anything hits
 `fail-on`. Findings land on the exact line, with the fix:
 
+<img src="docs/assets/sarif-alert.jpg" width="100%" alt="GitHub code scanning alert raised by brokr: EMQX default node cookie on emqx.conf line 6" />
