@@ -42,3 +42,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
         let text = pick(c);
         if text == "Not applicable." {
             continue;
+        }
