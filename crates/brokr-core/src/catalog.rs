@@ -344,3 +344,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Lint,
         active: false,
+        catches: "ACL lines that grant `#` (Mosquitto `topic readwrite #`, EMQX `{allow, all}` / `{allow, all, all, [\"#\"]}`), or authenticated clients with no ACL at all.",
