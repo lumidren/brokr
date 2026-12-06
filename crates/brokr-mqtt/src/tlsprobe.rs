@@ -146,3 +146,4 @@ fn alert_text(desc: u8) -> &'static str {
 /// Build a ClientHello offering exactly `suites` at `version`.
 pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8; 32]) -> Vec<u8> {
     let mut hello = Vec::new();
+    hello.extend_from_slice(&version.to_be_bytes());
