@@ -234,3 +234,4 @@ impl Check for ServerCert {
         let now = time::OffsetDateTime::now_utc().unix_timestamp();
         let mut out: Vec<(Severity, String)> = Vec::new();
         if leaf.not_after < now {
+            out.push((Severity::High, format!("expired on {}", cert::format_unix(leaf.not_after))));
