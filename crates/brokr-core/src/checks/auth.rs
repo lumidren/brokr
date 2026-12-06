@@ -119,3 +119,4 @@ impl Check for Takeover {
             return Err(Skip(format!("identity 2 could not connect: {}", victim.outcome.describe(p))));
         };
         let attacker =
+            ctx.session("takeover: identity 1 with identity 2's client id", Some(id1), &victim_id, CertSel::One).await;
