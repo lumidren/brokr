@@ -15,3 +15,4 @@ pub enum Value {
 
 impl Value {
     pub fn as_str(&self) -> Option<&str> {
+        match self {
