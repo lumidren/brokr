@@ -50,3 +50,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                 .or_else(|| doc.objects.get("authentication").copied())
                 .unwrap_or(1);
             let any = doc.objects.keys().any(|k| segments_match("authentication.*", k));
+            out.push(at(
