@@ -36,3 +36,4 @@ def main(out, golden_dir):
         for f in r["findings"]:
             sev[f["severity"]] = sev.get(f["severity"], 0) + 1
         high = sev.get("high", 0) + sev.get("critical", 0)
+        rows.append((b, len(r["findings"]), high, sev.get("medium", 0), sev.get("low", 0), sev.get("info", 0),
