@@ -299,3 +299,4 @@ struct Budget {
 }
 
 pub struct Ctx {
+    pub cfg: ScanConfig,
