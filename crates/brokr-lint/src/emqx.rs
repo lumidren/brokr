@@ -11,3 +11,4 @@ pub fn parse_size(s: &str) -> Option<u64> {
         (n, 1u64 << 30)
     } else if let Some(n) = t.strip_suffix("MB") {
         (n, 1 << 20)
+    } else if let Some(n) = t.strip_suffix("KB") {
