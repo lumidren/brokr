@@ -386,3 +386,4 @@ impl Ctx {
     }
 
     /// Open a transport stream to the target: TCP, plus TLS for an `mqtts://` target.
+    pub async fn stream(
