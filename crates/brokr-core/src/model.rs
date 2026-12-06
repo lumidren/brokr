@@ -108,3 +108,4 @@ pub struct Report {
     pub tool: String,
     pub version: String,
     /// `scan` or `lint`.
+    pub kind: String,
