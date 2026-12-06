@@ -34,3 +34,4 @@ impl Kind {
             "env" => Some(Kind::Env),
             _ => None,
         }
+    }
