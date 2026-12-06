@@ -186,3 +186,4 @@ pub struct SubAck {
     pub codes: Vec<u8>,
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
