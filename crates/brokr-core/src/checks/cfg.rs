@@ -194,3 +194,4 @@ impl Check for VersionExposed {
                 cve::generated()
             ));
             for (c, r) in hits.iter().take(8) {
+                let score = c.cvss.map(|s| format!("CVSS {s:.1}")).unwrap_or_else(|| "no CVSS".into());
