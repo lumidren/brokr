@@ -68,3 +68,4 @@ def ranges(cve, prefixes):
                     if exact in ("*", "-"):
                         r["any"] = True
                     else:
+                        r["exact"] = exact
