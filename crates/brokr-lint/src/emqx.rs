@@ -159,3 +159,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         .chain(doc.matching("zones.*.mqtt.max_packet_size"))
         .filter_map(|(k, (v, l))| v.as_str().map(|s| (k.clone(), s.to_string(), *l)))
         .collect();
+    for (k, v, line) in sizes {
