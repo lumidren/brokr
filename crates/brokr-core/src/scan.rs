@@ -348,3 +348,4 @@ impl Ctx {
 
     /// Reserve one connection from the budget, waiting for the rate limiter.
     async fn reserve(&self, purpose: &str) -> Result<(), Skip> {
+        let mut b = self.budget.lock().await;
