@@ -395,3 +395,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         }
     }
     let text = report::render(r, fmt, color, anchor);
+    match &o.output {
