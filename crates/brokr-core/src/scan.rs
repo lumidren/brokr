@@ -640,3 +640,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
     for c in passive.into_iter().chain(active) {
         if !selected(c.id()) {
             continue;
+        }
