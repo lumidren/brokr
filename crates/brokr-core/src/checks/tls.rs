@@ -64,3 +64,4 @@ impl Check for PlaintextListener {
                 evidence.push(format!(
                     "{}:{port} speaks plaintext MQTT (anonymous CONNECT: {})",
                     t.host,
+                    s.describe(ctx.cfg.protocol)
