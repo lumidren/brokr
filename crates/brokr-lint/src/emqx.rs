@@ -25,3 +25,4 @@ fn is_false(v: &str) -> bool {
     v.trim_matches('"').eq_ignore_ascii_case("false")
 }
 
+fn loopback(bind: &str) -> bool {
