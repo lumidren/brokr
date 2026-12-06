@@ -368,3 +368,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             if proto.is_v5() {
                 encode_props(&mut b, &c.properties);
             }
+            frame(0x20, b)
