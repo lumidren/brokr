@@ -152,3 +152,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
     for l in &c.listeners {
         let ws = l.get("protocol").is_some_and(|(p, _)| p == "websockets");
         let tls = l.get("certfile").is_some() || l.get("psk_hint").is_some();
+        let bind = l.bind.clone().or_else(|| l.get("bind_address").map(|x| x.0.to_string()));
