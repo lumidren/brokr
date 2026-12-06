@@ -188,3 +188,4 @@ impl std::fmt::Debug for TlsSettings {
 
 impl TlsSettings {
     /// Same settings without the client certificate (for the "is mTLS enforced" probe).
+    pub fn without_client_cert(&self) -> Self {
