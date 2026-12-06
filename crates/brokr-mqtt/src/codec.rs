@@ -845,3 +845,4 @@ mod tests {
             roundtrip(
                 Packet::Publish(Publish {
                     dup: false,
+                    qos: 1,
