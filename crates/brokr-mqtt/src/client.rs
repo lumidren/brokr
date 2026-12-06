@@ -330,3 +330,4 @@ impl Client {
     pub async fn publish(
         &mut self,
         topic: &str,
+        payload: Vec<u8>,
