@@ -76,3 +76,4 @@ async fn static_rsa_only_is_medium() {
     c.ca = vec![pki.ca_der.clone()];
     let r = scan(c, &["BRK-TLS-003"]).await;
     assert_eq!(finding(&r, "BRK-TLS-003").severity, Severity::Medium);
+}
