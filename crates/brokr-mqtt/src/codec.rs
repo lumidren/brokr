@@ -47,3 +47,4 @@ pub mod prop {
     pub const RESPONSE_INFO: u8 = 0x1A;
     pub const SERVER_REFERENCE: u8 = 0x1C;
     pub const REASON_STRING: u8 = 0x1F;
+    pub const RECEIVE_MAXIMUM: u8 = 0x21;
