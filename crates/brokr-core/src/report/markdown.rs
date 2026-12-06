@@ -28,3 +28,4 @@ pub fn catalog_markdown() -> String {
 pub fn hardening_guide(broker: &str) -> Option<String> {
     let (name, pick): (&str, fn(&crate::catalog::CheckInfo) -> &'static str) = match broker {
         "mosquitto" => ("Eclipse Mosquitto 2.x", |c| c.mosquitto),
+        "emqx" => ("EMQX 5.x", |c| c.emqx),
