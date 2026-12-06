@@ -145,3 +145,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-TLS-006",
         title: "ALPN \"mqtt\" not negotiated",
+        severity: Info,
