@@ -97,3 +97,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Transport,
         active: false,
         catches: "The TLS listener completes a ServerHello for TLS 1.0 or TLS 1.1.",
+        fix: "Allow only TLS 1.2 and 1.3 (RFC 8996 deprecates TLS 1.0 and 1.1).",
