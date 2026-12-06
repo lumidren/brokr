@@ -27,3 +27,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
         Box::new(cfg::MaxPacketSize),
         Box::new(cfg::QosPolicy),
         Box::new(cfg::RetainedSecrets),
+        Box::new(cfg::VersionExposed),
