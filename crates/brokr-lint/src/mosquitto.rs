@@ -60,3 +60,4 @@ const LISTENER_ONLY: &[&str] = &[
     "max_qos",
     "max_topic_alias",
     "mount_point",
+    "protocol",
