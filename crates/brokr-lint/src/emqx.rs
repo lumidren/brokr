@@ -78,3 +78,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             let fail = doc.str(&format!("{l}.ssl_options.fail_if_no_peer_cert"));
             let verify_ok = verify.is_some_and(|(v, _)| v.trim_matches('"') == "verify_peer");
             let fail_ok = fail.is_some_and(|(v, _)| v.trim_matches('"') == "true");
+            if verify.is_none() && fail.is_none() && partial {
