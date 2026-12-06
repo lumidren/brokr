@@ -100,3 +100,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Allow only TLS 1.2 and 1.3 (RFC 8996 deprecates TLS 1.0 and 1.1).",
         mosquitto: "`tls_version tlsv1.2` on every TLS listener (Mosquitto 2.x defaults to 1.2+; remove any `tls_version tlsv1.1`).",
         emqx: "`listeners.ssl.default.ssl_options.versions = [\"tlsv1.3\", \"tlsv1.2\"]`.",
+        hivemq: "In `<tls>`: `<protocols><protocol>TLSv1.3</protocol><protocol>TLSv1.2</protocol></protocols>`.",
