@@ -40,3 +40,4 @@ def fetch(keyword):
             return out
 
 
+def cvss(cve):
