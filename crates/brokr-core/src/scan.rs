@@ -313,3 +313,4 @@ pub struct Session {
     pub outcome: ConnectSummary,
     pub handshake: Option<HandshakeInfo>,
 }
+
