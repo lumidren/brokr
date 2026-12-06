@@ -66,3 +66,4 @@ const LISTENER_ONLY: &[&str] = &[
     "require_certificate",
     "use_identity_as_username",
     "use_subject_as_username",
+    "tls_version",
