@@ -134,3 +134,4 @@ pub struct Connect {
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct ConnAck {
+    pub session_present: bool,
