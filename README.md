@@ -250,3 +250,4 @@ flowchart LR
   legacy ServerHellos) runs the suite on Linux, macOS and Windows. The Docker lab then checks the
   same behaviour against the real brokers.
 
+## 🚦 Rules it can't break
