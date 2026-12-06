@@ -249,3 +249,4 @@ async fn tls_inner(
             let signer = provider
                 .key_provider
                 .load_private_key(k.as_ref().clone_key())
+                .map_err(|e| Error::Config(format!("client key: {e}")))?;
