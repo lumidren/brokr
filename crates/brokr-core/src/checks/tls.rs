@@ -263,3 +263,4 @@ impl Check for ServerCert {
                 out.push((Severity::High, "self-signed and not trusted by the given CA / Mozilla roots".into()));
             }
         } else if unknown_issuer {
+            out.push((
