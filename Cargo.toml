@@ -6,3 +6,4 @@ members = ["crates/brokr-mqtt", "crates/brokr-core", "crates/brokr-lint", "crate
 version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
+repository = "https://github.com/lumidren/brokr"
