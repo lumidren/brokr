@@ -161,3 +161,4 @@ pub struct Publish {
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Ack {
     pub packet_id: u16,
+    pub reason: u8,
