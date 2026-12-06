@@ -131,3 +131,4 @@ fn display(p: &Path) -> String {
     p.to_string_lossy().replace('\\', "/")
 }
 
+/// Lint one file. Returns the kind used and the findings.
