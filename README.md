@@ -192,3 +192,4 @@ the one remaining note is that neither negotiates ALPN.
 - **EMQX publishes `$SYS` every 30–60 s and doesn't retain it.** A short window can miss the
   version, so the `$SYS/#` grant is still reported and `--listen 65` catches the version too.
 - **`openssl req -x509` makes a CA certificate.** WebPKI rejects it as `CaUsedAsEndEntity`, not
+  "unknown issuer". brokr now says exactly that, instead of calling the certificate pinned.
