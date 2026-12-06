@@ -6,3 +6,4 @@
 
 mod notice;
 
+use std::io::IsTerminal;
