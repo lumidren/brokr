@@ -166,3 +166,4 @@ impl Check for RetainedSecrets {
 pub struct VersionExposed;
 
 #[async_trait]
+impl Check for VersionExposed {
