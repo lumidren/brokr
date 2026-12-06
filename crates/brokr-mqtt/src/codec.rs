@@ -31,3 +31,4 @@ impl Protocol {
 /// MQTT 5 property identifiers the auditor reads or writes.
 pub mod prop {
     pub const PAYLOAD_FORMAT: u8 = 0x01;
+    pub const MESSAGE_EXPIRY: u8 = 0x02;
