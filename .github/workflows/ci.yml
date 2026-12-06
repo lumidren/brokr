@@ -147,3 +147,4 @@ jobs:
           if-no-files-found: ignore
 
   # The action's default path: download the latest release binary, verify SHA256SUMS, run it.
+  action-release:
