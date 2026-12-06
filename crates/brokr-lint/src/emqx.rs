@@ -261,3 +261,4 @@ mod tests {
     #[test]
     fn sizes() {
         assert_eq!(parse_size("1MB"), Some(1 << 20));
+        assert_eq!(parse_size("\"512KB\""), Some(512 << 10));
