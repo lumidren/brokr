@@ -183,3 +183,4 @@ pub struct Subscribe {
 pub struct SubAck {
     pub packet_id: u16,
     pub properties: Properties,
+    pub codes: Vec<u8>,
