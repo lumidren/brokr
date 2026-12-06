@@ -24,3 +24,4 @@ impl Format {
             "sarif" => Some(Format::Sarif),
             "markdown" | "md" => Some(Format::Markdown),
             _ => None,
+        }
