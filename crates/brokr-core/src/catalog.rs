@@ -82,3 +82,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Plaintext listener reachable",
         severity: High,
         category: Transport,
+        active: false,
