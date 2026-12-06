@@ -346,3 +346,4 @@ mqtt.max_packet_size = 10MB
 dashboard.default_password = public
 body = """{"cert": "${cert_pem}"}"""
 "#,
+        );
