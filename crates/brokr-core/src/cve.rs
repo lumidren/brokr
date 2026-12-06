@@ -58,3 +58,4 @@ pub fn cmp_versions(a: &str, b: &str) -> Ordering {
             .map(|p| {
                 let digits: String = p.chars().take_while(|c| c.is_ascii_digit()).collect();
                 (digits.parse().unwrap_or(0), p[digits.len()..].to_string())
+            })
