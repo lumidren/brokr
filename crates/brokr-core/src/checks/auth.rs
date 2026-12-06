@@ -120,3 +120,4 @@ impl Check for Takeover {
         };
         let attacker =
             ctx.session("takeover: identity 1 with identity 2's client id", Some(id1), &victim_id, CertSel::One).await;
+        let attacker = match attacker {
