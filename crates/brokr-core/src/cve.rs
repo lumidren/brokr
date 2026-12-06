@@ -46,3 +46,4 @@ fn db() -> &'static Db {
     D.get_or_init(|| serde_json::from_str(DATA).expect("bundled cves.json is valid"))
 }
 
+pub fn generated() -> &'static str {
