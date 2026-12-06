@@ -840,3 +840,4 @@ mod tests {
     }
 
     #[test]
+    fn publish_subscribe_roundtrip() {
