@@ -356,3 +356,4 @@ impl Client {
             match self.recv_until(deadline).await {
                 Ok(Some(Packet::PubAck(a))) if qos == 1 && a.packet_id == id => return PublishOutcome::Acked(a.reason),
                 Ok(Some(Packet::PubRec(a))) if qos == 2 && a.packet_id == id => {
+                    let reason = a.reason;
