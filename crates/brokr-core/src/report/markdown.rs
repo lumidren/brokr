@@ -73,3 +73,4 @@ pub fn render(r: &Report) -> String {
         r.skipped.len()
     );
     if !r.findings.is_empty() {
+        o.push_str("| Severity | ID | Finding | Evidence | Fix |\n|---|---|---|---|---|\n");
