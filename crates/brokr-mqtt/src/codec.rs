@@ -199,3 +199,4 @@ pub struct Disconnect {
     pub properties: Properties,
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
