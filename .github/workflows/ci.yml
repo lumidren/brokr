@@ -66,3 +66,4 @@ jobs:
           cargo test --locked --workspace --features brokr-mqtt/fake-broker 2>&1 | tee test.log
       - name: annotate
         if: failure()
+        shell: bash
