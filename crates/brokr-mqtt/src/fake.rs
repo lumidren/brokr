@@ -373,3 +373,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
         };
         buf.extend_from_slice(&chunk[..n]);
         loop {
+            let decoded = match codec::decode(&buf, proto, limit) {
