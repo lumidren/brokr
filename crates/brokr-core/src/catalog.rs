@@ -443,3 +443,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[CWE798, CWE1188],
     },
 ];
+
