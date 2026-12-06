@@ -24,3 +24,4 @@ fn sni(ctx: &Ctx) -> Option<String> {
         None
     } else {
         Some(n)
+    }
