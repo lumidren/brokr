@@ -78,3 +78,4 @@ impl Check for ClientIdBinding {
                     ),
                     None => out.push(
                         Finding::new(self.id())
+                            .evidence(format!("identity 1 ({}) connected with the unrelated client id {foreign:?}", id.label()))
