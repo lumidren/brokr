@@ -86,3 +86,4 @@ runs:
         TARGET: ${{ inputs.target }}
         FILES: ${{ inputs.files }}
         EXTRA: ${{ inputs.args }}
+        FAIL_ON: ${{ inputs.fail-on }}
