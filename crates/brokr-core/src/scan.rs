@@ -114,3 +114,4 @@ impl Identity {
 }
 
 #[derive(Clone)]
+pub struct ScanConfig {
