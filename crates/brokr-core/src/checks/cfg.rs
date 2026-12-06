@@ -175,3 +175,4 @@ impl Check for VersionExposed {
         let obs = ctx.read_obs().await?;
         let Some((topic, product, version)) =
             obs.messages.iter().find_map(|m| cve::detect(&m.topic, &m.payload).map(|(p, v)| (m.topic.clone(), p, v)))
+        else {
