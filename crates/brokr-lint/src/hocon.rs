@@ -182,3 +182,4 @@ impl<'a> P<'a> {
         }
     }
 
+    /// Unquoted scalar up to end of line, comma, or closing bracket.
