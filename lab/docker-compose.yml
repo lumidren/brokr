@@ -19,3 +19,4 @@ services:
       - ./certs:/certs:ro
     ports: ["28883:8883"]
 
+  emqx-bad:
