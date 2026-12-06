@@ -159,3 +159,4 @@ impl Check for ForeignNamespace {
             .await;
         c.disconnect().await;
         match accepted(&o, ctx.cfg.protocol) {
+            Some(true) => Ok(vec![Finding::new(self.id())
