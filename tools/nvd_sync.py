@@ -20,3 +20,4 @@ API = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 # product key -> (keyword, CPE vendor:product prefixes that identify the broker itself)
 PRODUCTS = {
     "mosquitto": ("mosquitto", ["cpe:2.3:a:eclipse:mosquitto:"]),
+    "emqx": ("emqx", ["cpe:2.3:a:emqx:emqx:"]),
