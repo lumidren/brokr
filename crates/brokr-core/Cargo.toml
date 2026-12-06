@@ -20,3 +20,4 @@ async-trait.workspace = true
 time.workspace = true
 
 [dev-dependencies]
+brokr-mqtt = { workspace = true, features = ["fake-broker"] }
