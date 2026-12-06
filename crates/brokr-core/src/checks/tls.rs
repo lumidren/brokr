@@ -99,3 +99,4 @@ impl Check for LegacyTls {
     }
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
+        need_tls(ctx)?;
