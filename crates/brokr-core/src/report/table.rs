@@ -50,3 +50,4 @@ pub fn render(r: &Report, color: bool) -> String {
         for e in &f.evidence {
             let _ = writeln!(o, "          - {e}");
         }
+        let _ = writeln!(o, "          {} {}", paint("fix:", "32", color), f.remediation);
