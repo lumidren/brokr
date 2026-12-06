@@ -790,3 +790,4 @@ mod tests {
     }
 
     #[test]
+    fn varint_boundaries() {
