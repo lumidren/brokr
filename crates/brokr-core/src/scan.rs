@@ -422,3 +422,4 @@ impl Ctx {
         if let Some(i) = ident {
             opts = opts.credentials(i.username.clone(), i.password.clone());
         }
+        let (client, outcome) = Client::connect(stream, &opts, self.cfg.timeout).await;
