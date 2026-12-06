@@ -88,3 +88,4 @@ impl Check for SharedSubscription {
         if !o.granted() {
             return Ok(vec![]);
         }
+        let mut f = Finding::new(self.id())
