@@ -132,3 +132,4 @@ mod tests {
         let i = info(&["broker.example.com", "*.iot.example.com"], &["10.0.0.1"]);
         assert!(name_matches(&i, "broker.example.com"));
         assert!(name_matches(&i, "BROKER.example.com."));
+        assert!(name_matches(&i, "a.iot.example.com"));
