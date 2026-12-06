@@ -55,3 +55,4 @@ impl Check for ClientIdBinding {
         let Some(mut a) = own.client else {
             return Err(Skip(format!("identity 1 could not connect: {}", own.outcome.describe(p))));
         };
+        // Session B on a random id: it cannot collide with a real client, so it never kicks one.
