@@ -17,3 +17,4 @@ pub enum Protocol {
 
 impl Protocol {
     pub fn level(self) -> u8 {
+        match self {
