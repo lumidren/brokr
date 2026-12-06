@@ -215,3 +215,4 @@ struct LintArgs {
 
 #[derive(Args)]
 struct DocsArgs {
+    /// Output directory.
