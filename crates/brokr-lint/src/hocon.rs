@@ -236,3 +236,4 @@ impl<'a> P<'a> {
                 self.bump();
                 continue;
             };
+            let path = if prefix.is_empty() { k } else { format!("{prefix}.{k}") };
