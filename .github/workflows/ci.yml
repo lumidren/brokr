@@ -143,3 +143,4 @@ jobs:
             lab/out/*.json
             lab/out/*.sarif
             lab/out/*.md
+            lab/out/*.txt
