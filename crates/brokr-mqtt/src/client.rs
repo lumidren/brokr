@@ -216,3 +216,4 @@ impl Client {
         self.send_raw(&bytes).await
     }
 
+    pub async fn send_raw(&mut self, bytes: &[u8]) -> Result<(), Error> {
