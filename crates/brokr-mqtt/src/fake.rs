@@ -47,3 +47,4 @@ pub struct FakeTls {
     /// When set, client certificates issued by these CAs are required.
     pub client_ca: Option<Vec<CertificateDer<'static>>>,
     pub alpn: Vec<Vec<u8>>,
+    /// Versions answered with a ServerHello by the legacy responder.
