@@ -143,3 +143,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
     let c = parse(text);
     let mut out = Vec::new();
 
+    for (v, line) in c.all("allow_anonymous") {
