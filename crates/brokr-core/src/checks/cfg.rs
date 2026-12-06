@@ -80,3 +80,4 @@ impl Check for QosPolicy {
     }
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
+        let Some(policy) = ctx.cfg.policy_max_qos else {
