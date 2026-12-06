@@ -242,3 +242,4 @@ impl Check for RetainedWrite {
             }
             out.push(f.evidence(cleanup));
         } else if verdict.is_none() {
+            c.disconnect().await;
