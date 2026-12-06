@@ -177,3 +177,4 @@ pub struct TlsSettings {
 }
 
 impl std::fmt::Debug for TlsSettings {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
