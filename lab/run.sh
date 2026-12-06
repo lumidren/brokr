@@ -49,3 +49,4 @@ fail_logs() {
     state="$(docker inspect -f '{{.State.Status}} exit={{.State.ExitCode}}' "$id" 2>/dev/null || echo missing)"
     case "$state" in running*) continue ;; esac
     echo "::error title=$s::container $state"
+    docker logs --tail 60 "$id" 2>&1 | grep -viE "chown|read-only file system" | tail -8 |
