@@ -198,3 +198,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
         ..FakeConfig::default()
     };
     let b = FakeBroker::start(cfg).await;
+    let mut c = config(b.port(), false);
