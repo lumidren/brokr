@@ -521,3 +521,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         if p.qos > st.cfg.max_qos {
                             0x9B
                         } else {
+                            0x87
