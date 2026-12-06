@@ -74,3 +74,4 @@ def ranges(cve, prefixes):
     return found
 
 
+def build():
