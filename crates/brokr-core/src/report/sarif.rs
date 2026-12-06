@@ -179,3 +179,4 @@ mod tests {
         assert_eq!(run["tool"]["driver"]["rules"].as_array().unwrap().len(), CATALOG.len());
         let rule = &run["tool"]["driver"]["rules"][1];
         assert_eq!(rule["id"], "BRK-TLS-002");
+        assert_eq!(rule["name"], "TLSOlderThan12Accepted");
