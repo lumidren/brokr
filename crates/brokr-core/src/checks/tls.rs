@@ -183,3 +183,4 @@ impl Check for MtlsOff {
         let Some(conn) = &anon.connect else {
             // The handshake itself failed without a certificate: mTLS is enforced.
             return Ok(vec![]);
+        };
