@@ -99,3 +99,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
         format!("{}|{}|{}", f.id, where_, f.evidence.first().map(|e| stable(e)).unwrap_or_default()).as_bytes(),
     );
     json!({
+        "ruleId": f.id,
