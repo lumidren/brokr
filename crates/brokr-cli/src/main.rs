@@ -287,3 +287,4 @@ fn load_pair(cert: &Option<PathBuf>, key: &Option<PathBuf>, what: &str) -> Resul
         (None, None) => Ok(None),
         _ => Err(format!("{what} go together")),
     }
+}
