@@ -162,3 +162,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                      plaintext MQTT on port 1883, all interfaces (move it below a `listener` line)"
                 )
             } else {
+                format!(
