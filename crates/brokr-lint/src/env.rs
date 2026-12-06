@@ -48,3 +48,4 @@ fn unquote(v: &str) -> String {
 pub fn collect(text: &str) -> Vec<EnvVar> {
     let lines: Vec<&str> = text.lines().collect();
     let mut out = Vec::new();
+    for (i, l) in lines.iter().enumerate() {
