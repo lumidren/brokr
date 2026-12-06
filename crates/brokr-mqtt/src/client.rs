@@ -384,3 +384,4 @@ impl Client {
     /// goes away.
     pub async fn drain(&mut self, dur: Duration, max: usize) {
         let deadline = Instant::now() + dur;
+        while self.inbox.len() < max.min(self.inbox_limit) {
