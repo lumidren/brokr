@@ -49,3 +49,4 @@ def read_packet(sock):
             raise ConnectionError("closed")
         body += chunk
     return first[0], body
+
