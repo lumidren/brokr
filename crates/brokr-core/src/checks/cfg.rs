@@ -189,3 +189,4 @@ impl Check for VersionExposed {
             f = f.evidence(format!("no CVE in the bundled NVD extract ({}) matches this version", cve::generated()));
         } else {
             f = f.evidence(format!(
+                "{} known CVEs affect {product} {version} (bundled NVD extract of {}):",
