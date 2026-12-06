@@ -56,3 +56,4 @@ pub mod prop {
     pub const MAXIMUM_PACKET_SIZE: u8 = 0x27;
     pub const WILDCARD_SUB_AVAILABLE: u8 = 0x28;
     pub const SUB_ID_AVAILABLE: u8 = 0x29;
+    pub const SHARED_SUB_AVAILABLE: u8 = 0x2A;
