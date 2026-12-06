@@ -93,3 +93,4 @@ pub fn parse(text: &str) -> Conf {
     }
     for (i, raw) in text.lines().enumerate() {
         let line = raw.trim();
+        if line.is_empty() || line.starts_with('#') {
