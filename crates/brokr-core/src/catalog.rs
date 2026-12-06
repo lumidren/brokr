@@ -426,3 +426,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "`authorization.no_match = deny` and explicit allow rules.",
         mosquitto: "Not applicable (ACL files deny unlisted topics).",
         emqx: "`authorization { no_match = deny, deny_action = disconnect }`.",
+        hivemq: "Not applicable.",
