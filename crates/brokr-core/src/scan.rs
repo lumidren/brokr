@@ -52,3 +52,4 @@ impl Target {
         let (host, port) = if let Some(stripped) = rest.strip_prefix('[') {
             let (h, p) = stripped.split_once(']').ok_or("unterminated IPv6 literal")?;
             (h.to_string(), p.strip_prefix(':').map(str::to_string))
+        } else if rest.matches(':').count() == 1 {
