@@ -292,3 +292,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Hygiene,
         active: false,
         catches: "Retained payloads read during the scan contain credentials, keys or tokens (pattern match or high entropy). Output is redacted.",
+        fix: "Never publish secrets over MQTT; rotate what was exposed and clear the retained message (publish an empty retained payload).",
