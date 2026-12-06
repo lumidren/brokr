@@ -280,3 +280,4 @@ pub static CATALOG: &[CheckInfo] = &[
         active: false,
         catches: "With `--policy-max-qos`: the broker accepts client publishes above your policy (MQTT 5 CONNACK Maximum QoS; on 3.1.1 the SUBACK grant). QoS 2 costs a four-packet handshake per message.",
         fix: "Cap the maximum QoS at the broker so clients cannot opt into more expensive delivery than planned.",
+        mosquitto: "`max_qos 1`.",
