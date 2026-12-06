@@ -275,3 +275,4 @@ The authorized-use rules live in code, not in a disclaimer.
 | The scan disturbs production | Passive by default, opt-in active probes, 20-connection ceiling, rate limit, one oversize packet, retained values restored | Subscribing to `#` on a busy broker pulls up to 2,000 messages during the listen window; a restored retained message loses its MQTT 5 properties |
 | Reports leak secrets | Matches shown as first 4 characters + length | Topic names appear in evidence and uploaded SARIF |
 | Supply chain | `Cargo.lock`, `cargo audit` + `cargo deny` in CI, checksummed releases verified by the action | Artifacts aren't signed yet |
+| Misuse against others | Authorization flag, notice, no guessing; client ids start with `brokr-`, so operators can spot it in their logs | Forks exist |
