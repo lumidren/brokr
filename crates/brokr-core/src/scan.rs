@@ -122,6 +122,9 @@ pub struct ScanConfig {
     pub ca: Vec<CertificateDer<'static>>,
     pub client_chain: Vec<CertificateDer<'static>>,
     pub client_key: Option<Arc<PrivateKeyDer<'static>>>,
+    /// Client certificate of identity 2 (takeover test on mTLS brokers).
+    pub client2_chain: Vec<CertificateDer<'static>>,
+    pub client2_key: Option<Arc<PrivateKeyDer<'static>>>,
     pub identity: Option<Identity>,
     pub identity2: Option<Identity>,
     pub expect_mtls: bool,
@@ -160,6 +163,8 @@ impl ScanConfig {
             ca: Vec::new(),
             client_chain: Vec::new(),
             client_key: None,
+            client2_chain: Vec::new(),
+            client2_key: None,
             identity: None,
             identity2: None,
             expect_mtls: false,
@@ -193,6 +198,16 @@ impl ScanConfig {
     pub fn has_client_cert(&self) -> bool {
         !self.client_chain.is_empty() && self.client_key.is_some()
     }
+}
+
+/// Which client certificate a connection presents.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum CertSel {
+    None,
+    /// Identity 1 (`--cert`).
+    One,
+    /// Identity 2 (`--cert2`).
+    Two,
 }
 
 /// A check result that is neither a pass nor findings.
@@ -355,18 +370,18 @@ impl Ctx {
         transport::tcp(&self.cfg.target.host, port, self.cfg.timeout).await.map_err(|e| Skip(e.to_string()))
     }
 
-    pub fn tls_settings(&self, with_client_cert: bool) -> TlsSettings {
-        let s = TlsSettings {
+    pub fn tls_settings(&self, cert: CertSel) -> TlsSettings {
+        let (client_chain, client_key) = match cert {
+            CertSel::None => (Vec::new(), None),
+            CertSel::One => (self.cfg.client_chain.clone(), self.cfg.client_key.clone()),
+            CertSel::Two => (self.cfg.client2_chain.clone(), self.cfg.client2_key.clone()),
+        };
+        TlsSettings {
             ca: self.cfg.ca.clone(),
-            client_chain: self.cfg.client_chain.clone(),
-            client_key: self.cfg.client_key.clone(),
+            client_chain,
+            client_key,
             server_name: self.cfg.server_name(),
             alpn: vec![b"mqtt".to_vec()],
-        };
-        if with_client_cert {
-            s
-        } else {
-            s.without_client_cert()
         }
     }
 
@@ -374,13 +389,13 @@ impl Ctx {
     pub async fn stream(
         &self,
         purpose: &str,
-        with_client_cert: bool,
+        cert: CertSel,
     ) -> Result<(Box<dyn Stream>, Option<HandshakeInfo>), (Skip, Option<Box<HandshakeInfo>>)> {
         let tcp = self.tcp(self.cfg.target.port, purpose).await.map_err(|e| (e, None))?;
         if !self.cfg.target.tls {
             return Ok((Box::new(tcp), None));
         }
-        let (res, info) = transport::tls(tcp, &self.tls_settings(with_client_cert), self.cfg.timeout).await;
+        let (res, info) = transport::tls(tcp, &self.tls_settings(cert), self.cfg.timeout).await;
         match res {
             Ok(s) => Ok((Box::new(s), Some(info))),
             Err(e) => Err((Skip(format!("TLS handshake failed: {e}")), Some(Box::new(info)))),
@@ -393,10 +408,10 @@ impl Ctx {
         purpose: &str,
         ident: Option<&Identity>,
         client_id: &str,
-        with_client_cert: bool,
+        cert: CertSel,
     ) -> Result<Session, Skip> {
         // A TCP failure (or an exhausted budget) is an error; a TLS failure is an observation.
-        let (stream, handshake) = match self.stream(purpose, with_client_cert).await {
+        let (stream, handshake) = match self.stream(purpose, cert).await {
             Ok(x) => x,
             Err((e, Some(hs))) => {
                 return Ok(Session { client: None, outcome: ConnectSummary::Closed(e.0), handshake: Some(*hs) });
@@ -429,7 +444,7 @@ impl Ctx {
             .get_or_init(|| async {
                 let cid = format!("brokr-anon-{}", self.nonce);
                 let s = self
-                    .session("anonymous probe", None, &cid, false)
+                    .session("anonymous probe", None, &cid, CertSel::None)
                     .await
                     .map_err(|e| format!("target unreachable: {}", e.0))?;
                 let tls_failed = self.cfg.target.tls
@@ -486,11 +501,11 @@ impl Ctx {
         match &self.cfg.identity {
             Some(id) => {
                 self.credential_gate().await?;
-                let s = self.session(purpose, Some(id), &self.client_id(), true).await?;
+                let s = self.session(purpose, Some(id), &self.client_id(), CertSel::One).await?;
                 Ok((s, format!("identity 1 ({})", id.label())))
             }
             None if self.cfg.has_client_cert() => {
-                let s = self.session(purpose, None, &self.client_id(), true).await?;
+                let s = self.session(purpose, None, &self.client_id(), CertSel::One).await?;
                 Ok((s, "client certificate without user name".into()))
             }
             None => {
@@ -500,7 +515,7 @@ impl Ctx {
                         "no test identity given (--username / --cert) and anonymous access is refused".into(),
                     ));
                 }
-                let s = self.session(purpose, None, &self.client_id(), false).await?;
+                let s = self.session(purpose, None, &self.client_id(), CertSel::None).await?;
                 Ok((s, "anonymous client (no identity given)".into()))
             }
         }
