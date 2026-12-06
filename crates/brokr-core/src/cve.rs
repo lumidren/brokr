@@ -160,3 +160,4 @@ mod tests {
     }
 
     #[test]
+    fn detects_versions() {
