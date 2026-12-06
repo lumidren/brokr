@@ -362,3 +362,4 @@ impl Ctx {
         b.used += 1;
         b.last = Some(Instant::now());
         Ok(())
+    }
