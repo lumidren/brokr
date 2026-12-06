@@ -16,3 +16,4 @@ pub enum Format {
     Markdown,
 }
 
+impl Format {
