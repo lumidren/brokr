@@ -343,3 +343,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 flags |= 0x80;
             }
             b.push(flags);
+            put_u16(&mut b, c.keep_alive);
