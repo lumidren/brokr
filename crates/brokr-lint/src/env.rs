@@ -18,3 +18,4 @@ pub struct EnvVar {
     pub name: String,
     pub value: Option<String>,
     pub line: usize,
+}
