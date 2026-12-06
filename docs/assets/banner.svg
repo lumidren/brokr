@@ -19,3 +19,4 @@
     @media (prefers-reduced-motion: reduce) { .cursor, .a1, .a2, .a3, .a4 { animation: none; } }
   </style>
   <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
