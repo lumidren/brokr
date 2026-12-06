@@ -502,3 +502,4 @@ impl Ctx {
             Some(id) => {
                 self.credential_gate().await?;
                 let s = self.session(purpose, Some(id), &self.client_id(), CertSel::One).await?;
+                Ok((s, format!("identity 1 ({})", id.label())))
