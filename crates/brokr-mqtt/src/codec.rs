@@ -860,3 +860,4 @@ mod tests {
                     properties: Properties::new(),
                     filters: vec![("#".into(), 0), ("$SYS/#".into(), 1)],
                 }),
+                proto,
