@@ -32,3 +32,4 @@ impl Kind {
             "emqx" => Some(Kind::Emqx),
             "emqx-acl" => Some(Kind::EmqxAcl),
             "env" => Some(Kind::Env),
+            _ => None,
