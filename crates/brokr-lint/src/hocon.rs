@@ -201,3 +201,4 @@ impl<'a> P<'a> {
             let rest = self.unquoted();
             if rest.is_empty() {
                 s
+            } else {
