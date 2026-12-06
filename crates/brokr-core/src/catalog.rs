@@ -201,3 +201,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Authorization,
         active: false,
         catches: "The test identity may subscribe to the multi-level wildcard '#' and read every topic.",
+        fix: "Grant each identity read access to its own topic namespace only; deny '#' to everything but trusted services.",
