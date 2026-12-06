@@ -127,3 +127,4 @@ mod tests {
     }
 
     #[test]
+    fn known_formats() {
