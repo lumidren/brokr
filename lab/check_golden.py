@@ -30,3 +30,4 @@ def main(out, golden_dir):
             failures.append(f"{b}: no scan report")
             continue
         r = json.load(open(path))
+        got = ids(r)
