@@ -10,3 +10,4 @@ repository = "https://github.com/lumidren/brokr"
 authors = ["lumidren"]
 
 [workspace.dependencies]
+brokr-mqtt = { path = "crates/brokr-mqtt", version = "0.1.0" }
