@@ -158,3 +158,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-LINT-007` | info | lint | `${cert_pem}` template (base64 DER in EMQX 5.8) |
 | `BRK-LINT-008` | low | lint | Packet size unlimited or > 1 MB |
 | `BRK-LINT-009` | medium | lint | EMQX `authorization.no_match = allow` |
+| `BRK-LINT-010` | high | lint | `node.cookie = emqxsecretcookie`, `dashboard.default_password = public` |
