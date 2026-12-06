@@ -520,3 +520,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let reason = if !allowed {
                         if p.qos > st.cfg.max_qos {
                             0x9B
+                        } else {
