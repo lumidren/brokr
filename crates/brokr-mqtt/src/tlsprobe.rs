@@ -104,3 +104,4 @@ pub fn suites_of(classes: &[SuiteClass]) -> Vec<u16> {
 }
 
 /// Suites a TLS 1.0 / 1.1 server would normally pick: everything CBC-capable we know.
+pub fn legacy_version_suites() -> Vec<u16> {
