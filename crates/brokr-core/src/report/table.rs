@@ -21,3 +21,4 @@ fn sev_color(s: Severity) -> &'static str {
         Severity::Info => "2",
     }
 }
+
