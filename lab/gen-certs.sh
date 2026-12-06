@@ -17,3 +17,4 @@ leaf() {
   local name="$1" cn="$2" eku="$3" san="${4:-}"
   openssl req -newkey rsa:2048 -nodes -sha256 -keyout "$name.key" -out "$name.csr" -subj "/CN=$cn" 2>/dev/null
   {
+    echo "basicConstraints=CA:FALSE"
