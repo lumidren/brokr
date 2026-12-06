@@ -299,3 +299,4 @@ impl<'a> P<'a> {
                 } else {
                     doc.objects.entry(path.to_string()).or_insert(line);
                 }
+            }
