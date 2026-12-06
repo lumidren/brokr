@@ -288,3 +288,4 @@ impl Client {
         let sub = Packet::Subscribe(Subscribe {
             packet_id: id,
             properties: Properties::new(),
+            filters: vec![(filter.to_string(), qos & 3)],
