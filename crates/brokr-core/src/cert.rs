@@ -116,3 +116,4 @@ mod tests {
 
     fn info(dns: &[&str], ips: &[&str]) -> LeafInfo {
         LeafInfo {
+            subject: String::new(),
