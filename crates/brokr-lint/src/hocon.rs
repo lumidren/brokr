@@ -281,3 +281,4 @@ impl<'a> P<'a> {
                             let p = format!("{path}.{index}");
                             let l = self.line;
                             self.bump();
+                            doc.objects.entry(p.clone()).or_insert(l);
