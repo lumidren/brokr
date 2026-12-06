@@ -471,3 +471,4 @@ mod tests {
         let mut ids: Vec<&str> = CATALOG.iter().map(|c| c.id).collect();
         ids.sort();
         let n = ids.len();
+        ids.dedup();
