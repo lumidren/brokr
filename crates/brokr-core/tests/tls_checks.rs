@@ -78,3 +78,4 @@ async fn static_rsa_only_is_medium() {
     assert_eq!(finding(&r, "BRK-TLS-003").severity, Severity::Medium);
 }
 
+#[tokio::test]
