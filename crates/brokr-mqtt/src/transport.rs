@@ -269,3 +269,4 @@ async fn tls_inner(
     timeout(wait, connector.connect(name, tcp))
         .await
         .map_err(|_| Error::Timeout("TLS handshake".into()))?
+        .map_err(|e| Error::Tls(e.to_string()))
