@@ -352,3 +352,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 if c.protocol.is_v5() {
                     encode_props(&mut b, &w.properties);
                 }
+                put_str(&mut b, &w.topic);
