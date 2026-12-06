@@ -200,3 +200,4 @@ impl ScanConfig {
     }
 }
 
+/// Which client certificate a connection presents.
