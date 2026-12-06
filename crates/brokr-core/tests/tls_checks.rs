@@ -34,3 +34,4 @@ async fn plaintext_listener_next_to_tls() {
 }
 
 #[tokio::test]
+async fn hardened_tls_has_no_findings() {
