@@ -60,3 +60,4 @@ impl Check for PlaintextListener {
                 c.disconnect().await;
             }
             if let ConnectOutcome::Acked(a) = outcome {
+                let s = if a.accepted() { ConnectSummary::Accepted(a) } else { ConnectSummary::Refused(a) };
