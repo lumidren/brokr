@@ -119,3 +119,4 @@ pub fn cvss_severity(score: Option<f64>) -> Severity {
         Some(s) if s >= 9.0 => Severity::Critical,
         Some(s) if s >= 7.0 => Severity::High,
         Some(s) if s >= 4.0 => Severity::Medium,
+        Some(s) if s > 0.0 => Severity::Low,
