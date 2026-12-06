@@ -103,3 +103,4 @@ impl Properties {
         match self.get(id)? {
             PropValue::Str(s) => Some(s),
             _ => None,
+        }
