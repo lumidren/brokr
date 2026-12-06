@@ -55,3 +55,4 @@ fn rule(c: &CheckInfo) -> Value {
     let markdown = format!(
         "**{}**\n\n{}\n\n**Fix:** {}\n\n| Broker | How |\n|---|---|\n| Mosquitto | {} |\n| EMQX | {} |\n| HiveMQ CE | {} |\n\n**References**\n\n{}",
         c.title,
+        c.catches,
