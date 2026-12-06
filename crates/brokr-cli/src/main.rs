@@ -168,3 +168,4 @@ struct ScanArgs {
     ws_ports: Vec<u16>,
     /// WebSocket path for the plaintext WebSocket probe.
     #[arg(long, default_value = "/mqtt")]
+    ws_path: String,
