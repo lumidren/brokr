@@ -528,3 +528,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     };
                     if allowed {
                         if p.retain {
+                            let mut r = st.retained.lock().unwrap();
