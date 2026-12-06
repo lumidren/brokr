@@ -92,3 +92,4 @@ pub fn parse(text: &str) -> Conf {
         c.listeners.push(Listener { port: "1883".into(), bind: None, line: *line, opts: Vec::new(), implicit: true });
     }
     for (i, raw) in text.lines().enumerate() {
+        let line = raw.trim();
