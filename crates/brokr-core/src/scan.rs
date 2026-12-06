@@ -587,3 +587,4 @@ impl Ctx {
             }
         }
         messages.append(&mut client.inbox);
+        client.disconnect().await;
