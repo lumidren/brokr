@@ -12,3 +12,4 @@ name = "brokr"
 path = "src/main.rs"
 
 [dependencies]
+brokr-core.workspace = true
