@@ -69,3 +69,4 @@ jobs:
           if-no-files-found: error
 
   publish:
+    needs: build
