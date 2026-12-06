@@ -31,3 +31,4 @@ pub struct Target {
     pub port: u16,
 }
 
+impl Target {
