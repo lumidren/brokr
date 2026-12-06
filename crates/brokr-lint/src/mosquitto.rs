@@ -237,3 +237,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             }
         }
         _ => {}
+    }
