@@ -246,3 +246,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
     let mut out = Vec::new();
     let mut user: Option<String> = None;
     for (i, raw) in text.lines().enumerate() {
+        let line = raw.trim();
