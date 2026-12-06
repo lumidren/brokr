@@ -189,3 +189,4 @@ impl Client {
                         None,
                         ConnectOutcome::Closed(format!(
                             "DISCONNECT 0x{:02x} ({})",
+                            d.reason,
