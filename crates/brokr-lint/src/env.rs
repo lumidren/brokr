@@ -71,3 +71,4 @@ pub fn valid_name(name: &str) -> bool {
         && name.chars().all(|c| c.is_ascii_alphanumeric() || c == '_')
 }
 
+/// `EMQX_A__B__C` -> `a.b.c`.
