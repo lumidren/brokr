@@ -85,3 +85,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
         if !valid_name(&v.name) {
             let segs: Vec<&str> = v.name.split("__").collect();
             let seg_ok = |s: &&str| !s.is_empty() && s.chars().all(|c| c.is_ascii_alphanumeric() || c == '_');
+            let bad = segs.iter().position(|s| !seg_ok(s)).unwrap_or(segs.len() - 1);
