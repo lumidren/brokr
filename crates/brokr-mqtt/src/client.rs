@@ -403,3 +403,4 @@ impl Client {
         loop {
             match self.recv_until(deadline).await {
                 Ok(Some(Packet::Disconnect(d))) => return Some(Some(d)),
+                Ok(Some(Packet::Publish(p))) => self.stash(p),
