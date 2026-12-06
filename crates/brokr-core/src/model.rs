@@ -75,3 +75,4 @@ impl Finding {
             location: None,
         }
     }
+
