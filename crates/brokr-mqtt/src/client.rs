@@ -397,3 +397,4 @@ impl Client {
     /// sent, `Some(None)` for a bare close, and `None` if the connection stayed up.
     pub async fn wait_closed(&mut self, dur: Duration) -> Option<Option<Disconnect>> {
         if self.closed.is_some() {
+            return self.closed.clone();
