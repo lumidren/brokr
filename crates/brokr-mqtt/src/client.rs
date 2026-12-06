@@ -91,3 +91,4 @@ impl SubscribeOutcome {
             SubscribeOutcome::Timeout => "no SUBACK before timeout".into(),
         }
     }
+}
