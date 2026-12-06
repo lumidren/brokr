@@ -11,3 +11,4 @@ pub enum Severity {
     High,
     Critical,
 }
+
