@@ -81,3 +81,4 @@ pub const SUITES: &[(u16, &str, SuiteClass)] = &[
     (0xC008, "TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA", SuiteClass::TripleDes),
     (0xC012, "TLS_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA", SuiteClass::TripleDes),
     (0x002F, "TLS_RSA_WITH_AES_128_CBC_SHA", SuiteClass::StaticRsa),
+    (0x0035, "TLS_RSA_WITH_AES_256_CBC_SHA", SuiteClass::StaticRsa),
