@@ -126,3 +126,4 @@ mod tests {
         assert!(!format!("{h:?}").contains("hunter2-Factory"));
     }
 
+    #[test]
