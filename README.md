@@ -23,3 +23,4 @@ the problem: nothing breaks, so nobody looks. TLS scanners stop at the handshake
 don't speak HOCON. Pentest checklists say "check the ACLs" and leave you to work out how.
 
 **brokr asks the broker what only MQTT can answer.** Does this identity get a SUBACK for `#`? Does a
+retained write on a read-only topic actually stick? Will a second identity kick the first one off
