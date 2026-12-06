@@ -28,3 +28,4 @@ its client id? Then it hands you the evidence, the severity and the exact fix fo
 EMQX 5 and HiveMQ CE**, in your terminal, as JSON or Markdown, or as SARIF straight into GitHub code
 scanning.
 
+One binary. Around ten seconds. No Docker, no Python, no agent.
