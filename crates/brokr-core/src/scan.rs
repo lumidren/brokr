@@ -279,3 +279,4 @@ pub struct AnonProbe {
     pub connect: Option<ConnectSummary>,
 }
 
+/// What the read session (identity 1, or anonymous when no identity was given) could see.
