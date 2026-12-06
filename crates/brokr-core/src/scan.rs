@@ -63,3 +63,4 @@ impl Target {
         }
         let port = match port {
             Some(p) => p.parse::<u16>().map_err(|_| format!("invalid port {p:?}"))?,
+            None => {
