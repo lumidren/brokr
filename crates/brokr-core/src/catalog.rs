@@ -165,3 +165,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Require authentication on every listener.",
         mosquitto: "`allow_anonymous false` plus `password_file` or the dynamic security plugin (Mosquitto 2.x defaults to false; check for an explicit `true`).",
         emqx: "Configure at least one authenticator (`authentication = [{mechanism = password_based, backend = built_in_database}]`); with none, EMQX lets everyone in.",
+        hivemq: "Remove `extensions/hivemq-allow-all-extension` and install an authentication extension such as File RBAC.",
