@@ -71,3 +71,4 @@ runs:
           asset="brokr-$target.$ext"
           cd "$RUNNER_TEMP"
           curl -sSfL --retry 3 -o "$asset" "$base/$asset"
+          curl -sSfL --retry 3 -o SHA256SUMS "$base/SHA256SUMS"
