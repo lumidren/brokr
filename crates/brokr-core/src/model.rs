@@ -64,3 +64,4 @@ pub struct Finding {
 impl Finding {
     /// A finding with the catalogue defaults for `id`.
     pub fn new(id: &str) -> Finding {
+        let info = crate::catalog::get(id).unwrap_or_else(|| panic!("check {id} is not in the catalogue"));
