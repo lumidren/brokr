@@ -482,3 +482,4 @@ mod tests {
 
     #[test]
     fn globbing() {
+        assert!(id_matches("BRK-TLS-*", "BRK-TLS-003"));
