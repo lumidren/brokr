@@ -46,3 +46,4 @@ my EMQX-based IoT platform, or brokr's own lab, and each one is now a rule.
 ```text
 $ brokr lint docker-compose.yml          # IronMesh, before the fix
  MEDIUM   BRK-LINT-006  EMQX env override name is not a valid environment variable  docker-compose.yml:409
+          - EMQX_AUTHENTICATION__1__HEADERS__X-IRONMESH-HOOK-TOKEN is not a valid environment variable name
