@@ -137,3 +137,4 @@ impl<'a> P<'a> {
             self.i = (self.i + 3).min(self.s.len());
             return out;
         }
+        self.bump(); // opening quote
