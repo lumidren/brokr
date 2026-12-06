@@ -491,3 +491,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     for (t, p) in retained {
                         send(
                             &tx,
+                            Packet::Publish(Publish {
