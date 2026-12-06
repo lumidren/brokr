@@ -58,3 +58,4 @@ fn classify(e: &rustls::Error) -> CertProblem {
             CertificateError::NotValidForName | CertificateError::NotValidForNameContext { .. } => {
                 CertProblem::NameMismatch
             }
+            CertificateError::UnknownIssuer => CertProblem::UnknownIssuer,
