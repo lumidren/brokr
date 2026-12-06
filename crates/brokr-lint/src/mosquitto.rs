@@ -116,3 +116,4 @@ pub fn parse(text: &str) -> Conf {
             c.listeners.push(Listener {
                 port: val.clone(),
                 bind: None,
+                line: i + 1,
