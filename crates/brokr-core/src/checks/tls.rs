@@ -111,3 +111,4 @@ impl Check for LegacyTls {
                 let name = tlsprobe::suite_info(cipher).map(|x| x.0).unwrap_or("unknown suite");
                 evidence
                     .push(format!("ServerHello for {} with {name} (0x{cipher:04x})", tlsprobe::version_name(version)));
+            }
