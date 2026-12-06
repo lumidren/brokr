@@ -463,3 +463,4 @@ pub fn id_matches(pattern: &str, id: &str) -> bool {
 }
 
 #[cfg(test)]
+mod tests {
