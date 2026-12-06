@@ -357,3 +357,4 @@ fn output_format(o: &OutputArgs) -> Result<Format, String> {
         return Ok(Format::Json);
     }
     if o.sarif {
+        return Ok(Format::Sarif);
