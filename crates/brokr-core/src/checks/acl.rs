@@ -253,3 +253,4 @@ impl Check for RetainedWrite {
     }
 }
 
+#[cfg(test)]
