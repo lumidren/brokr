@@ -457,3 +457,4 @@ fn docs(a: DocsArgs) -> ExitCode {
     for b in ["mosquitto", "emqx", "hivemq"] {
         if let Some(g) = brokr_core::report::hardening_guide(b) {
             files.push((a.out.join("hardening").join(format!("{b}.md")), g));
+        }
