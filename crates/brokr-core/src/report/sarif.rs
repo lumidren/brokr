@@ -146,3 +146,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
                     "rules": rules,
                 }
             },
+            "automationDetails": { "id": format!("brokr/{}/", r.kind) },
