@@ -319,3 +319,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Lint,
         active: false,
         catches: "Mosquitto `allow_anonymous true`; EMQX with no authenticator configured or `enable_authn = false` on a listener.",
+        fix: "Turn anonymous access off and configure an authenticator.",
