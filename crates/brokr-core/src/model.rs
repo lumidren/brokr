@@ -67,3 +67,4 @@ impl Finding {
         let info = crate::catalog::get(id).unwrap_or_else(|| panic!("check {id} is not in the catalogue"));
         Finding {
             id: info.id.to_string(),
+            title: info.title.to_string(),
