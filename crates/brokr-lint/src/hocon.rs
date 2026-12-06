@@ -197,3 +197,4 @@ impl<'a> P<'a> {
     fn scalar(&mut self) -> String {
         if self.peek() == Some(b'"') {
             let s = self.quoted();
+            // `"a" "b"` concatenation and trailing unquoted text are rare in EMQX configs; keep the first.
