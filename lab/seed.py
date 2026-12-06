@@ -82,3 +82,4 @@ def main():
     if a.password_env:
         flags |= 0x40
         payload += s(os.environ[a.password_env].encode())
+    sock.sendall(packet(0x10, s(b"MQTT") + bytes([4, flags]) + struct.pack("!H", 30) + payload))
