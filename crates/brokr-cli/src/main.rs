@@ -399,3 +399,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         Some(p) => {
             if let Err(e) = std::fs::write(p, &text) {
                 return fail(format!("cannot write {}: {e}", p.display()));
+            }
