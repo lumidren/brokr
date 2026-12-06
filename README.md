@@ -202,3 +202,4 @@ expectation.
 ## 🛡️ Drop it in CI
 
 ```yaml
+permissions: { contents: read, security-events: write }
