@@ -361,3 +361,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             if let Some(pw) = &c.password {
                 put_bin(&mut b, pw);
             }
+            frame(0x10, b)
