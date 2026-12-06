@@ -641,3 +641,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             let properties = if proto.is_v5() { r.props()? } else { Properties::new() };
             Packet::Publish(Publish {
                 dup: first & 0x08 != 0,
+                qos,
