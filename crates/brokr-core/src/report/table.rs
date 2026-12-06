@@ -75,3 +75,4 @@ pub fn render(r: &Report, color: bool) -> String {
         o.push_str("\nNotes:\n");
         for n in &r.notes {
             let _ = writeln!(o, "  - {n}");
+        }
