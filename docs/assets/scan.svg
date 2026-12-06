@@ -7,3 +7,4 @@
 <text x="429" y="19" text-anchor="middle" class="dim" style="font-size:12px">brokr - CI lab, mosquitto 2.0.15 (deliberately misconfigured)</text>
 <g clip-path="url(#typed)"><text x="18" y="46"><tspan fill="#3fb950">$ </tspan>brokr scan mqtts://127.0.0.1:18883 --ca ca.pem -u alice --username2 bob --i-am-authorized ...</text></g>
 <text class="l0" x="18" y="69"><tspan font-weight="700" fill="#e6edf3">brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)</tspan></text>
+<text class="l1" x="18" y="88"></text>
