@@ -327,3 +327,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-LINT-002",
+        title: "TLS listener does not require client certificates",
