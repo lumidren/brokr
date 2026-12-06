@@ -43,3 +43,4 @@ impl Check for MaxPacketSize {
             }
         };
         c.disconnect().await;
+        let adv = match (p, advertised) {
