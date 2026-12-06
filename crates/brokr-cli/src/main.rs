@@ -385,3 +385,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
     let anchor = o.sarif_anchor.as_deref();
     for w in &o.write {
         let Some((f, path)) = w.split_once('=') else {
+            return fail(format!("--write expects FORMAT=PATH, got {w:?}"));
