@@ -137,3 +137,4 @@ async fn password_never_sent_in_cleartext_without_insecure() {
 async fn credentials_withheld_when_certificate_does_not_verify() {
     let cfg = FakeConfig {
         users: vec![("alice".into(), "pw-a".into())],
+        tls: Some(brokr_mqtt::fake::FakeTls::new(brokr_mqtt::fake::TestPki::self_signed(&["localhost"]))),
