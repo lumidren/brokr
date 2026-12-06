@@ -55,3 +55,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                     "every authenticator is disabled (enable = false): EMQX admits every client"
                 } else {
                     "no authenticator configured: EMQX admits every client (lint cluster.hocon too if authenticators are managed in the dashboard)"
+                }),
