@@ -215,3 +215,4 @@ steps:
 ```
 
 The action downloads the release binary, **verifies it against `SHA256SUMS`**, runs it, writes a
+Markdown report to the job summary and uploads SARIF, and only *then* fails the job if anything hits
