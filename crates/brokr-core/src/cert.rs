@@ -59,3 +59,4 @@ pub fn name_matches(info: &LeafInfo, name: &str) -> bool {
     if let Ok(ip) = name.parse::<IpAddr>() {
         return info.ip_addrs.contains(&ip);
     }
+    let name = name.trim_end_matches('.').to_ascii_lowercase();
