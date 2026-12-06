@@ -37,3 +37,4 @@ def spans(line):
     if word in COLORS:
         rest = stripped[len(word):]
         # " HIGH     BRK-ACL-001  Title": color the label, bold the id.
+        parts = rest.split("  ", 2)
