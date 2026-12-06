@@ -212,3 +212,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
 async fn sys_grant_without_messages_is_low() {
     let b = FakeBroker::start(FakeConfig::default()).await;
     let r = scan(config(b.port(), false), &["BRK-ACL-002"]).await;
+    let f = finding(&r, "BRK-ACL-002");
