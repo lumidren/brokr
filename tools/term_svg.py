@@ -21,3 +21,4 @@ STEP_S = 0.16  # seconds between output lines
 HOLD_S = 6.0
 
 COLORS = {
+    "CRITICAL": "#d77cf7",
