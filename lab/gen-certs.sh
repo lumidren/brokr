@@ -7,3 +7,4 @@
 set -euo pipefail
 d="${1:-$(dirname "$0")/certs}"
 mkdir -p "$d"
+cd "$d"
