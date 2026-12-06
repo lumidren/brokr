@@ -199,3 +199,4 @@ struct ScanArgs {
     out: OutputArgs,
 }
 
+#[derive(Args)]
