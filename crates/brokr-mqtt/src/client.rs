@@ -312,3 +312,4 @@ impl Client {
             packet_id: id,
             properties: Properties::new(),
             filters: vec![filter.to_string()],
+        });
