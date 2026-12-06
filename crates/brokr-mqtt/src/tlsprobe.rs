@@ -30,3 +30,4 @@ pub enum SuiteClass {
     /// Anything else (used for the legacy-version probes).
     Modern,
 }
+
