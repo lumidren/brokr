@@ -113,3 +113,4 @@ pub enum PublishOutcome {
     Acked(u8),
     Disconnected(Option<Disconnect>),
     Timeout,
+}
