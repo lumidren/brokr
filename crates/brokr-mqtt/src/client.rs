@@ -242,3 +242,4 @@ impl Client {
                         self.send(&Packet::PubComp(Ack::new(a.packet_id, 0))).await?;
                         continue;
                     }
+                    Packet::PingReq => {
