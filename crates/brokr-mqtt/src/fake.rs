@@ -197,3 +197,4 @@ fn server_config(t: &FakeTls) -> ServerConfig {
         Some(cas) => {
             let mut roots = RootCertStore::empty();
             for c in cas {
+                roots.add(c.clone()).expect("client ca");
