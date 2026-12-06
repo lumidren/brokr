@@ -108,3 +108,4 @@ jobs:
           files: lab/mosquitto/bad/mosquitto.conf lab/emqx/bad/emqx.conf
           version: source
           fail-on: none
+          category: brokr-lab-lint
