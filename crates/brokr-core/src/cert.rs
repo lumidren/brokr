@@ -22,3 +22,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
     let (_, cert) = X509Certificate::from_der(der).ok()?;
     let mut dns_names = Vec::new();
     let mut ip_addrs = Vec::new();
+    if let Ok(Some(san)) = cert.subject_alternative_name() {
