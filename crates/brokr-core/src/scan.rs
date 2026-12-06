@@ -452,3 +452,4 @@ impl Ctx {
                 let probe = AnonProbe {
                     handshake: s.handshake.clone(),
                     tls_error: if tls_failed {
+                        match &s.outcome {
