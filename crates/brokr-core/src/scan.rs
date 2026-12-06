@@ -421,3 +421,4 @@ impl Ctx {
         let mut opts = ConnectOptions::new(self.cfg.protocol, client_id);
         if let Some(i) = ident {
             opts = opts.credentials(i.username.clone(), i.password.clone());
+        }
