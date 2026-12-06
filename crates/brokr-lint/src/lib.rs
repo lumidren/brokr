@@ -179,3 +179,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
 /// Lint the `EMQX_*` variables of the current process environment.
 pub fn lint_process_env() -> Vec<Finding> {
     let vars: Vec<env::EnvVar> = std::env::vars_os()
+        .filter_map(|(k, v)| {
