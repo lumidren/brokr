@@ -165,3 +165,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         }
     }
 
+    // BRK-LINT-009: authorization.no_match.
