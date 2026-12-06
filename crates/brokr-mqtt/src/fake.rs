@@ -92,3 +92,4 @@ impl Default for FakeConfig {
             shared_sub_users: None,
             sys_version: None,
             retained: Vec::new(),
+            tls: None,
