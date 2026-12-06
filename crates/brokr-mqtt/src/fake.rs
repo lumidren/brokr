@@ -270,3 +270,4 @@ fn server_hello(version: u16, cipher: u16) -> Vec<u8> {
     rec.extend_from_slice(&hs);
     rec
 }
+
