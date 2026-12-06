@@ -130,3 +130,4 @@ pub struct Connect {
     pub password: Option<Vec<u8>>,
     pub will: Option<Will>,
     pub properties: Properties,
+}
