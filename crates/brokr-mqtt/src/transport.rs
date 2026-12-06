@@ -235,3 +235,4 @@ async fn tls_inner(
     if settings.ca.is_empty() {
         roots.extend(webpki_roots::TLS_SERVER_ROOTS.iter().cloned());
     } else {
+        for c in &settings.ca {
