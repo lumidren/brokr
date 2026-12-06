@@ -5,3 +5,4 @@ pub mod auth;
 pub mod cfg;
 pub mod tls;
 
+use crate::scan::Check;
