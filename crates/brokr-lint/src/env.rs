@@ -29,3 +29,4 @@ fn assign_re() -> &'static Regex {
     })
 }
 
+fn value_re() -> &'static Regex {
