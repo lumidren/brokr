@@ -356,3 +356,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Plaintext listener in config",
         severity: High,
         category: Lint,
+        active: false,
