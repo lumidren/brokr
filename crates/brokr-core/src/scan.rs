@@ -111,3 +111,4 @@ impl Identity {
             None => "certificate-only identity".into(),
         }
     }
+}
