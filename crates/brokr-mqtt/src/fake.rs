@@ -288,3 +288,4 @@ pub fn topic_matches(filter: &str, topic: &str) -> bool {
             }
             lit => {
                 if t.get(i) != Some(&lit) {
+                    return false;
