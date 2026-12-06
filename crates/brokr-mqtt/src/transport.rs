@@ -152,3 +152,4 @@ struct RecordingClientCert {
 }
 
 impl ResolvesClientCert for RecordingClientCert {
+    fn resolve(&self, _hints: &[&[u8]], _schemes: &[SignatureScheme]) -> Option<Arc<CertifiedKey>> {
