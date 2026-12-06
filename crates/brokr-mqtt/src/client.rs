@@ -283,3 +283,4 @@ impl Client {
         }
     }
 
+    pub async fn subscribe(&mut self, filter: &str, qos: u8, wait: Duration) -> SubscribeOutcome {
