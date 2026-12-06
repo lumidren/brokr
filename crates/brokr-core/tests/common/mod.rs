@@ -12,3 +12,4 @@ pub fn config(port: u16, tls: bool) -> ScanConfig {
     c.plain_ws_ports = vec![];
     c.timeout = Duration::from_secs(3);
     c.listen = Duration::from_millis(300);
+    c.connect_interval = Duration::from_millis(5);
