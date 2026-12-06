@@ -219,3 +219,4 @@ pub enum Packet {
 }
 
 impl Packet {
+    pub fn name(&self) -> &'static str {
