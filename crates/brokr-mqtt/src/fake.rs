@@ -66,3 +66,4 @@ pub struct FakeConfig {
     pub cross_user_takeover: bool,
     pub acl: Vec<AclRule>,
     /// Decision when no rule matches.
+    pub default_allow: bool,
