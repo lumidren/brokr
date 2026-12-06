@@ -289,3 +289,4 @@ pub fn is_acl(text: &str) -> bool {
             Some("topic" | "user" | "pattern") => acl += 1,
             _ => other += 1,
         }
+    }
