@@ -28,3 +28,4 @@ impl Protocol {
     }
 }
 
+/// MQTT 5 property identifiers the auditor reads or writes.
