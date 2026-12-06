@@ -38,3 +38,4 @@ jobs:
       - name: clippy -D warnings
         shell: bash
         run: |
+          set -o pipefail
