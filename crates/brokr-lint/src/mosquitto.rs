@@ -136,3 +136,4 @@ fn loopback(bind: &str) -> bool {
         || bind == "::1"
         || bind.starts_with("unix:")
         || bind.starts_with('/')
+}
