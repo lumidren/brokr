@@ -150,3 +150,4 @@ impl Check for WeakCiphers {
                 tlsprobe::probe(tcp, tlsprobe::TLS12, &tlsprobe::suites_of(classes), sni.as_deref(), ctx.cfg.timeout)
                     .await
                     .map_err(|e| Skip(e.to_string()))?;
+            if let HelloResult::Accepted { cipher, .. } = r {
