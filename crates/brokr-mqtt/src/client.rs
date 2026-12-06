@@ -238,3 +238,4 @@ impl Client {
                             self.send(&Packet::PubRec(Ack::new(id, 0))).await?;
                         }
                     }
+                    Packet::PubRel(a) => {
