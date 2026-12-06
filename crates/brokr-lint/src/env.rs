@@ -141,3 +141,4 @@ env:
 "#;
 
     #[test]
+    fn collects_all_forms() {
