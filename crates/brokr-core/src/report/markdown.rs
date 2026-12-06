@@ -75,3 +75,4 @@ pub fn render(r: &Report) -> String {
     if !r.findings.is_empty() {
         o.push_str("| Severity | ID | Finding | Evidence | Fix |\n|---|---|---|---|---|\n");
         for f in &r.findings {
+            let title = match &f.location {
