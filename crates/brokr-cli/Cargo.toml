@@ -4,3 +4,4 @@ description = "brokr: audit MQTT brokers you own or may test (Mosquitto, EMQX, H
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
