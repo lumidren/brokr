@@ -158,3 +158,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
                         return None;
                     }
                     v.as_str().map(str::to_string)
+                })
