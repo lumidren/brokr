@@ -111,3 +111,4 @@ enum Out {
 }
 
 struct State {
+    cfg: FakeConfig,
