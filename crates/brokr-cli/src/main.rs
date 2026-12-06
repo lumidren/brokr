@@ -107,3 +107,4 @@ struct ScanArgs {
     /// User name of test identity 1 (low privilege).
     #[arg(long, short = 'u')]
     username: Option<String>,
+    /// Environment variable holding identity 1's password (preferred over --password).
