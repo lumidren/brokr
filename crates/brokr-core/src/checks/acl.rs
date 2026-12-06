@@ -95,3 +95,4 @@ impl Check for SharedSubscription {
             f = f.evidence("note: CONNACK advertised Shared Subscription Available = 0 but the SUBACK granted it");
         }
         Ok(vec![f])
+    }
