@@ -57,3 +57,4 @@ const LISTENER_ONLY: &[&str] = &[
     "bind_address",
     "bind_interface",
     "max_connections",
+    "max_qos",
