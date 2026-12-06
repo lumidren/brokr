@@ -180,3 +180,4 @@ impl Check for VersionExposed {
         };
         let mut f = Finding::new(self.id()).evidence(format!("{topic} reveals {product} {version}"));
         let mut hits = cve::matching(product, &version);
+        hits.sort_by(|a, b| b.0.cvss.partial_cmp(&a.0.cvss).unwrap_or(std::cmp::Ordering::Equal));
