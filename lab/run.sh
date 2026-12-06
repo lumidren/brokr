@@ -31,3 +31,4 @@ printf 'user_id,password,is_superuser\nalice,%s,false\nbob,%s,false\nseeder,%s,f
 chmod 644 "$OUT/emqx-hardened/lab-users.csv"
 echo "::endgroup::"
 
+echo "::group::start brokers"
