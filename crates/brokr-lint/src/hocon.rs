@@ -12,3 +12,4 @@ pub enum Value {
     Scalar(String),
     List(Vec<String>),
 }
+
