@@ -2,3 +2,4 @@
 
 use brokr_core::Finding;
 
+#[derive(Debug, Default, Clone)]
