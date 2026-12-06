@@ -139,3 +139,4 @@ jobs:
         if: always()
         with:
           name: lab-results
+          path: |
