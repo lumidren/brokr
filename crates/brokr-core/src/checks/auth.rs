@@ -72,3 +72,4 @@ impl Check for ClientIdBinding {
                 Some(x) if x != foreign => {
                     ctx.note(format!("BRK-AUTH-002: broker replaced the requested client id with {x:?}"));
                 }
+                _ => match a.wait_closed(Duration::from_secs(2)).await {
