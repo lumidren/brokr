@@ -90,3 +90,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
             let key = segs[bad..].join(".").to_ascii_lowercase();
             out.push(
                 Finding::new("BRK-LINT-006")
+                    .evidence(format!(
