@@ -610,3 +610,4 @@ pub struct TestPki {
 }
 
 /// A leaf certificate and its key.
+pub struct Leaf {
