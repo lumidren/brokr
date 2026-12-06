@@ -34,3 +34,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
 #[cfg(test)]
 mod tests {
     #[test]
+    fn every_scan_check_is_catalogued() {
