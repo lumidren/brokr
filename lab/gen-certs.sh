@@ -33,3 +33,4 @@ for user in alice bob seeder; do
 done
 
 openssl req -x509 -newkey rsa:2048 -nodes -sha256 -days 90 \
+  -keyout bad-server.key -out bad-server.pem -subj "/CN=wrong.example" \
