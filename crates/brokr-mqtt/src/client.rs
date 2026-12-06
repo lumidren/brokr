@@ -371,3 +371,4 @@ impl Client {
                     }
                     return PublishOutcome::Acked(reason);
                 }
+                Ok(Some(Packet::Publish(p))) => self.stash(p),
