@@ -157,3 +157,4 @@ mod tests {
         assert_eq!(cmp_versions("2.0.18a", "2.0.18"), Ordering::Greater);
         assert_eq!(cmp_versions("2.0.18a", "2.0.19"), Ordering::Less);
         assert_eq!(cmp_versions("5.8.0", "6.2.0"), Ordering::Less);
+    }
