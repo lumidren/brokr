@@ -217,3 +217,4 @@ pub enum Packet {
     Disconnect(Disconnect),
     Auth(Disconnect),
 }
+
