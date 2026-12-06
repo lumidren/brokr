@@ -101,3 +101,4 @@ struct ScanArgs {
     #[arg(long)]
     record_chain: Option<PathBuf>,
 
+    /// MQTT protocol version: 5 or 3.1.1.
