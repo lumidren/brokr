@@ -78,3 +78,4 @@ impl SubscribeOutcome {
     }
 
     pub fn describe(&self, proto: Protocol) -> String {
+        match self {
