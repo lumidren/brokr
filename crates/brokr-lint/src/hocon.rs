@@ -82,3 +82,4 @@ struct P<'a> {
     line: usize,
 }
 
+impl<'a> P<'a> {
