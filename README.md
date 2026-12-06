@@ -269,3 +269,4 @@ The authorized-use rules live in code, not in a disclaimer.
 <summary><b>Threat model of the tool itself</b></summary>
 
 | Threat | Mitigation | Residual risk |
+|---|---|---|
