@@ -391,3 +391,4 @@ impl Client {
                 Ok(None) | Err(_) => return,
             }
         }
+    }
