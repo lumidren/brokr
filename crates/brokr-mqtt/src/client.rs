@@ -389,3 +389,4 @@ impl Client {
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
                 Ok(Some(_)) => {}
                 Ok(None) | Err(_) => return,
+            }
