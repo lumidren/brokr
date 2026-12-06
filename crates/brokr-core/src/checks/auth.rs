@@ -124,3 +124,4 @@ impl Check for Takeover {
             Ok(s) => s,
             Err(e) => {
                 a.disconnect().await;
+                return Err(e);
