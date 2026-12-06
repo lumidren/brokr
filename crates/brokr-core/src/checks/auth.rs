@@ -81,3 +81,4 @@ impl Check for ClientIdBinding {
                             .evidence(format!("identity 1 ({}) connected with the unrelated client id {foreign:?}", id.label()))
                             .evidence(s.outcome.describe(p))
                             .evidence(format!(
+                                "its session on {:?} stayed open, so the broker kept the requested id",
