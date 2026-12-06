@@ -318,3 +318,4 @@ fn encode_ack(first: u8, a: &Ack, proto: Protocol) -> Vec<u8> {
     }
     frame(first, b)
 }
+
