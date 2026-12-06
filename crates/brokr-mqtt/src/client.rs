@@ -386,3 +386,4 @@ impl Client {
         let deadline = Instant::now() + dur;
         while self.inbox.len() < max.min(self.inbox_limit) {
             match self.recv_until(deadline).await {
+                Ok(Some(Packet::Publish(p))) => self.stash(p),
