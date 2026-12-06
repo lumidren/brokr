@@ -32,3 +32,4 @@ pub struct AclRule {
     pub read: bool,
     pub write: bool,
 }
+
