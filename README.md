@@ -211,3 +211,4 @@ steps:
       target: mqtts://broker.example.com:8883
       args: --ca ci/ca.pem --username ci-probe --password-env BROKR_PASSWORD
   - uses: lumidren/brokr@v0.1.0          # or lint configs on every PR
+    with: { command: lint, files: deploy/mosquitto.conf deploy/emqx.conf }
