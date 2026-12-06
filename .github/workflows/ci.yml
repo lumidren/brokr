@@ -62,3 +62,4 @@ jobs:
       - name: cargo test
         shell: bash
         run: |
+          set -o pipefail
