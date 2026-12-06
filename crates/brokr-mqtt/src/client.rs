@@ -30,3 +30,4 @@ pub struct ConnectOptions {
     pub keep_alive: u16,
     pub clean_start: bool,
     pub properties: Properties,
+}
