@@ -71,3 +71,4 @@ def ranges(cve, prefixes):
                         r["exact"] = exact
                 if r not in found:
                     found.append(r)
+    return found
