@@ -31,3 +31,4 @@ pub async fn tcp(host: &str, port: u16, wait: Duration) -> Result<TcpStream, Err
 /// Why WebPKI rejected the server certificate, in the categories the auditor reports on.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum CertProblem {
+    Expired,
