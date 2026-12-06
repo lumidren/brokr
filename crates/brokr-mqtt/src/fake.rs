@@ -148,3 +148,4 @@ impl FakeBroker {
             sessions: Mutex::new(HashMap::new()),
             retained: Mutex::new(retained),
             connections: AtomicUsize::new(0),
+            next_conn: AtomicUsize::new(1),
