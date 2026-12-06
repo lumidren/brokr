@@ -216,3 +216,4 @@ impl Check for ServerCert {
         let Some(h) = anon.handshake.as_ref().filter(|h| !h.chain.is_empty()) else {
             return Err(Skip(format!(
                 "no server certificate observed ({})",
+                anon.tls_error.clone().unwrap_or_else(|| "handshake did not reach the certificate".into())
