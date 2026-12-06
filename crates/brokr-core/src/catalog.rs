@@ -257,3 +257,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "Use `topic read config/%u` (not `readwrite`) in `acl_file`; dynsec: no `publishClientSend` on that topic.",
         emqx: "Grant only `subscribe` on the topic: `{allow, all, subscribe, [\"config/${username}\"]}`.",
         hivemq: "File RBAC `<activity>SUBSCRIBE</activity>` for the topic, without PUBLISH.",
+        references: &[CWE862, MQTT5],
