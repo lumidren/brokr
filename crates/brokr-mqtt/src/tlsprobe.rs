@@ -275,3 +275,4 @@ pub async fn probe(
                     return Ok(HelloResult::Rejected("oversized server flight".into()));
                 }
             }
+            Ok(Err(e)) => return Ok(HelloResult::Rejected(format!("connection error: {e}"))),
