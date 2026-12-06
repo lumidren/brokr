@@ -132,3 +132,4 @@ impl Report {
             version: env!("CARGO_PKG_VERSION").into(),
             kind: kind.into(),
             target: target.into(),
+            started: now_rfc3339(),
