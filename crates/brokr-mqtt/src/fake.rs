@@ -392,3 +392,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     *proto_cell.lock().unwrap() = proto;
                     let code = authenticate(&st, &c);
                     if code != 0 {
+                        send(
