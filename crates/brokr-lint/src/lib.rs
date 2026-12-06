@@ -193,3 +193,4 @@ pub fn lint_process_env() -> Vec<Finding> {
         .map(|mut f| {
             f.location = None;
             f
+        })
