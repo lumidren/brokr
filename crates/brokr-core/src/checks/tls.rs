@@ -124,3 +124,4 @@ impl Check for LegacyTls {
 
 /// BRK-TLS-003: weak cipher suites.
 pub struct WeakCiphers;
+
