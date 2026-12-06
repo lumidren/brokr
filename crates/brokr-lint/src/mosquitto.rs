@@ -55,3 +55,4 @@ const GLOBAL: &[&str] = &[
 /// default listener, which Mosquitto then opens on port 1883 on every interface.
 const LISTENER_ONLY: &[&str] = &[
     "bind_address",
+    "bind_interface",
