@@ -598,3 +598,4 @@ impl Ctx {
 
     /// Filter used for the shared-subscription probe.
     pub fn shared_topic(&self) -> String {
+        if let Some(t) = &self.cfg.shared_topic {
