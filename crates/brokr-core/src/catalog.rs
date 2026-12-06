@@ -154,3 +154,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "Configure ALPN on the TLS terminator in front of EMQX when MQTT shares port 443.",
         hivemq: "Configure ALPN on the TLS terminator in front of HiveMQ when MQTT shares port 443.",
         references: &[RFC7301],
+    },
