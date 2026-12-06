@@ -81,3 +81,4 @@ fn looks_benign(v: &str) -> bool {
 }
 
 /// Scan one payload. Binary payloads are scanned as lossy UTF-8.
+pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
