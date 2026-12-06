@@ -205,3 +205,4 @@ impl Client {
         self.inbox_limit = n;
     }
 
+    fn packet_id(&mut self) -> u16 {
