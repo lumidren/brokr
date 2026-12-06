@@ -29,3 +29,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
         Box::new(cfg::RetainedSecrets),
         Box::new(cfg::VersionExposed),
     ]
+}
