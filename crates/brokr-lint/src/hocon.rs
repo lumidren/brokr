@@ -305,3 +305,4 @@ impl<'a> P<'a> {
                 doc.set(path, Value::Scalar(v), line);
             }
         }
+    }
