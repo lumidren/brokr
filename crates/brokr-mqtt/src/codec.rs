@@ -787,3 +787,4 @@ mod tests {
         let (back, used) = decode(&bytes, proto, 1 << 20).unwrap().unwrap();
         assert_eq!(used, bytes.len());
         assert_eq!(back, p);
+    }
