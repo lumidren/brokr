@@ -828,3 +828,4 @@ mod tests {
         let p = Packet::ConnAck(ConnAck {
             session_present: false,
             code: 0,
+            properties: Properties::new()
