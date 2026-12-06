@@ -238,3 +238,4 @@ impl Packet {
             Packet::Auth(_) => "AUTH",
         }
     }
+}
