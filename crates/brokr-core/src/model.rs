@@ -94,3 +94,4 @@ impl Finding {
     pub fn remediation(mut self, r: impl Into<String>) -> Self {
         self.remediation = r.into();
         self
+    }
