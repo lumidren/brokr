@@ -268,3 +268,4 @@ impl Client {
                 }
                 Ok(Ok(n)) => self.buf.extend_from_slice(&chunk[..n]),
                 Ok(Err(e)) => {
+                    if self.closed.is_none() {
