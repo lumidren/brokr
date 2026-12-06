@@ -578,3 +578,4 @@ impl Ctx {
             let topic = self.probe_topic("qos");
             let o = sub!(topic.as_str(), 2);
             Some((topic, o))
+        } else {
