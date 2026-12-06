@@ -52,3 +52,4 @@ def cvss(cve):
 
 
 def ranges(cve, prefixes):
+    found = []
