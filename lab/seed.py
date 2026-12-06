@@ -70,3 +70,4 @@ def main():
     sock = socket.create_connection((a.host, a.port), timeout=10)
     if a.tls:
         ctx = ssl.create_default_context(cafile=a.ca)
+        if a.cert:
