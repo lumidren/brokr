@@ -141,3 +141,4 @@ async fn alpn_missing_is_info() {
     assert_eq!(finding(&r, "BRK-TLS-006").severity, Severity::Info);
 }
 
+#[tokio::test]
