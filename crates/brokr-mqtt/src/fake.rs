@@ -168,3 +168,4 @@ impl FakeBroker {
         FakeBroker { addr, state, task }
     }
 
+    pub fn port(&self) -> u16 {
