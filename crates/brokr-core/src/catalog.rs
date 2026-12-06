@@ -336,3 +336,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "`require_certificate true` + `cafile`.",
         emqx: "`ssl_options { verify = verify_peer, fail_if_no_peer_cert = true }`.",
         hivemq: "`<client-authentication-mode>REQUIRED</client-authentication-mode>`.",
+        references: &[CWE295],
