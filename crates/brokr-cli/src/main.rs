@@ -25,3 +25,4 @@ use rustls_pki_types::{CertificateDer, PrivateKeyDer};
     version,
     about = "Audit MQTT brokers you own or are authorized to test, and lint their configs.",
     long_about = "Audit MQTT brokers you own or are authorized to test, and lint their configs.\n\n\
+                  Passive checks run by default. Active checks (publish, oversize packet, session takeover) \
