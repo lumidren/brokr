@@ -183,3 +183,4 @@ mod tests {
         assert_eq!(rule["properties"]["security-severity"], "8.0");
         let res = run["results"].as_array().unwrap();
         assert_eq!(res[0]["ruleIndex"], 1);
+        assert_eq!(res[0]["level"], "error");
