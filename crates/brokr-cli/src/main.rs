@@ -99,3 +99,4 @@ struct ScanArgs {
     expect_mtls: bool,
     /// Write the server certificate chain (PEM) to this file.
     #[arg(long)]
+    record_chain: Option<PathBuf>,
