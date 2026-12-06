@@ -626,3 +626,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
     let target = cfg.target.to_string();
     let ctx = Ctx::new(cfg);
     let mut report = Report::new("scan", &target);
+    if !ctx.cfg.authorized {
