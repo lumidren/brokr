@@ -68,3 +68,4 @@ impl Check for PlaintextListener {
                 ));
             }
         }
+        for &port in &ctx.cfg.plain_ws_ports {
