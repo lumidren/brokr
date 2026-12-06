@@ -118,3 +118,4 @@ mod tests {
         LeafInfo {
             subject: String::new(),
             issuer: String::new(),
+            not_before: 0,
