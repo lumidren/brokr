@@ -329,3 +329,4 @@ impl Ctx {
             nonce: random_nonce(),
             budget: Mutex::new(Budget { max, used: 0, last: None }),
             notes: std::sync::Mutex::new(Vec::new()),
+            anon: OnceCell::new(),
