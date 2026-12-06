@@ -381,3 +381,4 @@ impl Client {
     }
 
     /// Collect PUBLISH packets for `dur`, stopping early once `max` are buffered or the broker
+    /// goes away.
