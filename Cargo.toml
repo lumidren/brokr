@@ -1,3 +1,4 @@
 [workspace]
 resolver = "2"
 members = ["crates/brokr-mqtt", "crates/brokr-core", "crates/brokr-lint", "crates/brokr-cli"]
+
