@@ -68,3 +68,4 @@ def main():
     a = ap.parse_args()
 
     sock = socket.create_connection((a.host, a.port), timeout=10)
+    if a.tls:
