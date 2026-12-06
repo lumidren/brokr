@@ -141,3 +141,4 @@ impl Check for RetainedSecrets {
                 if seen.insert((m.topic.clone(), h.kind, h.redacted.clone())) {
                     sev = sev.max(h.severity);
                     evidence.push(format!("retained on {:?}: {} {}", m.topic, h.kind, h.redacted));
+                }
