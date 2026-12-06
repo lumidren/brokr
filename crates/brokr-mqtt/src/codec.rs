@@ -424,3 +424,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 put_str(&mut b, f);
             }
             frame(0xA2, b)
+        }
