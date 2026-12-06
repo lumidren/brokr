@@ -188,3 +188,4 @@ impl Client {
                     return (
                         None,
                         ConnectOutcome::Closed(format!(
+                            "DISCONNECT 0x{:02x} ({})",
