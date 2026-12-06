@@ -74,3 +74,4 @@ impl Check for SysReadable {
 }
 
 /// BRK-ACL-004: shared subscriptions for a non-service identity.
+pub struct SharedSubscription;
