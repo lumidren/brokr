@@ -14,3 +14,4 @@ fn open_broker() -> FakeConfig {
         users: vec![("alice".into(), "pw-a".into()), ("bob".into(), "pw-b".into())],
         sys_version: Some("mosquitto version 2.0.15".into()),
         retained: vec![
+            ("config/alice".into(), b"{\"interval\": 30}".to_vec()),
