@@ -369,3 +369,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "TLS older than 1.2 enabled in config",
         severity: High,
         category: Lint,
+        active: false,
