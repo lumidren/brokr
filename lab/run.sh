@@ -119,3 +119,4 @@ scan() {
     {
       echo "<details><summary><code>brokr scan</code> $name</summary>"
       echo
+      echo '```text'
