@@ -351,3 +351,4 @@ body = """{"cert": "${cert_pem}"}"""
         assert_eq!(d.str("listeners.ssl.default.ssl_options.verify").map(|x| x.0), Some("verify_none"));
         assert_eq!(
             d.get("listeners.ssl.default.ssl_options.versions").map(|x| &x.0),
+            Some(&Value::List(vec!["tlsv1.3".into(), "tlsv1.2".into(), "tlsv1.1".into()]))
