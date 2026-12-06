@@ -8,3 +8,4 @@ CPE configuration states them. Run it from the repository root:
     python tools/nvd_sync.py --check    # exit 1 if the file would change
 
 Unauthenticated NVD access allows 5 requests per 30 seconds; the script sleeps between calls.
+"""
