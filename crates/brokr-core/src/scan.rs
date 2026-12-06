@@ -204,3 +204,4 @@ impl ScanConfig {
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum CertSel {
     None,
+    /// Identity 1 (`--cert`).
