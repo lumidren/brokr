@@ -109,3 +109,4 @@ impl ServerCertVerifier for RecordingVerifier {
         server_name: &ServerName<'_>,
         ocsp: &[u8],
         now: UnixTime,
+    ) -> Result<ServerCertVerified, rustls::Error> {
