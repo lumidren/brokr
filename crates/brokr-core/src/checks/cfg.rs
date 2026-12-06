@@ -155,3 +155,4 @@ impl Check for RetainedSecrets {
         if total > 10 {
             evidence.push(format!("... and {} more", total - 10));
         }
+        evidence.push(format!("{} retained messages examined; values redacted", retained.len()));
