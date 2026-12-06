@@ -316,3 +316,4 @@ pub struct Session {
 
 pub fn random_nonce() -> String {
     use ring::rand::SecureRandom;
+    let mut b = [0u8; 5];
