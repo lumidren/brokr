@@ -84,3 +84,4 @@ fn looks_benign(v: &str) -> bool {
 pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
     let text = String::from_utf8_lossy(&payload[..payload.len().min(64 * 1024)]);
     let mut hits = Vec::new();
+    let mut covered: Vec<(usize, usize)> = Vec::new();
