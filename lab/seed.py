@@ -58,3 +58,4 @@ def main():
     ap.add_argument("--tls", action="store_true")
     ap.add_argument("--ca")
     ap.add_argument("--cert")
+    ap.add_argument("--key")
