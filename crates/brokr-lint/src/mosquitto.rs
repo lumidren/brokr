@@ -275,3 +275,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
                 );
             }
             _ => {}
+        }
