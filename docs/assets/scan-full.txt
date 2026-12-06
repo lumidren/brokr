@@ -70,3 +70,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           fix: Serve a certificate from a CA your clients pin, with the broker's DNS name in subjectAltName, and automate renewal well before expiry.
 
  MEDIUM   BRK-ACL-002  $SYS topics readable
+          - identity 1 (user "alice") subscribed to '$SYS/#': SUBACK 0x00 (success)
