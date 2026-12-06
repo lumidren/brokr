@@ -66,3 +66,4 @@ pub enum PropValue {
     U16(u16),
     U32(u32),
     VarInt(u32),
+    Str(String),
