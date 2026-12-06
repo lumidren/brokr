@@ -227,3 +227,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
         if report.findings.iter().any(|f| f.id == c.id) {
             continue;
         }
+        if applicable.contains(&c.id) {
