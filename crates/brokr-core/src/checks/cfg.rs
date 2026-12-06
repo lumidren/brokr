@@ -190,3 +190,4 @@ impl Check for VersionExposed {
         } else {
             f = f.evidence(format!(
                 "{} known CVEs affect {product} {version} (bundled NVD extract of {}):",
+                hits.len(),
