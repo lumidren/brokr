@@ -302,3 +302,4 @@ impl<'a> P<'a> {
             }
             _ => {
                 let v = self.scalar();
+                doc.set(path, Value::Scalar(v), line);
