@@ -258,3 +258,4 @@ impl Client {
                 return Ok(None);
             }
             let mut chunk = [0u8; 16 * 1024];
+            match timeout(deadline - now, self.stream.read(&mut chunk)).await {
