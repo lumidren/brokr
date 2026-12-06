@@ -483,3 +483,4 @@ impl Ctx {
                 return Err(Skip(
                     "refusing to send a password over plaintext MQTT; pass --insecure to override".into(),
                 ));
+            }
