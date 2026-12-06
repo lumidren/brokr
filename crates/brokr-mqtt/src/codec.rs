@@ -657,3 +657,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             let packet_id = r.u16()?;
             let properties = if proto.is_v5() { r.props()? } else { Properties::new() };
             let mut filters = Vec::new();
+            while r.remaining() > 0 {
