@@ -234,3 +234,4 @@ impl Check for RetainedWrite {
                 (None, _) => "cleanup: brokr's retained message cleared (empty retained publish)".into(),
             };
             let mut f = Finding::new(self.id()).evidence(format!(
+                "{who} published a retained message to read-only topic {topic:?}: {}",
