@@ -11,3 +11,4 @@ use crate::Error;
 pub enum Protocol {
     /// MQTT 3.1.1 (protocol level 4).
     V311,
+    /// MQTT 5.0 (protocol level 5).
