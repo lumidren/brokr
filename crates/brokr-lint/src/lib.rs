@@ -270,3 +270,4 @@ mod tests {
         let r = lint(&[lab("emqx/hardened/emqx.conf"), lab("mosquitto/hardened/mosquitto.conf")], None, false);
         assert!(r.findings.is_empty(), "{:#?}", r.findings);
         assert!(r.passed.contains(&"BRK-LINT-001".to_string()));
+    }
