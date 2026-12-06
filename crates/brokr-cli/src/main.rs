@@ -151,3 +151,4 @@ struct ScanArgs {
     #[arg(long, value_delimiter = ',')]
     topics: Vec<String>,
     /// Highest QoS your policy allows (enables BRK-CFG-002).
+    #[arg(long)]
