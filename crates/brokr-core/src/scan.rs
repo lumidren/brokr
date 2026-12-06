@@ -303,3 +303,4 @@ pub struct Ctx {
     pub nonce: String,
     budget: Mutex<Budget>,
     notes: std::sync::Mutex<Vec<String>>,
+    anon: OnceCell<Result<AnonProbe, String>>,
