@@ -73,3 +73,4 @@ struct OutputArgs {
     #[arg(long, value_name = "FORMAT=PATH")]
     write: Vec<String>,
     /// Repository file that SARIF results without a source line point at (e.g. the workflow file).
+    #[arg(long)]
