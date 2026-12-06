@@ -228,3 +228,4 @@ impl<'a> P<'a> {
                 if matches!(after, Some(b' ' | b'\t' | b'"')) {
                     self.skip_comment();
                     continue;
+                }
