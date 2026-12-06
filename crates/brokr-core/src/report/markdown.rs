@@ -46,3 +46,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
         if current != Some(c.category) {
             current = Some(c.category);
             let _ = write!(o, "\n## {}\n\n", c.category.label());
+        }
