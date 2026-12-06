@@ -109,3 +109,4 @@ pub fn legacy_version_suites() -> Vec<u16> {
 }
 
 pub fn version_name(v: u16) -> &'static str {
+    match v {
