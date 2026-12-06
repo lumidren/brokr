@@ -61,3 +61,4 @@ pub fn entropy(s: &str) -> f64 {
     counts
         .iter()
         .filter(|c| **c > 0)
+        .map(|c| {
