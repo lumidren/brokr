@@ -95,3 +95,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
         return Some(Kind::EmqxAcl);
     }
     if mosquitto::is_acl(text) {
+        return Some(Kind::MosquittoAcl);
