@@ -266,3 +266,4 @@ The authorized-use rules live in code, not in a disclaimer.
   touches your own second identity.
 
 <details>
+<summary><b>Threat model of the tool itself</b></summary>
