@@ -88,3 +88,4 @@ impl HandshakeInfo {
 }
 
 #[derive(Debug, Default)]
+struct Record {
