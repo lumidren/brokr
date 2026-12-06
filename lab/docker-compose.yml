@@ -23,3 +23,4 @@ services:
     image: emqx/emqx:5.8.9
     volumes:
       - ./emqx/bad/emqx.conf:/opt/emqx/etc/emqx.conf:ro
+      - ./emqx/bad/acl-lab.conf:/opt/emqx/etc/acl-lab.conf:ro
