@@ -229,3 +229,4 @@ async fn serve_tls(st: Arc<State>, mut tcp: TcpStream, acc: TlsAcceptor) {
                 _ => vec![0x15, 0x03, 0x03, 0, 2, 2, if version < tlsprobe::TLS12 { 70 } else { 40 }],
             };
             let _ = tcp.write_all(&reply).await;
+            let _ = tcp.shutdown().await;
