@@ -70,3 +70,4 @@ impl Doc {
     }
 }
 
+pub fn segments_match(pattern: &str, path: &str) -> bool {
