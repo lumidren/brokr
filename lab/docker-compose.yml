@@ -22,3 +22,4 @@ services:
   emqx-bad:
     image: emqx/emqx:5.8.9
     volumes:
+      - ./emqx/bad/emqx.conf:/opt/emqx/etc/emqx.conf:ro
