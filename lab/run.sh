@@ -39,3 +39,4 @@ wait_port() {
     sleep 1
   done
   echo "::error::port $1 did not open"
+  return 1
