@@ -210,3 +210,4 @@ impl<'a> P<'a> {
     }
 
     fn object(&mut self, prefix: &str, doc: &mut Doc, depth: usize) {
+        if depth > 64 {
