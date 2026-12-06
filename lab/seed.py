@@ -23,3 +23,4 @@ def varint(n):
             return bytes(out)
 
 
+def s(b):
