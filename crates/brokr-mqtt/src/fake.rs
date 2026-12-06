@@ -677,3 +677,4 @@ impl TestPki {
             key: Arc::new(PrivateKeyDer::Pkcs8(PrivatePkcs8KeyDer::from(key.serialize_der()))),
         }
     }
+}
