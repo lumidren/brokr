@@ -132,3 +132,4 @@ impl Check for Takeover {
             match a.wait_closed(Duration::from_secs(3)).await {
                 Some(closed) => {
                     let how = match closed {
+                        Some(d) => format!("DISCONNECT 0x{:02x} ({})", d.reason, reason_text(d.reason, p)),
