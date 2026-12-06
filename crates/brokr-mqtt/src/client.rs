@@ -120,3 +120,4 @@ impl PublishOutcome {
         match self {
             PublishOutcome::Sent => "sent at QoS 0 (no acknowledgement in the protocol)".into(),
             PublishOutcome::Acked(c) => format!("acknowledged 0x{c:02x} ({})", codec::reason_text(*c, proto)),
+            PublishOutcome::Disconnected(Some(d)) => {
