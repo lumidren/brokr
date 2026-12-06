@@ -529,3 +529,4 @@ impl<'a> Reader<'a> {
     fn props(&mut self) -> Result<Properties, Error> {
         let len = self.varint()? as usize;
         let body = self.take(len)?;
+        let mut r = Reader::new(body);
