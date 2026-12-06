@@ -552,3 +552,4 @@ impl Ctx {
                         Some(c) => client = c,
                         None => return Err(Skip(format!("{who} could not reconnect"))),
                     }
+                }
