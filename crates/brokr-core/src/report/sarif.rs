@@ -149,3 +149,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
             "automationDetails": { "id": format!("brokr/{}/", r.kind) },
             "invocations": [{
                 "executionSuccessful": r.error.is_none(),
+                "startTimeUtc": r.started,
