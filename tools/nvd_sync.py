@@ -26,3 +26,4 @@ PRODUCTS = {
 
 
 def fetch(keyword):
+    out = []
