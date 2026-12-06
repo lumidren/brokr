@@ -254,3 +254,4 @@ impl Check for ServerCert {
             ));
         }
         // Anything WebPKI rejected is untrusted; validity and name problems are reported above.
+        let verified = h.problems.is_empty();
