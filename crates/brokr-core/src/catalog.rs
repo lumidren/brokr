@@ -422,3 +422,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Medium,
         category: Lint,
         active: false,
+        catches: "`authorization.no_match = allow` (the EMQX default): anything no rule mentions is permitted.",
