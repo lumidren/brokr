@@ -424,3 +424,4 @@ impl Ctx {
         }
         let (client, outcome) = Client::connect(stream, &opts, self.cfg.timeout).await;
         Ok(Session { client, outcome: ConnectSummary::from(&outcome), handshake })
+    }
