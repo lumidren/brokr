@@ -60,3 +60,4 @@ runs:
         else
           case "$RUNNER_OS-$RUNNER_ARCH" in
             Linux-X64) target=x86_64-unknown-linux-gnu; ext=tar.gz ;;
+            Linux-ARM64) target=aarch64-unknown-linux-gnu; ext=tar.gz ;;
