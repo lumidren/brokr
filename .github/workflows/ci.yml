@@ -51,3 +51,4 @@ jobs:
 
   test:
     strategy:
+      fail-fast: false
