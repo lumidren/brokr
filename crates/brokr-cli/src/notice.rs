@@ -20,3 +20,4 @@ pub fn show_once() {
         return;
     };
     if m.exists() {
+        return;
