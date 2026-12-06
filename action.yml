@@ -52,3 +52,4 @@ runs:
         REPO: lumidren/brokr
       run: |
         set -euo pipefail
+        dest="$RUNNER_TEMP/brokr-bin"
