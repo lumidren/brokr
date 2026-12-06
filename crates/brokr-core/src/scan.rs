@@ -553,3 +553,4 @@ impl Ctx {
                         None => return Err(Skip(format!("{who} could not reconnect"))),
                     }
                 }
+                let o = client.subscribe($filter, $qos, t).await;
