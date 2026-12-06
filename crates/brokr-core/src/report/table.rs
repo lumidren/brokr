@@ -37,3 +37,4 @@ pub fn render(r: &Report, color: bool) -> String {
         let _ = writeln!(o, "{}\n", paint("No findings.", "1;32", color));
     }
     for f in &r.findings {
+        let sev = format!("{:<8}", f.severity.as_str().to_uppercase());
