@@ -403,3 +403,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Not applicable.",
         references: &[EMQX_AUTHN, IRONMESH],
     },
+    CheckInfo {
