@@ -441,3 +441,4 @@ impl Ctx {
     pub async fn anon(&self) -> Result<&AnonProbe, Skip> {
         let r = self
             .anon
+            .get_or_init(|| async {
