@@ -685,3 +685,4 @@ impl FakeTls {
             chain: leaf.chain,
             key: leaf.key,
             client_ca: None,
+            alpn: Vec::new(),
