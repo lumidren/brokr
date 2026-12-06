@@ -60,3 +60,4 @@ pub fn render(r: &Report, color: bool) -> String {
         count(Severity::Critical),
         count(Severity::High),
         count(Severity::Medium),
+        count(Severity::Low),
