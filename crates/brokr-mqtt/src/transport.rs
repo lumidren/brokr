@@ -254,3 +254,4 @@ async fn tls_inner(
         }
         _ => None,
     };
+    let resolver = Arc::new(RecordingClientCert { key, record: record.clone() });
