@@ -201,3 +201,4 @@ impl Check for VersionExposed {
                 f = f.evidence(format!("... and {} more", hits.len() - 8));
             }
         }
+        Ok(vec![f.severity(sev)])
