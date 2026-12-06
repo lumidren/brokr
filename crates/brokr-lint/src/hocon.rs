@@ -142,3 +142,4 @@ impl<'a> P<'a> {
         while let Some(c) = self.bump() {
             match c {
                 b'"' => break,
+                b'\\' => match self.bump() {
