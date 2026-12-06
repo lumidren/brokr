@@ -533,3 +533,4 @@ impl Ctx {
             return Err(Skip(format!("{who} could not connect: {}", s.outcome.describe(self.cfg.protocol))));
         };
         let connack = client.connack.clone().unwrap_or(ConnAck {
+            session_present: false,
