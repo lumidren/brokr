@@ -206,3 +206,4 @@ impl Check for RetainedWrite {
         let o = c.publish(&topic, probe.clone(), 1, true, t).await;
         let mut verdict = accepted(&o, p);
         // 3. Read back through a fresh subscription when possible (works on 3.1.1 too).
+        let mut readback = None;
