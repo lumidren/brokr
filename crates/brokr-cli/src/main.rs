@@ -169,3 +169,4 @@ struct ScanArgs {
     /// WebSocket path for the plaintext WebSocket probe.
     #[arg(long, default_value = "/mqtt")]
     ws_path: String,
+
