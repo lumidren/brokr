@@ -64,3 +64,4 @@ impl Doc {
             self.objects.entry(acc.clone()).or_insert(line);
         }
         // A new scalar replaces an older object at the same path and vice versa.
+        let prefix = format!("{path}.");
