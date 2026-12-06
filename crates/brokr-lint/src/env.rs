@@ -44,3 +44,4 @@ fn unquote(v: &str) -> String {
     }
 }
 
+/// Collect `EMQX_*` assignments from a text file.
