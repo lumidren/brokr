@@ -73,3 +73,4 @@ def ranges(cve, prefixes):
                     found.append(r)
     return found
 
+
