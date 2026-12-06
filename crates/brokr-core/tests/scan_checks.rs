@@ -31,3 +31,4 @@ fn active(mut c: ScanConfig) -> ScanConfig {
 }
 
 #[tokio::test]
+async fn open_broker_trips_every_check() {
