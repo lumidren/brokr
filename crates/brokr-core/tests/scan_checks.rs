@@ -110,3 +110,4 @@ async fn passive_mode_never_writes() {
     let b = FakeBroker::start(open_broker()).await;
     let before = b.retained();
     let mut c = active(config(b.port(), false));
+    c.authorized = false;
