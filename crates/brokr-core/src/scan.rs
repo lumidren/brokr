@@ -56,3 +56,4 @@ impl Target {
             let (h, p) = rest.split_once(':').unwrap_or((rest, ""));
             (h.to_string(), Some(p.to_string()))
         } else {
+            (rest.to_string(), None)
