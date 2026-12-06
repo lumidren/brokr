@@ -32,3 +32,4 @@ impl Format {
 pub fn render(r: &Report, f: Format, color: bool, anchor: Option<&str>) -> String {
     match f {
         Format::Table => table::render(r, color),
+        Format::Json => json(r),
