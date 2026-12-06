@@ -330,3 +330,4 @@ mod tests {
         let f = lint(conf, "m.conf", None);
         let plain: Vec<_> = f.iter().filter(|x| x.id == "BRK-LINT-004").collect();
         assert_eq!(plain.len(), 1, "{f:#?}");
+        assert!(plain[0].evidence[0].starts_with("`max_qos` above the first `listener` line"));
