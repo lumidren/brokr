@@ -95,3 +95,4 @@ def main(src, dst):
 <g clip-path="url(#typed)"><text x="{PAD_X}" y="{TOP}"><tspan fill="#3fb950">$ </tspan>{html.escape(cmd)}</text></g>
 {chr(10).join(body)}
 </svg>
+"""
