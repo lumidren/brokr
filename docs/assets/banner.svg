@@ -14,3 +14,4 @@
     .a1 { animation: up .6s ease-out both; }
     .a2 { animation: up .6s .25s ease-out both; }
     .a3 { animation: up .6s .5s ease-out both; }
+    .a4 { animation: up .6s .75s ease-out both; }
