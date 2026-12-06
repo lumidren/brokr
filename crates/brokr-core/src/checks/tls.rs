@@ -308,3 +308,4 @@ impl Check for Alpn {
             Some(a) if a == b"mqtt" => Ok(vec![]),
             Some(a) => Ok(vec![Finding::new(self.id())
                 .evidence(format!("server selected ALPN {:?} instead of \"mqtt\"", String::from_utf8_lossy(a)))]),
+            None => Ok(vec![Finding::new(self.id()).evidence(format!(
