@@ -10,3 +10,4 @@ authors.workspace = true
 [[bin]]
 name = "brokr"
 path = "src/main.rs"
+
