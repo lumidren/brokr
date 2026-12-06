@@ -84,3 +84,4 @@ impl Check for PlaintextListener {
             return Ok(vec![]);
         }
         let mut f = Finding::new(self.id());
+        f.evidence = evidence;
