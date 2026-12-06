@@ -85,3 +85,4 @@ impl Check for QosPolicy {
         };
         let obs = ctx.read_obs().await?;
         let mut evidence = Vec::new();
+        let granted = match &obs.qos_probe {
