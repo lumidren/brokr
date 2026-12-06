@@ -23,3 +23,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
     // A fixed key is fine: the probe never completes the WebSocket handshake.
     let req = format!(
         "GET {path} HTTP/1.1\r\nHost: {host}\r\nUpgrade: websocket\r\nConnection: Upgrade\r\n\
+         Sec-WebSocket-Key: YnJva3ItcHJvYmUtMDAwMQ==\r\nSec-WebSocket-Version: 13\r\n\
