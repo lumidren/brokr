@@ -99,3 +99,4 @@ def main(src, dst):
     with open(dst, "w", encoding="utf-8", newline="\n") as f:
         f.write(svg)
     print(f"{dst}: {width}x{height}, {len(out)} lines, {total:.1f}s loop")
+
