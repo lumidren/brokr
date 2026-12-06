@@ -217,3 +217,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
     }
 
     let plugin = c.all("plugin").into_iter().chain(c.all("auth_plugin")).next();
+    match (c.get("acl_file"), acl) {
