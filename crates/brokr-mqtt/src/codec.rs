@@ -818,3 +818,4 @@ mod tests {
                     will: None,
                     properties: props,
                 }),
+                proto,
