@@ -91,3 +91,4 @@ runs:
         WORKFLOW_REF: ${{ github.workflow_ref }}
         REPOSITORY: ${{ github.repository }}
       run: |
+        set -uo pipefail
