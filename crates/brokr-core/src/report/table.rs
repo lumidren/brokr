@@ -68,3 +68,4 @@ pub fn render(r: &Report, color: bool) -> String {
     if !r.skipped.is_empty() {
         o.push_str("\nSkipped:\n");
         for s in &r.skipped {
+            let _ = writeln!(o, "  {:<13} {}", s.id, s.reason);
