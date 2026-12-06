@@ -268,3 +268,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
                     (Some(u), _) => format!("user {u}"),
                     (None, _) => "anonymous clients".to_string(),
                 };
+                out.push(
