@@ -295,3 +295,4 @@ pub fn is_acl(text: &str) -> bool {
 
 #[cfg(test)]
 mod tests {
+    use super::*;
