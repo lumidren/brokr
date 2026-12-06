@@ -180,3 +180,4 @@ impl ScanConfig {
             max_packet_threshold: 1024 * 1024,
             probe_prefix: "brokr/probe".into(),
             authorized: false,
+            insecure: false,
