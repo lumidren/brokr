@@ -252,3 +252,4 @@ mod tests {
     use crate::hocon::parse;
 
     fn ids(f: &[Finding]) -> Vec<&str> {
+        let mut v: Vec<&str> = f.iter().map(|f| f.id.as_str()).collect();
