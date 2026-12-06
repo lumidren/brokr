@@ -516,3 +516,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 }
                 Packet::Publish(p) => {
                     let (cid, user) = client.clone().unwrap();
+                    let allowed = st.acl(user.as_deref(), &cid, &p.topic, true, false) && p.qos <= st.cfg.max_qos;
