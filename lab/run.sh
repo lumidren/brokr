@@ -69,3 +69,4 @@ for u in alice bob; do
   ctl addRoleACL "device-$u" subscribePattern "devices/$u/#" allow
   ctl addRoleACL "device-$u" subscribeLiteral "config/$u" allow
 done
+ctl createRole seeder
