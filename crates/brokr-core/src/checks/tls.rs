@@ -270,3 +270,4 @@ impl Check for ServerCert {
         }
         for p in &h.problems {
             if let CertProblem::Other(s) = p {
+                let text = if s.contains("CaUsedAsEndEntity") {
