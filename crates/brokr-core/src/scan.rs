@@ -546,3 +546,4 @@ impl Ctx {
             ($filter:expr, $qos:expr) => {{
                 if client.closed.is_some() && reconnects < 3 {
                     reconnects += 1;
+                    messages.append(&mut client.inbox);
