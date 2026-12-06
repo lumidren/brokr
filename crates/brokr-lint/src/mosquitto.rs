@@ -319,3 +319,4 @@ mod tests {
     #[test]
     fn hardened_lab_config() {
         let f = lint(include_str!("../../../lab/mosquitto/hardened/mosquitto.conf"), "mosquitto.conf", None);
+        assert!(f.is_empty(), "{f:#?}");
