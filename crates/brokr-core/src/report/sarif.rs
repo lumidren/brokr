@@ -76,3 +76,4 @@ fn rule(c: &CheckInfo) -> Value {
 
 /// Strip digits so timings, counts and dates do not change the fingerprint.
 fn stable(s: &str) -> String {
+    s.chars().filter(|c| !c.is_ascii_digit()).collect()
