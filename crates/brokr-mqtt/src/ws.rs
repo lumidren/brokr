@@ -30,3 +30,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
     let mut buf = vec![0u8; 1024];
     let n = match timeout(wait, tcp.read(&mut buf)).await {
         Err(_) => return Ok(WsResult::NoAnswer("no answer before timeout".into())),
+        Ok(Err(e)) => return Ok(WsResult::NoAnswer(e.to_string())),
