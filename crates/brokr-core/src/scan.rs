@@ -614,3 +614,4 @@ impl Ctx {
             .clone()
             .or_else(|| self.cfg.identity2.as_ref().and_then(|i| i.username.clone().or_else(|| i.client_id.clone())))
     }
+}
