@@ -356,3 +356,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 put_bin(&mut b, &w.payload);
             }
             if let Some(u) = &c.username {
+                put_str(&mut b, u);
