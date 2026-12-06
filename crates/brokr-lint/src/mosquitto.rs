@@ -61,3 +61,4 @@ const LISTENER_ONLY: &[&str] = &[
     "max_topic_alias",
     "mount_point",
     "protocol",
+    "socket_domain",
