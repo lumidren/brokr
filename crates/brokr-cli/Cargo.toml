@@ -11,3 +11,4 @@ authors.workspace = true
 name = "brokr"
 path = "src/main.rs"
 
+[dependencies]
