@@ -436,3 +436,4 @@ impl Ctx {
         format!("{}/{}/{leaf}", self.cfg.probe_prefix.trim_end_matches('/'), self.nonce)
     }
 
+    /// The anonymous probe (cached): TLS handshake without a client certificate, then a CONNECT
