@@ -242,3 +242,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "The test identity may create a `$share/<group>/<filter>` subscription, so it could join a service's consumer group and divert part of its messages.",
         fix: "Allow shared subscriptions only to service identities, or disable them where nothing uses them.",
         mosquitto: "Mosquitto has no per-user switch; keep service topics out of device identities' read ACLs.",
+        emqx: "Deny `$share/#` in authorization for device identities, or `mqtt.shared_subscription = false` if unused.",
