@@ -261,3 +261,4 @@ pub async fn probe(
             let _ = tcp.shutdown().await;
             return Ok(r);
         }
+        let now = Instant::now();
