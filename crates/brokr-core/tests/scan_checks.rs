@@ -85,3 +85,4 @@ async fn hardened_broker_is_clean() {
     c.insecure = true;
     let r = scan(c, &[]).await;
     // Only the plaintext transport of the fake broker remains.
+    assert_eq!(ids(&r), vec!["BRK-TLS-001"], "{:#?}", r.findings);
