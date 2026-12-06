@@ -178,3 +178,4 @@ async fn retained_on(c: &mut Client, topic: &str, wait: Duration) -> Option<Vec<
     c.inbox.clear();
     found
 }
+
