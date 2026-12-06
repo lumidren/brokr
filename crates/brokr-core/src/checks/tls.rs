@@ -282,3 +282,4 @@ impl Check for ServerCert {
             return Ok(vec![]);
         }
         let sev = out.iter().map(|x| x.0).max().unwrap_or(Severity::High);
+        let mut f = Finding::new(self.id()).severity(sev);
