@@ -57,3 +57,4 @@ async fn open_broker_trips_every_check() {
     assert!(r.connections <= 20);
 
     let secret = finding(&r, "BRK-CFG-003");
+    assert_eq!(secret.severity, Severity::High);
