@@ -404,3 +404,4 @@ impl Ctx {
 
     /// Connect an MQTT session. `ident = None` means anonymous.
     pub async fn session(
+        &self,
