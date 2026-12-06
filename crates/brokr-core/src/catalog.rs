@@ -266,3 +266,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Hygiene,
         active: true,
         catches: "One PUBLISH just over the limit (default 1 MiB) is accepted instead of rejected; large packets let one client exhaust broker memory.",
+        fix: "Set a maximum packet size that fits your largest legitimate message (1 MB or less is typical for telemetry).",
