@@ -144,3 +144,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
             let acl = conf.get("acl_file").and_then(|(p, _)| resolve(path, p));
             let acl_text = acl.as_ref().and_then(|p| std::fs::read_to_string(p).ok());
             let acl_name = acl.as_ref().map(|p| display(p)).unwrap_or_default();
+            mosquitto::lint(&text, &name, acl_text.as_deref().map(|t| (t, acl_name.as_str())))
