@@ -143,3 +143,4 @@ mod tests {
     #[test]
     fn b64() {
         assert_eq!(base64(b""), "");
+        assert_eq!(base64(b"f"), "Zg==");
