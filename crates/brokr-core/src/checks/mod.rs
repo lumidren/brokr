@@ -45,3 +45,4 @@ mod tests {
             .map(|c| c.id)
             .collect();
         assert_eq!(ids, scan_ids);
+    }
