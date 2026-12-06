@@ -76,3 +76,4 @@ runs:
           if command -v sha256sum >/dev/null; then sha256sum -c brokr.sha256; else shasum -a 256 -c brokr.sha256; fi
           if [ "$ext" = zip ]; then unzip -oq "$asset" -d "$dest"; else tar -xzf "$asset" -C "$dest"; fi
         fi
+        echo "$dest" >> "$GITHUB_PATH"
