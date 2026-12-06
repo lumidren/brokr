@@ -419,3 +419,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-LINT-009",
         title: "EMQX authorization allows unmatched requests",
+        severity: Medium,
