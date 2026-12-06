@@ -389,3 +389,4 @@ impl Ctx {
     pub async fn stream(
         &self,
         purpose: &str,
+        cert: CertSel,
