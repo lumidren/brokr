@@ -25,3 +25,4 @@ struct Pattern {
 fn patterns() -> &'static [Pattern] {
     static P: OnceLock<Vec<Pattern>> = OnceLock::new();
     P.get_or_init(|| {
+        let p = |kind, severity, re: &str, group| Pattern { kind, severity, re: Regex::new(re).expect("regex"), group };
