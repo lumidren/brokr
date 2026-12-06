@@ -354,3 +354,4 @@ body = """{"cert": "${cert_pem}"}"""
             Some(&Value::List(vec!["tlsv1.3".into(), "tlsv1.2".into(), "tlsv1.1".into()]))
         );
         assert_eq!(d.str("authentication.1.mechanism").map(|x| x.0), Some("password_based"));
+        assert_eq!(d.str("authentication.2.secret").map(|x| x.0), Some("x"));
