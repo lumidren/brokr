@@ -203,3 +203,4 @@ mod tests {
             b["runs"][0]["results"][0]["partialFingerprints"]
         );
     }
+}
