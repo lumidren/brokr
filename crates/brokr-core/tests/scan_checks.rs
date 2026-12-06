@@ -161,3 +161,4 @@ async fn takeover_and_unbound_client_ids() {
     c.identity = Some(ident("alice", "pw-a", "alice"));
     c.identity2 = Some(ident("bob", "pw-b", "bob-sensor-1"));
     let r = scan(c, &["BRK-AUTH-*"]).await;
+    assert_eq!(ids(&r), vec!["BRK-AUTH-002", "BRK-AUTH-003"]);
