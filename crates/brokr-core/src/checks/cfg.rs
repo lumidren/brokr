@@ -160,3 +160,4 @@ impl Check for RetainedSecrets {
         f.evidence = evidence;
         Ok(vec![f])
     }
+}
