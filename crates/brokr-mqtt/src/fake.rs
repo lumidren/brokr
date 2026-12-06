@@ -323,3 +323,4 @@ impl State {
         for r in &self.cfg.acl {
             if let Some(u) = &r.user {
                 if Some(u.as_str()) != user {
+                    continue;
