@@ -91,3 +91,4 @@ impl HandshakeInfo {
 struct Record {
     chain: Vec<Vec<u8>>,
     problems: Vec<CertProblem>,
+    requested: bool,
