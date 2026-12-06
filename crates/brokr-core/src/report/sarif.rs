@@ -134,3 +134,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
         notifications.push(json!({ "level": "error", "message": { "text": e } }));
     }
     let doc = json!({
+        "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
