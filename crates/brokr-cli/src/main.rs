@@ -38,3 +38,4 @@ struct Cli {
 enum Cmd {
     /// Scan a live broker.
     Scan(Box<ScanArgs>),
+    /// List the check catalogue.
