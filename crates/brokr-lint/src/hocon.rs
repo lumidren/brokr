@@ -91,3 +91,4 @@ impl<'a> P<'a> {
         let c = self.peek()?;
         self.i += 1;
         if c == b'\n' {
+            self.line += 1;
