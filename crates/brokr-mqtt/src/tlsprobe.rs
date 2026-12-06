@@ -257,3 +257,4 @@ pub async fn probe(
     let deadline = Instant::now() + wait;
     let mut buf = Vec::new();
     loop {
+        if let Some(r) = parse_server_flight(&buf, version) {
