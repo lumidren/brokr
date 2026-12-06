@@ -472,3 +472,4 @@ fn docs(a: DocsArgs) -> ExitCode {
                 return fail(format!("{}: {e}", dir.display()));
             }
         }
+        if let Err(e) = std::fs::write(&path, text) {
