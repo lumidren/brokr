@@ -138,3 +138,4 @@ async fn alpn_missing_is_info() {
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
     let r = scan(c, &["BRK-TLS-006"]).await;
+    assert_eq!(finding(&r, "BRK-TLS-006").severity, Severity::Info);
