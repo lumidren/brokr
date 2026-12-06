@@ -266,3 +266,4 @@ async fn tls_inner(
     let connector = TlsConnector::from(Arc::new(cfg));
     let name = ServerName::try_from(settings.server_name.clone())
         .map_err(|_| Error::Config(format!("invalid server name {:?}", settings.server_name)))?;
+    timeout(wait, connector.connect(name, tcp))
