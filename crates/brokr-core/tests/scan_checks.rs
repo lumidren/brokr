@@ -84,3 +84,4 @@ async fn hardened_broker_is_clean() {
     c.probe_prefix = "devices/alice/brokr".into();
     c.insecure = true;
     let r = scan(c, &[]).await;
+    // Only the plaintext transport of the fake broker remains.
