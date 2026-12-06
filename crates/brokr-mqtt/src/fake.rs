@@ -308,3 +308,4 @@ pub fn filter_covered(pattern: &str, filter: &str) -> bool {
                 Some(x) if i == 0 && x.starts_with('$') => return false,
                 _ => {}
             },
+            lit => {
