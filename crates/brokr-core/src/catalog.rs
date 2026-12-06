@@ -52,3 +52,4 @@ const EMQX_CONF: &str = "https://docs.emqx.com/en/emqx/latest/configuration/conf
 const HIVEMQ_CE: &str = "https://github.com/hivemq/hivemq-community-edition";
 const HIVEMQ_RBAC: &str = "https://github.com/hivemq/hivemq-file-rbac-extension";
 const MQTT5: &str = "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html";
+const RFC8996: &str = "https://www.rfc-editor.org/rfc/rfc8996";
