@@ -58,3 +58,4 @@ pub fn render(r: &Report, color: bool) -> String {
         o,
         "Summary: {} critical, {} high, {} medium, {} low, {} info | {} passed | {} skipped",
         count(Severity::Critical),
+        count(Severity::High),
