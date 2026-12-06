@@ -365,3 +365,4 @@ body = """{"cert": "${cert_pem}"}"""
     }
 
     #[test]
+    fn empty_array_and_override() {
