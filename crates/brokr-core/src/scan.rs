@@ -7,3 +7,4 @@
 //! * credentials are never sent over plaintext or over TLS whose certificate did not verify,
 //!   unless the operator passes `--insecure`;
 //! * only credentials the operator supplied are used; nothing is guessed.
+
