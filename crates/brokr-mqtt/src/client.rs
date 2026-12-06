@@ -45,3 +45,4 @@ impl ConnectOptions {
         }
     }
 
+    pub fn credentials(mut self, username: Option<String>, password: Option<Vec<u8>>) -> Self {
