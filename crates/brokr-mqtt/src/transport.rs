@@ -113,3 +113,4 @@ impl ServerCertVerifier for RecordingVerifier {
         // WebPKI stops at the first error; brokr-core re-checks validity dates and names on the
         // parsed leaf so that, for example, an expired certificate for the wrong host reports both.
         let mut problems = Vec::new();
+        if let Err(e) = self.inner.verify_server_cert(end_entity, intermediates, server_name, ocsp, now) {
