@@ -27,3 +27,4 @@
 | `BRK-LINT-007` | info | lint | An HTTP authn/authz body template sends `${cert_pem}`; EMQX 5.8 renders it as base64 of the DER certificate without PEM armour, so a hook that only parses PEM blocks denies every client. | Make the hook accept both a PEM block and bare base64 DER, and test it against the real broker. |
 | `BRK-LINT-008` | low | lint | Mosquitto without `max_packet_size` (unlimited) or above 1 MiB; EMQX `mqtt.max_packet_size` above 1MB. | Cap the packet size. |
 | `BRK-LINT-009` | medium | lint | `authorization.no_match = allow` (the EMQX default): anything no rule mentions is permitted. | `authorization.no_match = deny` and explicit allow rules. |
+| `BRK-LINT-010` | high | lint | `node.cookie = emqxsecretcookie` (Erlang distribution: cluster takeover) or `dashboard.default_password = public`. | Set a long random node cookie and dashboard password, and keep the distribution port off the network. |
