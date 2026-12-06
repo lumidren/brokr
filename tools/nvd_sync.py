@@ -81,3 +81,4 @@ def build():
         for cve in fetch(kw):
             rs = ranges(cve, prefixes)
             if not rs:
+                continue
