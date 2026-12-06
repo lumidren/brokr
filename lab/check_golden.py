@@ -38,3 +38,4 @@ def main(out, golden_dir):
         high = sev.get("high", 0) + sev.get("critical", 0)
         rows.append((b, len(r["findings"]), high, sev.get("medium", 0), sev.get("low", 0), sev.get("info", 0),
                      len(r["passed"]), len(r["skipped"]), r["connections"], r["duration_ms"] / 1000))
+        print(f"::notice title={b} scan::{len(got)} ids: {' '.join(i.replace('BRK-', '') for i in got)} | "
