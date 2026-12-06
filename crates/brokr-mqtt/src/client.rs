@@ -292,3 +292,4 @@ impl Client {
         });
         if self.send(&sub).await.is_err() {
             return SubscribeOutcome::Disconnected(self.closed.clone().flatten());
+        }
