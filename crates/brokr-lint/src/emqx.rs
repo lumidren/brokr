@@ -214,3 +214,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             for (f, l) in acl_conf(text, file) {
                 out.push(f.at(file, line + l - 1).evidence(format!("in {k}")));
             }
+        }
