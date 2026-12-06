@@ -79,3 +79,4 @@ runs:
         echo "$dest" >> "$GITHUB_PATH"
 
     - name: Run brokr
+      id: run
