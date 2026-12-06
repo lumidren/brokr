@@ -96,3 +96,4 @@ async fn mtls_not_enforced() {
 async fn expired_and_wrong_name() {
     let pki = TestPki::new();
     let leaf = pki.leaf(&["other.example"], -400, -5, false);
+    let b = FakeBroker::start(with_tls(leaf)).await;
