@@ -266,3 +266,4 @@ impl<'a> P<'a> {
             }
             Some(b'[') => {
                 self.bump();
+                let mut scalars = Vec::new();
