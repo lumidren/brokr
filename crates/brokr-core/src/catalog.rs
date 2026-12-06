@@ -91,3 +91,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[CWE319, MOSQ_CONF, EMQX_TLS],
     },
     CheckInfo {
+        id: "BRK-TLS-002",
