@@ -28,3 +28,4 @@ pub const MAX_CONNECTIONS: usize = 20;
 pub struct Target {
     pub tls: bool,
     pub host: String,
+    pub port: u16,
