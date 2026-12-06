@@ -45,3 +45,4 @@ pub async fn tls_broker(mut base: FakeConfig, tweak: impl FnOnce(&mut FakeTls, &
     let mut t = FakeTls::new(pki.leaf(&["localhost"], -1, 365, false));
     tweak(&mut t, &pki);
     base.tls = Some(t);
+    (FakeBroker::start(base).await, pki)
