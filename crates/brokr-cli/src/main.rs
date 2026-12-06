@@ -159,3 +159,4 @@ struct ScanArgs {
     /// Topic prefix the scan may write under (it appends a random per-scan segment).
     #[arg(long, default_value = "brokr/probe")]
     probe_prefix: String,
+
