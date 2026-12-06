@@ -120,3 +120,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             }
             let port = if kind == "tcp" { "1883" } else { "8083" };
             let ev = match (bind, line) {
+                (Some((b, _)), _) => format!("{l} enabled on {b}"),
