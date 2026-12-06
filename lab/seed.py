@@ -79,3 +79,4 @@ def main():
     if a.user:
         flags |= 0x80
         payload += s(a.user.encode())
+    if a.password_env:
