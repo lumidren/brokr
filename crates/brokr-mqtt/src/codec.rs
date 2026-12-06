@@ -797,3 +797,4 @@ mod tests {
             let mut r = Reader::new(&out);
             assert_eq!(r.varint().unwrap(), v);
         }
+    }
