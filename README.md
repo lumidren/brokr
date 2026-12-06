@@ -101,3 +101,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - ALPN `mqtt` missing
 
 **🪪 Authentication**
+- Anonymous CONNECT accepted
