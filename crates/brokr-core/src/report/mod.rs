@@ -38,3 +38,4 @@ pub fn render(r: &Report, f: Format, color: bool, anchor: Option<&str>) -> Strin
     }
 }
 
+pub fn json(r: &Report) -> String {
