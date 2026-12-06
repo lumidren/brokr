@@ -133,3 +133,4 @@ services:
       - EMQX_AUTHORIZATION__NO_MATCH=allow
       EMQX_LISTENERS__SSL__DEFAULT__SSL_OPTIONS__VERSIONS: '["tlsv1.2", "tlsv1.1"]'
 ---
+env:
