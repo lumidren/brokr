@@ -155,3 +155,4 @@ impl Report {
                 let lb = b.location.as_ref().map(|l| (l.file.clone(), l.line));
                 la.cmp(&lb)
             })
+        });
