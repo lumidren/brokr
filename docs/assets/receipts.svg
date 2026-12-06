@@ -4,3 +4,4 @@
     .h { fill: #F2F5F7; font-size: 15px; font-weight: 700; letter-spacing: 2px; }
     .src { fill: #6B7785; font-size: 12px; }
     .big { fill: #38BDAE; font-size: 40px; font-weight: 800; letter-spacing: -1px; }
+    .lbl { fill: #C9D1D9; font-size: 13.5px; }
