@@ -89,3 +89,4 @@ pub fn parse(text: &str) -> Conf {
     let mut c = Conf::default();
     let stray = stray_listener_options(text);
     if let Some((_, line)) = stray.first() {
+        c.listeners.push(Listener { port: "1883".into(), bind: None, line: *line, opts: Vec::new(), implicit: true });
