@@ -77,3 +77,4 @@ ctl addClientRole alice device-alice
 ctl createClient bob -c bob -p "$LAB_PW_BOB"
 ctl addClientRole bob device-bob
 ctl createClient seeder -c seeder -p "$LAB_PW_SEEDER"
+ctl addClientRole seeder seeder
