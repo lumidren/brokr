@@ -254,3 +254,4 @@ flowchart LR
 
 The authorized-use rules live in code, not in a disclaimer.
 
+- **Authorized use only.** First run prints a notice. Anything that writes or kicks needs
