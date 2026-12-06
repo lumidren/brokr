@@ -147,3 +147,4 @@ impl Check for WeakCiphers {
         for (classes, sev) in [(&broken[..], Severity::High), (&[SuiteClass::StaticRsa][..], Severity::Medium)] {
             let tcp = ctx.tcp(ctx.cfg.target.port, "weak cipher probe").await?;
             let r =
+                tlsprobe::probe(tcp, tlsprobe::TLS12, &tlsprobe::suites_of(classes), sni.as_deref(), ctx.cfg.timeout)
