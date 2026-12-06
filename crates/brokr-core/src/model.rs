@@ -115,3 +115,4 @@ pub struct Report {
     pub duration_ms: u128,
     pub findings: Vec<Finding>,
     /// Checks that ran and found nothing.
+    pub passed: Vec<String>,
