@@ -58,3 +58,4 @@ impl Check for MaxPacketSize {
                 o.describe(p)
             ))
             .evidence(adv);
+        if let PublishOutcome::Acked(code) = o {
