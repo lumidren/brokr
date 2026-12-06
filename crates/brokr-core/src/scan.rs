@@ -270,3 +270,4 @@ impl ConnectSummary {
         matches!(self, ConnectSummary::Accepted(_) | ConnectSummary::Refused(_))
     }
 }
+
