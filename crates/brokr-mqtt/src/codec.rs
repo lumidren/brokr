@@ -179,3 +179,4 @@ pub struct Subscribe {
     pub filters: Vec<(String, u8)>,
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
