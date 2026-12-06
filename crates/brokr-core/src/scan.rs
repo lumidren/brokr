@@ -20,3 +20,4 @@ use tokio::sync::{Mutex, OnceCell};
 use tokio::time::Instant;
 
 use crate::model::{Finding, Report, Skipped};
+
