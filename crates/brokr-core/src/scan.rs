@@ -151,3 +151,4 @@ pub struct ScanConfig {
     pub only: Vec<String>,
     pub skip: Vec<String>,
     /// Write the server chain (PEM) here when the TLS handshake shows one.
+    pub record_chain: Option<std::path::PathBuf>,
