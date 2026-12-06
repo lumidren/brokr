@@ -323,3 +323,4 @@ mod tests {
     }
 
     #[test]
+    fn listener_option_above_first_listener_opens_default_listener() {
