@@ -34,3 +34,4 @@ impl Check for Anonymous {
 pub struct ClientIdBinding;
 
 #[async_trait]
+impl Check for ClientIdBinding {
