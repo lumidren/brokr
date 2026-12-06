@@ -135,3 +135,4 @@ scan hivemq mqtt://127.0.0.1:51883 --insecure
 
 echo "::group::lint lab configs"
 lint() {
+  local name="$1"
