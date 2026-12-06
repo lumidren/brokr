@@ -134,3 +134,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-TLS-001` | high | passive | Plaintext MQTT (1883) or WebSocket (8083) next to TLS, or a plaintext target |
 | `BRK-TLS-002` | high | passive | ServerHello for TLS 1.0 / 1.1 |
 | `BRK-TLS-003` | high | passive | Broken suite picked (high), static RSA without forward secrecy (medium) |
+| `BRK-TLS-004` | high | passive | With `--expect-mtls`: no client certificate, still a CONNACK |
