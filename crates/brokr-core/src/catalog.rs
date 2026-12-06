@@ -248,3 +248,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-ACL-005",
+        title: "Retained write on a read-only topic",
