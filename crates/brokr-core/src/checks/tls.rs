@@ -36,3 +36,4 @@ impl Check for PlaintextListener {
         "BRK-TLS-001"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
