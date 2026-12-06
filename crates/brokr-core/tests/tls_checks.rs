@@ -153,3 +153,4 @@ async fn connection_budget_is_a_hard_limit() {
     assert!(r.skipped.iter().any(|s| s.reason.contains("budget")), "{:?}", r.skipped);
 }
 
+#[tokio::test]
