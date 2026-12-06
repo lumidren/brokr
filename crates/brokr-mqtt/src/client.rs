@@ -328,3 +328,4 @@ impl Client {
     }
 
     pub async fn publish(
+        &mut self,
