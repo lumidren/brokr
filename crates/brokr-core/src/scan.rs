@@ -381,3 +381,4 @@ impl Ctx {
             client_chain,
             client_key,
             server_name: self.cfg.server_name(),
+            alpn: vec![b"mqtt".to_vec()],
