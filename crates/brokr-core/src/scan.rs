@@ -55,3 +55,4 @@ impl Target {
         } else if rest.matches(':').count() == 1 {
             let (h, p) = rest.split_once(':').unwrap_or((rest, ""));
             (h.to_string(), Some(p.to_string()))
+        } else {
