@@ -233,3 +233,4 @@ pub trait Check: Send + Sync {
         crate::catalog::get(self.id()).map(|c| c.active).unwrap_or(true)
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult;
