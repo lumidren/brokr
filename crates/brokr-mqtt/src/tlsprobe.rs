@@ -243,3 +243,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
 }
 
 /// Send one ClientHello on a fresh TCP connection and classify the answer.
+pub async fn probe(
