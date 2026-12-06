@@ -27,3 +27,4 @@ pub async fn scan(cfg: ScanConfig, only: &[&str]) -> Report {
     run_scan(cfg, brokr_core::checks::all()).await
 }
 
+pub fn ids(r: &Report) -> Vec<String> {
