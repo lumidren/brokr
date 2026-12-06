@@ -66,3 +66,4 @@ pub fn render(r: &Report) -> String {
         r.findings.len(),
         count(Severity::Critical),
         count(Severity::High),
+        count(Severity::Medium),
