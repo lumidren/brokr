@@ -110,3 +110,4 @@ impl Check for Takeover {
             return Err(Skip("needs identities 1 and 2 (--username, --username2, --client-id2)".into()));
         };
         let Some(victim_id) = id2.client_id.clone() else {
+            return Err(Skip("needs identity 2's client id (--client-id2)".into()));
