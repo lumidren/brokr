@@ -10,3 +10,4 @@ use crate::cert;
 use crate::model::{Finding, Severity};
 use crate::scan::{Check, CheckResult, ConnectSummary, Ctx, Skip};
 
+fn need_tls(ctx: &Ctx) -> Result<(), Skip> {
