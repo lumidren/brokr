@@ -92,3 +92,4 @@ impl Range {
             _ => true,
         };
         lo_ok && hi_ok
+    }
