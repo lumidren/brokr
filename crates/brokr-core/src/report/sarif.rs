@@ -131,3 +131,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
         .map(|s| json!({ "level": "note", "message": { "text": format!("{} skipped: {}", s.id, s.reason) } }))
         .collect();
     if let Some(e) = &r.error {
+        notifications.push(json!({ "level": "error", "message": { "text": e } }));
