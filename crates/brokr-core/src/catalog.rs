@@ -116,3 +116,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "List only AEAD ECDHE suites in `<tls><cipher-suites>` (for example `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256`).",
         references: &[RFC9325, SP800_52, CWE327],
     },
+    CheckInfo {
