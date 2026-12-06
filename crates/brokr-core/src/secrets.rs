@@ -73,3 +73,4 @@ pub fn redact(s: &str) -> String {
     format!("{prefix}... ({} chars)", s.chars().count())
 }
 
+fn looks_benign(v: &str) -> bool {
