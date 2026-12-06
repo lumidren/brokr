@@ -118,3 +118,4 @@ impl Check for Takeover {
         let Some(mut a) = victim.client else {
             return Err(Skip(format!("identity 2 could not connect: {}", victim.outcome.describe(p))));
         };
+        let attacker =
