@@ -103,3 +103,4 @@ struct Session {
     tx: mpsc::UnboundedSender<Out>,
     subs: Vec<String>,
     conn_id: usize,
+}
