@@ -143,3 +143,4 @@ pub struct ScanConfig {
     pub probe_prefix: String,
     pub authorized: bool,
     pub insecure: bool,
+    pub timeout: Duration,
