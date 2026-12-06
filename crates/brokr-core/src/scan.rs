@@ -80,3 +80,4 @@ impl std::fmt::Display for Target {
         let scheme = if self.tls { "mqtts" } else { "mqtt" };
         if self.host.contains(':') {
             write!(f, "{scheme}://[{}]:{}", self.host, self.port)
+        } else {
