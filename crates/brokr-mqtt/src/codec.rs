@@ -849,3 +849,4 @@ mod tests {
                     retain: true,
                     topic: "a/b".into(),
                     packet_id: Some(7),
+                    properties: Properties::new(),
