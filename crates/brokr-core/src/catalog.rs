@@ -12,3 +12,4 @@ pub enum Category {
     Hygiene,
     Lint,
 }
+
