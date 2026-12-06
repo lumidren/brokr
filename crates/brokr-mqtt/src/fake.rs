@@ -547,3 +547,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             let _ = t.send(Out::Packet(Packet::Publish(Publish {
                                 dup: false,
                                 qos: 0,
+                                retain: false,
