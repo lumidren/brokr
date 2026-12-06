@@ -64,3 +64,4 @@ jobs:
           ls -l dist
       - uses: actions/upload-artifact@v5
         with:
+          name: brokr-${{ matrix.target }}
