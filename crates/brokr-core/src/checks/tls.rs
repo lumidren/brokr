@@ -225,3 +225,4 @@ impl Check for ServerCert {
                     ctx.note(format!("server chain ({} certificates) written to {}", h.chain.len(), path.display()))
                 }
                 Err(e) => ctx.note(format!("could not write server chain to {}: {e}", path.display())),
+            }
