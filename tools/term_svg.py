@@ -13,3 +13,4 @@ import sys
 
 FONT = 13
 LINE = 19
+PAD_X = 18
