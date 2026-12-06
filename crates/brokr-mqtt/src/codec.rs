@@ -531,3 +531,4 @@ impl<'a> Reader<'a> {
         let body = self.take(len)?;
         let mut r = Reader::new(body);
         let mut out = Properties::new();
+        while r.remaining() > 0 {
