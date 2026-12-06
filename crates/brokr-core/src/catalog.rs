@@ -142,3 +142,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Replace the keystore referenced by `<tls><keystore>`; HiveMQ reloads keystores on change.",
         references: &[CWE295, RFC9325],
     },
+    CheckInfo {
