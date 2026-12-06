@@ -218,3 +218,4 @@ pub enum Packet {
     Auth(Disconnect),
 }
 
+impl Packet {
