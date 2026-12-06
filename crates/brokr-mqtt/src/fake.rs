@@ -72,3 +72,4 @@ pub struct FakeConfig {
     /// Users allowed to use `$share/...`; `None` means everybody.
     pub shared_sub_users: Option<Vec<String>>,
     pub sys_version: Option<String>,
+    pub retained: Vec<(String, Vec<u8>)>,
