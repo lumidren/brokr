@@ -517,3 +517,4 @@ impl Ctx {
                 }
                 let s = self.session(purpose, None, &self.client_id(), CertSel::None).await?;
                 Ok((s, "anonymous client (no identity given)".into()))
+            }
