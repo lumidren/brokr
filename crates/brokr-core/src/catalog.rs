@@ -19,3 +19,4 @@ impl Category {
             Category::Transport => "Transport / TLS",
             Category::Authentication => "Authentication",
             Category::Authorization => "Authorization",
+            Category::Hygiene => "Hygiene / DoS surface",
