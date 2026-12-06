@@ -99,3 +99,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     }
     let mosq_keys =
         ["listener", "allow_anonymous", "password_file", "acl_file", "persistence", "per_listener_settings"];
+    if trimmed.iter().any(|l| mosq_keys.iter().any(|k| l.split_whitespace().next() == Some(k))) {
