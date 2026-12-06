@@ -320,3 +320,4 @@ pub fn random_nonce() -> String {
     let _ = ring::rand::SystemRandom::new().fill(&mut b);
     b.iter().map(|x| format!("{x:02x}")).collect()
 }
+
