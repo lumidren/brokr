@@ -265,3 +265,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
                 }
                 let who = match (&user, kw) {
                     (_, "pattern") => "every client".to_string(),
+                    (Some(u), _) => format!("user {u}"),
