@@ -67,3 +67,4 @@ pub fn entropy(s: &str) -> f64 {
         })
         .sum()
 }
+
