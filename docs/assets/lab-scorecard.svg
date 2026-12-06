@@ -62,3 +62,4 @@
 
   <g class="mono leg">
     <rect x="340" y="388" width="12" height="12" rx="2" fill="#D77CF7"/><text x="358" y="399">critical</text>
+    <rect x="440" y="388" width="12" height="12" rx="2" fill="#FF6B6B"/><text x="458" y="399">high</text>
