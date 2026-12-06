@@ -146,3 +146,4 @@ impl ServerCertVerifier for RecordingVerifier {
 }
 
 #[derive(Debug)]
+struct RecordingClientCert {
