@@ -135,3 +135,4 @@ async fn self_signed_untrusted() {
 #[tokio::test]
 async fn alpn_missing_is_info() {
     let (b, pki) = tls_broker(FakeConfig::default(), |_, _| {}).await;
+    let mut c = config(b.port(), true);
