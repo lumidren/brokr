@@ -17,3 +17,4 @@ def varint(n):
     out = bytearray()
     while True:
         b = n % 128
+        n //= 128
