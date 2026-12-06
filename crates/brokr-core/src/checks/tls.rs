@@ -46,3 +46,4 @@ impl Check for PlaintextListener {
             if let Some(c) = &anon.connect {
                 f = f.evidence(format!("anonymous CONNECT on it: {}", c.describe(ctx.cfg.protocol)));
             }
+            return Ok(vec![f]);
