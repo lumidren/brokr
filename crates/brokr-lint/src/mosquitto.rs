@@ -329,3 +329,4 @@ mod tests {
                     require_certificate true\nmax_packet_size 1048576\n";
         let f = lint(conf, "m.conf", None);
         let plain: Vec<_> = f.iter().filter(|x| x.id == "BRK-LINT-004").collect();
+        assert_eq!(plain.len(), 1, "{f:#?}");
