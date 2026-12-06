@@ -59,3 +59,4 @@ impl Kind {
                 "BRK-LINT-003",
                 "BRK-LINT-004",
                 "BRK-LINT-005",
+                "BRK-LINT-007",
