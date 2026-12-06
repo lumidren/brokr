@@ -110,3 +110,4 @@ enum Out {
     Close,
 }
 
+struct State {
