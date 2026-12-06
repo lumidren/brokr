@@ -809,3 +809,4 @@ mod tests {
             };
             roundtrip(
                 Packet::Connect(Connect {
+                    protocol: proto,
