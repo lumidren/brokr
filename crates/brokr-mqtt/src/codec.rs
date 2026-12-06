@@ -594,3 +594,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
     let flags = r.u8()?;
     let keep_alive = r.u16()?;
     let properties = if protocol.is_v5() { r.props()? } else { Properties::new() };
+    let client_id = r.str()?;
