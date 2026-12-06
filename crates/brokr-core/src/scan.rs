@@ -58,3 +58,4 @@ impl Target {
         } else {
             (rest.to_string(), None)
         };
+        if host.is_empty() {
