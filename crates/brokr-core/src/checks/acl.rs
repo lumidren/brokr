@@ -214,3 +214,4 @@ impl Check for RetainedWrite {
                 readback = retained_on(&mut c, &topic, Duration::from_millis(800)).await;
                 if readback.as_deref() == Some(&probe[..]) {
                     verdict = Some(true);
+                } else if verdict.is_none() {
