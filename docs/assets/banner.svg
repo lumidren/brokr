@@ -3,3 +3,4 @@
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
     .prompt { fill: #38BDAE; font-size: 21px; }
     .dim { fill: #6B7785; font-size: 17px; }
+    .name { fill: #F2F5F7; font-size: 92px; font-weight: 800; letter-spacing: -3px; }
