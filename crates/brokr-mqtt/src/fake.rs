@@ -705,3 +705,4 @@ mod tests {
         assert!(!topic_matches("a/+", "a/b/c"));
         assert!(filter_covered("devices/u1/#", "devices/u1/x/#"));
         assert!(!filter_covered("devices/u1/#", "#"));
+        assert!(!filter_covered("devices/+/state", "devices/#"));
