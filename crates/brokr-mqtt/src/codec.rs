@@ -881,3 +881,4 @@ mod tests {
         let big = encode(
             &Packet::Publish(Publish {
                 dup: false,
+                qos: 0,
