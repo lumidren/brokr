@@ -78,3 +78,4 @@ pub struct SharedSubscription;
 
 #[async_trait]
 impl Check for SharedSubscription {
+    fn id(&self) -> &'static str {
