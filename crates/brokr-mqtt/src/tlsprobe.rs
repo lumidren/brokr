@@ -181,3 +181,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
         }
         push_ext(&mut ext, 0x000D, &body);
     }
+    hello.extend_from_slice(&(ext.len() as u16).to_be_bytes());
