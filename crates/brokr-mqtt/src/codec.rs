@@ -248,3 +248,4 @@ fn put_u16(out: &mut Vec<u8>, v: u16) {
     out.extend_from_slice(&v.to_be_bytes());
 }
 
+fn put_u32(out: &mut Vec<u8>, v: u32) {
