@@ -32,3 +32,4 @@ use rustls_pki_types::{CertificateDer, PrivateKeyDer};
 struct Cli {
     #[command(subcommand)]
     cmd: Cmd,
+}
