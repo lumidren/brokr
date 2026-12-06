@@ -559,3 +559,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         (1, Some(id)) => send(&tx, Packet::PubAck(Ack::new(id, reason))),
                         (2, Some(id)) => send(&tx, Packet::PubRec(Ack::new(id, reason))),
                         _ => {}
+                    }
