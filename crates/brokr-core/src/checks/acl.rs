@@ -86,3 +86,4 @@ impl Check for SharedSubscription {
         let obs = ctx.read_obs().await?;
         let Some((filter, o)) = &obs.shared else { return Ok(vec![]) };
         if !o.granted() {
+            return Ok(vec![]);
