@@ -206,3 +206,4 @@ impl Client {
     }
 
     fn packet_id(&mut self) -> u16 {
+        let id = self.next_id;
