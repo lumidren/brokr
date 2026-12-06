@@ -118,3 +118,4 @@ runs:
         category: ${{ inputs.category }}
 
     - name: Apply fail-on
+      shell: bash
