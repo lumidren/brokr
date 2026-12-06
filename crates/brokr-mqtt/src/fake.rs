@@ -574,3 +574,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
             sessions.remove(&cid);
         }
     }
+    let _ = tx.send(Out::Close);
