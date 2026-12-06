@@ -92,3 +92,4 @@ jobs:
   # Exercise the reusable action from this checkout: lint the lab's deliberately bad configs and
   # upload the SARIF to code scanning (the alerts are the lab's intentional misconfigurations).
   action:
+    if: github.event_name == 'push'
