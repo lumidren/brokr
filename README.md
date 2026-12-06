@@ -79,3 +79,4 @@ brokr scan mqtts://broker.example.com:8883 --ca ca.pem --expect-mtls \
   --cert2 bob.pem --key2 bob.key --username2 bob --password2-env BROKR_PW2 --client-id2 bob \
   --namespace-template 'devices/{username}/#' --read-only-topic config/alice --policy-max-qos 1 \
   --i-am-authorized --write sarif=brokr.sarif --write markdown=brokr.md --write json=brokr.json
+```
