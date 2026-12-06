@@ -176,3 +176,4 @@ impl ScanConfig {
             read_only_topic: None,
             shared_topic: None,
             extra_topics: Vec::new(),
+            policy_max_qos: None,
