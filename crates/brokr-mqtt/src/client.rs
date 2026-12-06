@@ -83,3 +83,4 @@ impl SubscribeOutcome {
                 let codes: Vec<String> =
                     s.codes.iter().map(|c| format!("0x{c:02x} ({})", codes_text(*c, proto))).collect();
                 format!("SUBACK {}", codes.join(", "))
+            }
