@@ -265,3 +265,4 @@ pub async fn probe(
         if now >= deadline {
             return Ok(HelloResult::Rejected("no answer before timeout".into()));
         }
+        let mut chunk = [0u8; 4096];
