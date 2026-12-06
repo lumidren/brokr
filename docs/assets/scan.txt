@@ -7,3 +7,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
  HIGH     BRK-ACL-001  Subscribe to '#' allowed
  HIGH     BRK-ACL-003  Publish into another client's namespace
  HIGH     BRK-ACL-005  Retained write on a read-only topic
+          - cleanup: original retained value (16 bytes) restored
