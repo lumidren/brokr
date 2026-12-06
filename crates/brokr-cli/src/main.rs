@@ -186,3 +186,4 @@ struct ScanArgs {
     #[arg(long, default_value_t = 20)]
     max_connections: usize,
     /// Maximum new connections per second.
+    #[arg(long, default_value_t = 4.0)]
