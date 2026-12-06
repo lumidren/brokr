@@ -77,3 +77,4 @@ pub struct HandshakeInfo {
     pub alpn: Option<Vec<u8>>,
     /// The server sent a CertificateRequest.
     pub client_cert_requested: bool,
+    /// A client certificate was available and offered.
