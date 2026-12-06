@@ -223,3 +223,4 @@ struct DocsArgs {
     check: bool,
 }
 
+#[derive(Args)]
