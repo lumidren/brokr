@@ -117,3 +117,4 @@ impl Identity {
 pub struct ScanConfig {
     pub target: Target,
     pub protocol: Protocol,
+    /// SNI / name to verify; defaults to the target host.
