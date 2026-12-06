@@ -140,3 +140,4 @@ async fn alpn_missing_is_info() {
     let r = scan(c, &["BRK-TLS-006"]).await;
     assert_eq!(finding(&r, "BRK-TLS-006").severity, Severity::Info);
 }
+
