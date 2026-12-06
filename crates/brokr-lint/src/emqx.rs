@@ -241,3 +241,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
         if compact.starts_with("{allow,all,") && wildcard {
             out.push((Finding::new("BRK-LINT-003").evidence(format!("`{line}` grants '#' to all clients")), lineno));
         }
+    }
