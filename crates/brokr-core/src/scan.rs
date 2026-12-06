@@ -374,3 +374,4 @@ impl Ctx {
         let (client_chain, client_key) = match cert {
             CertSel::None => (Vec::new(), None),
             CertSel::One => (self.cfg.client_chain.clone(), self.cfg.client_key.clone()),
+            CertSel::Two => (self.cfg.client2_chain.clone(), self.cfg.client2_key.clone()),
