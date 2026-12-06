@@ -132,3 +132,4 @@ pub struct Connect {
     pub properties: Properties,
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
