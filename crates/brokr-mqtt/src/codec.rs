@@ -78,3 +78,4 @@ pub struct Properties(pub Vec<(u8, PropValue)>);
 impl Properties {
     pub fn new() -> Self {
         Self::default()
+    }
