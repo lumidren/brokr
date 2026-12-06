@@ -171,3 +171,4 @@ impl Client {
             username: opts.username.clone(),
             password: opts.password.clone(),
             will: None,
+            properties: opts.properties.clone(),
