@@ -123,3 +123,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Transport,
         active: false,
         catches: "With `--expect-mtls`: a client without a certificate completes the TLS handshake and gets a CONNACK.",
+        fix: "Require and verify client certificates on the device listener.",
