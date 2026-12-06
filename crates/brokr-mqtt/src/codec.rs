@@ -535,3 +535,4 @@ impl<'a> Reader<'a> {
             let id = r.varint()?;
             let id = u8::try_from(id).map_err(|_| Error::Malformed(format!("property id {id}")))?;
             let v = match id {
+                0x01 | 0x17 | 0x19 | 0x24 | 0x25 | 0x28 | 0x29 | 0x2A => PropValue::Byte(r.u8()?),
