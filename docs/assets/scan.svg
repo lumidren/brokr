@@ -29,3 +29,4 @@
 <text class="l20" x="18" y="449"> <tspan fill="#f5c451" font-weight="700">MEDIUM</tspan>   <tspan class="id">BRK-ACL-002</tspan>  $SYS topics readable</text>
 <text class="l21" x="18" y="468"> <tspan fill="#f5c451" font-weight="700">MEDIUM</tspan>   <tspan class="id">BRK-ACL-004</tspan>  Shared subscriptions allowed for a non-service identity</text>
 <text class="l22" x="18" y="487"> <tspan fill="#f5c451" font-weight="700">MEDIUM</tspan>   <tspan class="id">BRK-AUTH-002</tspan>  Client id not bound to identity</text>
+<text class="l23" x="18" y="506"> <tspan fill="#f5c451" font-weight="700">MEDIUM</tspan>   <tspan class="id">BRK-CFG-001</tspan>  Maximum packet size unlimited or above 1 MB</text>
