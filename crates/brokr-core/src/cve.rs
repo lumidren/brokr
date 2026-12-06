@@ -68,3 +68,4 @@ pub fn cmp_versions(a: &str, b: &str) -> Ordering {
         match x.0.cmp(&y.0).then_with(|| x.1.cmp(&y.1)) {
             Ordering::Equal => continue,
             o => return o,
+        }
