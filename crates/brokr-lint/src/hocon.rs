@@ -120,3 +120,4 @@ impl<'a> P<'a> {
                     self.bump();
                 }
                 Some(b'#') => self.skip_comment(),
+                Some(b'/') if self.starts("//") => self.skip_comment(),
