@@ -91,3 +91,4 @@ struct ScanArgs {
     /// Client private key (PEM) for mTLS.
     #[arg(long)]
     key: Option<PathBuf>,
+    /// TLS server name (SNI and name check). Default: the target host.
