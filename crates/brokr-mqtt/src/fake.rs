@@ -524,3 +524,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             0x87
                         }
                     } else {
+                        0
