@@ -124,3 +124,4 @@ scan() {
       echo '```'
       echo "</details>"
       echo
+    } >> "$GITHUB_STEP_SUMMARY"
