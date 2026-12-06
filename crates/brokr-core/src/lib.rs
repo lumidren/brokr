@@ -7,3 +7,4 @@ pub mod catalog;
 pub mod cert;
 pub mod checks;
 pub mod cve;
+pub mod model;
