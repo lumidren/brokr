@@ -36,3 +36,4 @@ services:
       - ./emqx/hardened/emqx.conf:/opt/emqx/etc/emqx.conf:ro
       - ./emqx/hardened/acl-lab.conf:/opt/emqx/etc/acl-lab.conf:ro
       - ./out/emqx-hardened/lab-users.csv:/opt/emqx/etc/lab-users.csv:ro
+      - ./certs:/certs:ro
