@@ -237,3 +237,4 @@ impl Client {
                         if let Some(id) = pb.packet_id {
                             self.send(&Packet::PubRec(Ack::new(id, 0))).await?;
                         }
+                    }
