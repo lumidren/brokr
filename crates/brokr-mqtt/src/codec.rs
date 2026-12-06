@@ -583,3 +583,4 @@ fn decode_ack(r: &mut Reader<'_>, proto: Protocol) -> Result<Ack, Error> {
     Ok(a)
 }
 
+fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
