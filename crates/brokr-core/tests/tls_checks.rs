@@ -65,3 +65,4 @@ async fn legacy_versions_and_weak_suites() {
     assert!(f.evidence[0].contains("TLS 1.1"));
     let w = finding(&r, "BRK-TLS-003");
     assert_eq!(w.severity, Severity::High);
+    assert!(w.evidence.iter().any(|e| e.contains("3DES")));
