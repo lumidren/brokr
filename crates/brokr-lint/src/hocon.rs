@@ -47,3 +47,4 @@ impl Doc {
     pub fn objects_matching<'a>(&'a self, pattern: &'a str) -> impl Iterator<Item = (&'a String, usize)> + 'a {
         self.objects.iter().filter(move |(k, _)| segments_match(pattern, k)).map(|(k, l)| (k, *l))
     }
+
