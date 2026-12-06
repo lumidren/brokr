@@ -57,3 +57,4 @@ impl Check for SysReadable {
         let granted = format!("{} subscribed to '$SYS/#': {}", obs.who, obs.sys.describe(ctx.cfg.protocol));
         if topics.is_empty() {
             // The grant itself is over-broad; content depends on the broker (EMQX publishes $SYS
+            // every 30-60 s and does not retain it, HiveMQ CE has no $SYS tree).
