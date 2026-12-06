@@ -342,3 +342,4 @@ impl Ctx {
         self.notes.lock().unwrap_or_else(|p| p.into_inner()).clone()
     }
 
+    pub async fn connections_used(&self) -> usize {
