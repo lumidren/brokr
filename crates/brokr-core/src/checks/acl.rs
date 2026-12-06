@@ -20,3 +20,4 @@ impl Check for WildcardSubscribe {
         "BRK-ACL-001"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
