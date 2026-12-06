@@ -156,3 +156,4 @@ async fn takeover_and_unbound_client_ids() {
     };
     let b = FakeBroker::start(cfg).await;
     let mut c = config(b.port(), false);
+    c.authorized = true;
