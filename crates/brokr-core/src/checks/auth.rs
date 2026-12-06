@@ -35,3 +35,4 @@ pub struct ClientIdBinding;
 
 #[async_trait]
 impl Check for ClientIdBinding {
+    fn id(&self) -> &'static str {
