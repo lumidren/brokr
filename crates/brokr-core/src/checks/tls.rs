@@ -233,3 +233,4 @@ impl Check for ServerCert {
         let name = ctx.cfg.server_name();
         let now = time::OffsetDateTime::now_utc().unix_timestamp();
         let mut out: Vec<(Severity, String)> = Vec::new();
+        if leaf.not_after < now {
