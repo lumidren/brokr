@@ -128,3 +128,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         }
     }
 
+    // BRK-LINT-005: old TLS versions or @SECLEVEL=0.
