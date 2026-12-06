@@ -43,3 +43,4 @@ impl SuiteClass {
             SuiteClass::StaticRsa => "static RSA key exchange (no forward secrecy)",
             SuiteClass::Modern => "modern",
         }
+    }
