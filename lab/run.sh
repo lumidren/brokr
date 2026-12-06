@@ -59,3 +59,4 @@ sleep 5 # let EMQX finish loading authn/authz after its listeners open
 echo "::endgroup::"
 
 echo "::group::users, ACLs and retained messages"
+ctl() {
