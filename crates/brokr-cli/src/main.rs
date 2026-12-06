@@ -340,3 +340,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.timeout = Duration::from_secs(a.timeout.max(1));
     c.listen = Duration::from_secs(a.listen);
     if a.max_connections > brokr_core::scan::MAX_CONNECTIONS {
+        eprintln!("brokr: --max-connections capped at {}", brokr_core::scan::MAX_CONNECTIONS);
