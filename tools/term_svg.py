@@ -90,3 +90,4 @@ def main(src, dst):
 <defs><clipPath id="typed"><rect class="type" x="{PAD_X}" y="{TOP - 16}" height="22" width="0"/></clipPath></defs>
 <rect width="{width}" height="{height}" rx="10" fill="#0d1117"/>
 <rect width="{width}" height="30" rx="10" fill="#161b22"/><rect y="20" width="{width}" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
