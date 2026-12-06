@@ -12,3 +12,4 @@ const SECRET: &[u8] = br#"{"wifi": {"ssid": "plant-3", "password": "Hunter2-Fact
 fn open_broker() -> FakeConfig {
     FakeConfig {
         users: vec![("alice".into(), "pw-a".into()), ("bob".into(), "pw-b".into())],
+        sys_version: Some("mosquitto version 2.0.15".into()),
