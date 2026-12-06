@@ -201,3 +201,4 @@ struct ScanArgs {
 
 #[derive(Args)]
 struct LintArgs {
+    /// Files: mosquitto.conf, acl files, emqx.conf, acl.conf, .env, compose or Kubernetes YAML.
