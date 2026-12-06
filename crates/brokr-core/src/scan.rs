@@ -266,3 +266,4 @@ impl ConnectSummary {
         }
     }
 
+    pub fn got_connack(&self) -> bool {
