@@ -86,3 +86,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
             let segs: Vec<&str> = v.name.split("__").collect();
             let seg_ok = |s: &&str| !s.is_empty() && s.chars().all(|c| c.is_ascii_alphanumeric() || c == '_');
             let bad = segs.iter().position(|s| !seg_ok(s)).unwrap_or(segs.len() - 1);
+            let parent = segs[..bad.max(1)].join("__");
