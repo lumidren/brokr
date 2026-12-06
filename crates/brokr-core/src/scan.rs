@@ -142,3 +142,4 @@ pub struct ScanConfig {
     pub max_packet_threshold: usize,
     pub probe_prefix: String,
     pub authorized: bool,
+    pub insecure: bool,
