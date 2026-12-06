@@ -199,3 +199,4 @@ impl Client {
                 Err(e) => return (None, ConnectOutcome::Closed(e.to_string())),
             }
         }
+    }
