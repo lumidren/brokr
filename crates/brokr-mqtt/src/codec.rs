@@ -668,3 +668,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             let packet_id = r.u16()?;
             let properties = if proto.is_v5() { r.props()? } else { Properties::new() };
             let codes = r.rest().to_vec();
+            let s = SubAck { packet_id, properties, codes };
