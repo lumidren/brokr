@@ -17,3 +17,4 @@ fn level(s: Severity) -> &'static str {
     match s {
         Severity::Critical | Severity::High => "error",
         Severity::Medium => "warning",
+        Severity::Low | Severity::Info => "note",
