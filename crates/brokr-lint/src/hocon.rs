@@ -37,3 +37,4 @@ impl Doc {
 
     pub fn str(&self, path: &str) -> Option<(&str, usize)> {
         self.entries.get(path).and_then(|(v, l)| v.as_str().map(|s| (s, *l)))
+    }
