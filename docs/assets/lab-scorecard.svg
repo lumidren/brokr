@@ -61,3 +61,4 @@
   <text x="1168" y="322" text-anchor="end" class="mono num">12 findings · 8.9 s</text>
 
   <g class="mono leg">
+    <rect x="340" y="388" width="12" height="12" rx="2" fill="#D77CF7"/><text x="358" y="399">critical</text>
