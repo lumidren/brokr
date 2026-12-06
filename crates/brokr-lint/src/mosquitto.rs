@@ -270,3 +270,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
                 };
                 out.push(
                     Finding::new("BRK-LINT-003")
+                        .evidence(format!("`{line}` grants {access} on '#' to {who}"))
