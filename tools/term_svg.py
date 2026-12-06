@@ -96,3 +96,4 @@ def main(src, dst):
 {chr(10).join(body)}
 </svg>
 """
+    with open(dst, "w", encoding="utf-8", newline="\n") as f:
