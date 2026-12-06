@@ -31,3 +31,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - CONNECT with no user name, no password and no client certificate: CONNACK 0x00 (accepted)
           fix: Require authentication on every listener.
 
+ HIGH     BRK-AUTH-003  Session takeover by another identity
