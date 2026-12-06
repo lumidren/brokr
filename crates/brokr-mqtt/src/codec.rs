@@ -68,3 +68,4 @@ pub enum PropValue {
     VarInt(u32),
     Str(String),
     Bin(Vec<u8>),
+    Pair(String, String),
