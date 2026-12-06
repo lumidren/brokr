@@ -10,3 +10,4 @@ use common::*;
 const SECRET: &[u8] = br#"{"wifi": {"ssid": "plant-3", "password": "Hunter2-Factory!"}}"#;
 
 fn open_broker() -> FakeConfig {
+    FakeConfig {
