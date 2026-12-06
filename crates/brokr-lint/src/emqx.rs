@@ -47,3 +47,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             let line = doc
                 .get("authentication")
                 .map(|x| x.1)
+                .or_else(|| doc.objects.get("authentication").copied())
