@@ -150,3 +150,4 @@ impl Report {
     /// Sort findings by severity (highest first), then id, then location.
     pub fn sort(&mut self) {
         self.findings.sort_by(|a, b| {
+            b.severity.cmp(&a.severity).then_with(|| a.id.cmp(&b.id)).then_with(|| {
