@@ -410,3 +410,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         if let Some(old) = sessions.get(&client_id) {
                             if old.user != c.username && !st.cfg.cross_user_takeover {
                                 drop(sessions);
+                                let code = if proto.is_v5() { 0x85 } else { 2 };
