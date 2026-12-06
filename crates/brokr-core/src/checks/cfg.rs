@@ -185,3 +185,4 @@ impl Check for VersionExposed {
         for (c, _) in &hits {
             sev = sev.max(cve::cvss_severity(c.cvss));
         }
+        if hits.is_empty() {
