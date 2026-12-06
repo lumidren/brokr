@@ -474,3 +474,4 @@ impl Ctx {
     pub async fn credential_gate(&self) -> Result<(), Skip> {
         if self.cfg.insecure {
             return Ok(());
+        }
