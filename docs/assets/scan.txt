@@ -1,0 +1,29 @@
+brokr scan mqtts://127.0.0.1:18883 --ca ca.pem -u alice --username2 bob --i-am-authorized ...
+brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
+
+ CRITICAL BRK-CFG-004  Broker version exposed
+          - $SYS/broker/version reveals mosquitto 2.0.15
+          - CVE-2024-10525 (CVSS 9.8, fixed in 2.0.19): https://nvd.nist.gov/vuln/detail/CVE-2024-10525
+ HIGH     BRK-ACL-001  Subscribe to '#' allowed
+ HIGH     BRK-ACL-003  Publish into another client's namespace
+ HIGH     BRK-ACL-005  Retained write on a read-only topic
+          - cleanup: original retained value (16 bytes) restored
+ HIGH     BRK-AUTH-001  Anonymous CONNECT accepted
+ HIGH     BRK-AUTH-003  Session takeover by another identity
+          - identity 2's session ended: DISCONNECT 0x8e (session taken over)
+ HIGH     BRK-CFG-003  Secrets in retained messages
+          - retained on "site/3/wifi": password or key field Hunt... (16 chars)
+ HIGH     BRK-TLS-001  Plaintext listener reachable
+ HIGH     BRK-TLS-002  TLS older than 1.2 accepted
+ HIGH     BRK-TLS-003  Weak TLS cipher suites accepted
+ HIGH     BRK-TLS-004  Client certificate not required (mTLS off)
+ HIGH     BRK-TLS-005  Server certificate problem
+          - self-signed and not trusted by the given CA / Mozilla roots
+ MEDIUM   BRK-ACL-002  $SYS topics readable
+ MEDIUM   BRK-ACL-004  Shared subscriptions allowed for a non-service identity
+ MEDIUM   BRK-AUTH-002  Client id not bound to identity
+ MEDIUM   BRK-CFG-001  Maximum packet size unlimited or above 1 MB
+ INFO     BRK-CFG-002  QoS above policy accepted
+ INFO     BRK-TLS-006  ALPN "mqtt" not negotiated
+
+Summary: 1 critical, 11 high, 4 medium, 0 low, 2 info | 0 passed | 0 skipped

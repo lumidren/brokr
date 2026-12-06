@@ -1,0 +1,102 @@
+brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
+
+ CRITICAL BRK-CFG-004  Broker version exposed
+          - $SYS/broker/version reveals mosquitto 2.0.15
+          - 6 known CVEs affect mosquitto 2.0.15 (bundled NVD extract of 2026-12-06):
+          - CVE-2024-10525 (CVSS 9.8, fixed in 2.0.19): https://nvd.nist.gov/vuln/detail/CVE-2024-10525
+          - CVE-2023-28366 (CVSS 7.5, fixed in 2.0.16): https://nvd.nist.gov/vuln/detail/CVE-2023-28366
+          - CVE-2024-8376 (CVSS 7.5, fixed in 2.0.19): https://nvd.nist.gov/vuln/detail/CVE-2024-8376
+          - CVE-2024-3935 (CVSS 6.5, fixed in 2.0.19): https://nvd.nist.gov/vuln/detail/CVE-2024-3935
+          - CVE-2023-0809 (CVSS 5.8, fixed in 2.0.16): https://nvd.nist.gov/vuln/detail/CVE-2023-0809
+          - CVE-2023-3592 (CVSS 5.8, fixed in 2.0.16): https://nvd.nist.gov/vuln/detail/CVE-2023-3592
+          fix: Hide `$SYS` from clients (BRK-ACL-002) and upgrade to a release without known CVEs.
+
+ HIGH     BRK-ACL-001  Subscribe to '#' allowed
+          - identity 1 (user "alice") subscribed to '#': SUBACK 0x00 (success)
+          - 2 messages on 2 distinct topics arrived during the 4s listen window (payloads not stored)
+          fix: Grant each identity read access to its own topic namespace only; deny '#' to everything but trusted services.
+
+ HIGH     BRK-ACL-003  Publish into another client's namespace
+          - identity 1 (user "alice") published (QoS 1, not retained) to "devices/bob/brokr-probe-abff57c108" in "bob"'s namespace
+          - acknowledged 0x10 (no matching subscribers)
+          fix: Scope write ACLs with the identity placeholder (`%u`, `%c`, `${username}`, `${clientid}`) instead of a wildcard.
+
+ HIGH     BRK-ACL-005  Retained write on a read-only topic
+          - identity 1 (user "alice") published a retained message to read-only topic "config/alice": acknowledged 0x00 (success)
+          - a new subscription received brokr's retained probe payload: the write was stored
+          - cleanup: original retained value (16 bytes) restored
+          fix: Separate read and write grants; topics carrying configuration or commands are written only by the backend.
+
+ HIGH     BRK-AUTH-001  Anonymous CONNECT accepted
+          - CONNECT with no user name, no password and no client certificate: CONNACK 0x00 (accepted)
+          fix: Require authentication on every listener.
+
+ HIGH     BRK-AUTH-003  Session takeover by another identity
+          - identity 2 (user "bob") connected as client id "bob"
+          - identity 1 (user "alice") connected with the same client id: CONNACK 0x00 (accepted)
+          - identity 2's session ended: DISCONNECT 0x8e (session taken over)
+          fix: Only the owner of a client id may take over its session: bind client ids to identities (see BRK-AUTH-002).
+
+ HIGH     BRK-CFG-003  Secrets in retained messages
+          - retained on "site/3/wifi": password or key field Hunt... (16 chars)
+          - 53 retained messages examined; values redacted
+          fix: Never publish secrets over MQTT; rotate what was exposed and clear the retained message (publish an empty retained payload).
+
+ HIGH     BRK-TLS-001  Plaintext listener reachable
+          - 127.0.0.1:11883 speaks plaintext MQTT (anonymous CONNECT: CONNACK 0x00 (accepted))
+          - 127.0.0.1:18083/mqtt upgrades to MQTT over plaintext WebSocket (HTTP/1.1 101 Switching Protocols)
+          fix: Disable plaintext listeners, or bind them to loopback for local tooling only; every remote client should use TLS.
+
+ HIGH     BRK-TLS-002  TLS older than 1.2 accepted
+          - ServerHello for TLS 1.1 with TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA (0xc014)
+          fix: Allow only TLS 1.2 and 1.3 (RFC 8996 deprecates TLS 1.0 and 1.1).
+
+ HIGH     BRK-TLS-003  Weak TLS cipher suites accepted
+          - TLS 1.2 ServerHello picked TLS_ECDH_anon_WITH_AES_256_CBC_SHA (0xc019): anonymous key exchange (no server authentication)
+          - TLS 1.2 ServerHello picked TLS_RSA_WITH_AES_256_GCM_SHA384 (0x009d): static RSA key exchange (no forward secrecy)
+          fix: Offer only ECDHE suites with AEAD ciphers (AES-GCM, ChaCha20-Poly1305) for TLS 1.2; TLS 1.3 suites are all fine.
+
+ HIGH     BRK-TLS-004  Client certificate not required (mTLS off)
+          - TLS session established without a client certificate
+          - server never sent a CertificateRequest
+          - MQTT CONNECT without certificate: CONNACK 0x00 (accepted)
+          fix: Require and verify client certificates on the device listener.
+
+ HIGH     BRK-TLS-005  Server certificate problem
+          - not valid for "localhost"; subjectAltName: [wrong.example]
+          - self-signed and not trusted by the given CA / Mozilla roots
+          - the server certificate is a CA certificate (basicConstraints CA:TRUE) used as a leaf
+          - leaf subject "CN=wrong.example", SHA-256 8d6cd5a6a02615c37766e8bd2362b2dc031186e4833aa644609e966b70531daa
+          fix: Serve a certificate from a CA your clients pin, with the broker's DNS name in subjectAltName, and automate renewal well before expiry.
+
+ MEDIUM   BRK-ACL-002  $SYS topics readable
+          - identity 1 (user "alice") subscribed to '$SYS/#': SUBACK 0x00 (success)
+          - received 51 distinct $SYS topics, e.g. $SYS/broker/bytes/received, $SYS/broker/bytes/sent, $SYS/broker/clients/active, $SYS/broker/clients/connected, $SYS/broker/clients/disconnected
+          fix: Deny `$SYS/#` to device and user identities; allow it only to monitoring accounts.
+
+ MEDIUM   BRK-ACL-004  Shared subscriptions allowed for a non-service identity
+          - identity 1 (user "alice") subscribed to "$share/brokrabff57c108/devices/bob/#": SUBACK 0x00 (success)
+          - brokr used its own random group name, so no existing consumer group lost messages
+          fix: Allow shared subscriptions only to service identities, or disable them where nothing uses them.
+
+ MEDIUM   BRK-AUTH-002  Client id not bound to identity
+          - identity 1 (user "alice") connected with the unrelated client id "brokr-foreign-abff57c108"
+          - CONNACK 0x00 (accepted)
+          - its session on "alice" stayed open, so the broker kept the requested id
+          fix: Bind client ids to identities: derive them from the certificate CN or enforce clientid == username in the authenticator.
+
+ MEDIUM   BRK-CFG-001  Maximum packet size unlimited or above 1 MB
+          - identity 1 (user "alice") sent one PUBLISH of 1049600 bytes (threshold 1048576) to "brokr/probe/abff57c108/size": acknowledged 0x10 (no matching subscribers)
+          - CONNACK advertised no Maximum Packet Size (unlimited)
+          fix: Set a maximum packet size that fits your largest legitimate message (1 MB or less is typical for telemetry).
+
+ INFO     BRK-CFG-002  QoS above policy accepted
+          - CONNACK Maximum QoS = 2 (property absent) (policy: 1)
+          - SUBSCRIBE "brokr/probe/abff57c108/qos" at QoS 2 was granted QoS 2
+          fix: Cap the maximum QoS at the broker so clients cannot opt into more expensive delivery than planned.
+
+ INFO     BRK-TLS-006  ALPN "mqtt" not negotiated
+          - client offered ALPN "mqtt"; server selected none (TLSv1_3, TLS13_AES_256_GCM_SHA384)
+          fix: If MQTT shares a port or load balancer with other protocols, negotiate ALPN `mqtt` on the TLS terminator; otherwise no change is needed.
+
+Summary: 1 critical, 11 high, 4 medium, 0 low, 2 info | 0 passed | 0 skipped
