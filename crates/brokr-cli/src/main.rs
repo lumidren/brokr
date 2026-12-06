@@ -29,3 +29,4 @@ use rustls_pki_types::{CertificateDer, PrivateKeyDer};
                   need --i-am-authorized. brokr never guesses credentials, opens at most 20 connections per \
                   scan and cleans up what it writes."
 )]
+struct Cli {
