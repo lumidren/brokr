@@ -257,3 +257,4 @@ The authorized-use rules live in code, not in a disclaimer.
 - **Authorized use only.** First run prints a notice. Anything that writes or kicks needs
   `--i-am-authorized`; without it, active checks are skipped and listed.
 - **Bounded.** Hard ceiling of 20 connections per scan, 4 new connections per second, exactly one
+  oversize packet. No floods, no fuzzing.
