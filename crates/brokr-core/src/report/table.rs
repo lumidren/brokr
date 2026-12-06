@@ -46,3 +46,4 @@ pub fn render(r: &Report, color: bool) -> String {
             paint(&f.id, "1", color),
             f.title,
             loc
+        );
