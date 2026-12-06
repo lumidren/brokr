@@ -322,3 +322,4 @@ mod tests {
     }
 
     #[test]
+    fn classes() {
