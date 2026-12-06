@@ -51,3 +51,4 @@ def cvss(cve):
     return None, ""
 
 
+def ranges(cve, prefixes):
