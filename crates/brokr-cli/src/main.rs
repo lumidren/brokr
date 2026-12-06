@@ -431,3 +431,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
         println!(
             "{:<13} {:<8} {:<7} {}",
             c.id,
+            c.severity.as_str(),
