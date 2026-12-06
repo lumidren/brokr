@@ -113,3 +113,4 @@ impl Check for QosPolicy {
             evidence.push(format!("SUBSCRIBE {topic:?} at QoS 2 was granted QoS {g} (policy: {policy})"));
         }
         if evidence.is_empty() {
+            return Ok(vec![]);
