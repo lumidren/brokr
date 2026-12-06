@@ -287,3 +287,4 @@ pub struct ReadObs {
     pub all: SubscribeOutcome,
     pub sys: SubscribeOutcome,
     pub shared: Option<(String, SubscribeOutcome)>,
+    pub qos_probe: Option<(String, SubscribeOutcome)>,
