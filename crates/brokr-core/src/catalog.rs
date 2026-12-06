@@ -134,3 +134,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Server certificate problem",
         severity: High,
         category: Transport,
+        active: false,
