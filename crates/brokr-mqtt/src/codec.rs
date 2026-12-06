@@ -72,3 +72,4 @@ pub enum PropValue {
 }
 
 /// An ordered MQTT 5 property list (user properties may repeat).
+#[derive(Debug, Clone, Default, PartialEq, Eq)]
