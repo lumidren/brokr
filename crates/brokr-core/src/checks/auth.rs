@@ -84,3 +84,4 @@ impl Check for ClientIdBinding {
                                 "its session on {:?} stayed open, so the broker kept the requested id",
                                 ctx.client_id()
                             )),
+                    ),
