@@ -199,3 +199,4 @@ pub fn ring_provider() -> Arc<rustls::crypto::CryptoProvider> {
 
 pub type TlsStream = tokio_rustls::client::TlsStream<TcpStream>;
 
+/// Run a TLS handshake over `tcp`. The handshake succeeds even when the server certificate does
