@@ -271,3 +271,4 @@ The authorized-use rules live in code, not in a disclaimer.
 | Threat | Mitigation | Residual risk |
 |---|---|---|
 | Fake broker or MITM harvests test credentials | Withheld over plaintext and unverified TLS; env-var passwords; redacted in debug output | `--insecure` turns this off on purpose |
+| Hostile broker attacks the scanner | 4 MiB packet cap, 64 KiB TLS flight cap, timeouts on every read, bounded inboxes, payloads never stored, `#![forbid(unsafe_code)]` | A broker can still burn the scan's time |
