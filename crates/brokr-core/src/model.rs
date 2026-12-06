@@ -168,3 +168,4 @@ impl Report {
 }
 
 pub fn now_rfc3339() -> String {
+    time::OffsetDateTime::now_utc()
