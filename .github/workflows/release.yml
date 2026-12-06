@@ -50,3 +50,4 @@ jobs:
           "$bin" lint lab/mosquitto/hardened/mosquitto.conf lab/emqx/hardened/emqx.conf
       - name: package
         shell: bash
+        run: |
