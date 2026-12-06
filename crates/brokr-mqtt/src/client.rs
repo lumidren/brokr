@@ -217,3 +217,4 @@ impl Client {
     }
 
     pub async fn send_raw(&mut self, bytes: &[u8]) -> Result<(), Error> {
+        self.stream.write_all(bytes).await.map_err(Error::Io)?;
