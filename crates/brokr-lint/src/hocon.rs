@@ -129,3 +129,4 @@ impl<'a> P<'a> {
     fn quoted(&mut self) -> String {
         if self.starts("\"\"\"") {
             self.i += 3;
+            let start = self.i;
