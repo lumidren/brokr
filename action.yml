@@ -13,3 +13,4 @@ inputs:
     description: "Broker URL for scan, e.g. mqtts://broker.example.com:8883."
     default: ""
   files:
+    description: "Space-separated config files for lint (mosquitto.conf, emqx.conf, acl files, .env, compose/Kubernetes YAML)."
