@@ -200,3 +200,4 @@ mod tests {
         let b: Value = serde_json::from_str(&render(&r2, Some(".github/workflows/mqtt.yml"))).unwrap();
         assert_eq!(
             a["runs"][0]["results"][0]["partialFingerprints"],
+            b["runs"][0]["results"][0]["partialFingerprints"]
