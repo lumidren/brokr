@@ -414,3 +414,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "`max_packet_size 1048576`.",
         emqx: "`mqtt.max_packet_size = 1MB`.",
         hivemq: "`<max-packet-size>1048576</max-packet-size>`.",
+        references: &[CWE770],
