@@ -775,3 +775,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0xA1 => "subscription identifiers not supported",
         0xA2 => "wildcard subscriptions not supported",
         _ => "unknown",
+    }
