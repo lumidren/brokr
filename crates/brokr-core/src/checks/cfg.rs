@@ -56,3 +56,4 @@ impl Check for MaxPacketSize {
                 "{who} sent one PUBLISH of {} bytes (threshold {threshold}) to {topic:?}: {}",
                 threshold + 1024,
                 o.describe(p)
+            ))
