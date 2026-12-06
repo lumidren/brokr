@@ -234,3 +234,4 @@ async fn tls_inner(
     let mut roots = RootCertStore::empty();
     if settings.ca.is_empty() {
         roots.extend(webpki_roots::TLS_SERVER_ROOTS.iter().cloned());
+    } else {
