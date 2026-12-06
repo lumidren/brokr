@@ -80,3 +80,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             let fail_ok = fail.is_some_and(|(v, _)| v.trim_matches('"') == "true");
             if verify.is_none() && fail.is_none() && partial {
                 continue;
+            }
