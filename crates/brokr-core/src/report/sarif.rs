@@ -111,3 +111,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
         }],
         "partialFingerprints": { "brokrFinding/v1": &fp[..32] },
         "properties": { "severity": f.severity.as_str(), "target": r.target },
+    })
