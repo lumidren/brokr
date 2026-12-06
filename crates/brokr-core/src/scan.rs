@@ -580,3 +580,4 @@ impl Ctx {
             Some((topic, o))
         } else {
             None
+        };
