@@ -37,3 +37,4 @@ impl ConnectOptions {
         Self {
             protocol,
             client_id: client_id.into(),
+            username: None,
