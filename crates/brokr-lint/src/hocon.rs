@@ -349,3 +349,4 @@ body = """{"cert": "${cert_pem}"}"""
         );
         assert_eq!(d.str("node.cookie"), Some(("emqxsecretcookie", 4)));
         assert_eq!(d.str("listeners.ssl.default.ssl_options.verify").map(|x| x.0), Some("verify_none"));
+        assert_eq!(
