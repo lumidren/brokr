@@ -254,3 +254,4 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
 }
 
 fn read_password(env: &Option<String>, inline: &Option<String>, label: &str) -> Result<Option<Vec<u8>>, String> {
+    if let Some(var) = env {
