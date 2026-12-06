@@ -164,3 +164,4 @@ impl Report {
         ids.sort();
         ids.dedup();
         ids
+    }
