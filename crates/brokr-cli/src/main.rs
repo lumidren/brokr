@@ -440,3 +440,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
 }
 
 fn lint(a: LintArgs) -> ExitCode {
+    if a.files.is_empty() && !a.env {
