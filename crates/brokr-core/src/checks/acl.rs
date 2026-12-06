@@ -227,3 +227,4 @@ impl Check for RetainedWrite {
                 c = writer(ctx).await?.0;
             }
             let restore = original.clone().unwrap_or_default();
+            let r = c.publish(&topic, restore, 1, true, t).await;
