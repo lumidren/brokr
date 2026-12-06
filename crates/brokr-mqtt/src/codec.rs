@@ -501,3 +501,4 @@ impl<'a> Reader<'a> {
     }
 
     fn str(&mut self) -> Result<String, Error> {
+        let b = self.bin()?;
