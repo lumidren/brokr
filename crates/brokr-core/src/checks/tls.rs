@@ -141,3 +141,4 @@ impl Check for WeakCiphers {
             SuiteClass::Rc4,
             SuiteClass::Des,
             SuiteClass::TripleDes,
+        ];
