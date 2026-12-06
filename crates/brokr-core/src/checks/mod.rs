@@ -7,3 +7,4 @@ pub mod tls;
 
 use crate::scan::Check;
 
+/// Every scan check, in catalogue order.
