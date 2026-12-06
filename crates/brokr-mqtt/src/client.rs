@@ -2,3 +2,4 @@
 //!
 //! It exposes every packet the broker sends (reason codes, CONNACK properties, DISCONNECT) because
 //! those are the evidence an auditor needs; a general-purpose client library hides most of them.
+
