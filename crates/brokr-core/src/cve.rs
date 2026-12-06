@@ -165,3 +165,4 @@ mod tests {
         assert_eq!(detect("$SYS/brokers/emqx@172.18.0.3/version", b"5.8.0"), Some(("emqx", "5.8.0".into())));
         assert_eq!(detect("$SYS/broker/uptime", b"12 seconds"), None);
     }
+
