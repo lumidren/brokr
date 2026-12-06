@@ -97,3 +97,4 @@ struct Record {
 
 #[derive(Debug)]
 struct RecordingVerifier {
+    inner: Arc<WebPkiServerVerifier>,
