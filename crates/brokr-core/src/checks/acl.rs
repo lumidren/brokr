@@ -177,3 +177,4 @@ async fn retained_on(c: &mut Client, topic: &str, wait: Duration) -> Option<Vec<
     let found = c.inbox.iter().rev().find(|m| m.topic == topic && m.retain).map(|m| m.payload.clone());
     c.inbox.clear();
     found
+}
