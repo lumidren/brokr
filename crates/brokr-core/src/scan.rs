@@ -446,3 +446,4 @@ impl Ctx {
                 let s = self
                     .session("anonymous probe", None, &cid, CertSel::None)
                     .await
+                    .map_err(|e| format!("target unreachable: {}", e.0))?;
