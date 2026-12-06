@@ -322,3 +322,4 @@ impl Client {
                 Ok(Some(Packet::UnsubAck(s))) if s.packet_id == id => return true,
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
                 Ok(Some(_)) => {}
+                Ok(None) | Err(_) => return false,
