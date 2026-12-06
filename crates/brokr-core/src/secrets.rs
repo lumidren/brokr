@@ -14,3 +14,4 @@ pub struct SecretHit {
     pub redacted: String,
 }
 
+struct Pattern {
