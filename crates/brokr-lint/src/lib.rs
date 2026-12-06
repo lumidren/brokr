@@ -139,3 +139,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
         .ok_or_else(|| format!("{}: cannot tell what this file is; pass --kind", path.display()))?;
     let name = display(path);
     let findings = match kind {
+        Kind::Mosquitto => {
