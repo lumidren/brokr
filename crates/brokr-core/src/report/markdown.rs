@@ -70,3 +70,4 @@ pub fn render(r: &Report) -> String {
         count(Severity::Low),
         count(Severity::Info),
         r.passed.len(),
+        r.skipped.len()
