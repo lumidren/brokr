@@ -530,3 +530,4 @@ impl Ctx {
     async fn collect_read_obs(&self) -> Result<ReadObs, Skip> {
         let (s, who) = self.reader_session("read session").await?;
         let Some(mut client) = s.client else {
+            return Err(Skip(format!("{who} could not connect: {}", s.outcome.describe(self.cfg.protocol))));
