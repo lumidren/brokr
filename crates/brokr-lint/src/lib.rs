@@ -94,3 +94,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     if !trimmed.is_empty() && trimmed.iter().all(|l| l.starts_with('{')) {
         return Some(Kind::EmqxAcl);
     }
+    if mosquitto::is_acl(text) {
