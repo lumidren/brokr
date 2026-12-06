@@ -37,3 +37,4 @@ impl Target {
     pub fn parse(s: &str) -> Result<Target, String> {
         let (tls, rest) = if let Some((scheme, rest)) = s.split_once("://") {
             let tls = match scheme.to_ascii_lowercase().as_str() {
+                "mqtts" | "ssl" | "tls" | "mqtt+ssl" => true,
