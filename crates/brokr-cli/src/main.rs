@@ -112,3 +112,4 @@ struct ScanArgs {
     password_env: Option<String>,
     /// Identity 1's password (visible in shell history and process lists; prefer --password-env).
     #[arg(long)]
+    password: Option<String>,
