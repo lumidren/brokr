@@ -681,3 +681,4 @@ impl TestPki {
 
 impl FakeTls {
     pub fn new(leaf: Leaf) -> Self {
+        FakeTls {
