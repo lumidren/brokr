@@ -109,3 +109,4 @@ impl Check for LegacyTls {
                 .map_err(|e| Skip(e.to_string()))?;
             if let HelloResult::Accepted { version, cipher } = r {
                 let name = tlsprobe::suite_info(cipher).map(|x| x.0).unwrap_or("unknown suite");
+                evidence
