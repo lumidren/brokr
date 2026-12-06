@@ -83,3 +83,4 @@ jobs:
           merge-multiple: true
       - name: checksums
         run: |
+          cd dist
