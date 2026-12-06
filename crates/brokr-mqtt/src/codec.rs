@@ -416,3 +416,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
         }
         Packet::Unsubscribe(u) => {
             let mut b = Vec::new();
+            put_u16(&mut b, u.packet_id);
