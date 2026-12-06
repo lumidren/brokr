@@ -496,3 +496,4 @@ impl Ctx {
         }
     }
 
+    /// Session for identity 1 (or anonymous when no identity was given and anonymous works).
