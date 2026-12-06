@@ -66,3 +66,4 @@ impl Check for ClientIdBinding {
             }
         };
         let mut out = vec![];
+        if let ConnectSummary::Accepted(ack) = &s.outcome {
