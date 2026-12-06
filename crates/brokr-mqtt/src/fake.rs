@@ -218,3 +218,4 @@ async fn serve_tls(st: Arc<State>, mut tcp: TcpStream, acc: TlsAcceptor) {
         Err(_) => return,
     };
     if let Some((version, suites)) = parse_client_hello(&peek[..n]) {
+        let tls = st.cfg.tls.as_ref().expect("tls");
