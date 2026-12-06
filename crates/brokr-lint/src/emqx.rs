@@ -152,3 +152,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             out.push(at(Finding::new("BRK-LINT-005").evidence(format!("{k} contains @SECLEVEL=0")), *line));
         }
     }
+
