@@ -519,3 +519,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let allowed = st.acl(user.as_deref(), &cid, &p.topic, true, false) && p.qos <= st.cfg.max_qos;
                     let reason = if !allowed {
                         if p.qos > st.cfg.max_qos {
+                            0x9B
