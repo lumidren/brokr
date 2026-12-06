@@ -53,3 +53,4 @@ async fn open_broker_trips_every_check() {
         "BRK-CFG-004",
         "BRK-TLS-001",
     ];
+    assert_eq!(ids(&r), expected, "skipped: {:#?}", r.skipped);
