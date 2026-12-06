@@ -150,3 +150,4 @@ impl FakeBroker {
             connections: AtomicUsize::new(0),
             next_conn: AtomicUsize::new(1),
         });
+        let st = state.clone();
