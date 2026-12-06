@@ -59,3 +59,4 @@ const LISTENER_ONLY: &[&str] = &[
     "max_connections",
     "max_qos",
     "max_topic_alias",
+    "mount_point",
