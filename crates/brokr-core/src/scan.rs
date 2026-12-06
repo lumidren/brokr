@@ -647,3 +647,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
         }
         match c.run(&ctx).await {
             Ok(f) if f.is_empty() => report.passed.push(c.id().into()),
+            Ok(f) => report.findings.extend(f),
