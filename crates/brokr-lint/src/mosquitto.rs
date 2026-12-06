@@ -125,3 +125,4 @@ pub fn parse(text: &str) -> Conf {
         match c.listeners.last_mut() {
             Some(l) if !GLOBAL.contains(&key.as_str()) => l.opts.push((key, val, i + 1)),
             _ => c.global.push((key, val, i + 1)),
+        }
