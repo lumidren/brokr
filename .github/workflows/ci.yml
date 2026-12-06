@@ -117,3 +117,4 @@ jobs:
           import json
           run = json.load(open("brokr.sarif"))["runs"][0]
           n = len(run["results"])
+          print(f"::notice::action produced {n} SARIF results")
