@@ -68,3 +68,4 @@ fn rule(c: &CheckInfo) -> Value {
         "shortDescription": { "text": c.title },
         "fullDescription": { "text": c.catches },
         "help": { "text": c.fix, "markdown": markdown },
+        "helpUri": c.references.first().copied().unwrap_or("https://github.com/lumidren/brokr"),
