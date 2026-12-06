@@ -44,3 +44,4 @@ def main(out, golden_dir):
             failures.append(f"{b}: tool error {r['error']}")
         if r["connections"] > 20:
             failures.append(f"{b}: {r['connections']} connections (limit 20)")
+        if got != want:
