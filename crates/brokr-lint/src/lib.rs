@@ -21,3 +21,4 @@ pub enum Kind {
     MosquittoAcl,
     Emqx,
     EmqxAcl,
+    Env,
