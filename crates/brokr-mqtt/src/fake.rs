@@ -69,3 +69,4 @@ pub struct FakeConfig {
     pub default_allow: bool,
     pub max_packet_size: Option<u32>,
     pub max_qos: u8,
+    /// Users allowed to use `$share/...`; `None` means everybody.
