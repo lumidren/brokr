@@ -60,3 +60,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
         } else {
             c.get(2).map(|v| unquote(v.as_str())).filter(|v| !v.is_empty())
         };
+        out.push(EnvVar { name, value, line: i + 1 });
