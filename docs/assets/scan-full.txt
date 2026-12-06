@@ -25,3 +25,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - identity 1 (user "alice") published a retained message to read-only topic "config/alice": acknowledged 0x00 (success)
           - a new subscription received brokr's retained probe payload: the write was stored
           - cleanup: original retained value (16 bytes) restored
+          fix: Separate read and write grants; topics carrying configuration or commands are written only by the backend.
