@@ -7,3 +7,4 @@ use brokr_mqtt::codec::{prop, reason_text};
 
 use crate::model::Finding;
 use crate::scan::{CertSel, Check, CheckResult, ConnectSummary, Ctx, Skip};
+
