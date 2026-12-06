@@ -229,3 +229,4 @@ struct ChecksArgs {
     #[arg(long)]
     markdown: bool,
 }
+
