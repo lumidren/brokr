@@ -113,3 +113,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
 
 /// Find a file a config refers to: as written, then next to the config by base name (container
 /// paths such as `/opt/emqx/etc/acl.conf` usually point at a file mounted from the same folder).
+fn resolve(conf: &Path, referenced: &str) -> Option<PathBuf> {
