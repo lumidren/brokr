@@ -162,3 +162,4 @@ impl ScanConfig {
             server_name: None,
             ca: Vec::new(),
             client_chain: Vec::new(),
+            client_key: None,
