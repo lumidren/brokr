@@ -9,3 +9,4 @@
 <text class="l0" x="18" y="69"><tspan font-weight="700" fill="#e6edf3">brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)</tspan></text>
 <text class="l1" x="18" y="88"></text>
 <text class="l2" x="18" y="107"> <tspan fill="#d77cf7" font-weight="700">CRITICAL</tspan> BRK-CFG-004  Broker version exposed</text>
+<text class="l3" x="18" y="126"><tspan class="dim">          - $SYS/broker/version reveals mosquitto 2.0.15</tspan></text>
