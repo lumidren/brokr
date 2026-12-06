@@ -17,3 +17,4 @@ brokr-mqtt.workspace = true
 brokr-lint.workspace = true
 tokio.workspace = true
 clap.workspace = true
+rustls-pki-types.workspace = true
