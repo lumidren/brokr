@@ -338,3 +338,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.authorized = a.i_am_authorized;
     c.insecure = a.insecure;
     c.timeout = Duration::from_secs(a.timeout.max(1));
+    c.listen = Duration::from_secs(a.listen);
