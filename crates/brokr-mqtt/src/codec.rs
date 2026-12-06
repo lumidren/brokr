@@ -672,3 +672,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             if kind == 9 {
                 Packet::SubAck(s)
             } else {
+                Packet::UnsubAck(s)
