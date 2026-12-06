@@ -5,3 +5,4 @@ use std::collections::BTreeSet;
 use std::time::Duration;
 
 use async_trait::async_trait;
+use brokr_mqtt::client::{Client, PublishOutcome};
