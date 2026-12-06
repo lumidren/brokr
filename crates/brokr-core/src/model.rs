@@ -8,3 +8,4 @@ pub enum Severity {
     Info,
     Low,
     Medium,
+    High,
