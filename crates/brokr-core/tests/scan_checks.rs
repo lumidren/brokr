@@ -2,3 +2,4 @@
 
 mod common;
 
+use brokr_core::{ScanConfig, Severity};
