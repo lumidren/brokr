@@ -194,3 +194,4 @@ the one remaining note is that neither negotiates ALPN.
 - **`openssl req -x509` makes a CA certificate.** WebPKI rejects it as `CaUsedAsEndEntity`, not
   "unknown issuer". brokr now says exactly that, instead of calling the certificate pinned.
 
+Each of these is written into the golden files' `notes`, so the reason sits next to the
