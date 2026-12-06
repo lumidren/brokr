@@ -785,3 +785,4 @@ mod tests {
     fn roundtrip(p: Packet, proto: Protocol) {
         let bytes = encode(&p, proto);
         let (back, used) = decode(&bytes, proto, 1 << 20).unwrap().unwrap();
+        assert_eq!(used, bytes.len());
