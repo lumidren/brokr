@@ -130,3 +130,4 @@ mod tests {
     #[test]
     fn names() {
         let i = info(&["broker.example.com", "*.iot.example.com"], &["10.0.0.1"]);
+        assert!(name_matches(&i, "broker.example.com"));
