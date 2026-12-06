@@ -129,3 +129,4 @@ pub fn detect(topic: &str, payload: &[u8]) -> Option<(&'static str, String)> {
     let text = String::from_utf8_lossy(payload);
     let text = text.trim();
     let version_of = |s: &str| -> Option<String> {
+        s.split_whitespace()
