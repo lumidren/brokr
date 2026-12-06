@@ -197,3 +197,4 @@ pub struct Unsubscribe {
 pub struct Disconnect {
     pub reason: u8,
     pub properties: Properties,
+}
