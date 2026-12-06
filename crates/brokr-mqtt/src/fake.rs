@@ -158,3 +158,4 @@ impl FakeBroker {
                 let st = st.clone();
                 let acceptor = acceptor.clone();
                 tokio::spawn(async move {
+                    match acceptor {
