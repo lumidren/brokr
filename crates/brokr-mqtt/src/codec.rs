@@ -805,3 +805,4 @@ mod tests {
             let props = if proto.is_v5() {
                 Properties::new().with(prop::SESSION_EXPIRY, PropValue::U32(0))
             } else {
+                Properties::new()
