@@ -651,3 +651,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
             Err(Skip(reason)) => report.skipped.push(Skipped { id: c.id().into(), reason }),
         }
     }
+    if let Err(Skip(e)) = ctx.anon().await {
