@@ -322,3 +322,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.namespace_template = a.namespace_template.clone();
     c.victim = a.victim.clone();
     c.read_only_topic = a.read_only_topic.clone();
+    c.shared_topic = a.shared_topic.clone();
