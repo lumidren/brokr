@@ -165,3 +165,4 @@ jobs:
           upload-sarif: "false"
       - name: hardened configs lint clean
         shell: bash
+        run: test "${{ steps.brokr.outputs.exit-code }}" = "0"
