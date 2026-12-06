@@ -174,3 +174,4 @@ pub struct TlsSettings {
     pub client_key: Option<Arc<PrivateKeyDer<'static>>>,
     pub server_name: String,
     pub alpn: Vec<Vec<u8>>,
+}
