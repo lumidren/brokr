@@ -87,3 +87,4 @@ async fn hardened_broker_is_clean() {
     // Only the plaintext transport of the fake broker remains.
     assert_eq!(ids(&r), vec!["BRK-TLS-001"], "{:#?}", r.findings);
     for id in [
+        "BRK-AUTH-001",
