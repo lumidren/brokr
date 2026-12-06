@@ -44,3 +44,4 @@ const GLOBAL: &[&str] = &[
     "password_file",
     "acl_file",
     "plugin",
+    "auth_plugin",
