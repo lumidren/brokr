@@ -186,3 +186,4 @@ impl<'a> P<'a> {
     fn unquoted(&mut self) -> String {
         let start = self.i;
         while let Some(c) = self.peek() {
+            if matches!(c, b'\n' | b',' | b'}' | b']') || c == b'#' || self.starts("//") {
