@@ -433,3 +433,4 @@ impl Ctx {
 
     /// Topic under the probe prefix that this scan owns.
     pub fn probe_topic(&self, leaf: &str) -> String {
+        format!("{}/{}/{leaf}", self.cfg.probe_prefix.trim_end_matches('/'), self.nonce)
