@@ -459,3 +459,4 @@ fn docs(a: DocsArgs) -> ExitCode {
             files.push((a.out.join("hardening").join(format!("{b}.md")), g));
         }
     }
+    let mut stale = Vec::new();
