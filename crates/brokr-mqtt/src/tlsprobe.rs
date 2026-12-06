@@ -231,3 +231,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
     if hs.len() < 39 + sid_len + 2 {
         return None;
     }
+    let cipher = u16::from_be_bytes([hs[39 + sid_len], hs[40 + sid_len]]);
