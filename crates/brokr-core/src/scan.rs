@@ -172,3 +172,4 @@ impl ScanConfig {
             plain_ws_ports: vec![8083],
             ws_path: "/mqtt".into(),
             namespace_template: None,
+            victim: None,
