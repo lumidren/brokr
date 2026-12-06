@@ -177,3 +177,4 @@ async fn mqtt311_publish_checks_are_inconclusive_not_false_positives() {
     assert!(s.reason.contains("inconclusive"));
     // The retained write is verified by reading it back, which works on 3.1.1.
     assert!(finding(&r, "BRK-ACL-005").evidence.iter().any(|e| e.contains("was stored")));
+}
