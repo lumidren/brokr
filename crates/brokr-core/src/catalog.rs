@@ -253,3 +253,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Authorization,
         active: true,
         catches: "With `--read-only-topic`: the test identity can publish a retained message on a topic it should only read; every future subscriber receives the forged value.",
+        fix: "Separate read and write grants; topics carrying configuration or commands are written only by the backend.",
