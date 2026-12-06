@@ -62,3 +62,4 @@ fn classify(e: &rustls::Error) -> CertProblem {
             other => CertProblem::Other(format!("{other:?}")),
         },
         other => CertProblem::Other(other.to_string()),
+    }
