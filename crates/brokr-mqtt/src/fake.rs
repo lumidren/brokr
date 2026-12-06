@@ -279,3 +279,4 @@ pub fn topic_matches(filter: &str, topic: &str) -> bool {
     let f: Vec<&str> = filter.split('/').collect();
     let t: Vec<&str> = topic.split('/').collect();
     for (i, part) in f.iter().enumerate() {
+        match *part {
