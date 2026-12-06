@@ -39,3 +39,4 @@ impl Target {
             let tls = match scheme.to_ascii_lowercase().as_str() {
                 "mqtts" | "ssl" | "tls" | "mqtt+ssl" => true,
                 "mqtt" | "tcp" => false,
+                other => return Err(format!("unsupported scheme {other:?} (use mqtts:// or mqtt://)")),
