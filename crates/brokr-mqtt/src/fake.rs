@@ -644,3 +644,4 @@ impl TestPki {
             rcgen::ExtendedKeyUsagePurpose::ClientAuth
         } else {
             rcgen::ExtendedKeyUsagePurpose::ServerAuth
+        }];
