@@ -347,3 +347,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "ACL lines that grant `#` (Mosquitto `topic readwrite #`, EMQX `{allow, all}` / `{allow, all, all, [\"#\"]}`), or authenticated clients with no ACL at all.",
         fix: "Grant per-identity namespaces with placeholders and deny by default.",
         mosquitto: "`acl_file` with `pattern readwrite devices/%u/#`, no `#` grants.",
+        emqx: "File source ending in `{deny, all}.` and `authorization.no_match = deny`.",
