@@ -107,3 +107,4 @@ MTLS=(--cert "$LAB/certs/alice.pem" --key "$LAB/certs/alice.key"
   --cert2 "$LAB/certs/bob.pem" --key2 "$LAB/certs/bob.key" --probe-prefix devices/alice/brokr)
 
 scan() {
+  local name="$1" target="$2"
