@@ -177,3 +177,4 @@ impl Check for MtlsOff {
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         need_tls(ctx)?;
         if !ctx.cfg.expect_mtls {
+            return Err(Skip("runs only with --expect-mtls".into()));
