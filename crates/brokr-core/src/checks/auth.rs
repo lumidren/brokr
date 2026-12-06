@@ -85,3 +85,4 @@ impl Check for ClientIdBinding {
                                 ctx.client_id()
                             )),
                     ),
+                },
