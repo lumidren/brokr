@@ -9,3 +9,4 @@ pub use markdown::{catalog_markdown, hardening_guide};
 use crate::model::Report;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Format {
