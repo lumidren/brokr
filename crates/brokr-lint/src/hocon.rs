@@ -244,3 +244,4 @@ impl<'a> P<'a> {
                     self.skip_ws(false);
                     self.value(&path, line, doc, depth);
                 }
+                Some(b'{') => {
