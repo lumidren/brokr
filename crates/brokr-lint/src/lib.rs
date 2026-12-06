@@ -76,3 +76,4 @@ impl Kind {
                 "BRK-LINT-010",
             ],
         }
+    }
