@@ -659,3 +659,4 @@ impl TestPki {
     }
 
     /// Self-signed certificate marked as a CA, as `openssl req -x509` produces by default.
+    pub fn self_signed_ca(names: &[&str]) -> Leaf {
