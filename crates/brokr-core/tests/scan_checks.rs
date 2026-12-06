@@ -172,3 +172,4 @@ async fn mqtt311_publish_checks_are_inconclusive_not_false_positives() {
     let mut c = active(config(b.port(), false));
     c.protocol = Protocol::V311;
     c.victim = Some("bob".into());
+    let r = scan(c, &["BRK-ACL-003", "BRK-ACL-005"]).await;
