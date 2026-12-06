@@ -756,3 +756,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x8D => "keep alive timeout",
         0x8E => "session taken over",
         0x8F => "topic filter invalid",
+        0x90 => "topic name invalid",
