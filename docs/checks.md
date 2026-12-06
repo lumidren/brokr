@@ -20,3 +20,4 @@
 | `BRK-CFG-004` | low | passive | `$SYS` reveals the broker product and version; the finding lists CVEs that affect that version (bundled NVD data) and takes their highest severity. | Hide `$SYS` from clients (BRK-ACL-002) and upgrade to a release without known CVEs. |
 | `BRK-LINT-001` | high | lint | Mosquitto `allow_anonymous true`; EMQX with no authenticator configured or `enable_authn = false` on a listener. | Turn anonymous access off and configure an authenticator. |
 | `BRK-LINT-002` | medium | lint | Mosquitto TLS listener without `require_certificate true`; EMQX SSL listener with `verify = verify_none` or without `fail_if_no_peer_cert = true`. | Require client certificates on device listeners. |
+| `BRK-LINT-003` | high | lint | ACL lines that grant `#` (Mosquitto `topic readwrite #`, EMQX `{allow, all}` / `{allow, all, all, ["#"]}`), or authenticated clients with no ACL at all. | Grant per-identity namespaces with placeholders and deny by default. |
