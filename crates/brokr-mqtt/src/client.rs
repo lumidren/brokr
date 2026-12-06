@@ -358,3 +358,4 @@ impl Client {
                 Ok(Some(Packet::PubRec(a))) if qos == 2 && a.packet_id == id => {
                     let reason = a.reason;
                     if reason < 0x80 {
+                        let _ = self.send(&Packet::PubRel(Ack::new(id, 0))).await;
