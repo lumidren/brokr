@@ -30,3 +30,4 @@ pub struct CheckInfo {
     pub id: &'static str,
     pub title: &'static str,
     pub severity: Severity,
+    pub category: Category,
