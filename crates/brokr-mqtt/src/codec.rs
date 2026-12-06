@@ -741,3 +741,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x10 => "no matching subscribers",
         0x11 => "no subscription existed",
         0x80 => "unspecified error",
+        0x81 => "malformed packet",
