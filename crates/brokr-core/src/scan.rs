@@ -87,3 +87,4 @@ impl std::fmt::Display for Target {
 }
 
 /// A test identity the operator owns.
+#[derive(Clone, Default)]
