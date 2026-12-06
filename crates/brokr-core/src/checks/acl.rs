@@ -106,3 +106,4 @@ fn accepted(o: &PublishOutcome, proto: Protocol) -> Option<bool> {
         PublishOutcome::Acked(_) => None, // MQTT 3.1.1 PUBACK has no reason code
         PublishOutcome::Disconnected(_) => Some(false),
         PublishOutcome::Sent | PublishOutcome::Timeout => None,
+    }
