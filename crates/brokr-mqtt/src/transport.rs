@@ -252,3 +252,4 @@ async fn tls_inner(
                 .map_err(|e| Error::Config(format!("client key: {e}")))?;
             Some(Arc::new(CertifiedKey::new(settings.client_chain.clone(), signer)))
         }
+        _ => None,
