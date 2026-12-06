@@ -76,3 +76,4 @@ Rust user? `cargo install --locked --git https://github.com/lumidren/brokr brokr
 export BROKR_PW1=... BROKR_PW2=...
 brokr scan mqtts://broker.example.com:8883 --ca ca.pem --expect-mtls \
   --cert alice.pem --key alice.key --username alice --password-env BROKR_PW1 --client-id alice \
+  --cert2 bob.pem --key2 bob.key --username2 bob --password2-env BROKR_PW2 --client-id2 bob \
