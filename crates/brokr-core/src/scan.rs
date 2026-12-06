@@ -155,3 +155,4 @@ pub struct ScanConfig {
 }
 
 impl ScanConfig {
+    pub fn new(target: Target) -> ScanConfig {
