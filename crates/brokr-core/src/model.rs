@@ -28,3 +28,4 @@ impl Severity {
             "info" | "informational" => Some(Severity::Info),
             "low" => Some(Severity::Low),
             "medium" | "moderate" => Some(Severity::Medium),
+            "high" => Some(Severity::High),
