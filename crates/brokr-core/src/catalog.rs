@@ -95,3 +95,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "TLS older than 1.2 accepted",
         severity: High,
         category: Transport,
+        active: false,
