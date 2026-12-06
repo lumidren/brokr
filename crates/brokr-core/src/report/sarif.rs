@@ -193,3 +193,4 @@ mod tests {
         let a: Value = serde_json::from_str(&render(&report(), Some(".github/workflows/mqtt.yml"))).unwrap();
         assert_eq!(
             a["runs"][0]["results"][0]["locations"][0]["physicalLocation"]["artifactLocation"]["uri"],
+            ".github/workflows/mqtt.yml"
