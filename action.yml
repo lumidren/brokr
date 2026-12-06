@@ -83,3 +83,4 @@ runs:
       shell: bash
       env:
         CMD: ${{ inputs.command }}
+        TARGET: ${{ inputs.target }}
