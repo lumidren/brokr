@@ -777,3 +777,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         _ => "unknown",
     }
 }
+
