@@ -167,3 +167,4 @@ impl ScanConfig {
             client2_key: None,
             identity: None,
             identity2: None,
+            expect_mtls: false,
