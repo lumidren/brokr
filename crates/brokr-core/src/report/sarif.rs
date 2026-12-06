@@ -34,3 +34,4 @@ fn security_severity(s: Severity) -> Option<&'static str> {
 
 fn pascal(title: &str) -> String {
     title
+        .split(|c: char| !c.is_ascii_alphanumeric())
