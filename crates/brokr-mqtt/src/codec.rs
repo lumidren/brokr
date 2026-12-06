@@ -304,3 +304,4 @@ fn frame(first: u8, body: Vec<u8>) -> Vec<u8> {
     out.push(first);
     put_varint(&mut out, body.len() as u32);
     out.extend_from_slice(&body);
+    out
