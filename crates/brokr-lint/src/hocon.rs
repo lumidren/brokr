@@ -192,3 +192,4 @@ impl<'a> P<'a> {
             self.bump();
         }
         String::from_utf8_lossy(&self.s[start..self.i]).trim().to_string()
+    }
