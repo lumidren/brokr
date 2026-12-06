@@ -114,3 +114,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
     })
 }
 
+/// Render a report as SARIF 2.1.0.
