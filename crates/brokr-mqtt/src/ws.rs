@@ -27,3 +27,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
          Sec-WebSocket-Protocol: mqtt\r\nUser-Agent: brokr\r\n\r\n"
     );
     tcp.write_all(req.as_bytes()).await?;
+    let mut buf = vec![0u8; 1024];
