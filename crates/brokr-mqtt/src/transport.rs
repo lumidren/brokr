@@ -229,3 +229,4 @@ async fn tls_inner(
     settings: &TlsSettings,
     wait: Duration,
     record: Arc<Mutex<Record>>,
+) -> Result<TlsStream, Error> {
