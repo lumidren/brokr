@@ -65,3 +65,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             out.push(at(Finding::new("BRK-LINT-001").evidence(format!("{k} = false")), *line));
         }
     }
+
