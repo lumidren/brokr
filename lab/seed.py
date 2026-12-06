@@ -62,3 +62,4 @@ def main():
     ap.add_argument("--server-name", default="localhost")
     ap.add_argument("--user")
     ap.add_argument("--password-env")
+    ap.add_argument("--client-id", default="brokr-lab-seeder")
