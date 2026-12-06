@@ -214,3 +214,4 @@ pub enum Packet {
     UnsubAck(SubAck),
     PingReq,
     PingResp,
+    Disconnect(Disconnect),
