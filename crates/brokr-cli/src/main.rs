@@ -195,3 +195,4 @@ struct ScanArgs {
     #[arg(long, value_delimiter = ',')]
     skip: Vec<String>,
 
+    #[command(flatten)]
