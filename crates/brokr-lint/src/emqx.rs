@@ -224,3 +224,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
     let mut out = Vec::new();
     for (i, raw) in text.lines().enumerate() {
         let line = raw.split('%').next().unwrap_or("").trim();
+        let compact: String = line.chars().filter(|c| !c.is_whitespace()).collect();
