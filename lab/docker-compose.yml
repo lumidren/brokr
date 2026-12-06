@@ -5,3 +5,4 @@ name: brokr-lab
 services:
   mosquitto-bad:
     image: eclipse-mosquitto:2.0.15
+    volumes:
