@@ -614,3 +614,4 @@ pub struct Leaf {
     pub chain: Vec<CertificateDer<'static>>,
     pub key: Arc<PrivateKeyDer<'static>>,
 }
+
