@@ -157,3 +157,4 @@ pub struct Publish {
     pub payload: Vec<u8>,
 }
 
+/// PUBACK, PUBREC, PUBREL and PUBCOMP share one layout.
