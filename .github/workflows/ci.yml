@@ -142,3 +142,4 @@ jobs:
           path: |
             lab/out/*.json
             lab/out/*.sarif
+            lab/out/*.md
