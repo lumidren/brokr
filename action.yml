@@ -77,3 +77,4 @@ runs:
           if [ "$ext" = zip ]; then unzip -oq "$asset" -d "$dest"; else tar -xzf "$asset" -C "$dest"; fi
         fi
         echo "$dest" >> "$GITHUB_PATH"
+
