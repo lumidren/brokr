@@ -24,3 +24,4 @@ pub async fn tcp(host: &str, port: u16, wait: Duration) -> Result<TcpStream, Err
         .await
         .map_err(|_| Error::Timeout(format!("TCP connect to {host}:{port}")))?
         .map_err(Error::Io)?;
+    let _ = s.set_nodelay(true);
