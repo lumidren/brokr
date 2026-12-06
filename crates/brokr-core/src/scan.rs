@@ -365,3 +365,4 @@ impl Ctx {
     }
 
     /// Open a raw TCP connection to `port` on the target host (budgeted and rate limited).
+    pub async fn tcp(&self, port: u16, purpose: &str) -> Result<tokio::net::TcpStream, Skip> {
