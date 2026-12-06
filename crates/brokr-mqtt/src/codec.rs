@@ -420,3 +420,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             if proto.is_v5() {
                 encode_props(&mut b, &u.properties);
             }
+            for f in &u.filters {
