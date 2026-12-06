@@ -34,3 +34,4 @@
 <text class="l25" x="18" y="544"> <tspan fill="#8b949e" font-weight="700">INFO</tspan>     BRK-TLS-006  ALPN &quot;mqtt&quot; not negotiated</text>
 <text class="l26" x="18" y="563"></text>
 <text class="l27" x="18" y="582"><tspan font-weight="700">Summary: 1 critical, 11 high, 4 medium, 0 low, 2 info | 0 passed | 0 skipped</tspan></text>
+</svg>
