@@ -67,3 +67,4 @@ async fn open_broker_trips_every_check() {
     assert!(v.evidence.iter().any(|e| e.contains("CVE-2023-28366")));
     assert!(v.severity >= Severity::High);
 
+    let retained = finding(&r, "BRK-ACL-005");
