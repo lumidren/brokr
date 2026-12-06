@@ -511,3 +511,4 @@ impl Ctx {
             None => {
                 let anon = self.anon().await?;
                 if !matches!(anon.connect, Some(ConnectSummary::Accepted(_))) {
+                    return Err(Skip(
