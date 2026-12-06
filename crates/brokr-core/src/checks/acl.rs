@@ -167,3 +167,4 @@ impl Check for ForeignNamespace {
                 "inconclusive: {} (MQTT 3.1.1 has no PUBACK reason code; rerun with --protocol 5)",
                 o.describe(ctx.cfg.protocol)
             ))),
+        }
