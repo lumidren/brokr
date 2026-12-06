@@ -207,3 +207,4 @@ steps:
   - uses: actions/checkout@v5
   - uses: lumidren/brokr@v0.1.0
     env: { BROKR_PASSWORD: "${{ secrets.BROKR_PASSWORD }}" }
+    with:
