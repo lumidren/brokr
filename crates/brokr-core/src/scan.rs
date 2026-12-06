@@ -154,3 +154,4 @@ pub struct ScanConfig {
     pub record_chain: Option<std::path::PathBuf>,
 }
 
+impl ScanConfig {
