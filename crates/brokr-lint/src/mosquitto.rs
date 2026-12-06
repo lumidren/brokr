@@ -13,3 +13,4 @@ pub struct Listener {
     pub implicit: bool,
 }
 
+impl Listener {
