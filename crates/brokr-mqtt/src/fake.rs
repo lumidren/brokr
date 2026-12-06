@@ -604,3 +604,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
 }
 
 /// Certificates for TLS tests.
+pub struct TestPki {
