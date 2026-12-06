@@ -146,3 +146,4 @@ lint() {
   lint emqx-bad lab/emqx/bad/emqx.conf &&
   lint emqx-hardened lab/emqx/hardened/emqx.conf)
 echo "::endgroup::"
+
