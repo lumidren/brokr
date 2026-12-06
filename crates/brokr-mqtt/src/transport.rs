@@ -44,3 +44,4 @@ impl std::fmt::Display for CertProblem {
             CertProblem::Expired => write!(f, "certificate expired"),
             CertProblem::NotYetValid => write!(f, "certificate not yet valid"),
             CertProblem::NameMismatch => write!(f, "certificate not valid for the requested host name"),
+            CertProblem::UnknownIssuer => write!(f, "certificate not issued by a trusted CA"),
