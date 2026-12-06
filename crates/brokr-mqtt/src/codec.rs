@@ -798,3 +798,4 @@ mod tests {
             assert_eq!(r.varint().unwrap(), v);
         }
     }
+
