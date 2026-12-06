@@ -151,3 +151,4 @@ struct RecordingClientCert {
     record: Arc<Mutex<Record>>,
 }
 
+impl ResolvesClientCert for RecordingClientCert {
