@@ -205,3 +205,4 @@ struct LintArgs {
     files: Vec<PathBuf>,
     /// Force the file kind: mosquitto, mosquitto-acl, emqx, emqx-acl, env.
     #[arg(long)]
+    kind: Option<String>,
