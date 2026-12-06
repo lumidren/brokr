@@ -423,3 +423,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Lint,
         active: false,
         catches: "`authorization.no_match = allow` (the EMQX default): anything no rule mentions is permitted.",
+        fix: "`authorization.no_match = deny` and explicit allow rules.",
