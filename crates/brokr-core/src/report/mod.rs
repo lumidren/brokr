@@ -14,3 +14,4 @@ pub enum Format {
     Json,
     Sarif,
     Markdown,
+}
