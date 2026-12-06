@@ -2,3 +2,4 @@
   <style>
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
     .prompt { fill: #38BDAE; font-size: 21px; }
+    .dim { fill: #6B7785; font-size: 17px; }
