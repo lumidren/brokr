@@ -112,3 +112,4 @@ async fn passive_mode_never_writes() {
     let mut c = active(config(b.port(), false));
     c.authorized = false;
     let r = scan(c, &[]).await;
+    for id in ["BRK-AUTH-003", "BRK-ACL-003", "BRK-ACL-005", "BRK-CFG-001"] {
