@@ -133,3 +133,4 @@ impl Report {
             kind: kind.into(),
             target: target.into(),
             started: now_rfc3339(),
+            duration_ms: 0,
