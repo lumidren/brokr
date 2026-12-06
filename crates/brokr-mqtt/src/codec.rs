@@ -19,3 +19,4 @@ impl Protocol {
     pub fn level(self) -> u8 {
         match self {
             Protocol::V311 => 4,
+            Protocol::V5 => 5,
