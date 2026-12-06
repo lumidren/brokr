@@ -130,3 +130,4 @@ pub struct ScanConfig {
     pub expect_mtls: bool,
     pub plain_mqtt_ports: Vec<u16>,
     pub plain_ws_ports: Vec<u16>,
+    pub ws_path: String,
