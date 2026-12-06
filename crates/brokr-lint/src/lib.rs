@@ -187,3 +187,4 @@ pub fn lint_process_env() -> Vec<Finding> {
                 line: 0,
             })
         })
+        .collect();
