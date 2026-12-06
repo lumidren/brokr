@@ -301,3 +301,4 @@ impl Check for Alpn {
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         need_tls(ctx)?;
         let anon = ctx.anon().await?;
+        let Some(h) = anon.handshake.as_ref().filter(|h| h.protocol.is_some()) else {
