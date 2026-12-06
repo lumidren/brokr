@@ -401,3 +401,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let client_id = match (&c.username, st.cfg.client_id_from_username) {
                         // Like EMQX `peer_cert_as_clientid`: silently replace the requested id.
                         (Some(u), true) => u.clone(),
+                        _ if c.client_id.is_empty() => format!("auto-{conn_id}"),
