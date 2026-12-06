@@ -47,30 +47,51 @@ impl Check for ClientIdBinding {
             return Err(Skip("needs test identity 1 with a user name or client certificate".into()));
         }
         ctx.credential_gate().await?;
-        // A random id cannot collide with a real client, so this probe never kicks anyone.
-        let foreign = format!("brokr-foreign-{}", ctx.nonce);
-        let s = ctx.session("client id binding probe", Some(id), &foreign, CertSel::One).await?;
-        let out = match &s.outcome {
-            ConnectSummary::Accepted(ack) => {
-                let assigned = ack.properties.str(prop::ASSIGNED_CLIENT_ID).map(str::to_string);
-                match assigned {
-                    Some(a) if a != foreign => {
-                        ctx.note(format!("BRK-AUTH-002: broker replaced the requested client id with {a:?}"));
-                        vec![]
-                    }
-                    _ => vec![Finding::new(self.id())
-                        .evidence(format!(
-                            "identity 1 ({}) connected with the unrelated client id {foreign:?}",
-                            id.label()
-                        ))
-                        .evidence(s.outcome.describe(ctx.cfg.protocol))],
-                }
-            }
-            _ => vec![],
+        let p = ctx.cfg.protocol;
+        // Session A on identity 1's own client id. Some brokers (EMQX `peer_cert_as_clientid`)
+        // silently replace whatever id a client asks for with the identity's own; then session B
+        // below lands on the same id and takes A over, which proves the binding.
+        let own = ctx.session("client id binding: own id", Some(id), &ctx.client_id(), CertSel::One).await?;
+        let Some(mut a) = own.client else {
+            return Err(Skip(format!("identity 1 could not connect: {}", own.outcome.describe(p))));
         };
+        // Session B on a random id: it cannot collide with a real client, so it never kicks one.
+        let foreign = format!("brokr-foreign-{}", ctx.nonce);
+        let s = ctx.session("client id binding: foreign id", Some(id), &foreign, CertSel::One).await;
+        let s = match s {
+            Ok(s) => s,
+            Err(e) => {
+                a.disconnect().await;
+                return Err(e);
+            }
+        };
+        let mut out = vec![];
+        if let ConnectSummary::Accepted(ack) = &s.outcome {
+            let assigned = ack.properties.str(prop::ASSIGNED_CLIENT_ID).map(str::to_string);
+            match assigned {
+                Some(x) if x != foreign => {
+                    ctx.note(format!("BRK-AUTH-002: broker replaced the requested client id with {x:?}"));
+                }
+                _ => match a.wait_closed(Duration::from_secs(2)).await {
+                    Some(_) => ctx.note(
+                        "BRK-AUTH-002: the foreign client id was rewritten to identity 1's own id (its first session was taken over)",
+                    ),
+                    None => out.push(
+                        Finding::new(self.id())
+                            .evidence(format!("identity 1 ({}) connected with the unrelated client id {foreign:?}", id.label()))
+                            .evidence(s.outcome.describe(p))
+                            .evidence(format!(
+                                "its session on {:?} stayed open, so the broker kept the requested id",
+                                ctx.client_id()
+                            )),
+                    ),
+                },
+            }
+        }
         if let Some(c) = s.client {
             c.disconnect().await;
         }
+        a.disconnect().await;
         Ok(out)
     }
 }
