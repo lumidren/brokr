@@ -155,3 +155,4 @@ impl Check for Takeover {
             c.disconnect().await;
         }
         a.disconnect().await;
+        Ok(out)
