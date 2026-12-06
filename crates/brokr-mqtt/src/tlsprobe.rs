@@ -51,3 +51,4 @@ impl SuiteClass {
     }
 }
 
+/// `(IANA id, OpenSSL-style name, class)` of every suite the probes offer.
