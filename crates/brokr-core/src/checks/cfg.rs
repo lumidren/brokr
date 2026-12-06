@@ -124,3 +124,4 @@ impl Check for QosPolicy {
 /// BRK-CFG-003: secrets in retained payloads read during the scan.
 pub struct RetainedSecrets;
 
+#[async_trait]
