@@ -186,3 +186,4 @@ impl Check for VersionExposed {
             sev = sev.max(cve::cvss_severity(c.cvss));
         }
         if hits.is_empty() {
+            f = f.evidence(format!("no CVE in the bundled NVD extract ({}) matches this version", cve::generated()));
