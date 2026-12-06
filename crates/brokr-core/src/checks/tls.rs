@@ -220,3 +220,4 @@ impl Check for ServerCert {
             )));
         };
         if let Some(path) = &ctx.cfg.record_chain {
+            match std::fs::write(path, cert::chain_pem(&h.chain)) {
