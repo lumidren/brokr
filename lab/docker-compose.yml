@@ -40,3 +40,4 @@ services:
     ports: ["48883:8883"]
 
   hivemq:
+    image: hivemq/hivemq-ce:2025.5
