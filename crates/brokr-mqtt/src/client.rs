@@ -69,3 +69,4 @@ pub enum SubscribeOutcome {
     Acked(SubAck),
     Disconnected(Option<Disconnect>),
     Timeout,
+}
