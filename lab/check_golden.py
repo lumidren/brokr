@@ -15,3 +15,4 @@ import sys
 
 BROKERS = ["mosquitto-bad", "mosquitto-hardened", "emqx-bad", "emqx-hardened", "hivemq"]
 
+
