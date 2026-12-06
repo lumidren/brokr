@@ -327,3 +327,4 @@ mod tests {
         // The lab's first hardened config: Mosquitto 2.0.23 exited with "Address in use".
         let conf = "allow_anonymous false\nmax_qos 1\nlistener 1883 127.0.0.1\nlistener 8883\ncertfile s.pem\n\
                     require_certificate true\nmax_packet_size 1048576\n";
+        let f = lint(conf, "m.conf", None);
