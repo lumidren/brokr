@@ -52,3 +52,4 @@ pub fn generated() -> &'static str {
 
 /// Compare dotted versions numerically (`2.0.9 < 2.0.16`); a missing part counts as 0 and a
 /// non-numeric suffix (`2.0.18a`) only breaks ties.
+pub fn cmp_versions(a: &str, b: &str) -> Ordering {
