@@ -106,3 +106,4 @@ impl Properties {
         }
     }
 
+    pub fn is_empty(&self) -> bool {
