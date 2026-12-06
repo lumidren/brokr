@@ -76,3 +76,4 @@ pub fn render(r: &Report) -> String {
         o.push_str("| Severity | ID | Finding | Evidence | Fix |\n|---|---|---|---|---|\n");
         for f in &r.findings {
             let title = match &f.location {
+                Some(l) => format!("{} (`{}:{}`)", f.title, l.file, l.line),
