@@ -207,3 +207,4 @@ pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Res
     let record = Arc::new(Mutex::new(Record::default()));
     let res = tls_inner(tcp, settings, wait, record.clone()).await;
     let rec = record.lock().unwrap_or_else(|p| p.into_inner());
+    let mut info = HandshakeInfo {
