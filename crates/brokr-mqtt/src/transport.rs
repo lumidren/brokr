@@ -244,3 +244,4 @@ async fn tls_inner(
         .map_err(|e| Error::Config(format!("verifier: {e}")))?;
     let verifier = Arc::new(RecordingVerifier { inner, record: record.clone() });
 
+    let key = match (&settings.client_key, settings.client_chain.is_empty()) {
