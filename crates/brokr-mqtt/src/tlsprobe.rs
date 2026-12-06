@@ -24,3 +24,4 @@ pub enum SuiteClass {
     Anonymous,
     Rc4,
     Des,
+    TripleDes,
