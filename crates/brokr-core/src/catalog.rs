@@ -87,3 +87,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Disable plaintext listeners, or bind them to loopback for local tooling only; every remote client should use TLS.",
         mosquitto: "Remove `listener 1883` / `listener 8083` + `protocol websockets` blocks, or bind them to loopback: `listener 1883 127.0.0.1`.",
         emqx: "`listeners.tcp.default.enable = false` and `listeners.ws.default.enable = false` (env: `EMQX_LISTENERS__TCP__DEFAULT__ENABLE=false`).",
+        hivemq: "Replace `<tcp-listener>` / `<websocket-listener>` in `config.xml` with `<tls-tcp-listener>` / `<tls-websocket-listener>`.",
