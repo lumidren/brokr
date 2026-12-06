@@ -156,3 +156,4 @@ impl Check for ForeignNamespace {
         }
         let o = c
             .publish(&topic, format!("brokr authorization probe {}", ctx.nonce).into_bytes(), 1, false, ctx.cfg.timeout)
+            .await;
