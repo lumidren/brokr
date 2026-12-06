@@ -197,3 +197,4 @@ impl Check for VersionExposed {
                 let score = c.cvss.map(|s| format!("CVSS {s:.1}")).unwrap_or_else(|| "no CVSS".into());
                 f = f.evidence(format!("{} ({score}, {}): {}", c.cve, r.describe(), c.source));
             }
+            if hits.len() > 8 {
