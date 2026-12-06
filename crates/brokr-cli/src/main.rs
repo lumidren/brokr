@@ -16,3 +16,4 @@ use brokr_core::report::{self, Format};
 use brokr_core::{Identity, Report, ScanConfig, Severity, Target};
 use brokr_mqtt::Protocol;
 use clap::{Args, Parser, Subcommand};
+use rustls_pki_types::pem::PemObject;
