@@ -313,3 +313,4 @@ impl Client {
             properties: Properties::new(),
             filters: vec![filter.to_string()],
         });
+        if self.send(&p).await.is_err() {
