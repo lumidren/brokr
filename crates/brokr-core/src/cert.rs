@@ -67,3 +67,4 @@ pub fn name_matches(info: &LeafInfo, name: &str) -> bool {
                 Some((label, rest)) => !label.is_empty() && rest == suffix,
                 None => false,
             }
+        } else {
