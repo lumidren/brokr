@@ -227,3 +227,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                     .at(file, line),
             );
         }
+        (None, _) if plugin.is_none() => {
