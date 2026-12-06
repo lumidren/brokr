@@ -12,3 +12,4 @@ use crate::Error;
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum WsResult {
     /// `101 Switching Protocols`: the listener speaks MQTT over plaintext WebSocket.
+    Upgraded(String),
