@@ -95,3 +95,4 @@ struct Record {
     sent: bool,
 }
 
+#[derive(Debug)]
