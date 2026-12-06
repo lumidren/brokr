@@ -199,3 +199,4 @@ mod tests {
         r2.findings[0].evidence[0] = "ServerHello for TLS 1.1 after 456 ms".into();
         let b: Value = serde_json::from_str(&render(&r2, Some(".github/workflows/mqtt.yml"))).unwrap();
         assert_eq!(
+            a["runs"][0]["results"][0]["partialFingerprints"],
