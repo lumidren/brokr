@@ -122,3 +122,4 @@ runs:
       env:
         CODE: ${{ steps.run.outputs.exit-code }}
       run: |
+        case "$CODE" in
