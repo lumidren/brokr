@@ -232,3 +232,4 @@ async fn tls_inner(
 ) -> Result<TlsStream, Error> {
     let provider = ring_provider();
     let mut roots = RootCertStore::empty();
+    if settings.ca.is_empty() {
