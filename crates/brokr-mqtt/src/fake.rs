@@ -496,3 +496,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 qos: 0,
                                 retain: true,
                                 topic: t,
+                                packet_id: None,
