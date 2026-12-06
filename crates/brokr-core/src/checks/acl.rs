@@ -133,3 +133,4 @@ pub fn victim_topic(template: &str, victim: &str, leaf: &str) -> String {
 }
 
 /// BRK-ACL-003: publish into another client's namespace.
+pub struct ForeignNamespace;
