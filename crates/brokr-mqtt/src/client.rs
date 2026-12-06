@@ -74,3 +74,4 @@ pub enum SubscribeOutcome {
 impl SubscribeOutcome {
     /// True when every filter was granted (return code below 0x80).
     pub fn granted(&self) -> bool {
+        matches!(self, SubscribeOutcome::Acked(s) if !s.codes.is_empty() && s.codes.iter().all(|c| *c < 0x80))
