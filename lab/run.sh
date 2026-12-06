@@ -131,3 +131,4 @@ scan mosquitto-bad mqtts://127.0.0.1:18883 "${CERTS[@]}" --plain-ports 11883 --w
 scan mosquitto-hardened mqtts://127.0.0.1:28883 "${CERTS[@]}" "${MTLS[@]}" --plain-ports 21883 --ws-ports 28083
 scan emqx-bad mqtts://127.0.0.1:38883 "${CERTS[@]}" --plain-ports 31883 --ws-ports 38083 --insecure
 scan emqx-hardened mqtts://127.0.0.1:48883 "${CERTS[@]}" "${MTLS[@]}" --plain-ports 41883 --ws-ports 48083
+scan hivemq mqtt://127.0.0.1:51883 --insecure
