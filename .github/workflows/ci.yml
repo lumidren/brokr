@@ -105,3 +105,4 @@ jobs:
         uses: ./
         with:
           command: lint
+          files: lab/mosquitto/bad/mosquitto.conf lab/emqx/bad/emqx.conf
