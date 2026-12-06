@@ -43,3 +43,4 @@ pub struct CheckInfo {
     pub references: &'static [&'static str],
 }
 
+const MOSQ_CONF: &str = "https://mosquitto.org/man/mosquitto-conf-5.html";
