@@ -49,3 +49,4 @@ fn db() -> &'static Db {
 pub fn generated() -> &'static str {
     &db().generated
 }
+
