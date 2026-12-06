@@ -184,3 +184,4 @@ mod tests {
         let res = run["results"].as_array().unwrap();
         assert_eq!(res[0]["ruleIndex"], 1);
         assert_eq!(res[0]["level"], "error");
+        assert_eq!(res[0]["locations"][0]["physicalLocation"]["artifactLocation"]["uri"], "brokr/broker.example-8883");
