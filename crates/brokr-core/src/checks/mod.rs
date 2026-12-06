@@ -43,3 +43,4 @@ mod tests {
             .iter()
             .filter(|c| c.category != crate::catalog::Category::Lint)
             .map(|c| c.id)
+            .collect();
