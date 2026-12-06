@@ -404,3 +404,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         }
         None => print!("{text}"),
     }
+    if r.error.is_some() {
