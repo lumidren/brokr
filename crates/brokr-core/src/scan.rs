@@ -238,3 +238,4 @@ pub trait Check: Send + Sync {
 
 /// How the broker answered a CONNECT.
 #[derive(Debug, Clone)]
+pub enum ConnectSummary {
