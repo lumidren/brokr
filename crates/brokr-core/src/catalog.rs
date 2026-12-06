@@ -350,3 +350,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "File source ending in `{deny, all}.` and `authorization.no_match = deny`.",
         hivemq: "Scope File RBAC permissions to placeholders.",
         references: &[CWE862, EMQX_AUTHZ],
+    },
