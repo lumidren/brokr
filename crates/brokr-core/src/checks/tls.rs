@@ -25,3 +25,4 @@ fn sni(ctx: &Ctx) -> Option<String> {
     } else {
         Some(n)
     }
+}
