@@ -4,3 +4,4 @@
 
 use crate::model::Severity;
 
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
