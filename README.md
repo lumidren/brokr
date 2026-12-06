@@ -165,3 +165,4 @@ rules and the hardening guides all come from one [catalogue](crates/brokr-core/s
 and CI fails if they drift.
 
 </details>
+
