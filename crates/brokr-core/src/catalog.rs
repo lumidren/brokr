@@ -367,3 +367,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-LINT-005",
         title: "TLS older than 1.2 enabled in config",
+        severity: High,
