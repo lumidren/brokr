@@ -192,3 +192,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
     // EMQX with `peer_cert_as_clientid` accepts any requested id and replaces it, without an
     // Assigned Client Identifier in the CONNACK.
     let cfg = FakeConfig {
+        allow_anonymous: false,
