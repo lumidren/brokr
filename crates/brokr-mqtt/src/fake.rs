@@ -183,3 +183,4 @@ impl FakeBroker {
     }
 
     /// Client ids with a live session.
+    pub fn sessions(&self) -> Vec<String> {
