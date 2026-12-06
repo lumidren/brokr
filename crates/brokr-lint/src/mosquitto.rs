@@ -23,3 +23,4 @@ impl Listener {
 pub struct Conf {
     /// Options outside any listener block.
     pub global: Vec<(String, String, usize)>,
+    pub listeners: Vec<Listener>,
