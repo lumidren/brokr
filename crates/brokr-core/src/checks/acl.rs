@@ -11,3 +11,4 @@ use brokr_mqtt::codec::{prop, Protocol};
 use crate::model::{Finding, Severity};
 use crate::scan::{fill_template, Check, CheckResult, Ctx, Skip};
 
+/// BRK-ACL-001: subscribe to '#'.
