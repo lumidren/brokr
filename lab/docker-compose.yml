@@ -18,3 +18,4 @@ services:
       - ./out/mosquitto-hardened:/mosquitto/data
       - ./certs:/certs:ro
     ports: ["28883:8883"]
+
