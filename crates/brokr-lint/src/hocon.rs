@@ -169,3 +169,4 @@ impl<'a> P<'a> {
                     cur.push(c as char);
                     self.bump();
                 }
+                _ => break,
