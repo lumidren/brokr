@@ -84,3 +84,4 @@ runs:
       env:
         CMD: ${{ inputs.command }}
         TARGET: ${{ inputs.target }}
+        FILES: ${{ inputs.files }}
