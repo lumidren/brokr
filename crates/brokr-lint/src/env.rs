@@ -150,3 +150,4 @@ env:
         assert_eq!(pw.value.as_deref(), Some("public"));
     }
 
+    #[test]
