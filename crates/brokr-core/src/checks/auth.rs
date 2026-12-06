@@ -88,3 +88,4 @@ impl Check for ClientIdBinding {
                 },
             }
         }
+        if let Some(c) = s.client {
