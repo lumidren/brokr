@@ -7,3 +7,4 @@ use crate::catalog::{Category, CATALOG};
 use crate::model::{Report, Severity};
 
 fn esc(s: &str) -> String {
+    s.replace('|', "\\|").replace('\n', " ")
