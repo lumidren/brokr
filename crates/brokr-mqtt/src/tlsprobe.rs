@@ -162,3 +162,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     if let Some(name) = sni {
         let n = name.as_bytes();
         let mut list = vec![0u8];
+        list.extend_from_slice(&(n.len() as u16).to_be_bytes());
