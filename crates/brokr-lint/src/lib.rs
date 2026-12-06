@@ -261,3 +261,4 @@ mod tests {
         let r = lint(&[lab("emqx/bad/emqx.conf")], None, false);
         let acl: Vec<_> = r.findings.iter().filter(|f| f.id == "BRK-LINT-003").collect();
         assert_eq!(acl.len(), 2, "{:#?}", r.findings);
+        assert!(acl[0].location.as_ref().unwrap().file.ends_with("acl-lab.conf"));
