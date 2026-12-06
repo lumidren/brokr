@@ -87,3 +87,4 @@ impl Check for SharedSubscription {
         let Some((filter, o)) = &obs.shared else { return Ok(vec![]) };
         if !o.granted() {
             return Ok(vec![]);
+        }
