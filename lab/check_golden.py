@@ -11,3 +11,4 @@ Results are printed as GitHub annotations and written to out/summary.md (and the
 """
 import json
 import os
+import sys
