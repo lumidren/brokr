@@ -74,3 +74,4 @@ impl Check for MaxPacketSize {
 pub struct QosPolicy;
 
 #[async_trait]
+impl Check for QosPolicy {
