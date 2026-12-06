@@ -172,3 +172,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         }
         None if !partial => out.push(at(
             Finding::new("BRK-LINT-009").evidence("authorization.no_match not set: EMQX defaults to allow"),
+            doc.objects.get("authorization").copied().unwrap_or(1),
