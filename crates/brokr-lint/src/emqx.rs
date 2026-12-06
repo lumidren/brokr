@@ -122,3 +122,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             let ev = match (bind, line) {
                 (Some((b, _)), _) => format!("{l} enabled on {b}"),
                 (None, 0) => format!("{l} is enabled by EMQX's defaults (0.0.0.0:{port}) and not disabled here"),
+                (None, _) => format!("{l} enabled on the default bind 0.0.0.0:{port}"),
