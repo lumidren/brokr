@@ -226,3 +226,4 @@ impl Client {
     async fn recv_until(&mut self, deadline: Instant) -> Result<Option<Packet>, Error> {
         loop {
             if let Some((p, used)) = codec::decode(&self.buf, self.proto, MAX_INCOMING)? {
+                self.buf.drain(..used);
