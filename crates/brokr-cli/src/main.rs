@@ -422,3 +422,4 @@ async fn scan(a: ScanArgs) -> ExitCode {
     emit(&report, &a.out)
 }
 
+fn checks(a: ChecksArgs) -> ExitCode {
