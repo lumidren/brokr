@@ -455,3 +455,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let mut codes = Vec::new();
                     let mut granted = Vec::new();
                     for (filter, opts) in &s.filters {
+                        let (effective, shared) = match filter.strip_prefix("$share/") {
