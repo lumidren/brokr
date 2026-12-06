@@ -10,3 +10,4 @@ fn paint(s: &str, code: &str, color: bool) -> String {
     } else {
         s.to_string()
     }
+}
