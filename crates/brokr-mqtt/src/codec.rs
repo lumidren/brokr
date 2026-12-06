@@ -395,3 +395,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
         Packet::PubComp(a) => encode_ack(0x70, a, proto),
         Packet::Subscribe(s) => {
             let mut b = Vec::new();
+            put_u16(&mut b, s.packet_id);
