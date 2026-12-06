@@ -675,3 +675,4 @@ mod tests {
         assert_eq!(Target::parse("mqtts://[::1]:9").unwrap().host, "::1");
         assert!(Target::parse("http://b").is_err());
         assert!(Target::parse("mqtt://u:p@b").is_err());
+        assert_eq!(Target::parse("mqtts://b:8883/").unwrap().to_string(), "mqtts://b:8883");
