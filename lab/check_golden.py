@@ -22,3 +22,4 @@ def ids(report):
 
 def main(out, golden_dir):
     failures = []
+    rows = []
