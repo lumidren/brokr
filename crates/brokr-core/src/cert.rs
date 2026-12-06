@@ -105,3 +105,4 @@ pub fn chain_pem(chain: &[Vec<u8>]) -> String {
             s.push_str(std::str::from_utf8(line).unwrap_or(""));
             s.push('\n');
         }
+        s.push_str("-----END CERTIFICATE-----\n");
