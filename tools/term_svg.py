@@ -42,3 +42,4 @@ def spans(line):
         if len(parts) >= 2 and parts[1].strip().startswith("BRK-"):
             pad = rest[: len(rest) - len(rest.lstrip())]
             ident = rest.lstrip().split(" ", 1)[0]
+            tail = rest.lstrip()[len(ident):]
