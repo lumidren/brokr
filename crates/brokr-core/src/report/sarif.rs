@@ -61,3 +61,4 @@ fn rule(c: &CheckInfo) -> Value {
         c.emqx.replace('|', "\\|"),
         c.hivemq.replace('|', "\\|"),
         refs.join("\n")
+    );
