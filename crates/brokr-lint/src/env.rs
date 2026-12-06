@@ -163,3 +163,4 @@ env:
 
     #[test]
     fn paths() {
+        assert_eq!(to_path("EMQX_LISTENERS__SSL__DEFAULT__BIND").as_deref(), Some("listeners.ssl.default.bind"));
