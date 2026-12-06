@@ -146,3 +146,4 @@ impl FakeBroker {
         let state = Arc::new(State {
             cfg,
             sessions: Mutex::new(HashMap::new()),
+            retained: Mutex::new(retained),
