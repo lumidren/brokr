@@ -15,3 +15,4 @@ pub enum Category {
 
 impl Category {
     pub fn label(self) -> &'static str {
+        match self {
