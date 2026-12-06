@@ -568,3 +568,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
             }
         }
     }
+    if let Some((cid, _)) = client {
