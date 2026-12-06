@@ -329,3 +329,4 @@ node {
 }
 listeners.ssl.default {
   bind = "0.0.0.0:8883"
+  ssl_options {
