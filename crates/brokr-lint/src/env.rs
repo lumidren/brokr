@@ -34,3 +34,4 @@ fn value_re() -> &'static Regex {
     R.get_or_init(|| Regex::new(r#"^\s*value:\s*(.*)$"#).expect("regex"))
 }
 
+fn unquote(v: &str) -> String {
