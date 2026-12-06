@@ -70,3 +70,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     for kind in ["ssl", "wss"] {
         let listeners: Vec<(String, usize)> =
             doc.objects_matching(&format!("listeners.{kind}.*")).map(|(k, l)| (k.clone(), l)).collect();
+        for (l, line) in listeners {
