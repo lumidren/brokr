@@ -182,3 +182,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[CWE639, MOSQ_DYNSEC, EMQX_AUTHN],
     },
     CheckInfo {
+        id: "BRK-AUTH-003",
