@@ -308,3 +308,4 @@ impl<'a> P<'a> {
     }
 }
 
+pub fn parse(text: &str) -> Doc {
