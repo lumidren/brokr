@@ -400,3 +400,4 @@ impl Client {
             return self.closed.clone();
         }
         let deadline = Instant::now() + dur;
+        loop {
