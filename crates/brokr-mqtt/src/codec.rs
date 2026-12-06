@@ -478,3 +478,4 @@ impl<'a> Reader<'a> {
 
     fn u16(&mut self) -> Result<u16, Error> {
         let s = self.take(2)?;
+        Ok(u16::from_be_bytes([s[0], s[1]]))
