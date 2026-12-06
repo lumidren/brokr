@@ -151,3 +151,4 @@ impl Report {
     pub fn sort(&mut self) {
         self.findings.sort_by(|a, b| {
             b.severity.cmp(&a.severity).then_with(|| a.id.cmp(&b.id)).then_with(|| {
+                let la = a.location.as_ref().map(|l| (l.file.clone(), l.line));
