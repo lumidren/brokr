@@ -153,3 +153,4 @@ impl Client {
         opts: &ConnectOptions,
         wait: Duration,
     ) -> (Option<Client>, ConnectOutcome) {
+        let mut c = Client {
