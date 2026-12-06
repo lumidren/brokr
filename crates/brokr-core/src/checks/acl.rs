@@ -245,3 +245,4 @@ impl Check for RetainedWrite {
             c.disconnect().await;
             return Err(Skip(format!("inconclusive: {} and the topic could not be read back", o.describe(p))));
         }
+        if c.closed.is_none() {
