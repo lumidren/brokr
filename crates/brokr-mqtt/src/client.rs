@@ -411,3 +411,4 @@ impl Client {
         }
     }
 
+    /// Send a ping and wait for the answer: a cheap liveness check.
