@@ -588,3 +588,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
             if !st.cfg.allow_anonymous {
                 return not_auth;
             }
+        }
