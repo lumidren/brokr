@@ -278,3 +278,4 @@ The authorized-use rules live in code, not in a disclaimer.
 | Misuse against others | Authorization flag, notice, no guessing; client ids start with `brokr-`, so operators can spot it in their logs | Forks exist |
 
 </details>
+
