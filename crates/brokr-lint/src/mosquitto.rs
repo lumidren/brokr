@@ -106,3 +106,4 @@ pub fn parse(text: &str) -> Conf {
                 port: parts.next().unwrap_or("").to_string(),
                 bind: parts.next().map(str::to_string),
                 line: i + 1,
+                opts: Vec::new(),
