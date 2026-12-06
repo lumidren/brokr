@@ -373,3 +373,4 @@ impl Ctx {
     pub fn tls_settings(&self, cert: CertSel) -> TlsSettings {
         let (client_chain, client_key) = match cert {
             CertSel::None => (Vec::new(), None),
+            CertSel::One => (self.cfg.client_chain.clone(), self.cfg.client_key.clone()),
