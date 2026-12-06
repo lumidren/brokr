@@ -54,3 +54,4 @@
   <text x="32" y="316" class="mono name">HiveMQ CE 2025.5</text><text x="32" y="333" class="mono cfg">out of the box</text>
   <g class="bar r5">
     <rect x="340" y="304" width="250" height="26" rx="4" fill="#FF6B6B"/>
+    <rect x="592" y="304" width="106" height="26" rx="4" fill="#F5C451"/>
