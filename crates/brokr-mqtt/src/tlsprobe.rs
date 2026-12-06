@@ -286,3 +286,4 @@ mod tests {
 
     #[test]
     fn hello_layout() {
+        let h = client_hello(TLS11, &[0xC013], Some("broker.local"), [0; 32]);
