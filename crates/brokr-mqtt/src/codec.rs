@@ -539,3 +539,4 @@ impl<'a> Reader<'a> {
                 0x13 | 0x21 | 0x22 | 0x23 => PropValue::U16(r.u16()?),
                 0x02 | 0x11 | 0x18 | 0x27 => PropValue::U32(r.u32()?),
                 0x0B => PropValue::VarInt(r.varint()?),
+                0x03 | 0x08 | 0x12 | 0x15 | 0x1A | 0x1C | 0x1F => PropValue::Str(r.str()?),
