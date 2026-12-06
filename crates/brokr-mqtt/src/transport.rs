@@ -47,3 +47,4 @@ impl std::fmt::Display for CertProblem {
             CertProblem::UnknownIssuer => write!(f, "certificate not issued by a trusted CA"),
             CertProblem::Other(s) => write!(f, "{s}"),
         }
+    }
