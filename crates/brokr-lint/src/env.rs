@@ -136,3 +136,4 @@ services:
 env:
   - name: EMQX_DASHBOARD__DEFAULT_PASSWORD
     value: "public"
+  - name: EMQX_AUTHENTICATION__1__HEADERS
