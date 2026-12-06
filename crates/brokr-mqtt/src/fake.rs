@@ -246,3 +246,4 @@ fn parse_client_hello(b: &[u8]) -> Option<(u16, Vec<u16>)> {
     let version = u16::from_be_bytes([hs[0], hs[1]]);
     let sid = usize::from(hs[34]);
     let cs_at = 35 + sid;
+    let cs_len = usize::from(u16::from_be_bytes([*hs.get(cs_at)?, *hs.get(cs_at + 1)?]));
