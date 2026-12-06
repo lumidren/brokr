@@ -92,3 +92,4 @@ impl Check for QosPolicy {
             _ => None,
         };
         if ctx.cfg.protocol == Protocol::V5 {
+            // MQTT 5: CONNACK Maximum QoS is what the broker accepts in client PUBLISH packets,
