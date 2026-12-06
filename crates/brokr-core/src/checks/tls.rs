@@ -81,3 +81,4 @@ impl Check for PlaintextListener {
             }
         }
         if evidence.is_empty() {
+            return Ok(vec![]);
