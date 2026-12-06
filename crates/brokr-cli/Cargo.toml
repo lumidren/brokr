@@ -8,3 +8,4 @@ repository.workspace = true
 authors.workspace = true
 
 [[bin]]
+name = "brokr"
