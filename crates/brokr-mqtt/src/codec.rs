@@ -229,3 +229,4 @@ impl Packet {
             Packet::PubRel(_) => "PUBREL",
             Packet::PubComp(_) => "PUBCOMP",
             Packet::Subscribe(_) => "SUBSCRIBE",
+            Packet::SubAck(_) => "SUBACK",
