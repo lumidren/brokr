@@ -110,3 +110,4 @@ impl<'a> P<'a> {
     }
 
     /// Skip spaces, newlines, commas and comments.
+    fn skip_ws(&mut self, newlines: bool) {
