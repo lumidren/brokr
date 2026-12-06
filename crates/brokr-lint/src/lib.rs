@@ -22,3 +22,4 @@ pub enum Kind {
     Emqx,
     EmqxAcl,
     Env,
+}
