@@ -62,3 +62,4 @@ pub mod prop {
 /// One MQTT 5 property value.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum PropValue {
+    Byte(u8),
