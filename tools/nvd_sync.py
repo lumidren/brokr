@@ -60,3 +60,4 @@ def ranges(cve, prefixes):
                 if not m.get("vulnerable") or not any(crit.startswith(p) for p in prefixes):
                     continue
                 r = {}
+                for k in ("versionStartIncluding", "versionStartExcluding", "versionEndIncluding", "versionEndExcluding"):
