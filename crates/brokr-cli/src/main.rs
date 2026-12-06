@@ -98,3 +98,4 @@ struct ScanArgs {
     #[arg(long)]
     expect_mtls: bool,
     /// Write the server certificate chain (PEM) to this file.
+    #[arg(long)]
