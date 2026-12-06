@@ -175,3 +175,4 @@ mod tests {
     fn structure() {
         let v: Value = serde_json::from_str(&render(&report(), None)).unwrap();
         assert_eq!(v["version"], "2.1.0");
+        let run = &v["runs"][0];
