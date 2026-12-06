@@ -49,3 +49,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
         }
         let _ = writeln!(o, "- **{}** ({}, `{}`): {}", c.title, c.severity, c.id, text);
     }
+    Some(o)
