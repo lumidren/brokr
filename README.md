@@ -52,3 +52,4 @@ $ brokr lint docker-compose.yml          # IronMesh, before the fix
                EMQX_AUTHENTICATION__1__HEADERS='{"x-ironmesh-hook-token": "..."}' (include every other key of that map too).
 ```
 
+## ⚡ Sixty seconds to your first finding
