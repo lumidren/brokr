@@ -151,3 +151,4 @@ impl Client {
     pub async fn connect(
         stream: Box<dyn Stream>,
         opts: &ConnectOptions,
+        wait: Duration,
