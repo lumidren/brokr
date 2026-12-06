@@ -22,3 +22,4 @@ pub fn catalog_markdown() -> String {
         let _ = writeln!(o, "| `{}` | {} | {} | {} | {} |", c.id, c.severity, mode, esc(c.catches), esc(c.fix));
     }
     o
+}
