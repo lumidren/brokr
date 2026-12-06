@@ -23,3 +23,4 @@ fn open_broker() -> FakeConfig {
 
 fn active(mut c: ScanConfig) -> ScanConfig {
     c.authorized = true;
+    c.namespace_template = Some("devices/{username}/#".into());
