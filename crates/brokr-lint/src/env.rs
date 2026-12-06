@@ -94,3 +94,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
                         "{} is not a valid environment variable name ({:?} contains characters outside [A-Za-z0-9_]); EMQX never sees it",
                         v.name, segs[bad]
                     ))
+                    .remediation(format!(
