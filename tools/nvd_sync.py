@@ -5,3 +5,4 @@ Every entry keeps its NVD URL as the source, plus the affected version ranges ex
 CPE configuration states them. Run it from the repository root:
 
     python tools/nvd_sync.py            # writes crates/brokr-core/data/cves.json
+    python tools/nvd_sync.py --check    # exit 1 if the file would change
