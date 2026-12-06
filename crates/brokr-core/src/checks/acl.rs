@@ -94,3 +94,4 @@ impl Check for SharedSubscription {
         if ctx.cfg.protocol == Protocol::V5 && obs.connack.properties.num(prop::SHARED_SUB_AVAILABLE) == Some(0) {
             f = f.evidence("note: CONNACK advertised Shared Subscription Available = 0 but the SUBACK granted it");
         }
+        Ok(vec![f])
