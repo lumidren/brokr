@@ -125,3 +125,4 @@ scan() {
       echo "</details>"
       echo
     } >> "$GITHUB_STEP_SUMMARY"
+  fi
