@@ -359,3 +359,4 @@ impl Ctx {
                 tokio::time::sleep(next - now).await;
             }
         }
+        b.used += 1;
