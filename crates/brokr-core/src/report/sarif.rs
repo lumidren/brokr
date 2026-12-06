@@ -54,3 +54,4 @@ fn rule(c: &CheckInfo) -> Value {
     let refs: Vec<String> = c.references.iter().map(|r| format!("- <{r}>")).collect();
     let markdown = format!(
         "**{}**\n\n{}\n\n**Fix:** {}\n\n| Broker | How |\n|---|---|\n| Mosquitto | {} |\n| EMQX | {} |\n| HiveMQ CE | {} |\n\n**References**\n\n{}",
+        c.title,
