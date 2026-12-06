@@ -391,3 +391,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[EMQX_CONF, IRONMESH],
     },
     CheckInfo {
+        id: "BRK-LINT-007",
