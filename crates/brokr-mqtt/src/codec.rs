@@ -743,3 +743,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x80 => "unspecified error",
         0x81 => "malformed packet",
         0x82 => "protocol error",
+        0x83 => "implementation specific error",
