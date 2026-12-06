@@ -191,3 +191,4 @@ pub fn lint_process_env() -> Vec<Finding> {
     env::lint(&vars, "environment")
         .into_iter()
         .map(|mut f| {
+            f.location = None;
