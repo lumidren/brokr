@@ -21,3 +21,4 @@ fn open_broker() -> FakeConfig {
     }
 }
 
+fn active(mut c: ScanConfig) -> ScanConfig {
