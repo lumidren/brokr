@@ -26,3 +26,4 @@ pub fn render(r: &Report, color: bool) -> String {
     let mut o = String::new();
     let secs = r.duration_ms as f64 / 1000.0;
     let _ = write!(o, "{} {} {}  {}", paint("brokr", "1", color), r.version, r.kind, r.target);
+    if r.kind == "scan" {
