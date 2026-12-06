@@ -374,3 +374,4 @@ impl Client {
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
                 Ok(Some(Packet::Disconnect(d))) => return PublishOutcome::Disconnected(Some(d)),
                 Ok(Some(_)) => {}
+                Ok(None) => return PublishOutcome::Timeout,
