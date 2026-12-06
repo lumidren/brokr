@@ -113,3 +113,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
         "properties": { "severity": f.severity.as_str(), "target": r.target },
     })
 }
+
