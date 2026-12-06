@@ -447,3 +447,4 @@ fn lint(a: LintArgs) -> ExitCode {
         Some((k, None)) => return fail(format!("unknown --kind {k:?}")),
         Some((_, k)) => k,
         None => None,
+    };
