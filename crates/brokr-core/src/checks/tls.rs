@@ -218,3 +218,4 @@ impl Check for ServerCert {
                 "no server certificate observed ({})",
                 anon.tls_error.clone().unwrap_or_else(|| "handshake did not reach the certificate".into())
             )));
+        };
