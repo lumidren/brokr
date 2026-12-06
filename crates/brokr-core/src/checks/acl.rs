@@ -241,3 +241,4 @@ impl Check for RetainedWrite {
                 f = f.evidence("a new subscription received brokr's retained probe payload: the write was stored");
             }
             out.push(f.evidence(cleanup));
+        } else if verdict.is_none() {
