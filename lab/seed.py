@@ -74,3 +74,4 @@ def main():
             ctx.load_cert_chain(a.cert, a.key)
         sock = ctx.wrap_socket(sock, server_hostname=a.server_name)
 
+    flags = 0x02
