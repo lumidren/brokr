@@ -450,3 +450,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     client = Some((client_id, c.username));
                 }
                 _ if client.is_none() => break 'conn,
+                Packet::Subscribe(s) => {
