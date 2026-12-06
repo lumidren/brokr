@@ -71,3 +71,4 @@ pub fn render(r: &Report, color: bool) -> String {
             let _ = writeln!(o, "  {:<13} {}", s.id, s.reason);
         }
     }
+    if !r.notes.is_empty() {
