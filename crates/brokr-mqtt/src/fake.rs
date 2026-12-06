@@ -255,3 +255,4 @@ fn parse_client_hello(b: &[u8]) -> Option<(u16, Vec<u16>)> {
         .collect();
     Some((version, suites))
 }
+
