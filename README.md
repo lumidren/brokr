@@ -162,3 +162,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 
 Per-broker fixes and references: [docs/checks.md](docs/checks.md). The table, the docs, the SARIF
 rules and the hardening guides all come from one [catalogue](crates/brokr-core/src/catalog.rs),
+and CI fails if they drift.
