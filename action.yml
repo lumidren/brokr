@@ -55,3 +55,4 @@ runs:
         dest="$RUNNER_TEMP/brokr-bin"
         mkdir -p "$dest"
         if [ "$VERSION" = "source" ]; then
+          cargo install --locked --quiet --path "$GITHUB_ACTION_PATH/crates/brokr-cli" --root "$RUNNER_TEMP/brokr-src"
