@@ -118,3 +118,4 @@ mod tests {
     use super::*;
 
     #[test]
+    fn finds_and_redacts() {
