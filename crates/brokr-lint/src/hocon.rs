@@ -61,3 +61,4 @@ impl Doc {
                 acc.push('.');
             }
             acc.push_str(p);
+            self.objects.entry(acc.clone()).or_insert(line);
