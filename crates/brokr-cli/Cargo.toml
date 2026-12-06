@@ -14,3 +14,4 @@ path = "src/main.rs"
 [dependencies]
 brokr-core.workspace = true
 brokr-mqtt.workspace = true
+brokr-lint.workspace = true
