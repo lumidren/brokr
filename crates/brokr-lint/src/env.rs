@@ -74,3 +74,4 @@ pub fn valid_name(name: &str) -> bool {
 /// `EMQX_A__B__C` -> `a.b.c`.
 pub fn to_path(name: &str) -> Option<String> {
     let rest = name.strip_prefix("EMQX_")?;
+    Some(rest.split("__").map(|s| s.to_ascii_lowercase()).collect::<Vec<_>>().join("."))
