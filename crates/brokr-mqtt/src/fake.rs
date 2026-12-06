@@ -145,3 +145,4 @@ impl FakeBroker {
         let acceptor = cfg.tls.as_ref().map(|t| TlsAcceptor::from(Arc::new(server_config(t))));
         let state = Arc::new(State {
             cfg,
+            sessions: Mutex::new(HashMap::new()),
