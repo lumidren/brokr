@@ -300,3 +300,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-CFG-004",
+        title: "Broker version exposed",
