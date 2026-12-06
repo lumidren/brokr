@@ -59,3 +59,4 @@ impl Check for PlaintextListener {
             if let Some(c) = client {
                 c.disconnect().await;
             }
+            if let ConnectOutcome::Acked(a) = outcome {
