@@ -606,3 +606,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
 /// Certificates for TLS tests.
 pub struct TestPki {
     pub ca_der: CertificateDer<'static>,
+    ca_issuer: rcgen::Issuer<'static, rcgen::KeyPair>,
