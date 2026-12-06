@@ -343,3 +343,4 @@ authorization { no_match: allow
   sources = [{type = file, path = "etc/acl.conf"}] }
 mqtt.max_packet_size = 10MB
 // comment
+dashboard.default_password = public
