@@ -126,3 +126,4 @@ runs:
           0) echo "brokr: no finding at or above the fail-on threshold" ;;
           1) echo "::error::brokr found issues at or above the fail-on threshold"; exit 1 ;;
           *) echo "::error::brokr could not complete (exit $CODE)"; exit 2 ;;
+        esac
