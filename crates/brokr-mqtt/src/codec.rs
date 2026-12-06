@@ -289,3 +289,4 @@ fn encode_props(out: &mut Vec<u8>, props: &Properties) {
             PropValue::VarInt(x) => put_varint(&mut body, *x),
             PropValue::Str(s) => put_str(&mut body, s),
             PropValue::Bin(b) => put_bin(&mut body, b),
+            PropValue::Pair(k, val) => {
