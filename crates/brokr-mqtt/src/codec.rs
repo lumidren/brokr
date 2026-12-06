@@ -373,3 +373,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
         Packet::Publish(p) => {
             let mut first = 0x30 | ((p.qos & 3) << 1);
             if p.dup {
+                first |= 0x08;
