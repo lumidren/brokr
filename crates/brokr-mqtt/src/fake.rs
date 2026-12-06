@@ -622,3 +622,4 @@ impl Default for TestPki {
 }
 
 impl TestPki {
+    pub fn new() -> Self {
