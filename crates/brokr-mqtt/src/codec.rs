@@ -763,3 +763,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x95 => "packet too large",
         0x96 => "message rate too high",
         0x97 => "quota exceeded",
+        0x98 => "administrative action",
