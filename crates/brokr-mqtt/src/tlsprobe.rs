@@ -107,3 +107,4 @@ pub fn suites_of(classes: &[SuiteClass]) -> Vec<u16> {
 pub fn legacy_version_suites() -> Vec<u16> {
     suites_of(&[SuiteClass::Modern, SuiteClass::StaticRsa, SuiteClass::TripleDes])
 }
+
