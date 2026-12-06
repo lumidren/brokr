@@ -44,3 +44,4 @@ pub struct CheckInfo {
 }
 
 const MOSQ_CONF: &str = "https://mosquitto.org/man/mosquitto-conf-5.html";
+const MOSQ_DYNSEC: &str = "https://mosquitto.org/documentation/dynamic-security/";
