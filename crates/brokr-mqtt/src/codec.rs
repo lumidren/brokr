@@ -255,3 +255,4 @@ fn put_u32(out: &mut Vec<u8>, v: u32) {
 fn put_bin(out: &mut Vec<u8>, b: &[u8]) {
     // Callers never pass more than 65535 bytes; truncate defensively instead of wrapping.
     let n = b.len().min(u16::MAX as usize);
+    put_u16(out, n as u16);
