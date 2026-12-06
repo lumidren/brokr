@@ -103,3 +103,4 @@ pub struct Skipped {
     pub reason: String,
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize)]
