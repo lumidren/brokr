@@ -589,3 +589,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
     let protocol = match (name.as_str(), level) {
         ("MQTT", 4) => Protocol::V311,
         ("MQTT", 5) => Protocol::V5,
+        _ => return Err(Error::Malformed(format!("unsupported protocol {name} level {level}"))),
