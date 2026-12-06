@@ -100,3 +100,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - Expired, expiring, wrong-host, self-signed or CA-as-leaf certificates
 - ALPN `mqtt` missing
 
+**🪪 Authentication**
