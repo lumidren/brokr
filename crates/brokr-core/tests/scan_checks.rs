@@ -159,3 +159,4 @@ async fn takeover_and_unbound_client_ids() {
     c.authorized = true;
     c.insecure = true;
     c.identity = Some(ident("alice", "pw-a", "alice"));
+    c.identity2 = Some(ident("bob", "pw-b", "bob-sensor-1"));
