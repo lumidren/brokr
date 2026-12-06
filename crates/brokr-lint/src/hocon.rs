@@ -162,3 +162,4 @@ impl<'a> P<'a> {
             match self.peek()? {
                 b'"' => cur.push_str(&self.quoted()),
                 b'.' => {
+                    self.bump();
