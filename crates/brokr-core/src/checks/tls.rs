@@ -272,3 +272,4 @@ impl Check for ServerCert {
             if let CertProblem::Other(s) = p {
                 let text = if s.contains("CaUsedAsEndEntity") {
                     "the server certificate is a CA certificate (basicConstraints CA:TRUE) used as a leaf".to_string()
+                } else {
