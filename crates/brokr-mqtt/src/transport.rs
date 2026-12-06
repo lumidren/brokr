@@ -41,3 +41,4 @@ pub enum CertProblem {
 impl std::fmt::Display for CertProblem {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         match self {
+            CertProblem::Expired => write!(f, "certificate expired"),
