@@ -320,3 +320,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
         c.identity2 = Some(Identity { username: a.username2.clone(), password: pw2, client_id: a.client_id2.clone() });
     }
     c.namespace_template = a.namespace_template.clone();
+    c.victim = a.victim.clone();
