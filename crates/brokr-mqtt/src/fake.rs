@@ -42,3 +42,4 @@ impl AclRule {
 /// TLS settings of the fake broker.
 #[derive(Clone)]
 pub struct FakeTls {
+    pub chain: Vec<CertificateDer<'static>>,
