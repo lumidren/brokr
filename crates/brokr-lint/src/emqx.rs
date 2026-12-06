@@ -188,3 +188,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         }
     }
     if let Some((v, line)) = doc.str("dashboard.default_password") {
+        if v.trim_matches('"') == "public" {
