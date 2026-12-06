@@ -14,3 +14,4 @@ pub enum Protocol {
     /// MQTT 5.0 (protocol level 5).
     V5,
 }
+
