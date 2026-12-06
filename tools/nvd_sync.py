@@ -34,3 +34,4 @@ def fetch(keyword):
         with urllib.request.urlopen(req, timeout=60) as r:
             data = json.load(r)
         out.extend(v["cve"] for v in data.get("vulnerabilities", []))
+        start += data.get("resultsPerPage", 0)
