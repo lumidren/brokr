@@ -217,3 +217,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
                 report.error = Some(e.clone());
                 report.notes.push(e);
             }
+        }
