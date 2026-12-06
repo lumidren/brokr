@@ -274,3 +274,4 @@ mod tests {
             ids(&f),
             vec![
                 "BRK-LINT-001",
+                "BRK-LINT-002",
