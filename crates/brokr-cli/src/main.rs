@@ -377,3 +377,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
             None => return fail(format!("unknown --fail-on {s:?}")),
         },
     };
+    let color = fmt == Format::Table
