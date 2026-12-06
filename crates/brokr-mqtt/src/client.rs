@@ -65,3 +65,4 @@ pub enum ConnectOutcome {
 
 /// Outcome of a SUBSCRIBE.
 #[derive(Debug, Clone)]
+pub enum SubscribeOutcome {
