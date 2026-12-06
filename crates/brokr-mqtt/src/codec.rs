@@ -637,3 +637,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
                 return Err(Error::Malformed("PUBLISH with QoS 3".into()));
             }
             let topic = r.str()?;
+            let packet_id = if qos > 0 { Some(r.u16()?) } else { None };
