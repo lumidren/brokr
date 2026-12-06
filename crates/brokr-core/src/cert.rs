@@ -119,3 +119,4 @@ mod tests {
             subject: String::new(),
             issuer: String::new(),
             not_before: 0,
+            not_after: 0,
