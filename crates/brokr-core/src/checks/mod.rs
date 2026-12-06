@@ -30,3 +30,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
         Box::new(cfg::VersionExposed),
     ]
 }
+
