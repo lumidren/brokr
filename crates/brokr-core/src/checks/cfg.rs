@@ -28,3 +28,4 @@ impl Check for MaxPacketSize {
         let (s, who) = ctx.reader_session("packet size probe").await?;
         let Some(mut c) = s.client else {
             return Err(Skip(format!("{who} could not connect: {}", s.outcome.describe(p))));
+        };
