@@ -465,3 +465,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 Some(list) => user.as_ref().is_some_and(|u| list.contains(u)),
                             };
                         if !shared_ok {
+                            codes.push(if proto.is_v5() { 0x9E } else { 0x80 });
