@@ -138,3 +138,4 @@ lint() {
   local name="$1"
   shift
   "$BROKR" lint "$@" --json -o "$OUT/$name.lint.json" --write "table=$OUT/$name.lint.txt" --fail-on none --no-color
+  cat "$OUT/$name.lint.txt"
