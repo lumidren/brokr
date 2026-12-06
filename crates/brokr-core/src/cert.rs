@@ -120,3 +120,4 @@ mod tests {
             issuer: String::new(),
             not_before: 0,
             not_after: 0,
+            dns_names: dns.iter().map(|s| s.to_string()).collect(),
