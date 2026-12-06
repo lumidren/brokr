@@ -568,3 +568,4 @@ pub fn peek_header(buf: &[u8]) -> Result<Option<(u8, usize, usize)>, Error> {
         }
         mult *= 128;
     }
+    Err(Error::Malformed("remaining length longer than 4 bytes".into()))
