@@ -271,3 +271,4 @@ fn load_certs(path: &PathBuf) -> Result<Vec<CertificateDer<'static>>, String> {
     let certs = certs.map_err(|e| format!("{}: {e}", path.display()))?;
     if certs.is_empty() {
         return Err(format!("{}: no PEM certificate found", path.display()));
+    }
