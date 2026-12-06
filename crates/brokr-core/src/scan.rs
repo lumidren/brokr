@@ -184,3 +184,4 @@ impl ScanConfig {
             timeout: Duration::from_secs(5),
             listen: Duration::from_secs(3),
             max_connections: MAX_CONNECTIONS,
+            connect_interval: Duration::from_millis(250),
