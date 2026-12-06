@@ -18,3 +18,4 @@
   <text x="32" y="38" class="mono h">SAME SCAN · FIVE BROKERS</text>
   <text x="1168" y="38" text-anchor="end" class="mono src">every check on · active probes on · CI run 47690268563</text>
 
+  <!-- grid: one finding = 36 px, bars start at x=340 -->
