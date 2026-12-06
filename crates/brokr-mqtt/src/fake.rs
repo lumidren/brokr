@@ -438,3 +438,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     if proto.is_v5() {
                         if let Some(m) = st.cfg.max_packet_size {
                             props = props.with(prop::MAXIMUM_PACKET_SIZE, PropValue::U32(m));
+                        }
