@@ -296,3 +296,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
         "5" | "5.0" | "v5" => Protocol::V5,
         "3.1.1" | "311" | "4" | "v3" => Protocol::V311,
         p => return Err(format!("unsupported --protocol {p:?} (use 5 or 3.1.1)")),
+    };
