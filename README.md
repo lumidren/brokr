@@ -175,3 +175,4 @@ broker reports exactly the finding ids in [`lab/golden/`](lab/golden) and the ha
 zero highs.
 
 <img src="docs/assets/lab-scorecard.svg" width="100%" alt="Same scan, five brokers: bad Mosquitto 18 findings, hardened Mosquitto 0 high, bad EMQX 17 findings, hardened EMQX 0 high, HiveMQ CE defaults 12 findings" />
+
