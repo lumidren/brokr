@@ -329,3 +329,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-LINT-002",
         title: "TLS listener does not require client certificates",
         severity: Medium,
+        category: Lint,
