@@ -539,3 +539,4 @@ impl Ctx {
         });
         let t = self.cfg.timeout;
         let mut reconnects = 0;
+        let mut granted: Vec<String> = Vec::new();
