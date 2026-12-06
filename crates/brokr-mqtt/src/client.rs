@@ -158,3 +158,4 @@ impl Client {
             proto: opts.protocol,
             buf: Vec::with_capacity(4096),
             next_id: 1,
+            inbox: Vec::new(),
