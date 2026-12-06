@@ -14,3 +14,4 @@
 
 <sub>Real output from the CI lab, not a mock-up. Full transcript: <a href="docs/assets/scan-full.txt">scan-full.txt</a>.</sub>
 
+</div>
