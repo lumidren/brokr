@@ -10,3 +10,4 @@ Rules:
 Results are printed as GitHub annotations and written to out/summary.md (and the job summary).
 """
 import json
+import os
