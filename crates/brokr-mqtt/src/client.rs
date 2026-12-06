@@ -109,3 +109,4 @@ fn codes_text(code: u8, proto: Protocol) -> &'static str {
 pub enum PublishOutcome {
     /// QoS 0: written to the socket, nothing to wait for.
     Sent,
+    /// QoS 1 / 2: PUBACK or PUBREC with its reason code (0 for MQTT 3.1.1).
