@@ -538,3 +538,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         let targets: Vec<mpsc::UnboundedSender<Out>> = st
                             .sessions
                             .lock()
+                            .unwrap()
