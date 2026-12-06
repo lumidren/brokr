@@ -14,3 +14,4 @@ fn marker() -> Option<PathBuf> {
     Some(base.join("notice-shown"))
 }
 
+pub fn show_once() {
