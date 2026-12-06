@@ -525,3 +525,4 @@ impl Ctx {
     /// the shared-subscription and QoS probes; unsubscribe everything; disconnect.
     pub async fn read_obs(&self) -> Result<&ReadObs, Skip> {
         self.read.get_or_init(|| async { self.collect_read_obs().await }).await.as_ref().map_err(|e| e.clone())
+    }
