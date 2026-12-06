@@ -258,3 +258,4 @@ mod tests {
 
     #[test]
     fn emqx_conf_follows_its_acl_file() {
+        let r = lint(&[lab("emqx/bad/emqx.conf")], None, false);
