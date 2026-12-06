@@ -155,3 +155,4 @@ env:
         let f = lint(&collect(COMPOSE), "docker-compose.yml");
         let mut ids: Vec<&str> = f.iter().map(|x| x.id.as_str()).collect();
         ids.sort();
+        assert_eq!(ids, vec!["BRK-LINT-005", "BRK-LINT-006", "BRK-LINT-009", "BRK-LINT-010", "BRK-LINT-010"]);
