@@ -66,3 +66,4 @@ jobs:
         with:
           name: brokr-${{ matrix.target }}
           path: dist/brokr-${{ matrix.target }}.${{ matrix.ext }}
+          if-no-files-found: error
