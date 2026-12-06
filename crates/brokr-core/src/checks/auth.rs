@@ -100,3 +100,4 @@ impl Check for ClientIdBinding {
 pub struct Takeover;
 
 #[async_trait]
+impl Check for Takeover {
