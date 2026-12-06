@@ -428,3 +428,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
         return ExitCode::SUCCESS;
     }
     for c in brokr_core::catalog::CATALOG {
+        println!(
