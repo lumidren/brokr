@@ -303,3 +303,4 @@ impl Check for Alpn {
         let anon = ctx.anon().await?;
         let Some(h) = anon.handshake.as_ref().filter(|h| h.protocol.is_some()) else {
             return Err(Skip("no completed TLS handshake without a client certificate".into()));
+        };
