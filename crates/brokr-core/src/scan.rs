@@ -471,3 +471,4 @@ impl Ctx {
     }
 
     /// May credentials be sent to this target?
+    pub async fn credential_gate(&self) -> Result<(), Skip> {
