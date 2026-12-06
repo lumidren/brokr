@@ -272,3 +272,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "`<mqtt><packets><max-packet-size>1048576</max-packet-size></packets></mqtt>`.",
         references: &[CWE770, MOSQ_CONF],
     },
+    CheckInfo {
