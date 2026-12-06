@@ -531,3 +531,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             let mut r = st.retained.lock().unwrap();
                             if p.payload.is_empty() {
                                 r.remove(&p.topic);
+                            } else {
