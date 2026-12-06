@@ -122,3 +122,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Transport,
         active: false,
+        catches: "With `--expect-mtls`: a client without a certificate completes the TLS handshake and gets a CONNACK.",
