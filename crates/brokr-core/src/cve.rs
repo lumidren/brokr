@@ -77,3 +77,4 @@ impl Range {
     pub fn contains(&self, v: &str) -> bool {
         if self.any {
             return true;
+        }
