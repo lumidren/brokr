@@ -260,3 +260,4 @@ async fn tls_inner(
         .with_protocol_versions(&[&rustls::version::TLS13, &rustls::version::TLS12])
         .map_err(|e| Error::Config(e.to_string()))?
         .dangerous()
+        .with_custom_certificate_verifier(verifier)
