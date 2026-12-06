@@ -49,3 +49,4 @@ impl Kind {
     /// Lint rules that can fire for this kind of input.
     fn rules(self) -> &'static [&'static str] {
         match self {
+            Kind::Mosquitto => {
