@@ -120,3 +120,4 @@ pub struct Report {
     pub notes: Vec<String>,
     /// TCP connections opened (scan only).
     pub connections: usize,
+    /// Set when the scan could not run at all (target unreachable, unreadable input).
