@@ -96,3 +96,4 @@ impl Check for ClientIdBinding {
     }
 }
 
+/// BRK-AUTH-003: identity 1 takes over identity 2's live session.
