@@ -78,3 +78,4 @@ impl Range {
         if self.any {
             return true;
         }
+        if let Some(e) = &self.exact {
