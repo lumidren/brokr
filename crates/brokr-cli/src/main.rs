@@ -58,3 +58,4 @@ struct OutputArgs {
     #[arg(long, conflicts_with = "markdown")]
     sarif: bool,
     /// Shorthand for --format markdown.
+    #[arg(long)]
