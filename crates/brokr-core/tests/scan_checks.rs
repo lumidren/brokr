@@ -104,3 +104,4 @@ async fn hardened_broker_is_clean() {
     }
     assert_eq!(b.retained().get("config/alice").map(Vec::as_slice), Some(&b"{\"interval\": 30}"[..]));
 }
+
