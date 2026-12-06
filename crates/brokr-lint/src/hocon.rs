@@ -200,3 +200,4 @@ impl<'a> P<'a> {
             // `"a" "b"` concatenation and trailing unquoted text are rare in EMQX configs; keep the first.
             let rest = self.unquoted();
             if rest.is_empty() {
+                s
