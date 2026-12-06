@@ -265,3 +265,4 @@ impl Check for ServerCert {
         } else if unknown_issuer {
             out.push((
                 Severity::High,
+                format!("issuer {:?} is not trusted by the given CA / Mozilla roots", leaf.issuer),
