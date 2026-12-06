@@ -337,3 +337,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.ws_path = a.ws_path.clone();
     c.authorized = a.i_am_authorized;
     c.insecure = a.insecure;
+    c.timeout = Duration::from_secs(a.timeout.max(1));
