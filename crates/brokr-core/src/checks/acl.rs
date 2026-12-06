@@ -30,3 +30,4 @@ impl Check for WildcardSubscribe {
         let n = obs.messages.iter().filter(|m| !m.topic.starts_with('$')).count();
         Ok(vec![Finding::new(self.id())
             .evidence(format!("{} subscribed to '#': {}", obs.who, obs.all.describe(ctx.cfg.protocol)))
+            .evidence(format!(
