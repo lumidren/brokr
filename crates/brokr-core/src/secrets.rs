@@ -44,3 +44,4 @@ fn patterns() -> &'static [Pattern] {
 }
 
 fn token_re() -> &'static Regex {
+    static R: OnceLock<Regex> = OnceLock::new();
