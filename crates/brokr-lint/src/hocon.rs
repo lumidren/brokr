@@ -219,3 +219,4 @@ impl<'a> P<'a> {
                 None => return,
                 Some(b'}') => {
                     self.bump();
+                    return;
