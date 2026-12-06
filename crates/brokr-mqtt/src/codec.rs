@@ -309,3 +309,4 @@ fn frame(first: u8, body: Vec<u8>) -> Vec<u8> {
 
 fn encode_ack(first: u8, a: &Ack, proto: Protocol) -> Vec<u8> {
     let mut b = Vec::new();
+    put_u16(&mut b, a.packet_id);
