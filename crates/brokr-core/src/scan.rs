@@ -484,3 +484,4 @@ impl Ctx {
                     "refusing to send a password over plaintext MQTT; pass --insecure to override".into(),
                 ));
             }
+            return Ok(());
