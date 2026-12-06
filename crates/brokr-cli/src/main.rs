@@ -198,3 +198,4 @@ struct ScanArgs {
     #[command(flatten)]
     out: OutputArgs,
 }
+
