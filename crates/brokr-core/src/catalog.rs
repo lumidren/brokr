@@ -61,3 +61,4 @@ const CWE200: &str = "https://cwe.mitre.org/data/definitions/200.html";
 const CWE284: &str = "https://cwe.mitre.org/data/definitions/284.html";
 const CWE295: &str = "https://cwe.mitre.org/data/definitions/295.html";
 const CWE306: &str = "https://cwe.mitre.org/data/definitions/306.html";
+const CWE319: &str = "https://cwe.mitre.org/data/definitions/319.html";
