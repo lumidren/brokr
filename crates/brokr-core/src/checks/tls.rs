@@ -113,3 +113,4 @@ impl Check for LegacyTls {
                     .push(format!("ServerHello for {} with {name} (0x{cipher:04x})", tlsprobe::version_name(version)));
             }
         }
+        if evidence.is_empty() {
