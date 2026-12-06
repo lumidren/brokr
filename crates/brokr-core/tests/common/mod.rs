@@ -28,3 +28,4 @@ pub async fn scan(cfg: ScanConfig, only: &[&str]) -> Report {
 }
 
 pub fn ids(r: &Report) -> Vec<String> {
+    r.finding_ids()
