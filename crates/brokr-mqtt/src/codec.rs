@@ -150,3 +150,4 @@ impl ConnAck {
 pub struct Publish {
     pub dup: bool,
     pub qos: u8,
+    pub retain: bool,
