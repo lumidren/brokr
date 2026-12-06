@@ -31,3 +31,4 @@ pub enum SuiteClass {
     Modern,
 }
 
+impl SuiteClass {
