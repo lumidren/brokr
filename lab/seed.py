@@ -39,3 +39,4 @@ def read_packet(sock):
     while True:
         b = sock.recv(1)[0]
         length += (b & 0x7F) * mult
+        mult *= 128
