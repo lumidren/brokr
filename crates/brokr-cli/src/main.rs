@@ -480,3 +480,4 @@ fn docs(a: DocsArgs) -> ExitCode {
     if !stale.is_empty() {
         eprintln!("brokr: out of date (run `brokr docs`): {}", stale.join(", "));
         return ExitCode::from(1);
+    }
