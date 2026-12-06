@@ -110,3 +110,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Transport,
         active: false,
         catches: "The listener picks a NULL, EXPORT, anonymous, RC4, DES or 3DES suite (high), or a static-RSA suite without forward secrecy (medium).",
+        fix: "Offer only ECDHE suites with AEAD ciphers (AES-GCM, ChaCha20-Poly1305) for TLS 1.2; TLS 1.3 suites are all fine.",
