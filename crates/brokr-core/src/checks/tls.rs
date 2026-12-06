@@ -103,3 +103,4 @@ impl Check for LegacyTls {
         let mut evidence = Vec::new();
         let sni = sni(ctx);
         for v in [tlsprobe::TLS10, tlsprobe::TLS11] {
+            let tcp = ctx.tcp(ctx.cfg.target.port, "legacy TLS probe").await?;
