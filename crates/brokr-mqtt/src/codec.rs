@@ -147,3 +147,4 @@ impl ConnAck {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Publish {
