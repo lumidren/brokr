@@ -152,3 +152,4 @@ impl Check for ForeignNamespace {
         let (mut c, who) = writer(ctx).await?;
         if c.connack.as_ref().and_then(|a| a.properties.num(prop::MAXIMUM_QOS)) == Some(0) {
             c.disconnect().await;
+            return Err(Skip("broker allows only QoS 0, so a publish cannot be acknowledged".into()));
