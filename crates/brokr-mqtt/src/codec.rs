@@ -115,3 +115,4 @@ impl Properties {
 pub struct Will {
     pub topic: String,
     pub payload: Vec<u8>,
+    pub qos: u8,
