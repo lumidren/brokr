@@ -6,3 +6,4 @@
 //! client certificates, and canned answers to legacy ClientHello probes.
 
 use std::collections::HashMap;
+use std::net::SocketAddr;
