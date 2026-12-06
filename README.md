@@ -197,3 +197,4 @@ the one remaining note is that neither negotiates ALPN.
 Each of these is written into the golden files' `notes`, so the reason sits next to the
 expectation.
 
+</details>
