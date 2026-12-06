@@ -355,3 +355,4 @@ body = """{"cert": "${cert_pem}"}"""
         );
         assert_eq!(d.str("authentication.1.mechanism").map(|x| x.0), Some("password_based"));
         assert_eq!(d.str("authentication.2.secret").map(|x| x.0), Some("x"));
+        assert_eq!(d.str("authorization.no_match").map(|x| x.0), Some("allow"));
