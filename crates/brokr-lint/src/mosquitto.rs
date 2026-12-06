@@ -17,3 +17,4 @@ impl Listener {
     fn get(&self, k: &str) -> Option<(&str, usize)> {
         self.opts.iter().rev().find(|(n, _, _)| n == k).map(|(_, v, l)| (v.as_str(), *l))
     }
+}
