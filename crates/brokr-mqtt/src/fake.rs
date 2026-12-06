@@ -564,3 +564,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 Packet::PubRel(a) => send(&tx, Packet::PubComp(Ack::new(a.packet_id, 0))),
                 Packet::PingReq => send(&tx, Packet::PingResp),
                 Packet::Disconnect(_) => break 'conn,
+                _ => {}
