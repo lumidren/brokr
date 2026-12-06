@@ -228,3 +228,4 @@ impl Check for RetainedWrite {
             }
             let restore = original.clone().unwrap_or_default();
             let r = c.publish(&topic, restore, 1, true, t).await;
+            let cleanup = match (&original, accepted(&r, p)) {
