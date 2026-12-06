@@ -140,3 +140,4 @@ impl<'a> P<'a> {
         self.bump(); // opening quote
         let mut out = Vec::new();
         while let Some(c) = self.bump() {
+            match c {
