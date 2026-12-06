@@ -824,3 +824,4 @@ mod tests {
     }
 
     #[test]
+    fn connack_v5_properties() {
