@@ -158,3 +158,4 @@ impl Check for WeakCiphers {
         if out.is_empty() {
             return Ok(vec![]);
         }
+        let sev = out.iter().map(|x| x.0).max().unwrap_or(Severity::Medium);
