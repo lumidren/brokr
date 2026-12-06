@@ -366,3 +366,4 @@ fn output_format(o: &OutputArgs) -> Result<Format, String> {
 }
 
 fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
+    let fmt = match output_format(o) {
