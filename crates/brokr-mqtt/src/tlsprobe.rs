@@ -168,3 +168,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
         body.extend_from_slice(&list);
         push_ext(&mut ext, 0x0000, &body);
     }
+    // supported_groups: x25519, secp256r1, secp384r1, ffdhe2048
