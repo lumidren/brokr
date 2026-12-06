@@ -615,3 +615,4 @@ pub struct Leaf {
     pub key: Arc<PrivateKeyDer<'static>>,
 }
 
+impl Default for TestPki {
