@@ -9,3 +9,4 @@ pub fn parse_size(s: &str) -> Option<u64> {
     let t = s.trim().trim_matches('"').to_ascii_uppercase();
     let (num, mult) = if let Some(n) = t.strip_suffix("GB") {
         (n, 1u64 << 30)
+    } else if let Some(n) = t.strip_suffix("MB") {
