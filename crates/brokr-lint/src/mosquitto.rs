@@ -259,3 +259,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
                 let (access, topic) = match rest.split_once(char::is_whitespace) {
                     Some((a, t)) if matches!(a, "read" | "write" | "readwrite" | "deny" | "subscribe") => (a, t.trim()),
                     _ => ("readwrite", rest),
+                };
