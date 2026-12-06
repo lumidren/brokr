@@ -59,3 +59,4 @@ impl Check for ClientIdBinding {
         let foreign = format!("brokr-foreign-{}", ctx.nonce);
         let s = ctx.session("client id binding: foreign id", Some(id), &foreign, CertSel::One).await;
         let s = match s {
+            Ok(s) => s,
