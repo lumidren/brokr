@@ -128,3 +128,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
     let mut notifications: Vec<Value> = r
         .skipped
         .iter()
+        .map(|s| json!({ "level": "note", "message": { "text": format!("{} skipped: {}", s.id, s.reason) } }))
