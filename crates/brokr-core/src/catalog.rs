@@ -310,3 +310,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "Upgrade to the latest 5.x patch release; keep `$SYS/#` denied in `acl.conf`.",
         hivemq: "Upgrade to the latest HiveMQ CE release.",
         references: &[CWE200, CWE1395],
+    },
