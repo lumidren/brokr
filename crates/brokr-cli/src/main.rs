@@ -409,3 +409,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
     }
     match (threshold, r.max_severity()) {
         (Some(t), Some(m)) if m >= t => ExitCode::from(1),
+        _ => ExitCode::SUCCESS,
