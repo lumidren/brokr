@@ -135,3 +135,4 @@ impl Check for Takeover {
                         Some(d) => format!("DISCONNECT 0x{:02x} ({})", d.reason, reason_text(d.reason, p)),
                         None => "connection closed by the broker".into(),
                     };
+                    out.push(
