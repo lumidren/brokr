@@ -67,6 +67,12 @@ struct OutputArgs {
     /// Disable ANSI colours (also honoured: NO_COLOR).
     #[arg(long)]
     no_color: bool,
+    /// Also write the report in another format, e.g. --write sarif=brokr.sarif (repeatable).
+    #[arg(long, value_name = "FORMAT=PATH")]
+    write: Vec<String>,
+    /// Repository file that SARIF results without a source line point at (e.g. the workflow file).
+    #[arg(long)]
+    sarif_anchor: Option<String>,
 }
 
 #[derive(Args)]
@@ -374,7 +380,19 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         && !o.no_color
         && std::env::var_os("NO_COLOR").is_none()
         && std::io::stdout().is_terminal();
-    let text = report::render(r, fmt, color);
+    let anchor = o.sarif_anchor.as_deref();
+    for w in &o.write {
+        let Some((f, path)) = w.split_once('=') else {
+            return fail(format!("--write expects FORMAT=PATH, got {w:?}"));
+        };
+        let Some(f) = Format::parse(f) else {
+            return fail(format!("--write: unknown format {f:?}"));
+        };
+        if let Err(e) = std::fs::write(path, report::render(r, f, false, anchor)) {
+            return fail(format!("cannot write {path}: {e}"));
+        }
+    }
+    let text = report::render(r, fmt, color, anchor);
     match &o.output {
         Some(p) => {
             if let Err(e) = std::fs::write(p, &text) {
