@@ -34,3 +34,4 @@ pub struct Cve {
     pub affected: Vec<Range>,
     pub source: String,
 }
+
