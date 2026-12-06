@@ -299,3 +299,4 @@ mod tests {
         body.extend_from_slice(&[0; 32]);
         body.push(0);
         body.extend_from_slice(&cipher.to_be_bytes());
+        body.push(0);
