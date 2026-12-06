@@ -191,3 +191,4 @@ impl Client {
                             "DISCONNECT 0x{:02x} ({})",
                             d.reason,
                             codec::reason_text(d.reason, opts.protocol)
+                        )),
