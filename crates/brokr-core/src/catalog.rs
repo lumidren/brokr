@@ -440,3 +440,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "Not applicable.",
         emqx: "`EMQX_NODE__COOKIE` and `EMQX_DASHBOARD__DEFAULT_PASSWORD` from a secret store.",
         hivemq: "Not applicable.",
+        references: &[CWE798, CWE1188],
