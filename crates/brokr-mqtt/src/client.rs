@@ -317,3 +317,4 @@ impl Client {
             return false;
         }
         let deadline = Instant::now() + wait;
+        loop {
