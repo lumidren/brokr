@@ -11,3 +11,4 @@ fn paint(s: &str, code: &str, color: bool) -> String {
         s.to_string()
     }
 }
+
