@@ -505,3 +505,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 }
                 Packet::Unsubscribe(u) => {
                     let (cid, _) = client.clone().unwrap();
+                    if let Some(sess) = st.sessions.lock().unwrap().get_mut(&cid) {
