@@ -143,3 +143,4 @@ fn alert_text(desc: u8) -> &'static str {
     }
 }
 
+/// Build a ClientHello offering exactly `suites` at `version`.
