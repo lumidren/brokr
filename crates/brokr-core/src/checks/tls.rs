@@ -292,3 +292,4 @@ impl Check for ServerCert {
 /// BRK-TLS-006: ALPN "mqtt" not negotiated.
 pub struct Alpn;
 
+#[async_trait]
