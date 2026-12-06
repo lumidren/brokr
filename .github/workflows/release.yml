@@ -87,3 +87,4 @@ jobs:
           sha256sum brokr-* > SHA256SUMS
           cat SHA256SUMS
       - name: release
+        env:
