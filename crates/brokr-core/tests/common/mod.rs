@@ -41,3 +41,4 @@ pub fn skipped(r: &Report, id: &str) -> bool {
 
 /// A TLS fake broker with a valid certificate for `localhost`, plus its PKI.
 pub async fn tls_broker(mut base: FakeConfig, tweak: impl FnOnce(&mut FakeTls, &TestPki)) -> (FakeBroker, TestPki) {
+    let pki = TestPki::new();
