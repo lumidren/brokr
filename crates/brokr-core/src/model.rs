@@ -113,3 +113,4 @@ pub struct Report {
     pub target: String,
     pub started: String,
     pub duration_ms: u128,
+    pub findings: Vec<Finding>,
