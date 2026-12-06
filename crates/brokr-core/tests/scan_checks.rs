@@ -43,3 +43,4 @@ async fn open_broker_trips_every_check() {
         "BRK-ACL-002",
         "BRK-ACL-003",
         "BRK-ACL-004",
+        "BRK-ACL-005",
