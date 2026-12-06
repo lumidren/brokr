@@ -391,3 +391,4 @@ impl Ctx {
         purpose: &str,
         cert: CertSel,
     ) -> Result<(Box<dyn Stream>, Option<HandshakeInfo>), (Skip, Option<Box<HandshakeInfo>>)> {
+        let tcp = self.tcp(self.cfg.target.port, purpose).await.map_err(|e| (e, None))?;
