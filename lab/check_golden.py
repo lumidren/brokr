@@ -7,3 +7,4 @@ Rules:
 * no scan may exceed 20 connections or end with a tool error;
 * lint of each lab config must report exactly the golden lint ids.
 
+Results are printed as GitHub annotations and written to out/summary.md (and the job summary).
