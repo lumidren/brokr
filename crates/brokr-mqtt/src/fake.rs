@@ -116,3 +116,4 @@ struct State {
     retained: Mutex<HashMap<String, Vec<u8>>>,
     connections: AtomicUsize,
     next_conn: AtomicUsize,
+}
