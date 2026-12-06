@@ -670,3 +670,4 @@ impl TestPki {
             params.is_ca = rcgen::IsCa::Ca(rcgen::BasicConstraints::Unconstrained);
         }
         params.distinguished_name.push(rcgen::DnType::CommonName, names.first().copied().unwrap_or("x"));
+        let key = rcgen::KeyPair::generate().expect("key");
