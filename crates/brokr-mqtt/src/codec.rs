@@ -686,3 +686,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
         }
         12 => Packet::PingReq,
         13 => Packet::PingResp,
+        14 | 15 => {
