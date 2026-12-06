@@ -115,3 +115,4 @@ impl ServerCertVerifier for RecordingVerifier {
         let mut problems = Vec::new();
         if let Err(e) = self.inner.verify_server_cert(end_entity, intermediates, server_name, ocsp, now) {
             problems.push(classify(&e));
+        }
