@@ -239,3 +239,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
         }
         let wildcard = compact.contains("[\"#\"]") || compact.contains(",\"#\"]") || compact.contains("[\"#\",");
         if compact.starts_with("{allow,all,") && wildcard {
+            out.push((Finding::new("BRK-LINT-003").evidence(format!("`{line}` grants '#' to all clients")), lineno));
