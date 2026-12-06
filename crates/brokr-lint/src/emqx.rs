@@ -92,3 +92,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                 }
                 let line = verify.map(|x| x.1).unwrap_or(line);
                 out.push(at(f, line));
+            }
