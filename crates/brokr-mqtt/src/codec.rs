@@ -885,3 +885,4 @@ mod tests {
                 retain: false,
                 topic: "t".into(),
                 packet_id: None,
+                properties: Properties::new(),
