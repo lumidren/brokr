@@ -187,3 +187,4 @@ impl FakeBroker {
         self.state.sessions.lock().unwrap().keys().cloned().collect()
     }
 }
+
