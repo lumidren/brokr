@@ -346,3 +346,4 @@ mod tests {
         assert!(f[1].evidence[0].contains("every client"));
         assert!(!is_acl("listener 1883\ntopic #"));
     }
+}
