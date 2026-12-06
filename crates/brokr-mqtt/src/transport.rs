@@ -56,3 +56,4 @@ fn classify(e: &rustls::Error) -> CertProblem {
             CertificateError::Expired | CertificateError::ExpiredContext { .. } => CertProblem::Expired,
             CertificateError::NotValidYet | CertificateError::NotValidYetContext { .. } => CertProblem::NotYetValid,
             CertificateError::NotValidForName | CertificateError::NotValidForNameContext { .. } => {
+                CertProblem::NameMismatch
