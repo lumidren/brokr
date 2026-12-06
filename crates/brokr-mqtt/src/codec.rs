@@ -323,3 +323,4 @@ fn encode_ack(first: u8, a: &Ack, proto: Protocol) -> Vec<u8> {
 pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
     match p {
         Packet::Connect(c) => {
+            let mut b = Vec::new();
