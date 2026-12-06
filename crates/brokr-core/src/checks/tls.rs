@@ -21,3 +21,4 @@ fn need_tls(ctx: &Ctx) -> Result<(), Skip> {
 fn sni(ctx: &Ctx) -> Option<String> {
     let n = ctx.cfg.server_name();
     if n.parse::<std::net::IpAddr>().is_ok() {
+        None
