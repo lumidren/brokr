@@ -245,3 +245,4 @@ impl Client {
                     Packet::PingReq => {
                         self.send(&Packet::PingResp).await?;
                         continue;
+                    }
