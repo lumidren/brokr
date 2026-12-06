@@ -193,3 +193,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     rec.extend_from_slice(&TLS10.to_be_bytes()); // record version 3.1 for maximum compatibility
     rec.extend_from_slice(&(hs.len() as u16).to_be_bytes());
     rec.extend_from_slice(&hs);
+    rec
