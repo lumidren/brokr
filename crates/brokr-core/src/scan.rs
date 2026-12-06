@@ -327,3 +327,4 @@ impl Ctx {
         Ctx {
             cfg,
             nonce: random_nonce(),
+            budget: Mutex::new(Budget { max, used: 0, last: None }),
