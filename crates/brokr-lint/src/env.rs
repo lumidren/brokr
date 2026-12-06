@@ -30,3 +30,4 @@ fn assign_re() -> &'static Regex {
 }
 
 fn value_re() -> &'static Regex {
+    static R: OnceLock<Regex> = OnceLock::new();
