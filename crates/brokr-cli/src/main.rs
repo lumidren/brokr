@@ -175,3 +175,4 @@ struct ScanArgs {
     i_am_authorized: bool,
     /// Send credentials even when the server certificate does not verify, or over plaintext.
     #[arg(long)]
+    insecure: bool,
