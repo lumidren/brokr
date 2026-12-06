@@ -92,3 +92,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
     for e in &f.evidence {
         text.push_str("\n- ");
         text.push_str(e);
+    }
