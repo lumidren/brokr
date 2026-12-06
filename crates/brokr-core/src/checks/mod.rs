@@ -44,3 +44,4 @@ mod tests {
             .filter(|c| c.category != crate::catalog::Category::Lint)
             .map(|c| c.id)
             .collect();
+        assert_eq!(ids, scan_ids);
