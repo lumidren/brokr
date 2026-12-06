@@ -132,3 +132,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | ID | Severity | Mode | Catches |
 |---|---|---|---|
 | `BRK-TLS-001` | high | passive | Plaintext MQTT (1883) or WebSocket (8083) next to TLS, or a plaintext target |
+| `BRK-TLS-002` | high | passive | ServerHello for TLS 1.0 / 1.1 |
