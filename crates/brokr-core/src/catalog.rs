@@ -75,3 +75,4 @@ const CWE1395: &str = "https://cwe.mitre.org/data/definitions/1395.html";
 
 use Category::*;
 use Severity::*;
+
