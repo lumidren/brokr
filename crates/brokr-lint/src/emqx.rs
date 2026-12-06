@@ -34,3 +34,4 @@ fn loopback(bind: &str) -> bool {
 pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     let mut out = Vec::new();
     let at = |f: Finding, line: usize| f.at(file, line);
+
