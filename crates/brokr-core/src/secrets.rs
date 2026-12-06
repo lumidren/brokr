@@ -136,3 +136,4 @@ mod tests {
     }
 
     #[test]
+    fn entropy_fallback_and_benign() {
