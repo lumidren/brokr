@@ -1,3 +1,4 @@
 //! TCP and TLS transports with a recording certificate verifier.
 //!
 //! The verifier runs the normal WebPKI checks but does not abort the handshake when they fail:
+//! it records the server chain and the verification error so the auditor can report on an
