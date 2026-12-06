@@ -11,3 +11,4 @@ use brokr_mqtt::codec::{prop, reason_text, Protocol};
 use crate::cve;
 use crate::model::{Finding, Severity};
 use crate::scan::{Check, CheckResult, Ctx, Skip};
+use crate::secrets;
