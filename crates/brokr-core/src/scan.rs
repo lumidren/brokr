@@ -72,3 +72,4 @@ impl Target {
             }
         };
         Ok(Target { tls, host, port })
+    }
