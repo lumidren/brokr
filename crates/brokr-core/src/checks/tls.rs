@@ -136,3 +136,4 @@ impl Check for WeakCiphers {
         let sni = sni(ctx);
         let broken = [
             SuiteClass::Null,
+            SuiteClass::Export,
