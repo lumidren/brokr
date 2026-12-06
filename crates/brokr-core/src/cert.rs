@@ -115,3 +115,4 @@ mod tests {
     use super::*;
 
     fn info(dns: &[&str], ips: &[&str]) -> LeafInfo {
+        LeafInfo {
