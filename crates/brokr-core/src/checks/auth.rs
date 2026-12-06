@@ -138,3 +138,4 @@ impl Check for Takeover {
                     out.push(
                         Finding::new(self.id())
                             .evidence(format!("identity 2 ({}) connected as client id {victim_id:?}", id2.label()))
+                            .evidence(format!(
