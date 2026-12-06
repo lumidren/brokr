@@ -135,3 +135,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Transport,
         active: false,
+        catches: "The server certificate is expired or not yet valid, expires within 30 days (medium), does not match the host name, or is self-signed / from an untrusted issuer.",
