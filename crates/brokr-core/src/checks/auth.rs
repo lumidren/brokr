@@ -148,3 +148,4 @@ impl Check for Takeover {
                 }
                 None => ctx.note(
                     "BRK-AUTH-003: the broker accepted identity 1 with identity 2's client id but kept identity 2's session open",
+                ),
