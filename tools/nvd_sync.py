@@ -3,3 +3,4 @@
 
 Every entry keeps its NVD URL as the source, plus the affected version ranges exactly as NVD's
 CPE configuration states them. Run it from the repository root:
+
