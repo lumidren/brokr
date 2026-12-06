@@ -152,3 +152,4 @@ async fn takeover_and_unbound_client_ids() {
     let cfg = FakeConfig {
         allow_anonymous: false,
         users: vec![("alice".into(), "pw-a".into()), ("bob".into(), "pw-b".into())],
+        ..FakeConfig::default()
