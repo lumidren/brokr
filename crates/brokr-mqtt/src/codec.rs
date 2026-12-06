@@ -884,3 +884,4 @@ mod tests {
                 qos: 0,
                 retain: false,
                 topic: "t".into(),
+                packet_id: None,
