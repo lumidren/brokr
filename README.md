@@ -258,3 +258,4 @@ The authorized-use rules live in code, not in a disclaimer.
   `--i-am-authorized`; without it, active checks are skipped and listed.
 - **Bounded.** Hard ceiling of 20 connections per scan, 4 new connections per second, exactly one
   oversize packet. No floods, no fuzzing.
+- **Never guesses credentials.** It uses only the credentials you pass, reads passwords from env
