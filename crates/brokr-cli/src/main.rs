@@ -253,3 +253,4 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::from(2)
 }
 
+fn read_password(env: &Option<String>, inline: &Option<String>, label: &str) -> Result<Option<Vec<u8>>, String> {
