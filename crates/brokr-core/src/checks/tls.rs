@@ -16,3 +16,4 @@ fn need_tls(ctx: &Ctx) -> Result<(), Skip> {
     } else {
         Err(Skip("target is plaintext (mqtt://); see BRK-TLS-001".into()))
     }
+}
