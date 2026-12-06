@@ -198,3 +198,4 @@ impl Check for MtlsOff {
             })
             .evidence(format!("MQTT CONNECT without certificate: {}", conn.describe(ctx.cfg.protocol)));
         Ok(vec![f])
+    }
