@@ -91,3 +91,4 @@ impl Check for SharedSubscription {
         let mut f = Finding::new(self.id())
             .evidence(format!("{} subscribed to {filter:?}: {}", obs.who, o.describe(ctx.cfg.protocol)))
             .evidence("brokr used its own random group name, so no existing consumer group lost messages");
+        if ctx.cfg.protocol == Protocol::V5 && obs.connack.properties.num(prop::SHARED_SUB_AVAILABLE) == Some(0) {
