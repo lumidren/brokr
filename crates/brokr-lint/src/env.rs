@@ -80,3 +80,4 @@ pub fn to_path(name: &str) -> Option<String> {
 /// Run LINT-006 on every variable and the EMQX value rules on the valid ones.
 pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
     let mut out = Vec::new();
+    let mut doc = Doc::default();
