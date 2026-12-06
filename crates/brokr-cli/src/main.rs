@@ -283,3 +283,4 @@ fn load_pair(cert: &Option<PathBuf>, key: &Option<PathBuf>, what: &str) -> Resul
             let chain = load_certs(cert)?;
             let key = PrivateKeyDer::from_pem_file(key).map_err(|e| format!("{}: {e}", key.display()))?;
             Ok(Some((chain, Arc::new(key))))
+        }
