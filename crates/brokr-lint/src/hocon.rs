@@ -333,3 +333,4 @@ listeners.ssl.default {
     verify = verify_none
     versions = ["tlsv1.3", "tlsv1.2", tlsv1.1]
   }
+}
