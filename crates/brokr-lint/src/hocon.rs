@@ -277,3 +277,4 @@ impl<'a> P<'a> {
                             break;
                         }
                         Some(b'{') => {
+                            index += 1;
