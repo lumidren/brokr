@@ -298,3 +298,4 @@ impl<'a> P<'a> {
                     doc.set(path, Value::List(scalars), line);
                 } else {
                     doc.objects.entry(path.to_string()).or_insert(line);
+                }
