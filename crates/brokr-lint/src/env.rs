@@ -51,3 +51,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
     for (i, l) in lines.iter().enumerate() {
         if l.trim_start().starts_with('#') {
             continue;
+        }
