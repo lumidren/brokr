@@ -178,3 +178,4 @@ pub struct Subscribe {
     /// Topic filter and the subscription options byte (QoS in the low two bits).
     pub filters: Vec<(String, u8)>,
 }
+
