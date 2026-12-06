@@ -22,3 +22,4 @@ HOLD_S = 6.0
 
 COLORS = {
     "CRITICAL": "#d77cf7",
+    "HIGH": "#ff6b6b",
