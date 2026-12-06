@@ -171,3 +171,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
             f
         }
         Kind::EmqxAcl => emqx::acl_conf(&text, &name).into_iter().map(|(x, l)| x.at(&name, l)).collect(),
+        Kind::Env => env::lint(&env::collect(&text), &name),
