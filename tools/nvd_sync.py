@@ -87,3 +87,4 @@ def build():
             entries.append({
                 "cve": cve["id"],
                 "cvss": score,
+                "severity": sev,
