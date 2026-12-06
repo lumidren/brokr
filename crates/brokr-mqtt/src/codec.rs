@@ -353,3 +353,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                     encode_props(&mut b, &w.properties);
                 }
                 put_str(&mut b, &w.topic);
+                put_bin(&mut b, &w.payload);
