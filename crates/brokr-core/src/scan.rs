@@ -15,3 +15,4 @@ use async_trait::async_trait;
 use brokr_mqtt::client::{Client, ConnectOptions, ConnectOutcome, Stream, SubscribeOutcome};
 use brokr_mqtt::codec::{ConnAck, Properties, Protocol, Publish};
 use brokr_mqtt::transport::{self, HandshakeInfo, TlsSettings};
+use rustls_pki_types::{CertificateDer, PrivateKeyDer};
