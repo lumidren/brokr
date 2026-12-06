@@ -433,3 +433,4 @@ impl Client {
             let _ = self.send(&Packet::Disconnect(Disconnect { reason: 0, properties: Properties::new() })).await;
         }
         let _ = timeout(Duration::from_millis(500), self.stream.shutdown()).await;
+    }
