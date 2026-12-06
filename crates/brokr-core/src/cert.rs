@@ -30,3 +30,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
                     if let Ok(a) = <[u8; 4]>::try_from(*b) {
                         ip_addrs.push(IpAddr::from(a));
                     } else if let Ok(a) = <[u8; 16]>::try_from(*b) {
+                        ip_addrs.push(IpAddr::from(a));
