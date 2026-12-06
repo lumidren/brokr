@@ -11,3 +11,4 @@
 </p>
 
 <img src="docs/assets/scan.svg" width="100%" alt="brokr tearing through a deliberately misconfigured Mosquitto 2.0.15 in the CI lab (excerpt of real output)" />
+
