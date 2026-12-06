@@ -31,3 +31,4 @@ pub fn ids(r: &Report) -> Vec<String> {
     r.finding_ids()
 }
 
+pub fn finding<'a>(r: &'a Report, id: &str) -> &'a brokr_core::Finding {
