@@ -113,3 +113,4 @@ impl Check for Takeover {
             return Err(Skip("needs identity 2's client id (--client-id2)".into()));
         };
         ctx.credential_gate().await?;
+        let p = ctx.cfg.protocol;
