@@ -176,3 +176,4 @@ pub struct TlsSettings {
     pub alpn: Vec<Vec<u8>>,
 }
 
+impl std::fmt::Debug for TlsSettings {
