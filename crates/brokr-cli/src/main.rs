@@ -196,3 +196,4 @@ struct ScanArgs {
     skip: Vec<String>,
 
     #[command(flatten)]
+    out: OutputArgs,
