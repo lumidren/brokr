@@ -125,3 +125,4 @@ async fn passive_mode_never_writes() {
 async fn password_never_sent_in_cleartext_without_insecure() {
     let b = FakeBroker::start(open_broker()).await;
     let mut c = config(b.port(), false);
+    c.identity = Some(ident("alice", "pw-a", "alice"));
