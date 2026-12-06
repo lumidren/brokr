@@ -133,3 +133,4 @@ struct ScanArgs {
     cert2: Option<PathBuf>,
     /// Client private key (PEM) of identity 2.
     #[arg(long)]
+    key2: Option<PathBuf>,
