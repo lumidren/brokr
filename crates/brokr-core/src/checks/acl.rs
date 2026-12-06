@@ -235,3 +235,4 @@ impl Check for RetainedWrite {
             };
             let mut f = Finding::new(self.id()).evidence(format!(
                 "{who} published a retained message to read-only topic {topic:?}: {}",
+                o.describe(p)
