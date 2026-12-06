@@ -54,3 +54,4 @@ pub fn render(r: &Report, color: bool) -> String {
         o.push('\n');
     }
     let count = |s: Severity| r.findings.iter().filter(|f| f.severity == s).count();
+    let _ = writeln!(
