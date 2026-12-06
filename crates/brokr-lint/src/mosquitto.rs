@@ -251,3 +251,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
             continue;
         }
         let mut parts = line.splitn(2, char::is_whitespace);
+        let kw = parts.next().unwrap_or("");
