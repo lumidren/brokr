@@ -5,3 +5,4 @@
     .dim { fill: #6B7785; font-size: 17px; }
     .name { fill: #F2F5F7; font-size: 92px; font-weight: 800; letter-spacing: -3px; }
     .tag { fill: #C9D1D9; font-size: 21px; }
+    .hl { fill: #38BDAE; font-weight: 700; }
