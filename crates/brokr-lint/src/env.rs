@@ -47,3 +47,4 @@ fn unquote(v: &str) -> String {
 /// Collect `EMQX_*` assignments from a text file.
 pub fn collect(text: &str) -> Vec<EnvVar> {
     let lines: Vec<&str> = text.lines().collect();
+    let mut out = Vec::new();
