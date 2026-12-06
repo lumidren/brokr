@@ -52,3 +52,4 @@ struct OutputArgs {
     #[arg(long, short = 'f', default_value = "table")]
     format: String,
     /// Shorthand for --format json.
+    #[arg(long, conflicts_with_all = ["sarif", "markdown"])]
