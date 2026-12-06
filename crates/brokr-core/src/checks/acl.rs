@@ -35,3 +35,4 @@ impl Check for WildcardSubscribe {
                 topics.len(),
                 ctx.cfg.listen.as_secs_f64()
             ))])
+    }
