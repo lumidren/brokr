@@ -102,3 +102,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     if trimmed.iter().any(|l| mosq_keys.iter().any(|k| l.split_whitespace().next() == Some(k))) {
         return Some(Kind::Mosquitto);
     }
+    if text.contains('{') && (text.contains('=') || text.contains(':')) {
