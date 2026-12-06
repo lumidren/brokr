@@ -214,3 +214,4 @@ pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Res
         client_cert_sent: rec.sent,
         ..HandshakeInfo::default()
     };
+    drop(rec);
