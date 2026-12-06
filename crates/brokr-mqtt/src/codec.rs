@@ -808,3 +808,4 @@ mod tests {
                 Properties::new()
             };
             roundtrip(
+                Packet::Connect(Connect {
