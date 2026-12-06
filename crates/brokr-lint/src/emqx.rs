@@ -264,3 +264,4 @@ mod tests {
         assert_eq!(parse_size("\"512KB\""), Some(512 << 10));
         assert_eq!(parse_size("2048"), Some(2048));
         assert_eq!(parse_size("lots"), None);
+    }
