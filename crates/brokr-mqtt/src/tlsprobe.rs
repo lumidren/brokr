@@ -140,3 +140,4 @@ fn alert_text(desc: u8) -> &'static str {
         86 => "inappropriate_fallback",
         112 => "unrecognized_name",
         _ => "other",
+    }
