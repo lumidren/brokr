@@ -9,3 +9,4 @@ use crate::Error;
 /// Protocol level carried in CONNECT.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Protocol {
+    /// MQTT 3.1.1 (protocol level 4).
