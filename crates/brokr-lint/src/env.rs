@@ -146,3 +146,4 @@ env:
         let names: Vec<&str> = v.iter().map(|x| x.name.as_str()).collect();
         assert_eq!(names.len(), 6);
         assert!(names.contains(&"EMQX_AUTHENTICATION__1__HEADERS__X-IRONMESH-HOOK-TOKEN"));
+        let pw = v.iter().find(|x| x.name == "EMQX_DASHBOARD__DEFAULT_PASSWORD").unwrap();
