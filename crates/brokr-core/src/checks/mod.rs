@@ -38,3 +38,4 @@ mod tests {
         let ids: Vec<&str> = super::all().iter().map(|c| c.id()).collect();
         for id in &ids {
             assert!(crate::catalog::get(id).is_some(), "{id}");
+        }
