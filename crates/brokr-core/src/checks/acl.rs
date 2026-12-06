@@ -54,3 +54,4 @@ impl Check for SysReadable {
         }
         let topics: BTreeSet<&str> =
             obs.messages.iter().filter(|m| m.topic.starts_with("$SYS/")).map(|m| m.topic.as_str()).collect();
+        let granted = format!("{} subscribed to '$SYS/#': {}", obs.who, obs.sys.describe(ctx.cfg.protocol));
