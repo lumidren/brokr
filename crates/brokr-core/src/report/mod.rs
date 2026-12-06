@@ -15,3 +15,4 @@ pub enum Format {
     Sarif,
     Markdown,
 }
+
