@@ -89,3 +89,4 @@ runs:
         FAIL_ON: ${{ inputs.fail-on }}
         SARIF: ${{ inputs.sarif }}
         WORKFLOW_REF: ${{ github.workflow_ref }}
+        REPOSITORY: ${{ github.repository }}
