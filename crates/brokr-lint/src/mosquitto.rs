@@ -314,3 +314,4 @@ mod tests {
         let plain: Vec<_> = f.iter().filter(|x| x.id == "BRK-LINT-004").collect();
         assert_eq!(plain.len(), 2, "1883 and 8083");
         assert_eq!(f.iter().find(|x| x.id == "BRK-LINT-001").unwrap().location.as_ref().unwrap().line, 3);
+    }
