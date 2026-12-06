@@ -301,3 +301,4 @@ impl Client {
                 Ok(Some(Packet::Disconnect(d))) => return SubscribeOutcome::Disconnected(Some(d)),
                 Ok(Some(_)) => {}
                 Ok(None) => return SubscribeOutcome::Timeout,
+                Err(_) => return SubscribeOutcome::Disconnected(self.closed.clone().flatten()),
