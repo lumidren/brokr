@@ -295,3 +295,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Never publish secrets over MQTT; rotate what was exposed and clear the retained message (publish an empty retained payload).",
         mosquitto: "Clear with an empty retained publish; restrict who can read the topic in `acl_file`.",
         emqx: "Clear with an empty retained publish or the retainer API (`DELETE /api/v5/mqtt/retainer/message/{topic}`); restrict reads in authorization.",
+        hivemq: "Clear with an empty retained publish; restrict reads with File RBAC.",
