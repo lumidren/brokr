@@ -402,3 +402,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             for (f, opts) in &s.filters {
                 put_str(&mut b, f);
                 b.push(if proto.is_v5() { *opts } else { *opts & 3 });
+            }
