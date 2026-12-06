@@ -31,3 +31,4 @@ impl Check for WildcardSubscribe {
         Ok(vec![Finding::new(self.id())
             .evidence(format!("{} subscribed to '#': {}", obs.who, obs.all.describe(ctx.cfg.protocol)))
             .evidence(format!(
+                "{n} messages on {} distinct topics arrived during the {:.0}s listen window (payloads not stored)",
