@@ -213,3 +213,4 @@ async fn serve_tls(st: Arc<State>, mut tcp: TcpStream, acc: TlsAcceptor) {
     // Peek at the ClientHello: hand-built legacy probes get canned answers, everything else goes
     // to rustls.
     let mut peek = [0u8; 2048];
+    let n = match tcp.peek(&mut peek).await {
