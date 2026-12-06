@@ -189,3 +189,4 @@ pub fn lint_process_env() -> Vec<Finding> {
         })
         .collect();
     env::lint(&vars, "environment")
+        .into_iter()
