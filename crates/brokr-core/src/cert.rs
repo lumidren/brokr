@@ -27,3 +27,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
             match n {
                 GeneralName::DNSName(d) => dns_names.push(d.to_string()),
                 GeneralName::IPAddress(b) => {
+                    if let Ok(a) = <[u8; 4]>::try_from(*b) {
