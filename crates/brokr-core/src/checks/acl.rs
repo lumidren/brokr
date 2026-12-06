@@ -163,3 +163,4 @@ impl Check for ForeignNamespace {
                 .evidence(format!("{who} published (QoS 1, not retained) to {topic:?} in {victim:?}'s namespace"))
                 .evidence(o.describe(ctx.cfg.protocol))]),
             Some(false) => Ok(vec![]),
+            None => Err(Skip(format!(
