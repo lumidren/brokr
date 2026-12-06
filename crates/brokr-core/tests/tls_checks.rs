@@ -51,3 +51,4 @@ async fn hardened_tls_has_no_findings() {
 }
 
 #[tokio::test]
+async fn legacy_versions_and_weak_suites() {
