@@ -388,3 +388,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "Not applicable.",
         emqx: "Set the parent map as a HOCON object in a single variable whose name has only `[A-Z0-9_]`.",
         hivemq: "Not applicable.",
+        references: &[EMQX_CONF, IRONMESH],
