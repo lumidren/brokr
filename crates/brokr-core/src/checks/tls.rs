@@ -102,3 +102,4 @@ impl Check for LegacyTls {
         need_tls(ctx)?;
         let mut evidence = Vec::new();
         let sni = sni(ctx);
+        for v in [tlsprobe::TLS10, tlsprobe::TLS11] {
