@@ -50,3 +50,4 @@ impl std::fmt::Display for CertProblem {
     }
 }
 
+fn classify(e: &rustls::Error) -> CertProblem {
