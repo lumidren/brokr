@@ -19,3 +19,4 @@ async fn plaintext_target_is_tls_001_and_skips_the_rest() {
     for id in ["BRK-TLS-002", "BRK-TLS-003", "BRK-TLS-005", "BRK-TLS-006"] {
         assert!(skipped(&r, id), "{id} should be skipped");
     }
+}
