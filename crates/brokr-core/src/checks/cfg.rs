@@ -61,3 +61,4 @@ impl Check for MaxPacketSize {
         if let PublishOutcome::Acked(code) = o {
             if code >= 0x80 {
                 f = f.evidence(format!(
+                    "the broker read the whole packet before refusing it ({}), so the size limit is above the threshold",
