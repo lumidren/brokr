@@ -222,3 +222,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
         (Some((path, line)), None) => {
             out.push(
                 Finding::new("BRK-LINT-003")
+                    .severity(brokr_core::Severity::Info)
