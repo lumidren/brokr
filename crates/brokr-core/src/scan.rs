@@ -629,3 +629,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
     if !ctx.cfg.authorized {
         report.notes.push(
             "passive mode: active checks (publish, oversize packet, takeover) were skipped; rerun with --i-am-authorized on a broker you own or may test".into(),
+        );
