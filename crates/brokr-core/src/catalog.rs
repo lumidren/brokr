@@ -188,3 +188,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Authentication,
         active: true,
         catches: "Identity 1 connects with identity 2's client id and the broker kicks identity 2's live session (MQTT takeover across identities).",
+        fix: "Only the owner of a client id may take over its session: bind client ids to identities (see BRK-AUTH-002).",
