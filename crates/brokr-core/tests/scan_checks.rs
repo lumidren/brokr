@@ -48,3 +48,4 @@ async fn open_broker_trips_every_check() {
         "BRK-AUTH-002",
         "BRK-AUTH-003",
         "BRK-CFG-001",
+        "BRK-CFG-002",
