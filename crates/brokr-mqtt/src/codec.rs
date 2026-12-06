@@ -821,3 +821,4 @@ mod tests {
                 proto,
             );
         }
+    }
