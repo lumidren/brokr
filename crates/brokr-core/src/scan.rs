@@ -199,3 +199,4 @@ impl ScanConfig {
         !self.client_chain.is_empty() && self.client_key.is_some()
     }
 }
+
