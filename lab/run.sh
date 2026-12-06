@@ -35,3 +35,4 @@ echo "::group::start brokers"
 docker compose -f "$LAB/docker-compose.yml" up -d --quiet-pull
 wait_port() {
   for _ in $(seq 1 120); do
+    if (exec 3<>"/dev/tcp/127.0.0.1/$1") 2>/dev/null; then return 0; fi
