@@ -147,3 +147,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-ACL-005` | high | active | Retained write on a read-only topic stored |
 | `BRK-CFG-001` | medium | active | One PUBLISH just over 1 MiB accepted |
 | `BRK-CFG-002` | info | passive | Client publishes above `--policy-max-qos` accepted |
+| `BRK-CFG-003` | high | passive | Secrets in retained payloads (patterns + entropy, redacted) |
