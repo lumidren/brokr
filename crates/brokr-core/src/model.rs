@@ -158,3 +158,4 @@ impl Report {
         });
     }
 
+    /// Distinct finding ids, sorted: the shape the golden lab tests compare.
