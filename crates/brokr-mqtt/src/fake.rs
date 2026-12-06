@@ -215,3 +215,4 @@ async fn serve_tls(st: Arc<State>, mut tcp: TcpStream, acc: TlsAcceptor) {
     let mut peek = [0u8; 2048];
     let n = match tcp.peek(&mut peek).await {
         Ok(n) => n,
+        Err(_) => return,
