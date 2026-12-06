@@ -184,3 +184,4 @@ impl<'a> P<'a> {
 
     /// Unquoted scalar up to end of line, comma, or closing bracket.
     fn unquoted(&mut self) -> String {
+        let start = self.i;
