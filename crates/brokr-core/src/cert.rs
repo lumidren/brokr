@@ -76,3 +76,4 @@ pub fn name_matches(info: &LeafInfo, name: &str) -> bool {
 pub fn format_unix(ts: i64) -> String {
     time::OffsetDateTime::from_unix_timestamp(ts)
         .ok()
+        .and_then(|t| t.format(&time::format_description::well_known::Rfc3339).ok())
