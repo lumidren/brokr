@@ -369,3 +369,4 @@ impl Client {
                             }
                         }
                     }
+                    return PublishOutcome::Acked(reason);
