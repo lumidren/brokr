@@ -67,3 +67,4 @@ pub struct FakeConfig {
     pub acl: Vec<AclRule>,
     /// Decision when no rule matches.
     pub default_allow: bool,
+    pub max_packet_size: Option<u32>,
