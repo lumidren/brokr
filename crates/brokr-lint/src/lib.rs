@@ -176,3 +176,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
     Ok((kind, findings))
 }
 
+/// Lint the `EMQX_*` variables of the current process environment.
