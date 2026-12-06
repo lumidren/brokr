@@ -700,3 +700,4 @@ mod tests {
     fn matching() {
         assert!(topic_matches("#", "a/b"));
         assert!(!topic_matches("#", "$SYS/x"));
+        assert!(topic_matches("$SYS/#", "$SYS/broker/version"));
