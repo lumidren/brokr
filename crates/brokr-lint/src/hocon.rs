@@ -204,3 +204,4 @@ impl<'a> P<'a> {
             } else {
                 format!("{s}{rest}")
             }
+        } else {
