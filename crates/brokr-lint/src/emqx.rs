@@ -148,3 +148,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             Value::Scalar(s) => s.clone(),
             Value::List(l) => l.join(":"),
         };
+        if text.contains("@SECLEVEL=0") {
