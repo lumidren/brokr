@@ -344,3 +344,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             }
             b.push(flags);
             put_u16(&mut b, c.keep_alive);
+            if c.protocol.is_v5() {
