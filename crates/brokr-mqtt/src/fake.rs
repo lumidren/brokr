@@ -151,3 +151,4 @@ impl FakeBroker {
             next_conn: AtomicUsize::new(1),
         });
         let st = state.clone();
+        let task = tokio::spawn(async move {
