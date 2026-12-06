@@ -301,3 +301,4 @@ mod tests {
         body.extend_from_slice(&cipher.to_be_bytes());
         body.push(0);
         let mut hs = vec![2, 0, 0, body.len() as u8];
+        hs.extend_from_slice(&body);
