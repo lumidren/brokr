@@ -601,3 +601,4 @@ impl Ctx {
         if let Some(t) = &self.cfg.shared_topic {
             return t.clone();
         }
+        if let (Some(tpl), Some(v)) = (&self.cfg.namespace_template, self.victim()) {
