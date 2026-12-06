@@ -348,3 +348,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 encode_props(&mut b, &c.properties);
             }
             put_str(&mut b, &c.client_id);
+            if let Some(w) = &c.will {
