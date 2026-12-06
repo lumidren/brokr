@@ -435,3 +435,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
             if c.active { "active" } else { "passive" },
             c.title
         );
+    }
