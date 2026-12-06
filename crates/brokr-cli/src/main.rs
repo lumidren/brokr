@@ -144,3 +144,4 @@ struct ScanArgs {
     /// A concrete topic identity 1 may read but must not write (retained-write test).
     #[arg(long)]
     read_only_topic: Option<String>,
+    /// Topic filter for the shared-subscription probe (default: the victim namespace, else '#').
