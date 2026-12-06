@@ -14,3 +14,4 @@ services:
   mosquitto-hardened:
     image: eclipse-mosquitto:2.0.23
     volumes:
+      - ./mosquitto/hardened/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
