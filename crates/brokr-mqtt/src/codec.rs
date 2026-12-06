@@ -54,3 +54,4 @@ pub mod prop {
     pub const RETAIN_AVAILABLE: u8 = 0x25;
     pub const USER_PROPERTY: u8 = 0x26;
     pub const MAXIMUM_PACKET_SIZE: u8 = 0x27;
+    pub const WILDCARD_SUB_AVAILABLE: u8 = 0x28;
