@@ -22,3 +22,4 @@ struct Pattern {
     group: usize,
 }
 
+fn patterns() -> &'static [Pattern] {
