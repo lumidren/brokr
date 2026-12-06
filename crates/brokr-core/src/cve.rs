@@ -166,3 +166,4 @@ mod tests {
         assert_eq!(detect("$SYS/broker/uptime", b"12 seconds"), None);
     }
 
+    #[test]
