@@ -266,3 +266,4 @@ fn put_str(out: &mut Vec<u8>, s: &str) {
 /// Encode a variable byte integer (max 268_435_455).
 pub fn put_varint(out: &mut Vec<u8>, mut v: u32) {
     loop {
+        let mut byte = (v % 128) as u8;
