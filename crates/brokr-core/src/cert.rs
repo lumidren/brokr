@@ -112,3 +112,4 @@ pub fn chain_pem(chain: &[Vec<u8>]) -> String {
 
 #[cfg(test)]
 mod tests {
+    use super::*;
