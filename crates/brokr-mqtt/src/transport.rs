@@ -131,3 +131,4 @@ impl ServerCertVerifier for RecordingVerifier {
         self.inner.verify_tls12_signature(message, cert, dss)
     }
 
+    fn verify_tls13_signature(
