@@ -131,3 +131,4 @@ impl Check for RetainedSecrets {
     }
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
+        let obs = ctx.read_obs().await?;
