@@ -399,3 +399,4 @@ impl Client {
         if self.closed.is_some() {
             return self.closed.clone();
         }
+        let deadline = Instant::now() + dur;
