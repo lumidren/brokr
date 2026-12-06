@@ -55,3 +55,4 @@ pub struct FakeTls {
 
 #[derive(Clone)]
 pub struct FakeConfig {
+    pub allow_anonymous: bool,
