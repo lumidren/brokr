@@ -113,3 +113,4 @@ async fn passive_mode_never_writes() {
     c.authorized = false;
     let r = scan(c, &[]).await;
     for id in ["BRK-AUTH-003", "BRK-ACL-003", "BRK-ACL-005", "BRK-CFG-001"] {
+        let s = r.skipped.iter().find(|s| s.id == id).unwrap_or_else(|| panic!("{id} not skipped"));
