@@ -396,3 +396,4 @@ impl Client {
     /// Wait up to `dur` for the broker to end this connection. Returns the DISCONNECT if one was
     /// sent, `Some(None)` for a bare close, and `None` if the connection stayed up.
     pub async fn wait_closed(&mut self, dur: Duration) -> Option<Option<Disconnect>> {
+        if self.closed.is_some() {
