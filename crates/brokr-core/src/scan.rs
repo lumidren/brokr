@@ -321,3 +321,4 @@ pub fn random_nonce() -> String {
     b.iter().map(|x| format!("{x:02x}")).collect()
 }
 
+impl Ctx {
