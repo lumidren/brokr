@@ -304,3 +304,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Low,
         category: Hygiene,
         active: false,
+        catches: "`$SYS` reveals the broker product and version; the finding lists CVEs that affect that version (bundled NVD data) and takes their highest severity.",
