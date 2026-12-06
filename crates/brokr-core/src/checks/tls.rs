@@ -126,3 +126,4 @@ impl Check for LegacyTls {
 pub struct WeakCiphers;
 
 #[async_trait]
+impl Check for WeakCiphers {
