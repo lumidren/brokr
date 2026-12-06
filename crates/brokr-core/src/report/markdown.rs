@@ -96,3 +96,4 @@ pub fn render(r: &Report) -> String {
         for s in &r.skipped {
             let _ = writeln!(o, "- `{}`: {}", s.id, esc(&s.reason));
         }
+        o.push_str("\n</details>\n");
