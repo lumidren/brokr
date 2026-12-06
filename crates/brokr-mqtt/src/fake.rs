@@ -203,3 +203,4 @@ fn server_config(t: &FakeTls) -> ServerConfig {
             builder.with_client_cert_verifier(v)
         }
         None => builder.with_no_client_auth(),
+    };
