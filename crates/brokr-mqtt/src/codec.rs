@@ -378,3 +378,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             if p.retain {
                 first |= 0x01;
             }
+            let mut b = Vec::with_capacity(p.payload.len() + p.topic.len() + 8);
