@@ -447,3 +447,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
         Packet::Auth(d) => {
             let mut b = vec![d.reason];
             encode_props(&mut b, &d.properties);
+            frame(0xF0, b)
