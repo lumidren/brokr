@@ -15,3 +15,4 @@ pub enum Protocol {
     V5,
 }
 
+impl Protocol {
