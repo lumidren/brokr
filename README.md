@@ -66,3 +66,4 @@ sha256sum --ignore-missing -c SHA256SUMS && tar xzf brokr-x86_64-unknown-linux-g
 # 3. lint configs offline: mosquitto.conf, emqx.conf, ACL files, .env, compose, Kubernetes
 ./brokr lint mosquitto.conf emqx.conf docker-compose.yml
 ```
+
