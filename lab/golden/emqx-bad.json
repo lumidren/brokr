@@ -1,4 +1,35 @@
 {
-  "scan": ["BRK-TLS-001", "BRK-TLS-002", "BRK-TLS-003", "BRK-TLS-004", "BRK-TLS-005", "BRK-TLS-006", "BRK-AUTH-001", "BRK-AUTH-002", "BRK-AUTH-003", "BRK-ACL-001", "BRK-ACL-002", "BRK-ACL-003", "BRK-ACL-004", "BRK-ACL-005", "BRK-CFG-001", "BRK-CFG-002", "BRK-CFG-003", "BRK-CFG-004"],
-  "lint": ["BRK-LINT-001", "BRK-LINT-002", "BRK-LINT-003", "BRK-LINT-004", "BRK-LINT-005", "BRK-LINT-007", "BRK-LINT-008", "BRK-LINT-009", "BRK-LINT-010"]
+  "scan": [
+    "BRK-TLS-001",
+    "BRK-TLS-002",
+    "BRK-TLS-003",
+    "BRK-TLS-004",
+    "BRK-TLS-005",
+    "BRK-TLS-006",
+    "BRK-AUTH-001",
+    "BRK-AUTH-002",
+    "BRK-AUTH-003",
+    "BRK-ACL-001",
+    "BRK-ACL-002",
+    "BRK-ACL-003",
+    "BRK-ACL-004",
+    "BRK-ACL-005",
+    "BRK-CFG-001",
+    "BRK-CFG-002",
+    "BRK-CFG-003"
+  ],
+  "lint": [
+    "BRK-LINT-001",
+    "BRK-LINT-002",
+    "BRK-LINT-003",
+    "BRK-LINT-004",
+    "BRK-LINT-005",
+    "BRK-LINT-007",
+    "BRK-LINT-008",
+    "BRK-LINT-009",
+    "BRK-LINT-010"
+  ],
+  "notes": {
+    "BRK-CFG-004": "EMQX publishes $SYS/brokers/<node>/version every sys_msg_interval (60 s) and does not retain it, so the default 4 s window never sees it; BRK-ACL-002 still reports the $SYS grant (low)."
+  }
 }
