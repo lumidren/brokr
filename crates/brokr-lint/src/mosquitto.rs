@@ -9,3 +9,4 @@ pub struct Listener {
     pub line: usize,
     /// Option name -> (value, line), for options that follow this `listener` line.
     pub opts: Vec<(String, String, usize)>,
+    /// Created by listener options above the first `listener` line.
