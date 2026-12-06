@@ -134,3 +134,4 @@ jobs:
       - name: lab
         run: bash lab/run.sh
         env:
+          BROKR: target/release/brokr
