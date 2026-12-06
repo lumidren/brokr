@@ -247,3 +247,4 @@ impl Check for ServerCert {
             names.extend(leaf.ip_addrs.iter().map(|i| i.to_string()));
             out.push((
                 Severity::High,
+                format!(
