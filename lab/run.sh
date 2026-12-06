@@ -142,3 +142,4 @@ lint() {
 }
 (cd "$LAB/.." &&
   lint mosquitto-bad lab/mosquitto/bad/mosquitto.conf &&
+  lint mosquitto-hardened lab/mosquitto/hardened/mosquitto.conf &&
