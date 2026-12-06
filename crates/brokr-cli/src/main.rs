@@ -152,3 +152,4 @@ struct ScanArgs {
     topics: Vec<String>,
     /// Highest QoS your policy allows (enables BRK-CFG-002).
     #[arg(long)]
+    policy_max_qos: Option<u8>,
