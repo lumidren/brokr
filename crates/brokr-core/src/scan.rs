@@ -581,3 +581,4 @@ impl Ctx {
         } else {
             None
         };
+        if client.closed.is_none() {
