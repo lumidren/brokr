@@ -149,3 +149,4 @@ env:
         let pw = v.iter().find(|x| x.name == "EMQX_DASHBOARD__DEFAULT_PASSWORD").unwrap();
         assert_eq!(pw.value.as_deref(), Some("public"));
     }
+
