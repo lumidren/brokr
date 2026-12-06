@@ -181,3 +181,4 @@ impl Check for MtlsOff {
         }
         let anon = ctx.anon().await?;
         let Some(conn) = &anon.connect else {
+            // The handshake itself failed without a certificate: mTLS is enforced.
