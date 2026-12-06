@@ -174,3 +174,4 @@ mod tests {
         let new = matching("mosquitto", "2.0.22");
         assert!(new.iter().all(|(c, _)| c.cve != "CVE-2023-28366"));
         assert!(matching("nonexistent", "1.0").is_empty());
+    }
