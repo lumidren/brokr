@@ -89,3 +89,4 @@ impl Check for QosPolicy {
             Some((topic, SubscribeOutcome::Acked(s))) => {
                 s.codes.first().filter(|g| **g < 0x80).map(|g| (topic.clone(), *g))
             }
+            _ => None,
