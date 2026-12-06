@@ -67,3 +67,4 @@ def main(out, golden_dir):
     for row in rows:
         md.append("| `{}` | {} | {} | {} | {} | {} | {} | {} | {} | {:.1f} s |".format(*row))
     text = "\n".join(md) + "\n"
+    with open(os.path.join(out, "summary.md"), "w") as f:
