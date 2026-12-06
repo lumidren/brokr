@@ -175,3 +175,4 @@ mod tests {
         assert!(new.iter().all(|(c, _)| c.cve != "CVE-2023-28366"));
         assert!(matching("nonexistent", "1.0").is_empty());
     }
+}
