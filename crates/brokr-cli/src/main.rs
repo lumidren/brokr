@@ -121,3 +121,4 @@ struct ScanArgs {
     username2: Option<String>,
     /// Environment variable holding identity 2's password.
     #[arg(long, value_name = "VAR")]
+    password2_env: Option<String>,
