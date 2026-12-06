@@ -273,3 +273,4 @@ mod tests {
         assert_eq!(
             ids(&f),
             vec![
+                "BRK-LINT-001",
