@@ -32,3 +32,4 @@ async fn plaintext_listener_next_to_tls() {
     let f = finding(&r, "BRK-TLS-001");
     assert!(f.evidence[0].contains("speaks plaintext MQTT"), "{:?}", f.evidence);
 }
+
