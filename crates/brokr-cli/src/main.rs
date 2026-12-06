@@ -82,3 +82,4 @@ struct ScanArgs {
     /// Broker URL: mqtts://host:8883 or mqtt://host:1883.
     target: String,
 
+    /// CA certificate(s) to trust for the broker (PEM). Default: Mozilla roots.
