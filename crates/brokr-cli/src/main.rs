@@ -135,3 +135,4 @@ struct ScanArgs {
     #[arg(long)]
     key2: Option<PathBuf>,
 
+    /// Topic namespace template of a client, e.g. 'devices/{username}/#'.
