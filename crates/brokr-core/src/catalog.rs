@@ -29,3 +29,4 @@ impl Category {
 pub struct CheckInfo {
     pub id: &'static str,
     pub title: &'static str,
+    pub severity: Severity,
