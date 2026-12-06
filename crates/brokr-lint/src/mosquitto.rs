@@ -324,3 +324,4 @@ mod tests {
 
     #[test]
     fn listener_option_above_first_listener_opens_default_listener() {
+        // The lab's first hardened config: Mosquitto 2.0.23 exited with "Address in use".
