@@ -58,3 +58,4 @@ impl Doc {
         let parts: Vec<&str> = path.split('.').collect();
         for p in &parts[..parts.len().saturating_sub(1)] {
             if !acc.is_empty() {
+                acc.push('.');
