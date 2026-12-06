@@ -227,3 +227,4 @@ alert instead of duplicating it. CI tests the action's download path on Linux, m
 ## 🔧 Under the hood
 
 ```mermaid
+flowchart LR
