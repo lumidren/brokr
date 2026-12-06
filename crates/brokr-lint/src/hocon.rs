@@ -205,3 +205,4 @@ impl<'a> P<'a> {
                 format!("{s}{rest}")
             }
         } else {
+            self.unquoted()
