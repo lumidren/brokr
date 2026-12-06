@@ -59,3 +59,4 @@ pub struct FakeConfig {
     pub users: Vec<(String, String)>,
     /// Client id must equal the user name (anonymous clients are exempt).
     pub bind_client_id: bool,
+    /// Replace the requested client id with the user name without telling the client (EMQX
