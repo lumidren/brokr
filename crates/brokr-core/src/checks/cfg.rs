@@ -137,3 +137,4 @@ impl Check for RetainedSecrets {
         let mut evidence = Vec::new();
         let mut sev = Severity::Info;
         for m in &retained {
+            for h in secrets::scan(&m.payload) {
