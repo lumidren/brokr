@@ -402,3 +402,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "Decode `cert_pem` as PEM when it starts with `-----BEGIN`, otherwise as base64 DER.",
         hivemq: "Not applicable.",
         references: &[EMQX_AUTHN, IRONMESH],
+    },
