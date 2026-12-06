@@ -246,3 +246,4 @@ impl Packet {
 
 fn put_u16(out: &mut Vec<u8>, v: u16) {
     out.extend_from_slice(&v.to_be_bytes());
+}
