@@ -335,3 +335,4 @@ listeners.ssl.default {
   }
 }
 authentication = [
+  { mechanism = password_based, backend = built_in_database },
