@@ -35,3 +35,4 @@ fn patterns() -> &'static [Pattern] {
             p("credentials in URL", Severity::High, r"\b[a-z][a-z0-9+.-]*://[^/\s:@]+:([^@\s/]{3,})@", 1),
             p(
                 "password or key field",
+                Severity::High,
