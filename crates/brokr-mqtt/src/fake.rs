@@ -177,3 +177,4 @@ impl FakeBroker {
         self.state.connections.load(Ordering::SeqCst)
     }
 
+    /// Snapshot of the retained store.
