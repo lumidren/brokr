@@ -179,3 +179,4 @@ struct ScanArgs {
     /// Per-operation timeout in seconds.
     #[arg(long, default_value_t = 5)]
     timeout: u64,
+    /// Seconds to listen for messages on the read session.
