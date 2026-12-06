@@ -515,3 +515,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     );
                 }
                 Packet::Publish(p) => {
+                    let (cid, user) = client.clone().unwrap();
