@@ -630,3 +630,4 @@ impl TestPki {
         let key = rcgen::KeyPair::generate().expect("key");
         let cert = params.self_signed(&key).expect("ca");
         TestPki { ca_der: cert.der().clone(), ca_issuer: rcgen::Issuer::new(params, key) }
+    }
