@@ -41,3 +41,4 @@ jobs:
       - name: smoke test
         if: matrix.run
         shell: bash
+        env:
