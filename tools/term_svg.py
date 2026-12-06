@@ -94,3 +94,4 @@ def main(src, dst):
 <text x="{width / 2:.0f}" y="19" text-anchor="middle" class="dim" style="font-size:12px">brokr - CI lab, mosquitto 2.0.15 (deliberately misconfigured)</text>
 <g clip-path="url(#typed)"><text x="{PAD_X}" y="{TOP}"><tspan fill="#3fb950">$ </tspan>{html.escape(cmd)}</text></g>
 {chr(10).join(body)}
+</svg>
