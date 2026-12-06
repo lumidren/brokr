@@ -83,3 +83,4 @@ impl std::fmt::Display for Target {
         } else {
             write!(f, "{scheme}://{}:{}", self.host, self.port)
         }
+    }
