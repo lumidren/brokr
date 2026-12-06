@@ -119,3 +119,4 @@ struct ScanArgs {
     /// User name of test identity 2 (for takeover and namespace tests).
     #[arg(long)]
     username2: Option<String>,
+    /// Environment variable holding identity 2's password.
