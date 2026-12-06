@@ -297,3 +297,4 @@ pub fn is_acl(text: &str) -> bool {
 mod tests {
     use super::*;
 
+    fn ids(f: &[Finding]) -> Vec<&str> {
