@@ -73,3 +73,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         for (l, line) in listeners {
             if doc.str(&format!("{l}.enable")).is_some_and(|(v, _)| is_false(v)) {
                 continue;
+            }
