@@ -88,3 +88,4 @@ fn stray_listener_options(text: &str) -> Vec<(String, usize)> {
 pub fn parse(text: &str) -> Conf {
     let mut c = Conf::default();
     let stray = stray_listener_options(text);
+    if let Some((_, line)) = stray.first() {
