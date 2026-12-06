@@ -199,3 +199,4 @@ pub fn lint_process_env() -> Vec<Finding> {
 
 /// Lint several inputs into one report.
 pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report {
+    let started = Instant::now();
