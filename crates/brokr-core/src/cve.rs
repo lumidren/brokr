@@ -30,3 +30,4 @@ pub struct Cve {
     pub cve: String,
     pub cvss: Option<f64>,
     pub severity: String,
+    pub summary: String,
