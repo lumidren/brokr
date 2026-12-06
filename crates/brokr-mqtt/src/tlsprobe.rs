@@ -270,3 +270,4 @@ pub async fn probe(
             Err(_) => return Ok(HelloResult::Rejected("no answer before timeout".into())),
             Ok(Ok(0)) => return Ok(HelloResult::Rejected("connection closed".into())),
             Ok(Ok(n)) => {
+                buf.extend_from_slice(&chunk[..n]);
