@@ -78,3 +78,4 @@ jobs:
         with:
           tool: cargo-audit,cargo-deny
       - name: cargo audit
+        run: cargo audit --deny warnings
