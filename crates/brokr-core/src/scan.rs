@@ -50,3 +50,4 @@ impl Target {
             return Err("give only host and port (no path, no user info: pass credentials with flags)".into());
         }
         let (host, port) = if let Some(stripped) = rest.strip_prefix('[') {
+            let (h, p) = stripped.split_once(']').ok_or("unterminated IPv6 literal")?;
