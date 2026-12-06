@@ -16,3 +16,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - 2 messages on 2 distinct topics arrived during the 4s listen window (payloads not stored)
           fix: Grant each identity read access to its own topic namespace only; deny '#' to everything but trusted services.
 
+ HIGH     BRK-ACL-003  Publish into another client's namespace
