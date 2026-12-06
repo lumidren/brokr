@@ -294,3 +294,4 @@ mod tests {
         assert_eq!(u16::from_be_bytes([h[9], h[10]]), TLS11);
     }
 
+    fn server_hello(version: u16, cipher: u16) -> Vec<u8> {
