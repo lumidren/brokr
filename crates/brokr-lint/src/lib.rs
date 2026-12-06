@@ -204,3 +204,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
     if process_env {
         names.push("environment".into());
     }
+    let mut report = Report::new("lint", &names.join(", "));
