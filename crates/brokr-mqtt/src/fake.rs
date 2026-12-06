@@ -136,3 +136,4 @@ impl FakeBroker {
         let listener = TcpListener::bind("127.0.0.1:0").await.expect("bind");
         let addr = listener.local_addr().expect("addr");
         let mut retained = HashMap::new();
+        for (t, p) in &cfg.retained {
