@@ -96,3 +96,4 @@ def build():
         products[key] = entries
     return {
         "source": "NVD CVE API 2.0 (https://services.nvd.nist.gov/rest/json/cves/2.0), CPE configurations",
+        "generated": time.strftime("%Y-%m-%d", time.gmtime()),
