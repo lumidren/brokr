@@ -60,3 +60,4 @@ impl Doc {
             if !acc.is_empty() {
                 acc.push('.');
             }
+            acc.push_str(p);
