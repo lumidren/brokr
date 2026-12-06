@@ -29,3 +29,4 @@ fn patterns() -> &'static [Pattern] {
         vec![
             p("private key", Severity::High, r"-----BEGIN (?:RSA |EC |DSA |OPENSSH |ENCRYPTED )?PRIVATE KEY-----", 0),
             p("AWS access key id", Severity::High, r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b", 0),
+            p("GitHub token", Severity::High, r"\bgh[pousr]_[A-Za-z0-9]{36,}\b", 0),
