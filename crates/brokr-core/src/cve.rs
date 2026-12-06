@@ -159,3 +159,4 @@ mod tests {
         assert_eq!(cmp_versions("5.8.0", "6.2.0"), Ordering::Less);
     }
 
+    #[test]
