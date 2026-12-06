@@ -137,3 +137,4 @@ pub static CATALOG: &[CheckInfo] = &[
         active: false,
         catches: "The server certificate is expired or not yet valid, expires within 30 days (medium), does not match the host name, or is self-signed / from an untrusted issuer.",
         fix: "Serve a certificate from a CA your clients pin, with the broker's DNS name in subjectAltName, and automate renewal well before expiry.",
+        mosquitto: "Point `certfile` at the full chain for the broker's DNS name and reload Mosquitto (SIGHUP) after renewal.",
