@@ -151,3 +151,4 @@ env:
     }
 
     #[test]
+    fn flags_invalid_names_and_bad_values() {
