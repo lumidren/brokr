@@ -140,3 +140,4 @@ env:
     value: '{"x-ironmesh-hook-token": "s3cr3t"}'
 "#;
 
+    #[test]
