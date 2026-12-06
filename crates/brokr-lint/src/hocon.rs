@@ -23,3 +23,4 @@ impl Value {
 }
 
 #[derive(Debug, Clone, Default)]
+pub struct Doc {
