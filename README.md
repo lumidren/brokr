@@ -285,3 +285,4 @@ The authorized-use rules live in code, not in a disclaimer.
 profiles · HiveMQ `config.xml` lint · per-result severity in SARIF · `brokr diff` for drift alerts ·
 signed releases via GitHub artifact attestations.
 
+Hardening guides, generated from the same catalogue: [Mosquitto](docs/hardening/mosquitto.md) ·
