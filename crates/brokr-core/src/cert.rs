@@ -136,3 +136,4 @@ mod tests {
         assert!(!name_matches(&i, "a.b.iot.example.com"));
         assert!(!name_matches(&i, "iot.example.com"));
         assert!(name_matches(&i, "10.0.0.1"));
+        assert!(!name_matches(&i, "10.0.0.2"));
