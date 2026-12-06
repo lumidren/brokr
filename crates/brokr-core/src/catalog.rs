@@ -115,3 +115,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`listeners.ssl.default.ssl_options.ciphers = [\"TLS_AES_256_GCM_SHA384\", \"TLS_AES_128_GCM_SHA256\", \"TLS_CHACHA20_POLY1305_SHA256\", \"ECDHE-ECDSA-AES256-GCM-SHA384\", \"ECDHE-RSA-AES256-GCM-SHA384\", \"ECDHE-ECDSA-AES128-GCM-SHA256\", \"ECDHE-RSA-AES128-GCM-SHA256\"]`.",
         hivemq: "List only AEAD ECDHE suites in `<tls><cipher-suites>` (for example `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256`).",
         references: &[RFC9325, SP800_52, CWE327],
+    },
