@@ -145,3 +145,4 @@ impl Check for WeakCiphers {
         let mut out = Vec::new();
         // One ClientHello per class group; the server picks its preferred suite from what is offered.
         for (classes, sev) in [(&broken[..], Severity::High), (&[SuiteClass::StaticRsa][..], Severity::Medium)] {
+            let tcp = ctx.tcp(ctx.cfg.target.port, "weak cipher probe").await?;
