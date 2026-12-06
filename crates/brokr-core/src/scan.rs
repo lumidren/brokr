@@ -49,3 +49,4 @@ impl Target {
         if rest.contains('/') || rest.contains('@') {
             return Err("give only host and port (no path, no user info: pass credentials with flags)".into());
         }
+        let (host, port) = if let Some(stripped) = rest.strip_prefix('[') {
