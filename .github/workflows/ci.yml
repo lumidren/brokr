@@ -141,3 +141,4 @@ jobs:
           name: lab-results
           path: |
             lab/out/*.json
+            lab/out/*.sarif
