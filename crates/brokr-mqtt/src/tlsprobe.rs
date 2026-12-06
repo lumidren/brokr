@@ -221,3 +221,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
     let hs = &buf[5..];
     // handshake header (4) + version (2) + random (32) + session id length (1)
     if hs.len() < 39 {
+        return None;
