@@ -197,3 +197,4 @@ impl Check for RetainedWrite {
         }
         let p = ctx.cfg.protocol;
         let t = ctx.cfg.timeout;
+        let (mut c, who) = writer(ctx).await?;
