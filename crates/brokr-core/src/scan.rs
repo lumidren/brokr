@@ -423,3 +423,4 @@ impl Ctx {
             opts = opts.credentials(i.username.clone(), i.password.clone());
         }
         let (client, outcome) = Client::connect(stream, &opts, self.cfg.timeout).await;
+        Ok(Session { client, outcome: ConnectSummary::from(&outcome), handshake })
