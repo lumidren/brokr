@@ -387,3 +387,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
             let (packet, used) = decoded;
             buf.drain(..used);
             match packet {
+                Packet::Connect(c) => {
