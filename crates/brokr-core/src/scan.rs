@@ -251,3 +251,4 @@ impl ConnectSummary {
             ConnectOutcome::Acked(a) if a.accepted() => ConnectSummary::Accepted(a.clone()),
             ConnectOutcome::Acked(a) => ConnectSummary::Refused(a.clone()),
             ConnectOutcome::Closed(s) => ConnectSummary::Closed(s.clone()),
+            ConnectOutcome::Timeout => ConnectSummary::Timeout,
