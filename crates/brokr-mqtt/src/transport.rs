@@ -217,3 +217,4 @@ pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Res
     drop(rec);
     if let Ok(stream) = &res {
         let (_, conn) = stream.get_ref();
+        info.protocol = conn.protocol_version().map(|v| format!("{v:?}"));
