@@ -31,3 +31,4 @@
   ],
   "notes": {
     "BRK-CFG-004": "EMQX publishes $SYS/brokers/<node>/version every sys_msg_interval (60 s) and does not retain it, so the default 4 s window never sees it; BRK-ACL-002 still reports the $SYS grant (low)."
+  }
