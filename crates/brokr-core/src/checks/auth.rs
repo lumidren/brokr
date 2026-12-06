@@ -141,3 +141,4 @@ impl Check for Takeover {
                             .evidence(format!(
                                 "identity 1 ({}) connected with the same client id: {}",
                                 id1.label(),
+                                attacker.outcome.describe(p)
