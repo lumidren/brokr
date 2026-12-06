@@ -78,3 +78,4 @@ fn rule(c: &CheckInfo) -> Value {
 fn stable(s: &str) -> String {
     s.chars().filter(|c| !c.is_ascii_digit()).collect()
 }
+
