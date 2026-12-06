@@ -87,3 +87,4 @@ jobs:
       - name: annotate
         if: failure()
         shell: bash
+        run: grep -E "^(error|warning)" deny.log | head -20 | while IFS= read -r l; do echo "::error::$l"; done
