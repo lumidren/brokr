@@ -333,3 +333,4 @@ impl Client {
         payload: Vec<u8>,
         qos: u8,
         retain: bool,
+        wait: Duration,
