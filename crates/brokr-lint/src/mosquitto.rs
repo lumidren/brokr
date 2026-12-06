@@ -108,3 +108,4 @@ pub fn parse(text: &str) -> Conf {
                 line: i + 1,
                 opts: Vec::new(),
                 implicit: false,
+            });
