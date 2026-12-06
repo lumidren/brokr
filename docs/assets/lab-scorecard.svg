@@ -51,3 +51,4 @@
   <g class="bar r4"><rect x="340" y="248" width="34" height="26" rx="4" fill="#4B5563"/></g>
   <text x="1168" y="266" text-anchor="end" class="mono ok">✓ 0 high · 11.4 s</text>
 
+  <text x="32" y="316" class="mono name">HiveMQ CE 2025.5</text><text x="32" y="333" class="mono cfg">out of the box</text>
