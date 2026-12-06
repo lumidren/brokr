@@ -135,3 +135,4 @@ pub struct Client {
     buf: Vec<u8>,
     next_id: u16,
     /// PUBLISH packets received while waiting for something else.
+    pub inbox: Vec<Publish>,
