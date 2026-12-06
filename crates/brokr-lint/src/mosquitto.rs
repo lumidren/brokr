@@ -115,3 +115,4 @@ pub fn parse(text: &str) -> Conf {
             // Deprecated default listener.
             c.listeners.push(Listener {
                 port: val.clone(),
+                bind: None,
