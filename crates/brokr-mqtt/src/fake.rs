@@ -554,3 +554,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 payload: p.payload.clone(),
                             })));
                         }
+                    }
