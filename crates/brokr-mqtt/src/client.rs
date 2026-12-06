@@ -294,3 +294,4 @@ impl Client {
             return SubscribeOutcome::Disconnected(self.closed.clone().flatten());
         }
         let deadline = Instant::now() + wait;
+        loop {
