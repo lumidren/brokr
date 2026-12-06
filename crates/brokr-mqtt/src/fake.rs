@@ -154,3 +154,4 @@ impl FakeBroker {
         let task = tokio::spawn(async move {
             loop {
                 let Ok((tcp, _)) = listener.accept().await else { return };
+                st.connections.fetch_add(1, Ordering::SeqCst);
