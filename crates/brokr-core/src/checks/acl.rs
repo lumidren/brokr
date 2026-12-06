@@ -160,3 +160,4 @@ impl Check for ForeignNamespace {
         c.disconnect().await;
         match accepted(&o, ctx.cfg.protocol) {
             Some(true) => Ok(vec![Finding::new(self.id())
+                .evidence(format!("{who} published (QoS 1, not retained) to {topic:?} in {victim:?}'s namespace"))
