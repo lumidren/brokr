@@ -34,3 +34,4 @@ def packet(first, body):
 def read_packet(sock):
     first = sock.recv(1)
     if not first:
+        raise ConnectionError("closed")
