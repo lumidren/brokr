@@ -316,3 +316,4 @@ mod tests {
         assert_eq!(f.iter().find(|x| x.id == "BRK-LINT-001").unwrap().location.as_ref().unwrap().line, 3);
     }
 
+    #[test]
