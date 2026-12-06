@@ -139,3 +139,4 @@ impl FakeBroker {
         for (t, p) in &cfg.retained {
             retained.insert(t.clone(), p.clone());
         }
+        if let Some(v) = &cfg.sys_version {
