@@ -93,3 +93,4 @@ def build():
                 "source": f"https://nvd.nist.gov/vuln/detail/{cve['id']}",
             })
         entries.sort(key=lambda e: e["cve"])
+        products[key] = entries
