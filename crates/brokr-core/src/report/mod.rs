@@ -37,3 +37,4 @@ pub fn render(r: &Report, f: Format, color: bool, anchor: Option<&str>) -> Strin
         Format::Markdown => markdown::render(r),
     }
 }
+
