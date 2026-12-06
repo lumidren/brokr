@@ -161,3 +161,4 @@ impl Check for WeakCiphers {
         let sev = out.iter().map(|x| x.0).max().unwrap_or(Severity::Medium);
         let mut f = Finding::new(self.id()).severity(sev);
         f.evidence = out.into_iter().map(|x| x.1).collect();
+        Ok(vec![f])
