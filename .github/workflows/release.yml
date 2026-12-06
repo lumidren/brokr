@@ -34,3 +34,4 @@ jobs:
           ref: ${{ env.TAG }}
       - uses: dtolnay/rust-toolchain@stable
         with:
+          targets: ${{ matrix.target }}
