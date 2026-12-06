@@ -265,3 +265,4 @@ mod tests {
         assert!(r.error.is_none());
     }
 
+    #[test]
