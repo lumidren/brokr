@@ -664,3 +664,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             }
             Packet::Subscribe(Subscribe { packet_id, properties, filters })
         }
+        9 | 11 => {
