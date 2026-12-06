@@ -394,3 +394,4 @@ impl Ctx {
         let tcp = self.tcp(self.cfg.target.port, purpose).await.map_err(|e| (e, None))?;
         if !self.cfg.target.tls {
             return Ok((Box::new(tcp), None));
+        }
