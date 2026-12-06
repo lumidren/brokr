@@ -1,1 +1,2 @@
 //! Server certificate analysis: validity window, host name match and self-signed detection on
+//! the parsed leaf, independent of whether WebPKI verification succeeded.
