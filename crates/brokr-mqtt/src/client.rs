@@ -416,3 +416,4 @@ impl Client {
         if self.send(&Packet::PingReq).await.is_err() {
             return false;
         }
+        let deadline = Instant::now() + wait;
