@@ -25,3 +25,4 @@ def main(out, golden_dir):
     rows = []
     for b in BROKERS:
         golden = json.load(open(os.path.join(golden_dir, f"{b}.json")))
+        path = os.path.join(out, f"{b}.json")
