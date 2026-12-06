@@ -470,3 +470,4 @@ impl Ctx {
         r.as_ref().map_err(|e| Skip(e.clone()))
     }
 
+    /// May credentials be sent to this target?
