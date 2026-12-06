@@ -2,3 +2,4 @@
 /dist
 *.sarif
 /lab/certs/
+/lab/out/
