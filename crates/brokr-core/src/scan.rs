@@ -305,3 +305,4 @@ pub struct Ctx {
     notes: std::sync::Mutex<Vec<String>>,
     anon: OnceCell<Result<AnonProbe, String>>,
     read: OnceCell<Result<ReadObs, Skip>>,
+}
