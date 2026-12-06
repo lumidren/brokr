@@ -56,3 +56,4 @@ impl Check for SysReadable {
             obs.messages.iter().filter(|m| m.topic.starts_with("$SYS/")).map(|m| m.topic.as_str()).collect();
         let granted = format!("{} subscribed to '$SYS/#': {}", obs.who, obs.sys.describe(ctx.cfg.protocol));
         if topics.is_empty() {
+            // The grant itself is over-broad; content depends on the broker (EMQX publishes $SYS
