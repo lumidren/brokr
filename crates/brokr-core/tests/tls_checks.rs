@@ -27,3 +27,4 @@ async fn plaintext_listener_next_to_tls() {
     let (b, pki) = tls_broker(FakeConfig::default(), |_, _| {}).await;
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
+    c.plain_mqtt_ports = vec![plain.port()];
