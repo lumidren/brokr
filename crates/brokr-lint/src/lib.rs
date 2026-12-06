@@ -147,3 +147,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
             mosquitto::lint(&text, &name, acl_text.as_deref().map(|t| (t, acl_name.as_str())))
         }
         Kind::MosquittoAcl => mosquitto::lint_acl(&text, &name),
+        Kind::Emqx => {
