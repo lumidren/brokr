@@ -474,3 +474,4 @@ mod tests {
         ids.dedup();
         assert_eq!(n, ids.len());
         for c in CATALOG {
+            assert!(c.id.starts_with("BRK-"), "{}", c.id);
