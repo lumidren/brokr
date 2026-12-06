@@ -17,3 +17,4 @@ pub fn config(port: u16, tls: bool) -> ScanConfig {
     c
 }
 
+pub fn ident(user: &str, pass: &str, cid: &str) -> Identity {
