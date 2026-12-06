@@ -138,3 +138,4 @@ jobs:
       - uses: actions/upload-artifact@v5
         if: always()
         with:
+          name: lab-results
