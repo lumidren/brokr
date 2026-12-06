@@ -544,3 +544,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             .map(|s| s.tx.clone())
                             .collect();
                         for t in targets {
+                            let _ = t.send(Out::Packet(Packet::Publish(Publish {
