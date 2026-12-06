@@ -222,3 +222,4 @@ Markdown report to the job summary and uploads SARIF, and only *then* fails the 
 
 Each SARIF rule carries a `security-severity`, so GitHub ranks the alerts. Live-scan findings anchor
 to the workflow that ran the scan. Fingerprints ignore timings and counts, so a re-scan updates an
+alert instead of duplicating it. CI tests the action's download path on Linux, macOS and Windows.
