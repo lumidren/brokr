@@ -45,3 +45,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             .any(|k| !doc.str(&format!("{k}.enable")).is_some_and(|(v, _)| is_false(v)));
         if empty || !configured {
             let line = doc
+                .get("authentication")
