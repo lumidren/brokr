@@ -208,3 +208,4 @@ struct LintArgs {
     kind: Option<String>,
     /// Also lint the EMQX_* variables of the current environment.
     #[arg(long)]
+    env: bool,
