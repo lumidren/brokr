@@ -77,3 +77,4 @@ struct OutputArgs {
     sarif_anchor: Option<String>,
 }
 
+#[derive(Args)]
