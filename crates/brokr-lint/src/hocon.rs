@@ -179,3 +179,4 @@ impl<'a> P<'a> {
             None
         } else {
             Some(parts.join("."))
+        }
