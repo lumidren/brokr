@@ -251,3 +251,4 @@ pub async fn probe(
     wait: Duration,
 ) -> Result<HelloResult, Error> {
     let mut random = [0u8; 32];
+    random.iter_mut().enumerate().for_each(|(i, b)| *b = (i as u8).wrapping_mul(37) ^ 0x5A);
