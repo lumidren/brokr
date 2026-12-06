@@ -550,3 +550,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 retain: false,
                                 topic: p.topic.clone(),
                                 packet_id: None,
+                                properties: Properties::new(),
