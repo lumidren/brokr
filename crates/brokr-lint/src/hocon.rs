@@ -130,3 +130,4 @@ impl<'a> P<'a> {
         if self.starts("\"\"\"") {
             self.i += 3;
             let start = self.i;
+            while self.i < self.s.len() && !self.starts("\"\"\"") {
