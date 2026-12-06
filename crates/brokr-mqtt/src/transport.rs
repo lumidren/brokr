@@ -116,3 +116,4 @@ impl ServerCertVerifier for RecordingVerifier {
         if let Err(e) = self.inner.verify_server_cert(end_entity, intermediates, server_name, ocsp, now) {
             problems.push(classify(&e));
         }
+        let mut rec = self.record.lock().unwrap_or_else(|p| p.into_inner());
