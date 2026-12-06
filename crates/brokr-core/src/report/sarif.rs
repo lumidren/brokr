@@ -73,3 +73,4 @@ fn rule(c: &CheckInfo) -> Value {
         "properties": props,
     })
 }
+
