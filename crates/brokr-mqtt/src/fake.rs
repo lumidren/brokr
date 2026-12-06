@@ -569,3 +569,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
         }
     }
     if let Some((cid, _)) = client {
+        let mut sessions = st.sessions.lock().unwrap();
