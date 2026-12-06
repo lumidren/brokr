@@ -806,3 +806,4 @@ mod tests {
                 Properties::new().with(prop::SESSION_EXPIRY, PropValue::U32(0))
             } else {
                 Properties::new()
+            };
