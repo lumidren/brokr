@@ -363,3 +363,4 @@ body = """{"cert": "${cert_pem}"}"""
         assert_eq!(d.matching("listeners.*.*.ssl_options.verify").count(), 1);
         assert!(d.objects.contains_key("listeners.ssl.default"));
     }
+
