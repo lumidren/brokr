@@ -363,3 +363,4 @@ impl Client {
                         let until = Instant::now() + wait.min(Duration::from_secs(2));
                         while let Ok(Some(p)) = self.recv_until(until).await {
                             match p {
+                                Packet::PubComp(c) if c.packet_id == id => break,
