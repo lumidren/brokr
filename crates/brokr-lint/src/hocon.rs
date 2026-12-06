@@ -239,3 +239,4 @@ impl<'a> P<'a> {
             let path = if prefix.is_empty() { k } else { format!("{prefix}.{k}") };
             self.skip_ws(false);
             match self.peek() {
+                Some(b'=' | b':') => {
