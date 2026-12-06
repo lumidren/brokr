@@ -95,3 +95,4 @@ impl Finding {
         self.remediation = r.into();
         self
     }
+}
