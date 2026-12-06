@@ -472,3 +472,4 @@ mod tests {
         ids.sort();
         let n = ids.len();
         ids.dedup();
+        assert_eq!(n, ids.len());
