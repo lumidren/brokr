@@ -6,3 +6,4 @@ pub mod table;
 
 pub use markdown::{catalog_markdown, hardening_guide};
 
+use crate::model::Report;
