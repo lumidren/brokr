@@ -10,3 +10,4 @@ use crate::model::Severity;
 
 static DATA: &str = include_str!("../data/cves.json");
 
+#[derive(Debug, Clone, Deserialize)]
