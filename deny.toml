@@ -7,3 +7,4 @@ all-features = true
 version = 2
 yanked = "deny"
 
+[licenses]
