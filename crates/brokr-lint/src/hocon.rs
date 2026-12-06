@@ -284,3 +284,4 @@ impl<'a> P<'a> {
                             doc.objects.entry(p.clone()).or_insert(l);
                             self.object(&p, doc, depth + 1);
                         }
+                        _ => {
