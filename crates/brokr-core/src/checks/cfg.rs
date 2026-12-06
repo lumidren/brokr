@@ -159,3 +159,4 @@ impl Check for RetainedSecrets {
         let mut f = Finding::new(self.id()).severity(sev);
         f.evidence = evidence;
         Ok(vec![f])
+    }
