@@ -177,3 +177,4 @@ impl<'a> P<'a> {
         }
         if parts.is_empty() {
             None
+        } else {
