@@ -246,3 +246,4 @@ fn main() -> ExitCode {
         Cmd::Lint(a) => lint(a),
         Cmd::Docs(a) => docs(a),
     }
+}
