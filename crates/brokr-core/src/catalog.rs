@@ -230,3 +230,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Scope write ACLs with the identity placeholder (`%u`, `%c`, `${username}`, `${clientid}`) instead of a wildcard.",
         mosquitto: "`pattern write devices/%u/#` (and no `topic write devices/#`).",
         emqx: "`{allow, all, publish, [\"devices/${username}/#\"]}` followed by `{deny, all}`.",
+        hivemq: "File RBAC: `<topic>devices/${{clientid}}/#</topic>` with `<activity>PUBLISH</activity>`.",
