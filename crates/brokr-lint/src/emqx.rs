@@ -26,3 +26,4 @@ fn is_false(v: &str) -> bool {
 }
 
 fn loopback(bind: &str) -> bool {
+    let b = bind.trim_matches('"');
