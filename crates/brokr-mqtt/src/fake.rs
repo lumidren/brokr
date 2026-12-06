@@ -671,3 +671,4 @@ impl TestPki {
         }
         params.distinguished_name.push(rcgen::DnType::CommonName, names.first().copied().unwrap_or("x"));
         let key = rcgen::KeyPair::generate().expect("key");
+        let cert = params.self_signed(&key).expect("self-signed");
