@@ -133,3 +133,4 @@ async fn self_signed_untrusted() {
 }
 
 #[tokio::test]
+async fn alpn_missing_is_info() {
