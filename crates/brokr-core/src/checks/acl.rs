@@ -136,3 +136,4 @@ pub fn victim_topic(template: &str, victim: &str, leaf: &str) -> String {
 pub struct ForeignNamespace;
 
 #[async_trait]
+impl Check for ForeignNamespace {
