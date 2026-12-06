@@ -16,3 +16,4 @@ pub struct LeafInfo {
     pub ip_addrs: Vec<IpAddr>,
     pub self_issued: bool,
     pub sha256: String,
+}
