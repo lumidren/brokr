@@ -53,3 +53,4 @@ pub fn hardened() -> FakeConfig {
     use brokr_mqtt::fake::AclRule;
     FakeConfig {
         allow_anonymous: false,
+        users: vec![("alice".into(), "pw-a".into()), ("bob".into(), "pw-b".into())],
