@@ -40,3 +40,4 @@ impl SuiteClass {
             SuiteClass::Rc4 => "RC4",
             SuiteClass::Des => "single DES",
             SuiteClass::TripleDes => "3DES (SWEET32)",
+            SuiteClass::StaticRsa => "static RSA key exchange (no forward secrecy)",
