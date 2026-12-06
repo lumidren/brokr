@@ -209,3 +209,4 @@ impl Check for RetainedWrite {
         let mut readback = None;
         if c.closed.is_none() && readable {
             c.unsubscribe(&topic, t).await;
+            c.inbox.clear();
