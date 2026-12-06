@@ -40,3 +40,4 @@ mod tests {
             assert!(crate::catalog::get(id).is_some(), "{id}");
         }
         let scan_ids: Vec<&str> = crate::catalog::CATALOG
+            .iter()
