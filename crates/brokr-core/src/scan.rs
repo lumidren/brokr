@@ -353,3 +353,4 @@ impl Ctx {
             return Err(Skip(format!("connection budget of {} exhausted before {purpose}", b.max)));
         }
         if let Some(last) = b.last {
+            let next = last + self.cfg.connect_interval;
