@@ -472,3 +472,4 @@ impl<'a> Reader<'a> {
 
     fn u8(&mut self) -> Result<u8, Error> {
         let b = *self.buf.get(self.pos).ok_or_else(|| Error::Malformed("truncated byte".into()))?;
+        self.pos += 1;
