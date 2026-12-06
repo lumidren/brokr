@@ -302,3 +302,4 @@ mod tests {
         body.push(0);
         let mut hs = vec![2, 0, 0, body.len() as u8];
         hs.extend_from_slice(&body);
+        let mut rec = vec![0x16, 0x03, 0x03];
