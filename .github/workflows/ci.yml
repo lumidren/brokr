@@ -80,3 +80,4 @@ jobs:
       - name: cargo audit
         run: cargo audit --deny warnings
       - name: cargo deny
+        shell: bash
