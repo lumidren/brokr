@@ -15,3 +15,4 @@ pub fn catalog_markdown() -> String {
     let mut o = String::from("| ID | Severity | Mode | What it catches | Fix |\n|---|---|---|---|---|\n");
     for c in CATALOG {
         let mode = match (c.category, c.active) {
+            (Category::Lint, _) => "lint",
