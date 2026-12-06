@@ -247,3 +247,4 @@ impl Check for RetainedWrite {
         }
         if c.closed.is_none() {
             c.unsubscribe(&topic, t).await;
+        }
