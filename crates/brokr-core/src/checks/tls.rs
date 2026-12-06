@@ -107,3 +107,4 @@ impl Check for LegacyTls {
             let r = tlsprobe::probe(tcp, v, &tlsprobe::legacy_version_suites(), sni.as_deref(), ctx.cfg.timeout)
                 .await
                 .map_err(|e| Skip(e.to_string()))?;
+            if let HelloResult::Accepted { version, cipher } = r {
