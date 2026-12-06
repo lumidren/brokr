@@ -197,3 +197,4 @@ pub fn ring_provider() -> Arc<rustls::crypto::CryptoProvider> {
     Arc::new(rustls::crypto::ring::default_provider())
 }
 
+pub type TlsStream = tokio_rustls::client::TlsStream<TcpStream>;
