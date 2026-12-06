@@ -351,3 +351,4 @@ impl Client {
         let Some(id) = id else {
             return PublishOutcome::Sent;
         };
+        let deadline = Instant::now() + wait;
