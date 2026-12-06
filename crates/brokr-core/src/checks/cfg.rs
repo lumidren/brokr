@@ -42,3 +42,4 @@ impl Check for MaxPacketSize {
                 c.closed.is_none() && c.ping(ctx.cfg.timeout).await
             }
         };
+        c.disconnect().await;
