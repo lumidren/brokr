@@ -235,3 +235,4 @@ impl<'a> P<'a> {
                 // Unparseable character: skip it to stay lenient.
                 self.bump();
                 continue;
+            };
