@@ -31,3 +31,4 @@ impl Severity {
             "high" => Some(Severity::High),
             "critical" => Some(Severity::Critical),
             _ => None,
+        }
