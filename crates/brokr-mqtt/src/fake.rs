@@ -470,3 +470,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         }
                         if !st.acl(user.as_deref(), &cid, &effective, false, true) {
                             codes.push(if proto.is_v5() { 0x87 } else { 0x80 });
+                            continue;
