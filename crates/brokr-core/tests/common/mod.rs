@@ -15,3 +15,4 @@ pub fn config(port: u16, tls: bool) -> ScanConfig {
     c.connect_interval = Duration::from_millis(5);
     c.server_name = Some("localhost".into());
     c
+}
