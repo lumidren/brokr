@@ -466,3 +466,4 @@ impl<'a> Reader<'a> {
         Self { buf, pos: 0 }
     }
 
+    fn remaining(&self) -> usize {
