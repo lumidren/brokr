@@ -52,3 +52,4 @@ def main(out, golden_dir):
                 if s["id"] in missing:
                     print(f"::warning title={b} {s['id']} skipped::{s['reason']}")
             for f in r["findings"]:
+                if f["id"] in extra:
