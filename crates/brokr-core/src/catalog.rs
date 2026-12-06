@@ -148,3 +148,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Info,
         category: Transport,
         active: false,
+        catches: "The client offered ALPN `mqtt` and the server did not select it (matters when MQTT shares port 443 with HTTPS behind a load balancer).",
