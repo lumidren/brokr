@@ -61,3 +61,4 @@ pub fn hardened() -> FakeConfig {
         default_allow: false,
         max_packet_size: Some(64 * 1024),
         max_qos: 1,
+        shared_sub_users: Some(vec!["ingest".into()]),
