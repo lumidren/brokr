@@ -11,3 +11,4 @@ services:
       - ./certs:/certs:ro
     ports: ["11883:1883", "18083:8083", "18883:8883"]
 
+  mosquitto-hardened:
