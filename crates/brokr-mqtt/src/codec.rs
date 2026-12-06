@@ -878,3 +878,4 @@ mod tests {
 
     #[test]
     fn rejects_oversized_and_truncated() {
+        let big = encode(
