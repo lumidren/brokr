@@ -93,3 +93,4 @@ jobs:
   # upload the SARIF to code scanning (the alerts are the lab's intentional misconfigurations).
   action:
     if: github.event_name == 'push'
+    runs-on: ubuntu-latest
