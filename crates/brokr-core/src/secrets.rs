@@ -135,3 +135,4 @@ mod tests {
         assert!(scan(jwt).iter().any(|h| h.kind == "JSON web token"));
     }
 
+    #[test]
