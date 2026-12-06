@@ -478,3 +478,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     }
                     send(&tx, Packet::SubAck(SubAck { packet_id: s.packet_id, properties: Properties::new(), codes }));
                     if let Some(sess) = st.sessions.lock().unwrap().get_mut(&cid) {
+                        sess.subs.extend(granted.iter().cloned());
