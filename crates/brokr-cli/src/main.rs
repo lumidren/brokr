@@ -350,3 +350,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.only = a.only.clone();
     c.skip = a.skip.clone();
     Ok(c)
+}
