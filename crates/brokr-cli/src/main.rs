@@ -71,3 +71,4 @@ struct OutputArgs {
     no_color: bool,
     /// Also write the report in another format, e.g. --write sarif=brokr.sarif (repeatable).
     #[arg(long, value_name = "FORMAT=PATH")]
+    write: Vec<String>,
