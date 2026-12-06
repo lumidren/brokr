@@ -4,3 +4,4 @@
 //! optional client-id binding, ACLs with `%u`/`%c` patterns, takeover rules, retained messages,
 //! `$SYS` version, shared subscriptions, a maximum packet size, a maximum QoS, TLS with optional
 //! client certificates, and canned answers to legacy ClientHello probes.
+
