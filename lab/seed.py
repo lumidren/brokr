@@ -78,3 +78,4 @@ def main():
     payload = s(a.client_id.encode())
     if a.user:
         flags |= 0x80
+        payload += s(a.user.encode())
