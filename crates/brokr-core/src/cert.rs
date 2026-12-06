@@ -44,3 +44,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
         not_after: cert.validity().not_after.timestamp(),
         dns_names,
         ip_addrs,
+        self_issued: cert.subject().as_raw() == cert.issuer().as_raw(),
