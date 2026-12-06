@@ -527,3 +527,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         0
                     };
                     if allowed {
+                        if p.retain {
