@@ -310,3 +310,4 @@ impl<'a> P<'a> {
 
 pub fn parse(text: &str) -> Doc {
     let mut doc = Doc::default();
+    let mut p = P { s: text.as_bytes(), i: 0, line: 1 };
