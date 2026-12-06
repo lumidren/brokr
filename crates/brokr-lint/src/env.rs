@@ -105,3 +105,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
             let value = if val.starts_with('[') && val.ends_with(']') {
                 Value::List(
                     val[1..val.len() - 1]
+                        .split(',')
