@@ -49,3 +49,4 @@ impl Check for MaxPacketSize {
             _ => "MQTT 3.1.1 has no Maximum Packet Size property".into(),
         };
         if !accepted {
+            return Ok(vec![]);
