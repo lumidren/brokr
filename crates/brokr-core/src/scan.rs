@@ -418,3 +418,4 @@ impl Ctx {
             }
             Err((e, None)) => return Err(e),
         };
+        let mut opts = ConnectOptions::new(self.cfg.protocol, client_id);
