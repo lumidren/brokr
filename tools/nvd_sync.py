@@ -79,3 +79,4 @@ def build():
     for key, (kw, prefixes) in PRODUCTS.items():
         entries = []
         for cve in fetch(kw):
+            rs = ranges(cve, prefixes)
