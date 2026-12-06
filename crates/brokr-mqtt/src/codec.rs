@@ -749,3 +749,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x86 => "bad user name or password",
         0x87 => "not authorized",
         0x88 => "server unavailable",
+        0x89 => "server busy",
