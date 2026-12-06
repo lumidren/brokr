@@ -252,3 +252,4 @@ mod tests {
         assert_eq!(detect(Path::new("x.conf"), "listener 1883\nallow_anonymous false"), Some(Kind::Mosquitto));
         assert_eq!(detect(Path::new("acl"), "user a\ntopic read x"), Some(Kind::MosquittoAcl));
         assert_eq!(detect(Path::new("acl.conf"), "%% c\n{allow, all}.\n"), Some(Kind::EmqxAcl));
+        assert_eq!(detect(Path::new("docker-compose.yml"), "services: {}"), Some(Kind::Env));
