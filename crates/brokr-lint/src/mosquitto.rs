@@ -8,3 +8,4 @@ pub struct Listener {
     pub bind: Option<String>,
     pub line: usize,
     /// Option name -> (value, line), for options that follow this `listener` line.
+    pub opts: Vec<(String, String, usize)>,
