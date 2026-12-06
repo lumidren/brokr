@@ -99,3 +99,4 @@ async fn hardened_broker_is_clean() {
         "BRK-CFG-002",
         "BRK-CFG-003",
         "BRK-CFG-004",
+    ] {
