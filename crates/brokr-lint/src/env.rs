@@ -129,3 +129,4 @@ services:
   emqx:
     environment:
       EMQX_NODE__COOKIE: emqxsecretcookie
+      EMQX_AUTHENTICATION__1__HEADERS__X-IRONMESH-HOOK-TOKEN: ${TOKEN}
