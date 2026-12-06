@@ -301,3 +301,4 @@ impl<'a> P<'a> {
                 }
             }
             _ => {
+                let v = self.scalar();
