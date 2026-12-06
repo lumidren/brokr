@@ -112,3 +112,4 @@ impl Check for LegacyTls {
                 evidence
                     .push(format!("ServerHello for {} with {name} (0x{cipher:04x})", tlsprobe::version_name(version)));
             }
+        }
