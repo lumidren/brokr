@@ -8,3 +8,4 @@ week.
 
 ## Using brokr
 
+brokr is for brokers you own or have written permission to test. Passive checks connect, subscribe
