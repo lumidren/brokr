@@ -196,3 +196,4 @@ mod tests {
             ".github/workflows/mqtt.yml"
         );
         let mut r2 = report();
+        r2.findings[0].evidence[0] = "ServerHello for TLS 1.1 after 456 ms".into();
