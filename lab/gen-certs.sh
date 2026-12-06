@@ -36,3 +36,4 @@ openssl req -x509 -newkey rsa:2048 -nodes -sha256 -days 90 \
   -keyout bad-server.key -out bad-server.pem -subj "/CN=wrong.example" \
   -addext "subjectAltName=DNS:wrong.example" 2>/dev/null
 
+# Brokers run as unprivileged users inside their containers; lab keys only.
