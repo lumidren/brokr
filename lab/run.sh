@@ -95,3 +95,4 @@ for p in 28883 48883; do
   seed_tls "$p" config/alice "$CONFIG"
   seed_tls "$p" site/3/wifi "$SECRET" # present but unreadable for alice
 done
+echo "::endgroup::"
