@@ -168,3 +168,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Remove `extensions/hivemq-allow-all-extension` and install an authentication extension such as File RBAC.",
         references: &[CWE306, EMQX_AUTHN, HIVEMQ_CE, HIVEMQ_RBAC],
     },
+    CheckInfo {
