@@ -61,3 +61,4 @@ pub fn render(r: &Report) -> String {
     }
     let count = |s: Severity| r.findings.iter().filter(|f| f.severity == s).count();
     let _ = writeln!(
+        o,
