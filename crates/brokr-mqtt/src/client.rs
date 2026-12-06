@@ -341,3 +341,4 @@ impl Client {
             qos,
             retain,
             topic: topic.to_string(),
+            packet_id: id,
