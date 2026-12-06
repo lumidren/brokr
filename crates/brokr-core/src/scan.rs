@@ -205,3 +205,4 @@ impl ScanConfig {
 pub enum CertSel {
     None,
     /// Identity 1 (`--cert`).
+    One,
