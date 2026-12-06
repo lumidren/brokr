@@ -208,3 +208,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
     assert!(r.notes.iter().any(|n| n.contains("rewritten to identity 1's own id")), "{:?}", r.notes);
 }
 
+#[tokio::test]
