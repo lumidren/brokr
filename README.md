@@ -209,3 +209,4 @@ steps:
     env: { BROKR_PASSWORD: "${{ secrets.BROKR_PASSWORD }}" }
     with:
       target: mqtts://broker.example.com:8883
+      args: --ca ci/ca.pem --username ci-probe --password-env BROKR_PASSWORD
