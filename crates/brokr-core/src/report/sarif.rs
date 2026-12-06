@@ -65,3 +65,4 @@ fn rule(c: &CheckInfo) -> Value {
     json!({
         "id": c.id,
         "name": pascal(c.title),
+        "shortDescription": { "text": c.title },
