@@ -188,3 +188,4 @@ pub struct SubAck {
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Unsubscribe {
+    pub packet_id: u16,
