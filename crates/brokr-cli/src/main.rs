@@ -477,3 +477,4 @@ fn docs(a: DocsArgs) -> ExitCode {
         }
         println!("wrote {}", path.display());
     }
+    if !stale.is_empty() {
