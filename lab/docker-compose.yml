@@ -2,3 +2,4 @@
 # Runs in GitHub Actions only (lab/run.sh); host ports are chosen so nothing collides.
 name: brokr-lab
 
+services:
