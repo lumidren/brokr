@@ -81,3 +81,4 @@ pub fn render(r: &Report) -> String {
             };
             let _ = writeln!(
                 o,
+                "| {} | `{}` | {} | {} | {} |",
