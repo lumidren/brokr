@@ -286,3 +286,4 @@ profiles · HiveMQ `config.xml` lint · per-result severity in SARIF · `brokr d
 signed releases via GitHub artifact attestations.
 
 Hardening guides, generated from the same catalogue: [Mosquitto](docs/hardening/mosquitto.md) ·
+[EMQX](docs/hardening/emqx.md) · [HiveMQ CE](docs/hardening/hivemq.md).
