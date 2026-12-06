@@ -13,3 +13,4 @@ use std::path::{Path, PathBuf};
 use std::time::Instant;
 
 use brokr_core::catalog::{Category, CATALOG};
+use brokr_core::{Finding, Report, Skipped};
