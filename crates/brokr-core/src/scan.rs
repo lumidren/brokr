@@ -195,3 +195,4 @@ impl ScanConfig {
         self.server_name.clone().unwrap_or_else(|| self.target.host.clone())
     }
 
+    pub fn has_client_cert(&self) -> bool {
