@@ -33,3 +33,4 @@ struct Cli {
     #[command(subcommand)]
     cmd: Cmd,
 }
+
