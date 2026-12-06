@@ -168,3 +168,4 @@ and CI fails if they drift.
 
 ## 🧪 The lab doesn't lie
 
+Every push spins up **five real brokers** in GitHub Actions: deliberately broken Mosquitto and EMQX,
