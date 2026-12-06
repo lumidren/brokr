@@ -103,3 +103,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         for (k, (_, line)) in doc.matching(&format!("listeners.{kind}.*.*")) {
             let parent = k.rsplit_once('.').map(|x| x.0.to_string()).unwrap_or_default();
             if !names.iter().any(|(n, _)| *n == parent) {
+                names.push((parent, *line));
