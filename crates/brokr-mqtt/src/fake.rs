@@ -480,3 +480,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     if let Some(sess) = st.sessions.lock().unwrap().get_mut(&cid) {
                         sess.subs.extend(granted.iter().cloned());
                     }
+                    let retained: Vec<(String, Vec<u8>)> = st
