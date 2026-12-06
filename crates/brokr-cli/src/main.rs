@@ -380,3 +380,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
     let color = fmt == Format::Table
         && o.output.is_none()
         && !o.no_color
+        && std::env::var_os("NO_COLOR").is_none()
