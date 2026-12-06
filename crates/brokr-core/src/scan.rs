@@ -325,3 +325,4 @@ impl Ctx {
     pub fn new(cfg: ScanConfig) -> Ctx {
         let max = cfg.max_connections.clamp(1, MAX_CONNECTIONS);
         Ctx {
+            cfg,
