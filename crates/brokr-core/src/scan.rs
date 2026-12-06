@@ -634,3 +634,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
     let selected = |id: &str| {
         (ctx.cfg.only.is_empty() || ctx.cfg.only.iter().any(|p| crate::catalog::id_matches(p, id)))
             && !ctx.cfg.skip.iter().any(|p| crate::catalog::id_matches(p, id))
+    };
