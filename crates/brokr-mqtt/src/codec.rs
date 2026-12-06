@@ -716,3 +716,4 @@ pub fn decode(buf: &[u8], proto: Protocol, max_len: usize) -> Result<Option<(Pac
     if buf.len() < hdr + len {
         return Ok(None);
     }
+    let p = decode_packet(first, &buf[hdr..hdr + len], proto)?;
