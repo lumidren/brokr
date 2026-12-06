@@ -846,3 +846,4 @@ mod tests {
                 Packet::Publish(Publish {
                     dup: false,
                     qos: 1,
+                    retain: true,
