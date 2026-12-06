@@ -12,3 +12,4 @@ fn esc(s: &str) -> String {
 
 /// The check catalogue as a Markdown table (README).
 pub fn catalog_markdown() -> String {
+    let mut o = String::from("| ID | Severity | Mode | What it catches | Fix |\n|---|---|---|---|---|\n");
