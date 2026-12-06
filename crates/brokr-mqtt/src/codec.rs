@@ -704,3 +704,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
 /// Try to decode one packet from the front of `buf`.
 ///
 /// Returns `Ok(None)` when more bytes are needed, or `(packet, consumed)` on success. Packets
+/// larger than `max_len` are rejected so a hostile broker cannot make the auditor buffer
