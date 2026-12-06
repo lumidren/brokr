@@ -104,3 +104,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     }
     if text.contains('{') && (text.contains('=') || text.contains(':')) {
         return Some(Kind::Emqx);
+    }
