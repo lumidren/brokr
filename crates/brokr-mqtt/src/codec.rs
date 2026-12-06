@@ -92,3 +92,4 @@ impl Properties {
     /// Numeric value of a byte / u16 / u32 / varint property.
     pub fn num(&self, id: u8) -> Option<u32> {
         match self.get(id)? {
+            PropValue::Byte(b) => Some(u32::from(*b)),
