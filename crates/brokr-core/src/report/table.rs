@@ -70,3 +70,4 @@ pub fn render(r: &Report, color: bool) -> String {
         for s in &r.skipped {
             let _ = writeln!(o, "  {:<13} {}", s.id, s.reason);
         }
+    }
