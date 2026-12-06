@@ -466,3 +466,4 @@ impl Ctx {
                 }
                 Ok(probe)
             })
+            .await;
