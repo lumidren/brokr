@@ -63,3 +63,4 @@ pub fn cmp_versions(a: &str, b: &str) -> Ordering {
     };
     let (pa, pb) = (parts(a), parts(b));
     for i in 0..pa.len().max(pb.len()) {
+        let x = pa.get(i).cloned().unwrap_or((0, String::new()));
