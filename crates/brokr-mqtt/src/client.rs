@@ -100,3 +100,4 @@ fn codes_text(code: u8, proto: Protocol) -> &'static str {
             0x80 => "failure",
             _ => "unknown",
         };
+    }
