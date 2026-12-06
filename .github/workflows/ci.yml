@@ -116,3 +116,28 @@ jobs:
           print(f"::notice::action produced {n} SARIF results")
           assert n > 10, n
           PY
+
+  # Integration lab: Mosquitto (bad, hardened), EMQX 5.8 (bad, hardened) and HiveMQ CE in Docker.
+  # Hardened brokers must have zero high findings; every broker must match lab/golden/*.json.
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --locked --release -p brokr-cli
+      - name: lab
+        run: bash lab/run.sh
+        env:
+          BROKR: target/release/brokr
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab-results
+          path: |
+            lab/out/*.json
+            lab/out/*.sarif
+            lab/out/*.md
+            lab/out/*.txt
+          if-no-files-found: ignore
