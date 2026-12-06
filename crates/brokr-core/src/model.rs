@@ -71,3 +71,4 @@ impl Finding {
             severity: info.severity,
             evidence: Vec::new(),
             remediation: info.fix.to_string(),
+            references: info.references.iter().map(|s| s.to_string()).collect(),
