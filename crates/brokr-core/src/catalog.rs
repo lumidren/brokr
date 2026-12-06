@@ -377,3 +377,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "`<protocols>` with TLSv1.3 and TLSv1.2 only.",
         references: &[RFC8996],
     },
+    CheckInfo {
