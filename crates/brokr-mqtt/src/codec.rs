@@ -815,3 +815,4 @@ mod tests {
                     keep_alive: 30,
                     username: Some("u".into()),
                     password: Some(b"p".to_vec()),
+                    will: None,
