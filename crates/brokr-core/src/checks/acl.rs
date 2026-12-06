@@ -132,3 +132,4 @@ pub fn victim_topic(template: &str, victim: &str, leaf: &str) -> String {
     levels.join("/")
 }
 
+/// BRK-ACL-003: publish into another client's namespace.
