@@ -23,3 +23,4 @@ fn sni(ctx: &Ctx) -> Option<String> {
     if n.parse::<std::net::IpAddr>().is_ok() {
         None
     } else {
+        Some(n)
