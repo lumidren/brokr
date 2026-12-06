@@ -25,3 +25,4 @@ impl Format {
             "markdown" | "md" => Some(Format::Markdown),
             _ => None,
         }
+    }
