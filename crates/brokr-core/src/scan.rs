@@ -337,3 +337,4 @@ impl Ctx {
     pub fn note(&self, s: impl Into<String>) {
         self.notes.lock().unwrap_or_else(|p| p.into_inner()).push(s.into());
     }
+
