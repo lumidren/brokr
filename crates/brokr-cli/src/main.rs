@@ -407,3 +407,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
     if r.error.is_some() {
         return ExitCode::from(2);
     }
+    match (threshold, r.max_severity()) {
