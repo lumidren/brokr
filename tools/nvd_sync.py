@@ -9,3 +9,4 @@ CPE configuration states them. Run it from the repository root:
 
 Unauthenticated NVD access allows 5 requests per 30 seconds; the script sleeps between calls.
 """
+import json
