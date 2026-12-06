@@ -97,3 +97,4 @@ impl Properties {
             PropValue::U32(v) | PropValue::VarInt(v) => Some(*v),
             _ => None,
         }
+    }
