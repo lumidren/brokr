@@ -33,3 +33,4 @@ pub struct AclRule {
     pub write: bool,
 }
 
+impl AclRule {
