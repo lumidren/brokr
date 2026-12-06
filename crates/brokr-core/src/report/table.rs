@@ -53,3 +53,4 @@ pub fn render(r: &Report, color: bool) -> String {
         let _ = writeln!(o, "          {} {}", paint("fix:", "32", color), f.remediation);
         o.push('\n');
     }
+    let count = |s: Severity| r.findings.iter().filter(|f| f.severity == s).count();
