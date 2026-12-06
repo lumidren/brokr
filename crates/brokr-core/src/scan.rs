@@ -275,3 +275,4 @@ impl ConnectSummary {
 #[derive(Debug, Clone)]
 pub struct AnonProbe {
     pub handshake: Option<HandshakeInfo>,
+    pub tls_error: Option<String>,
