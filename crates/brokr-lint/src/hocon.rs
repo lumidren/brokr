@@ -52,3 +52,4 @@ impl Doc {
         let p = format!("{prefix}.");
         self.entries.keys().any(|k| k == prefix || k.starts_with(&p))
     }
+
