@@ -68,3 +68,4 @@ jobs:
           path: dist/brokr-${{ matrix.target }}.${{ matrix.ext }}
           if-no-files-found: error
 
+  publish:
