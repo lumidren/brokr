@@ -459,3 +459,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
 struct Reader<'a> {
     buf: &'a [u8],
     pos: usize,
+}
