@@ -66,3 +66,4 @@ def main(out, golden_dir):
           "|---|---|---|---|---|---|---|---|---|---|"]
     for row in rows:
         md.append("| `{}` | {} | {} | {} | {} | {} | {} | {} | {} | {:.1f} s |".format(*row))
+    text = "\n".join(md) + "\n"
