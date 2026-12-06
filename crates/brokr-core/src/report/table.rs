@@ -49,3 +49,4 @@ pub fn render(r: &Report, color: bool) -> String {
         );
         for e in &f.evidence {
             let _ = writeln!(o, "          - {e}");
+        }
