@@ -324,3 +324,4 @@ mod tests {
         let d = parse(
             r#"
 node {
+  name = "emqx@127.0.0.1"
