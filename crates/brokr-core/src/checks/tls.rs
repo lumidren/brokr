@@ -114,3 +114,4 @@ impl Check for LegacyTls {
             }
         }
         if evidence.is_empty() {
+            return Ok(vec![]);
