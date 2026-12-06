@@ -319,3 +319,4 @@ pub fn parse(text: &str) -> Doc {
 mod tests {
     use super::*;
 
+    #[test]
