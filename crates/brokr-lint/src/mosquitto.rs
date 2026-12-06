@@ -333,3 +333,4 @@ mod tests {
         assert!(plain[0].evidence[0].starts_with("`max_qos` above the first `listener` line"));
         assert_eq!(plain[0].location.as_ref().unwrap().line, 2);
         // Without any explicit listener Mosquitto 2 is local-only: nothing to report.
+        assert!(lint("max_qos 1\nmax_packet_size 1024\n", "m.conf", None).iter().all(|x| x.id != "BRK-LINT-004"));
