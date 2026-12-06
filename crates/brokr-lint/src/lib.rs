@@ -257,3 +257,4 @@ mod tests {
     }
 
     #[test]
+    fn emqx_conf_follows_its_acl_file() {
