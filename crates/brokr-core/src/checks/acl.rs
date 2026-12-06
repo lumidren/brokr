@@ -131,3 +131,4 @@ pub fn victim_topic(template: &str, victim: &str, leaf: &str) -> String {
     levels.push(leaf.to_string());
     levels.join("/")
 }
+
