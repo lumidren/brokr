@@ -83,3 +83,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             }
             if !verify_ok || !fail_ok {
                 let mut f = Finding::new("BRK-LINT-002");
+                f = f.evidence(match verify {
