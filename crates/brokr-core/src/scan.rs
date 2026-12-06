@@ -454,3 +454,4 @@ impl Ctx {
                     tls_error: if tls_failed {
                         match &s.outcome {
                             ConnectSummary::Closed(r) => Some(r.clone()),
+                            _ => None,
