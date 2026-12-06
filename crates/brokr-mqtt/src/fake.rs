@@ -195,3 +195,4 @@ fn server_config(t: &FakeTls) -> ServerConfig {
         .expect("versions");
     let builder = match &t.client_ca {
         Some(cas) => {
+            let mut roots = RootCertStore::empty();
