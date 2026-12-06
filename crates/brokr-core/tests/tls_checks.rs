@@ -70,3 +70,4 @@ async fn legacy_versions_and_weak_suites() {
 }
 
 #[tokio::test]
+async fn static_rsa_only_is_medium() {
