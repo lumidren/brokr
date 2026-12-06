@@ -96,3 +96,4 @@ pub const SUITES: &[(u16, &str, SuiteClass)] = &[
 
 pub fn suite_info(id: u16) -> Option<(&'static str, SuiteClass)> {
     SUITES.iter().find(|(i, _, _)| *i == id).map(|(_, n, c)| (*n, *c))
+}
