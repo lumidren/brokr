@@ -66,3 +66,4 @@ async fn open_broker_trips_every_check() {
     assert!(v.evidence[0].contains("mosquitto 2.0.15"));
     assert!(v.evidence.iter().any(|e| e.contains("CVE-2023-28366")));
     assert!(v.severity >= Severity::High);
+
