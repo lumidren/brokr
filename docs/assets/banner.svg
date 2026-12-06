@@ -34,3 +34,4 @@
   <text x="1166" y="35" text-anchor="end" class="mono dim">~/brokr — zsh</text>
 
   <g class="a1"><text x="56" y="92" class="mono prompt">$ brokr scan mqtts://your-broker:8883 --i-am-authorized</text></g>
+  <g class="a2"><text x="50" y="182" class="mono name">brokr<tspan class="cursor" fill="#38BDAE">_</tspan></text></g>
