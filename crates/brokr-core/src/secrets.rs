@@ -109,3 +109,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
         if classes.iter().filter(|x| **x).count() >= 3 && entropy(t) >= 4.3 {
             hits.push(SecretHit { kind: "high-entropy string", severity: Severity::Medium, redacted: redact(t) });
         }
+    }
