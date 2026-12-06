@@ -76,3 +76,4 @@ def ranges(cve, prefixes):
 
 def build():
     products = {}
+    for key, (kw, prefixes) in PRODUCTS.items():
