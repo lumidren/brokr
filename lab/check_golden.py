@@ -71,3 +71,4 @@ def main(out, golden_dir):
         f.write(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+            f.write("## brokr lab\n\n" + text)
