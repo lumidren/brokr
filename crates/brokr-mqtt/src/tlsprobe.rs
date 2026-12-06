@@ -310,3 +310,4 @@ mod tests {
 
     #[test]
     fn parses_server_hello_and_alert() {
+        let sh = server_hello(TLS11, 0xC013);
