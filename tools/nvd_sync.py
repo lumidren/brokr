@@ -75,3 +75,4 @@ def ranges(cve, prefixes):
 
 
 def build():
+    products = {}
