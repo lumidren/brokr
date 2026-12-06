@@ -268,3 +268,4 @@ impl<'a> P<'a> {
                 self.bump();
                 let mut scalars = Vec::new();
                 let mut index = 0;
+                loop {
