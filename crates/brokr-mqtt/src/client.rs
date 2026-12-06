@@ -155,3 +155,4 @@ impl Client {
     ) -> (Option<Client>, ConnectOutcome) {
         let mut c = Client {
             stream,
+            proto: opts.protocol,
