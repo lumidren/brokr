@@ -220,3 +220,4 @@ async fn serve_tls(st: Arc<State>, mut tcp: TcpStream, acc: TlsAcceptor) {
     if let Some((version, suites)) = parse_client_hello(&peek[..n]) {
         let tls = st.cfg.tls.as_ref().expect("tls");
         let legacy = version < tlsprobe::TLS12 || suites.iter().all(|s| tlsprobe::suite_info(*s).is_some());
+        if legacy {
