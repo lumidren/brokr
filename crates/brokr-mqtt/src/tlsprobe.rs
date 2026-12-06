@@ -312,3 +312,4 @@ mod tests {
     fn parses_server_hello_and_alert() {
         let sh = server_hello(TLS11, 0xC013);
         assert_eq!(parse_server_flight(&sh, TLS11), Some(HelloResult::Accepted { version: TLS11, cipher: 0xC013 }));
+        assert!(matches!(parse_server_flight(&sh, TLS10), Some(HelloResult::Rejected(_))));
