@@ -76,3 +76,4 @@ impl SubscribeOutcome {
     pub fn granted(&self) -> bool {
         matches!(self, SubscribeOutcome::Acked(s) if !s.codes.is_empty() && s.codes.iter().all(|c| *c < 0x80))
     }
+
