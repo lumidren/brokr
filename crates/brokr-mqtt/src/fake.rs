@@ -637,3 +637,4 @@ impl TestPki {
         let mut params =
             rcgen::CertificateParams::new(names.iter().map(|s| s.to_string()).collect::<Vec<_>>()).expect("params");
         params.distinguished_name.push(rcgen::DnType::CommonName, names.first().copied().unwrap_or("client"));
+        let now = time::OffsetDateTime::now_utc();
