@@ -3,3 +3,4 @@
 //!
 //! Safety properties enforced here rather than in individual checks:
 //! * at most [`MAX_CONNECTIONS`] TCP connections per scan, opened no faster than the rate limit;
+//! * active checks only run with `authorized = true` (CLI: `--i-am-authorized`);
