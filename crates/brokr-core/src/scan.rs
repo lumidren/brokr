@@ -579,3 +579,4 @@ impl Ctx {
             let o = sub!(topic.as_str(), 2);
             Some((topic, o))
         } else {
+            None
