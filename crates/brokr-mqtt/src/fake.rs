@@ -44,3 +44,4 @@ impl AclRule {
 pub struct FakeTls {
     pub chain: Vec<CertificateDer<'static>>,
     pub key: Arc<PrivateKeyDer<'static>>,
+    /// When set, client certificates issued by these CAs are required.
