@@ -101,3 +101,4 @@ struct RecordingVerifier {
     record: Arc<Mutex<Record>>,
 }
 
+impl ServerCertVerifier for RecordingVerifier {
