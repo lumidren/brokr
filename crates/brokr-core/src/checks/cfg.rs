@@ -153,3 +153,4 @@ impl Check for RetainedSecrets {
         let total = evidence.len();
         evidence.truncate(10);
         if total > 10 {
+            evidence.push(format!("... and {} more", total - 10));
