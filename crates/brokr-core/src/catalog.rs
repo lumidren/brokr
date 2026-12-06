@@ -386,3 +386,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "An `EMQX_...` override whose name contains characters other than letters, digits and `_` (e.g. `..._HEADERS__X-API-TOKEN`). Shells and container runtimes do not pass it, so EMQX silently keeps the file value.",
         fix: "Override the whole map in one valid variable, e.g. `EMQX_AUTHENTICATION__1__HEADERS='{\"content-type\": \"application/json\", \"x-api-token\": \"...\"}'`.",
         mosquitto: "Not applicable.",
+        emqx: "Set the parent map as a HOCON object in a single variable whose name has only `[A-Z0-9_]`.",
