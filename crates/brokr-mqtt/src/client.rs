@@ -366,3 +366,4 @@ impl Client {
                                 Packet::PubComp(c) if c.packet_id == id => break,
                                 Packet::Publish(p) => self.stash(p),
                                 _ => {}
+                            }
