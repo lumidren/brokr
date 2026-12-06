@@ -173,3 +173,4 @@ impl Client {
             will: None,
             properties: opts.properties.clone(),
         });
+        if let Err(e) = c.send(&connect).await {
