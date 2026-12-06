@@ -7,3 +7,4 @@ First release.
 - `brokr scan`: 18 live checks for MQTT brokers (TLS, authentication, authorization, hygiene),
   passive by default, active probes behind `--i-am-authorized`, at most 20 connections per scan,
   credentials withheld over plaintext or unverified TLS unless `--insecure`.
+- `brokr lint`: offline rules for `mosquitto.conf`, Mosquitto ACL files, `emqx.conf`, EMQX
