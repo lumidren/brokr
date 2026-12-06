@@ -90,3 +90,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
     };
     let mut text = format!("{} ({})", f.title, where_);
     for e in &f.evidence {
+        text.push_str("\n- ");
