@@ -128,3 +128,4 @@ async fn self_signed_untrusted() {
     let b = FakeBroker::start(with_tls(TestPki::self_signed(&["localhost"]))).await;
     let r = scan(config(b.port(), true), &["BRK-TLS-005"]).await;
     let f = finding(&r, "BRK-TLS-005");
+    assert_eq!(f.severity, Severity::High);
