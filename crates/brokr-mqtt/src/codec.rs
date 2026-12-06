@@ -783,3 +783,4 @@ mod tests {
     use super::*;
 
     fn roundtrip(p: Packet, proto: Protocol) {
+        let bytes = encode(&p, proto);
