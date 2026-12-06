@@ -129,3 +129,4 @@ struct ScanArgs {
     #[arg(long)]
     client_id2: Option<String>,
     /// Client certificate chain (PEM) of identity 2.
+    #[arg(long)]
