@@ -209,3 +209,4 @@ struct LintArgs {
     /// Also lint the EMQX_* variables of the current environment.
     #[arg(long)]
     env: bool,
+    #[command(flatten)]
