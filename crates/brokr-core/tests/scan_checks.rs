@@ -117,3 +117,4 @@ async fn passive_mode_never_writes() {
         assert!(s.reason.contains("--i-am-authorized"));
     }
     assert_eq!(b.retained(), before);
+    // Without an identity the read checks ran as the anonymous client.
