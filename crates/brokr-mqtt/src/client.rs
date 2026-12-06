@@ -164,3 +164,4 @@ impl Client {
             inbox_limit: 5000,
         };
         let connect = Packet::Connect(Connect {
+            protocol: opts.protocol,
