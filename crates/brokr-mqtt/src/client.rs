@@ -71,3 +71,4 @@ pub enum SubscribeOutcome {
     Timeout,
 }
 
+impl SubscribeOutcome {
