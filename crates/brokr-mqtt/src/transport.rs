@@ -34,3 +34,4 @@ pub enum CertProblem {
     Expired,
     NotYetValid,
     NameMismatch,
+    UnknownIssuer,
