@@ -105,3 +105,4 @@ impl std::fmt::Debug for Identity {
 }
 
 impl Identity {
+    pub fn label(&self) -> String {
