@@ -14,3 +14,4 @@ use regex::Regex;
 use crate::hocon::{Doc, Value};
 
 #[derive(Debug, Clone, PartialEq, Eq)]
+pub struct EnvVar {
