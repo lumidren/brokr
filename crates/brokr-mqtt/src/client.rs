@@ -349,3 +349,4 @@ impl Client {
             return PublishOutcome::Disconnected(self.closed.clone().flatten());
         }
         let Some(id) = id else {
+            return PublishOutcome::Sent;
