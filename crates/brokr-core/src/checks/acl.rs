@@ -168,3 +168,4 @@ impl Check for ForeignNamespace {
                 o.describe(ctx.cfg.protocol)
             ))),
         }
+    }
