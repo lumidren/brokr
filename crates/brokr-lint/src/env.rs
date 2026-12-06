@@ -138,3 +138,4 @@ env:
     value: "public"
   - name: EMQX_AUTHENTICATION__1__HEADERS
     value: '{"x-ironmesh-hook-token": "s3cr3t"}'
+"#;
