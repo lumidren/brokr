@@ -11,3 +11,4 @@ use crate::scan::{CertSel, Check, CheckResult, ConnectSummary, Ctx, Skip};
 /// BRK-AUTH-001: anonymous CONNECT accepted.
 pub struct Anonymous;
 
+#[async_trait]
