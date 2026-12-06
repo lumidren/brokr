@@ -656,3 +656,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
             report.error = Some(e);
         }
     }
+    report.notes.extend(ctx.notes());
