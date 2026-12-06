@@ -424,3 +424,4 @@ impl Client {
                 Ok(Some(Packet::Disconnect(_))) | Ok(None) | Err(_) => return false,
                 Ok(Some(_)) => {}
             }
+        }
