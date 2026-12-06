@@ -133,3 +133,4 @@ impl ServerCertVerifier for RecordingVerifier {
 
     fn verify_tls13_signature(
         &self,
+        message: &[u8],
