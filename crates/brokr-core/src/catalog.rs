@@ -226,3 +226,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Authorization,
         active: true,
+        catches: "With `--namespace-template`: the test identity may publish into the topic namespace of another client (for example `devices/<victim>/cmd`).",
