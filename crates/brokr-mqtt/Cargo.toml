@@ -18,3 +18,4 @@ tokio-rustls.workspace = true
 rustls-pki-types.workspace = true
 webpki-roots.workspace = true
 thiserror.workspace = true
+rcgen = { workspace = true, optional = true }
