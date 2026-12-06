@@ -14,3 +14,4 @@ use crate::Error;
 
 pub const TLS10: u16 = 0x0301;
 pub const TLS11: u16 = 0x0302;
+pub const TLS12: u16 = 0x0303;
