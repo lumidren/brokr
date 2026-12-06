@@ -25,3 +25,4 @@ fn active(mut c: ScanConfig) -> ScanConfig {
     c.authorized = true;
     c.namespace_template = Some("devices/{username}/#".into());
     c.read_only_topic = Some("config/alice".into());
+    c.policy_max_qos = Some(1);
