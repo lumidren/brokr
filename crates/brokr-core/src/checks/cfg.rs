@@ -84,3 +84,4 @@ impl Check for QosPolicy {
             return Err(Skip("runs only with --policy-max-qos".into()));
         };
         let obs = ctx.read_obs().await?;
+        let mut evidence = Vec::new();
