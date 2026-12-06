@@ -136,3 +136,4 @@ impl Check for Takeover {
                         None => "connection closed by the broker".into(),
                     };
                     out.push(
+                        Finding::new(self.id())
