@@ -127,3 +127,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 `EMQX_*` env overrides in `.env`, compose, Kubernetes and Helm files.
 
 <details>
+<summary><b>Full catalogue</b>: all 28 ids with severity and mode</summary>
