@@ -834,3 +834,4 @@ mod tests {
                 .with(prop::USER_PROPERTY, PropValue::Pair("a".into(), "b".into())),
         });
         roundtrip(p.clone(), Protocol::V5);
+        if let Packet::ConnAck(c) = p {
