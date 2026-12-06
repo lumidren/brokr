@@ -498,3 +498,4 @@ impl Ctx {
 
     /// Session for identity 1 (or anonymous when no identity was given and anonymous works).
     pub async fn reader_session(&self, purpose: &str) -> Result<(Session, String), Skip> {
+        match &self.cfg.identity {
