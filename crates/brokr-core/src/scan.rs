@@ -298,3 +298,4 @@ struct Budget {
     last: Option<Instant>,
 }
 
+pub struct Ctx {
