@@ -290,3 +290,4 @@ impl<'a> P<'a> {
                                 self.bump();
                             } else {
                                 scalars.push(v);
+                            }
