@@ -163,3 +163,4 @@ impl ResolvesClientCert for RecordingClientCert {
         // Always true so rustls asks the resolver, which is how a CertificateRequest is observed.
         true
     }
+}
