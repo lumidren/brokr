@@ -86,3 +86,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     if name.starts_with(".env") || name.ends_with(".env") || matches!(ext.as_str(), "yml" | "yaml" | "tpl" | "json") {
         return Some(Kind::Env);
     }
+    if name.contains("emqx") || ext == "hocon" {
