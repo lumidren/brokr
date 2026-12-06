@@ -9,3 +9,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - CVE-2024-3935 (CVSS 6.5, fixed in 2.0.19): https://nvd.nist.gov/vuln/detail/CVE-2024-3935
           - CVE-2023-0809 (CVSS 5.8, fixed in 2.0.16): https://nvd.nist.gov/vuln/detail/CVE-2023-0809
           - CVE-2023-3592 (CVSS 5.8, fixed in 2.0.16): https://nvd.nist.gov/vuln/detail/CVE-2023-3592
+          fix: Hide `$SYS` from clients (BRK-ACL-002) and upgrade to a release without known CVEs.
