@@ -331,3 +331,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Medium,
         category: Lint,
         active: false,
+        catches: "Mosquitto TLS listener without `require_certificate true`; EMQX SSL listener with `verify = verify_none` or without `fail_if_no_peer_cert = true`.",
