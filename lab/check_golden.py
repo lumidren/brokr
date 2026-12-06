@@ -39,3 +39,4 @@ def main(out, golden_dir):
         rows.append((b, len(r["findings"]), high, sev.get("medium", 0), sev.get("low", 0), sev.get("info", 0),
                      len(r["passed"]), len(r["skipped"]), r["connections"], r["duration_ms"] / 1000))
         print(f"::notice title={b} scan::{len(got)} ids: {' '.join(i.replace('BRK-', '') for i in got)} | "
+              f"{r['connections']} connections, {r['duration_ms'] / 1000:.1f}s, high+critical={high}")
