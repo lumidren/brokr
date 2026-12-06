@@ -111,3 +111,4 @@ runs:
         exit 0
 
     - name: Upload SARIF
+      if: ${{ always() && inputs.upload-sarif == 'true' && hashFiles(inputs.sarif) != '' }}
