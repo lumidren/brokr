@@ -46,3 +46,4 @@ def main(out, golden_dir):
             failures.append(f"{b}: {r['connections']} connections (limit 20)")
         if got != want:
             missing = sorted(set(want) - set(got))
+            extra = sorted(set(got) - set(want))
