@@ -47,3 +47,4 @@ def main(out, golden_dir):
         if got != want:
             missing = sorted(set(want) - set(got))
             extra = sorted(set(got) - set(want))
+            failures.append(f"{b}: scan ids differ; missing {missing}, unexpected {extra}")
