@@ -28,3 +28,4 @@ impl Category {
 #[derive(Debug, Clone, Copy)]
 pub struct CheckInfo {
     pub id: &'static str,
+    pub title: &'static str,
