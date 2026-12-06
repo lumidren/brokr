@@ -21,3 +21,4 @@
   <!-- grid: one finding = 36 px, bars start at x=340 -->
   <g stroke="#1F2933" stroke-width="1">
     <line x1="340" y1="62" x2="340" y2="350"/><line x1="520" y1="62" x2="520" y2="350"/>
+    <line x1="700" y1="62" x2="700" y2="350"/><line x1="880" y1="62" x2="880" y2="350"/>
