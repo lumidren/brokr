@@ -412,3 +412,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "Mosquitto without `max_packet_size` (unlimited) or above 1 MiB; EMQX `mqtt.max_packet_size` above 1MB.",
         fix: "Cap the packet size.",
         mosquitto: "`max_packet_size 1048576`.",
+        emqx: "`mqtt.max_packet_size = 1MB`.",
