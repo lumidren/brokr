@@ -477,3 +477,4 @@ mod tests {
             assert!(c.id.starts_with("BRK-"), "{}", c.id);
             assert!(!c.references.is_empty(), "{} has no references", c.id);
             assert!(c.fix.ends_with('.') || c.fix.ends_with('`'), "{} fix", c.id);
+        }
