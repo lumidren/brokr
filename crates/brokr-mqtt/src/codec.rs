@@ -592,3 +592,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
         _ => return Err(Error::Malformed(format!("unsupported protocol {name} level {level}"))),
     };
     let flags = r.u8()?;
+    let keep_alive = r.u16()?;
