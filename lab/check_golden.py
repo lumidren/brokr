@@ -60,3 +60,4 @@ def main(out, golden_dir):
         if "lint" in golden and os.path.exists(lint_path):
             lg = ids(json.load(open(lint_path)))
             if lg != sorted(golden["lint"]):
+                failures.append(f"{b}: lint ids {lg} != golden {sorted(golden['lint'])}")
