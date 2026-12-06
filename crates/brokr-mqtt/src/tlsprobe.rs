@@ -229,3 +229,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
     let version = u16::from_be_bytes([hs[4], hs[5]]);
     let sid_len = usize::from(hs[38]);
     if hs.len() < 39 + sid_len + 2 {
+        return None;
