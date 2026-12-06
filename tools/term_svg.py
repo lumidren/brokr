@@ -47,3 +47,4 @@ def spans(line):
         return f'{html.escape(lead)}<tspan fill="{COLORS[word]}" font-weight="700">{word}</tspan>{body}', len(line)
     if stripped.startswith("- "):
         return f'<tspan class="dim">{html.escape(line)}</tspan>', len(line)
+    if stripped.startswith("fix:"):
