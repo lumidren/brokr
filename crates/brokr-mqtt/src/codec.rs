@@ -708,3 +708,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
 /// unbounded data.
 pub fn decode(buf: &[u8], proto: Protocol, max_len: usize) -> Result<Option<(Packet, usize)>, Error> {
     let Some((first, len, hdr)) = peek_header(buf)? else {
+        return Ok(None);
