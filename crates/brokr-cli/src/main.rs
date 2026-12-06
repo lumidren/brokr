@@ -38,6 +38,10 @@ enum Cmd {
     Scan(Box<ScanArgs>),
     /// List the check catalogue.
     Checks(ChecksArgs),
+    /// Lint Mosquitto / EMQX config files and EMQX_* environment overrides offline.
+    Lint(LintArgs),
+    /// Regenerate the check catalogue and per-broker hardening guides (Markdown).
+    Docs(DocsArgs),
 }
 
 #[derive(Args)]
@@ -188,6 +192,30 @@ struct ScanArgs {
 }
 
 #[derive(Args)]
+struct LintArgs {
+    /// Files: mosquitto.conf, acl files, emqx.conf, acl.conf, .env, compose or Kubernetes YAML.
+    files: Vec<PathBuf>,
+    /// Force the file kind: mosquitto, mosquitto-acl, emqx, emqx-acl, env.
+    #[arg(long)]
+    kind: Option<String>,
+    /// Also lint the EMQX_* variables of the current environment.
+    #[arg(long)]
+    env: bool,
+    #[command(flatten)]
+    out: OutputArgs,
+}
+
+#[derive(Args)]
+struct DocsArgs {
+    /// Output directory.
+    #[arg(long, default_value = "docs")]
+    out: PathBuf,
+    /// Exit 1 if a generated file differs from what is on disk (for CI).
+    #[arg(long)]
+    check: bool,
+}
+
+#[derive(Args)]
 struct ChecksArgs {
     /// Print the catalogue as a Markdown table.
     #[arg(long)]
@@ -207,6 +235,8 @@ fn main() -> ExitCode {
     match cli.cmd {
         Cmd::Scan(a) => rt.block_on(scan(*a)),
         Cmd::Checks(a) => checks(a),
+        Cmd::Lint(a) => lint(a),
+        Cmd::Docs(a) => docs(a),
     }
 }
 
@@ -385,6 +415,51 @@ fn checks(a: ChecksArgs) -> ExitCode {
             if c.active { "active" } else { "passive" },
             c.title
         );
+    }
+    ExitCode::SUCCESS
+}
+
+fn lint(a: LintArgs) -> ExitCode {
+    if a.files.is_empty() && !a.env {
+        return fail("nothing to lint: give files and/or --env");
+    }
+    let kind = match a.kind.as_deref().map(|k| (k, brokr_lint::Kind::parse(k))) {
+        Some((k, None)) => return fail(format!("unknown --kind {k:?}")),
+        Some((_, k)) => k,
+        None => None,
+    };
+    let report = brokr_lint::lint(&a.files, kind, a.env);
+    emit(&report, &a.out)
+}
+
+fn docs(a: DocsArgs) -> ExitCode {
+    let mut files = vec![(a.out.join("checks.md"), brokr_core::report::catalog_markdown())];
+    for b in ["mosquitto", "emqx", "hivemq"] {
+        if let Some(g) = brokr_core::report::hardening_guide(b) {
+            files.push((a.out.join("hardening").join(format!("{b}.md")), g));
+        }
+    }
+    let mut stale = Vec::new();
+    for (path, text) in files {
+        if a.check {
+            if std::fs::read_to_string(&path).map(|t| t.replace("\r\n", "\n")).ok().as_deref() != Some(text.as_str()) {
+                stale.push(path.display().to_string());
+            }
+            continue;
+        }
+        if let Some(dir) = path.parent() {
+            if let Err(e) = std::fs::create_dir_all(dir) {
+                return fail(format!("{}: {e}", dir.display()));
+            }
+        }
+        if let Err(e) = std::fs::write(&path, text) {
+            return fail(format!("{}: {e}", path.display()));
+        }
+        println!("wrote {}", path.display());
+    }
+    if !stale.is_empty() {
+        eprintln!("brokr: out of date (run `brokr docs`): {}", stale.join(", "));
+        return ExitCode::from(1);
     }
     ExitCode::SUCCESS
 }
