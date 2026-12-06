@@ -18,3 +18,4 @@ fn open_broker() -> FakeConfig {
             ("site/3/wifi".into(), SECRET.to_vec()),
         ],
         ..FakeConfig::default()
+    }
