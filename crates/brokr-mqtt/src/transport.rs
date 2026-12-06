@@ -28,3 +28,4 @@ pub async fn tcp(host: &str, port: u16, wait: Duration) -> Result<TcpStream, Err
     Ok(s)
 }
 
+/// Why WebPKI rejected the server certificate, in the categories the auditor reports on.
