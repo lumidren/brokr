@@ -33,3 +33,4 @@ pub fn render(r: &Report, color: bool) -> String {
     if let Some(e) = &r.error {
         let _ = writeln!(o, "{} {e}\n", paint("error:", "1;31", color));
     }
+    if r.findings.is_empty() && r.error.is_none() {
