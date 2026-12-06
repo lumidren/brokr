@@ -52,3 +52,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
 pub fn sha256_hex(b: &[u8]) -> String {
     ring::digest::digest(&ring::digest::SHA256, b).as_ref().iter().map(|x| format!("{x:02x}")).collect()
 }
+
