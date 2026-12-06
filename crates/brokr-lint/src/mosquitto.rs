@@ -243,3 +243,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
 
 /// Lint a Mosquitto `acl_file`.
 pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
+    let mut out = Vec::new();
