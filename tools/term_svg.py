@@ -33,3 +33,4 @@ def spans(line):
     """Return (svg tspans, plain length) for one output line."""
     stripped = line.lstrip()
     lead = line[: len(line) - len(stripped)]
+    word = stripped.split(" ", 1)[0]
