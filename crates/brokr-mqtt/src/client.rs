@@ -141,3 +141,4 @@ pub struct Client {
     pub connack: Option<ConnAck>,
     inbox_limit: usize,
 }
+
