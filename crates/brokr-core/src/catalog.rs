@@ -186,3 +186,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Session takeover by another identity",
         severity: High,
         category: Authentication,
+        active: true,
