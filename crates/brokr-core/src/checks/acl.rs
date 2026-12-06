@@ -61,3 +61,4 @@ impl Check for SysReadable {
             return Ok(vec![Finding::new(self.id()).severity(Severity::Low).evidence(granted).evidence(format!(
                 "no $SYS message arrived within the {:.0}s listen window; brokers that publish $SYS periodically \
                  need a longer --listen to show what leaks",
+                ctx.cfg.listen.as_secs_f64()
