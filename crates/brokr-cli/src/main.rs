@@ -13,3 +13,4 @@ use std::sync::Arc;
 use std::time::Duration;
 
 use brokr_core::report::{self, Format};
+use brokr_core::{Identity, Report, ScanConfig, Severity, Target};
