@@ -490,3 +490,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         .collect();
                     for (t, p) in retained {
                         send(
+                            &tx,
