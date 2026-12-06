@@ -142,3 +142,4 @@ impl FakeBroker {
         if let Some(v) = &cfg.sys_version {
             retained.insert("$SYS/broker/version".to_string(), v.clone().into_bytes());
         }
+        let acceptor = cfg.tls.as_ref().map(|t| TlsAcceptor::from(Arc::new(server_config(t))));
