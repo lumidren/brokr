@@ -332,3 +332,4 @@ impl State {
                 return if write { r.write } else { r.read };
             }
         }
+        self.cfg.default_allow
