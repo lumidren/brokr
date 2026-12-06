@@ -314,3 +314,4 @@ pub static CATALOG: &[CheckInfo] = &[
     // ----- config lint -----------------------------------------------------------------------
     CheckInfo {
         id: "BRK-LINT-001",
+        title: "Anonymous access enabled in config",
