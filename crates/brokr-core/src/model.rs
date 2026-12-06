@@ -66,3 +66,4 @@ impl Finding {
     pub fn new(id: &str) -> Finding {
         let info = crate::catalog::get(id).unwrap_or_else(|| panic!("check {id} is not in the catalogue"));
         Finding {
+            id: info.id.to_string(),
