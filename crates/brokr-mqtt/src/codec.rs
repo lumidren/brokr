@@ -506,3 +506,4 @@ impl<'a> Reader<'a> {
         Ok(String::from_utf8_lossy(&b).into_owned())
     }
 
+    fn varint(&mut self) -> Result<u32, Error> {
