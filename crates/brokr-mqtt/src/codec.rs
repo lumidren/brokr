@@ -670,3 +670,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             let codes = r.rest().to_vec();
             let s = SubAck { packet_id, properties, codes };
             if kind == 9 {
+                Packet::SubAck(s)
