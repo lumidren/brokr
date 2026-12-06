@@ -500,3 +500,4 @@ impl Ctx {
     pub async fn reader_session(&self, purpose: &str) -> Result<(Session, String), Skip> {
         match &self.cfg.identity {
             Some(id) => {
+                self.credential_gate().await?;
