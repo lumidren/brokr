@@ -164,3 +164,4 @@ jobs:
           version: latest
           upload-sarif: "false"
       - name: hardened configs lint clean
+        shell: bash
