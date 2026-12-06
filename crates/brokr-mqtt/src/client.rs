@@ -340,3 +340,4 @@ impl Client {
             dup: false,
             qos,
             retain,
+            topic: topic.to_string(),
