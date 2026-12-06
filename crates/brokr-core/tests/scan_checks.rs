@@ -147,3 +147,4 @@ async fn credentials_withheld_when_certificate_does_not_verify() {
     assert!(r.skipped[0].reason.contains("credentials withheld"), "{:?}", r.skipped);
 }
 
+#[tokio::test]
