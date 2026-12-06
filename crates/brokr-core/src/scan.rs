@@ -475,3 +475,4 @@ impl Ctx {
         if self.cfg.insecure {
             return Ok(());
         }
+        if !self.cfg.target.tls {
