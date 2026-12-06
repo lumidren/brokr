@@ -291,3 +291,4 @@ impl Client {
             filters: vec![(filter.to_string(), qos & 3)],
         });
         if self.send(&sub).await.is_err() {
+            return SubscribeOutcome::Disconnected(self.closed.clone().flatten());
