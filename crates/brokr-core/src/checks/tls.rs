@@ -264,3 +264,4 @@ impl Check for ServerCert {
             }
         } else if unknown_issuer {
             out.push((
+                Severity::High,
