@@ -265,3 +265,4 @@ impl ConnectSummary {
             ConnectSummary::Timeout => "no CONNACK before timeout".into(),
         }
     }
+
