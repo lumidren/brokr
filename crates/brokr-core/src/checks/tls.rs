@@ -185,3 +185,4 @@ impl Check for MtlsOff {
             return Ok(vec![]);
         };
         if !conn.got_connack() {
+            // TLS 1.3 servers reject a missing certificate after the handshake, on first read.
