@@ -176,3 +176,4 @@ async fn mqtt311_publish_checks_are_inconclusive_not_false_positives() {
     let s = r.skipped.iter().find(|s| s.id == "BRK-ACL-003").expect("ACL-003 skipped");
     assert!(s.reason.contains("inconclusive"));
     // The retained write is verified by reading it back, which works on 3.1.1.
+    assert!(finding(&r, "BRK-ACL-005").evidence.iter().any(|e| e.contains("was stored")));
