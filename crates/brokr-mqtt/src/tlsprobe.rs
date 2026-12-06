@@ -320,3 +320,4 @@ mod tests {
             Some(HelloResult::Rejected("alert 70 (protocol_version)".into()))
         );
     }
+
