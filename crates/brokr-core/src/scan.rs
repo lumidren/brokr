@@ -166,3 +166,4 @@ impl ScanConfig {
             client2_chain: Vec::new(),
             client2_key: None,
             identity: None,
+            identity2: None,
