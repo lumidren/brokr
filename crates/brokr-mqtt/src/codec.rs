@@ -729,3 +729,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
             2 => "identifier rejected",
             3 => "server unavailable",
             4 => "bad user name or password",
+            5 => "not authorized",
