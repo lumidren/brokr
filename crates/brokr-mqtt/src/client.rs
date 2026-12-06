@@ -131,3 +131,4 @@ impl PublishOutcome {
 
 pub struct Client {
     stream: Box<dyn Stream>,
+    proto: Protocol,
