@@ -122,3 +122,4 @@ impl PublishOutcome {
             PublishOutcome::Acked(c) => format!("acknowledged 0x{c:02x} ({})", codec::reason_text(*c, proto)),
             PublishOutcome::Disconnected(Some(d)) => {
                 format!("DISCONNECT 0x{:02x} ({})", d.reason, codec::reason_text(d.reason, proto))
+            }
