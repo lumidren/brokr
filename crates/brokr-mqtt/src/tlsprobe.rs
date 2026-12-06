@@ -324,3 +324,4 @@ mod tests {
     #[test]
     fn classes() {
         assert_eq!(suite_info(0x000A).unwrap().1, SuiteClass::TripleDes);
+        assert!(SuiteClass::Rc4.broken());
