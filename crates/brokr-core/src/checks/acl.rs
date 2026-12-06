@@ -144,3 +144,4 @@ impl Check for ForeignNamespace {
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         let Some(tpl) = &ctx.cfg.namespace_template else {
             return Err(Skip("needs --namespace-template (e.g. 'devices/{username}/#')".into()));
+        };
