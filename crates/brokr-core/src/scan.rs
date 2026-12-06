@@ -94,3 +94,4 @@ pub struct Identity {
     pub client_id: Option<String>,
 }
 
+impl std::fmt::Debug for Identity {
