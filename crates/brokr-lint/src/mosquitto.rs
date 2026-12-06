@@ -203,3 +203,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
         }
     }
 
+    match c.get("max_packet_size") {
