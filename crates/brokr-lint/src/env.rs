@@ -2,3 +2,4 @@
 //! Helm templates or the current process environment.
 //!
 //! EMQX maps `EMQX_A__B__C=value` to the config path `a.b.c`. A variable whose name contains a
+//! character outside `[A-Za-z0-9_]` (for example `EMQX_AUTHENTICATION__1__HEADERS__X-API-TOKEN`)
