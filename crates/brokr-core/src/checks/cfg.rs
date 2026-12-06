@@ -125,3 +125,4 @@ impl Check for QosPolicy {
 pub struct RetainedSecrets;
 
 #[async_trait]
+impl Check for RetainedSecrets {
