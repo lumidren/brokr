@@ -197,3 +197,4 @@ pub fn lint_process_env() -> Vec<Finding> {
         .collect()
 }
 
+/// Lint several inputs into one report.
