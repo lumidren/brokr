@@ -89,3 +89,4 @@ impl Check for PlaintextListener {
     }
 }
 
+/// BRK-TLS-002: TLS 1.0 / 1.1 accepted.
