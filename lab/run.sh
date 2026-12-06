@@ -25,3 +25,4 @@ bash "$LAB/gen-certs.sh" "$LAB/certs"
 docker run --rm --user 1883:1883 -v "$OUT/mosquitto-bad:/work" eclipse-mosquitto:2.0.15 \
   sh -c "mosquitto_passwd -b -c /work/passwd alice '$LAB_PW_ALICE' && mosquitto_passwd -b /work/passwd bob '$LAB_PW_BOB'"
 docker run --rm --user 1883:1883 -v "$OUT/mosquitto-hardened:/work" eclipse-mosquitto:2.0.23 \
+  mosquitto_ctrl dynsec init /work/dynamic-security.json admin "$LAB_PW_ADMIN"
