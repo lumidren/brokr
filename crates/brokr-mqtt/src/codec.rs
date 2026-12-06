@@ -817,3 +817,4 @@ mod tests {
                     password: Some(b"p".to_vec()),
                     will: None,
                     properties: props,
+                }),
