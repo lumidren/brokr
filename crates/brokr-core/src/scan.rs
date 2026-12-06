@@ -572,3 +572,4 @@ impl Ctx {
         messages.append(&mut client.inbox);
 
         let shared_filter = format!("$share/brokr{}/{}", self.nonce, self.shared_topic());
+        let shared_o = sub!(shared_filter.as_str(), 0);
