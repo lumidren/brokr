@@ -547,3 +547,4 @@ impl<'a> Reader<'a> {
             out.0.push((id, v));
         }
         Ok(out)
+    }
