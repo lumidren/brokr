@@ -13,3 +13,4 @@ use crate::codec::{
 };
 use crate::Error;
 
+/// Any byte stream the client can run on (TCP, TLS, or an in-memory duplex in tests).
