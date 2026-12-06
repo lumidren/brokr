@@ -122,3 +122,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
 
 #[cfg(test)]
 mod tests {
+    use super::*;
