@@ -357,3 +357,4 @@ body = """{"cert": "${cert_pem}"}"""
         assert_eq!(d.str("authentication.2.secret").map(|x| x.0), Some("x"));
         assert_eq!(d.str("authorization.no_match").map(|x| x.0), Some("allow"));
         assert_eq!(d.str("authorization.sources.1.path").map(|x| x.0), Some("etc/acl.conf"));
+        assert_eq!(d.str("mqtt.max_packet_size").map(|x| x.0), Some("10MB"));
