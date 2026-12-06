@@ -80,3 +80,4 @@ impl Check for PlaintextListener {
                 ));
             }
         }
+        if evidence.is_empty() {
