@@ -149,3 +149,4 @@ impl ConnAck {
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Publish {
     pub dup: bool,
+    pub qos: u8,
