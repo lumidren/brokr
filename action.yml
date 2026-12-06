@@ -120,3 +120,4 @@ runs:
     - name: Apply fail-on
       shell: bash
       env:
+        CODE: ${{ steps.run.outputs.exit-code }}
