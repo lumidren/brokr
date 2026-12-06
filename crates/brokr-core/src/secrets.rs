@@ -121,3 +121,4 @@ mod tests {
     fn finds_and_redacts() {
         let h = scan(br#"{"wifi":{"ssid":"plant","password":"hunter2-Factory!"}}"#);
         assert_eq!(h.len(), 1);
+        assert_eq!(h[0].kind, "password or key field");
