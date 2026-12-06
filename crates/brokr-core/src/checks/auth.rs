@@ -65,3 +65,4 @@ impl Check for ClientIdBinding {
                 return Err(e);
             }
         };
+        let mut out = vec![];
