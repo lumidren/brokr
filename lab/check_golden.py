@@ -29,3 +29,4 @@ def main(out, golden_dir):
         if not os.path.exists(path):
             failures.append(f"{b}: no scan report")
             continue
+        r = json.load(open(path))
