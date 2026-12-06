@@ -71,3 +71,4 @@ async fn legacy_versions_and_weak_suites() {
 
 #[tokio::test]
 async fn static_rsa_only_is_medium() {
+    let (b, pki) = tls_broker(FakeConfig::default(), |t, _| t.legacy_suites = vec![0x009C]).await;
