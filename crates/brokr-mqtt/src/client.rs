@@ -152,3 +152,4 @@ impl Client {
         stream: Box<dyn Stream>,
         opts: &ConnectOptions,
         wait: Duration,
+    ) -> (Option<Client>, ConnectOutcome) {
