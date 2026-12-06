@@ -127,3 +127,4 @@ pub struct ScanConfig {
     pub client2_key: Option<Arc<PrivateKeyDer<'static>>>,
     pub identity: Option<Identity>,
     pub identity2: Option<Identity>,
+    pub expect_mtls: bool,
