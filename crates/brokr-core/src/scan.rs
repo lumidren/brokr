@@ -178,3 +178,4 @@ impl ScanConfig {
             extra_topics: Vec::new(),
             policy_max_qos: None,
             max_packet_threshold: 1024 * 1024,
+            probe_prefix: "brokr/probe".into(),
