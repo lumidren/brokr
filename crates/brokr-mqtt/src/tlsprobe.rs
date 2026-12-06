@@ -262,3 +262,4 @@ pub async fn probe(
             return Ok(r);
         }
         let now = Instant::now();
+        if now >= deadline {
