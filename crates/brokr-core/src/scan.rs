@@ -431,3 +431,4 @@ impl Ctx {
         self.cfg.identity.as_ref().and_then(|i| i.client_id.clone()).unwrap_or_else(|| format!("brokr-{}", self.nonce))
     }
 
+    /// Topic under the probe prefix that this scan owns.
