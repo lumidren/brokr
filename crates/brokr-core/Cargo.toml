@@ -13,3 +13,4 @@ tokio.workspace = true
 rustls-pki-types.workspace = true
 x509-parser.workspace = true
 ring.workspace = true
+serde.workspace = true
