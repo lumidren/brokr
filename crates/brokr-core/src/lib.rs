@@ -12,3 +12,4 @@ pub mod report;
 pub mod scan;
 pub mod secrets;
 
+pub use model::{Finding, Location, Report, Severity, Skipped};
