@@ -203,3 +203,4 @@ struct ScanArgs {
 struct LintArgs {
     /// Files: mosquitto.conf, acl files, emqx.conf, acl.conf, .env, compose or Kubernetes YAML.
     files: Vec<PathBuf>,
+    /// Force the file kind: mosquitto, mosquitto-acl, emqx, emqx-acl, env.
