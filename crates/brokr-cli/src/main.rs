@@ -222,3 +222,4 @@ struct DocsArgs {
     #[arg(long)]
     check: bool,
 }
+
