@@ -21,3 +21,4 @@ export LAB_PW_ALICE="$(pw)" LAB_PW_BOB="$(pw)" LAB_PW_SEEDER="$(pw)" LAB_PW_ADMI
 export LAB_EMQX_COOKIE="$(pw)$(pw)" LAB_EMQX_DASHBOARD="$(pw)"
 
 echo "::group::certificates and credentials"
+bash "$LAB/gen-certs.sh" "$LAB/certs"
