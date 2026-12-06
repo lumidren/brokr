@@ -259,3 +259,4 @@ fn read_password(env: &Option<String>, inline: &Option<String>, label: &str) -> 
             .map(|v| Some(v.into_bytes()))
             .map_err(|_| format!("{label}: environment variable {var} is not set"));
     }
+    if inline.is_some() {
