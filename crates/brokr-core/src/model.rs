@@ -61,3 +61,4 @@ pub struct Finding {
     pub location: Option<Location>,
 }
 
+impl Finding {
