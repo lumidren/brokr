@@ -2,3 +2,4 @@
 """Publish one retained message (MQTT 3.1.1, QoS 1) to seed the lab brokers. Stdlib only.
 
     python3 lab/seed.py --port 11883 --topic config/alice --payload '{"interval": 30}'
+    python3 lab/seed.py --port 48883 --tls --ca certs/ca.pem --cert certs/seeder.pem \
