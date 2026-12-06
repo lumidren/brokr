@@ -104,3 +104,4 @@ fn codes_text(code: u8, proto: Protocol) -> &'static str {
     codec::reason_text(code, proto)
 }
 
+/// Outcome of a PUBLISH.
