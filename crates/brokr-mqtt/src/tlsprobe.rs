@@ -52,3 +52,4 @@ impl SuiteClass {
 }
 
 /// `(IANA id, OpenSSL-style name, class)` of every suite the probes offer.
+pub const SUITES: &[(u16, &str, SuiteClass)] = &[
