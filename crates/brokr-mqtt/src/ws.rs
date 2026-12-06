@@ -40,3 +40,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
         return Ok(WsResult::NoAnswer("answer is not HTTP".into()));
     }
     if status.split_whitespace().nth(1) == Some("101") {
+        Ok(WsResult::Upgraded(status))
