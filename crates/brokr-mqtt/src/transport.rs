@@ -20,3 +20,4 @@ use tokio_rustls::TlsConnector;
 use crate::Error;
 
 pub async fn tcp(host: &str, port: u16, wait: Duration) -> Result<TcpStream, Error> {
+    let s = timeout(wait, TcpStream::connect((host, port)))
