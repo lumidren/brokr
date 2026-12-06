@@ -482,3 +482,4 @@ fn docs(a: DocsArgs) -> ExitCode {
         return ExitCode::from(1);
     }
     ExitCode::SUCCESS
+}
