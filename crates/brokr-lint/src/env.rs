@@ -142,3 +142,4 @@ env:
 
     #[test]
     fn collects_all_forms() {
+        let v = collect(COMPOSE);
