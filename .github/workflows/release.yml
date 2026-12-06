@@ -88,3 +88,4 @@ jobs:
           cat SHA256SUMS
       - name: release
         env:
+          GH_TOKEN: ${{ github.token }}
