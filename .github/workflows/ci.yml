@@ -123,3 +123,4 @@ jobs:
 
   # Integration lab: Mosquitto (bad, hardened), EMQX 5.8 (bad, hardened) and HiveMQ CE in Docker.
   # Hardened brokers must have zero high findings; every broker must match lab/golden/*.json.
+  lab:
