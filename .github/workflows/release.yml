@@ -53,3 +53,4 @@ jobs:
         run: |
           name=brokr-${{ matrix.target }}
           mkdir -p dist/pkg
+          cp LICENSE README.md dist/pkg/
