@@ -155,3 +155,4 @@ impl Check for ForeignNamespace {
             return Err(Skip("broker allows only QoS 0, so a publish cannot be acknowledged".into()));
         }
         let o = c
+            .publish(&topic, format!("brokr authorization probe {}", ctx.nonce).into_bytes(), 1, false, ctx.cfg.timeout)
