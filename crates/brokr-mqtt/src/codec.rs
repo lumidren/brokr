@@ -196,3 +196,4 @@ pub struct Unsubscribe {
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Disconnect {
     pub reason: u8,
+    pub properties: Properties,
