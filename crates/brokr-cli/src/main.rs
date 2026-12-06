@@ -371,3 +371,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         Err(e) => return fail(e),
     };
     let threshold = match o.fail_on.to_ascii_lowercase().as_str() {
+        "none" | "never" => None,
