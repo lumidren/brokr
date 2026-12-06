@@ -134,3 +134,4 @@ fn alert_text(desc: u8) -> &'static str {
         40 => "handshake_failure",
         47 => "illegal_parameter",
         50 => "decode_error",
+        70 => "protocol_version",
