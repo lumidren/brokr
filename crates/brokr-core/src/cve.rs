@@ -41,3 +41,4 @@ struct Db {
     products: std::collections::HashMap<String, Vec<Cve>>,
 }
 
+fn db() -> &'static Db {
