@@ -113,3 +113,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
             } else {
                 Value::Scalar(val.clone())
             };
+            doc.set(&path, value, v.line);
