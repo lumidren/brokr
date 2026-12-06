@@ -6,3 +6,4 @@
 # 1. throwaway PKI and random passwords      4. scan every broker with the same flags
 # 2. bring up five brokers                   5. lint the lab configs
 # 3. users, ACLs and retained seed messages  6. compare finding ids with lab/golden/*.json
+set -euo pipefail
