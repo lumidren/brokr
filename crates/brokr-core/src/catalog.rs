@@ -128,3 +128,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`listeners.ssl.default.ssl_options { verify = verify_peer, fail_if_no_peer_cert = true, cacertfile = \"...\" }`.",
         hivemq: "In `<tls>`: `<client-authentication-mode>REQUIRED</client-authentication-mode>` with a `<truststore>`.",
         references: &[CWE295, MOSQ_CONF, EMQX_TLS],
+    },
