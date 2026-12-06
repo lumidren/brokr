@@ -23,3 +23,4 @@ PRODUCTS = {
     "emqx": ("emqx", ["cpe:2.3:a:emqx:emqx:"]),
     "hivemq": ("hivemq", ["cpe:2.3:a:hivemq:hivemq:", "cpe:2.3:a:hivemq:hivemq_community_edition:"]),
 }
+
