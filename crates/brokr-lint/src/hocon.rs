@@ -119,3 +119,4 @@ impl<'a> P<'a> {
                 Some(b'\n' | b',') if newlines => {
                     self.bump();
                 }
+                Some(b'#') => self.skip_comment(),
