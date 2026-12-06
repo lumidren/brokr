@@ -557,3 +557,4 @@ impl Ctx {
                 if o.granted() {
                     granted.push($filter.to_string());
                 }
+                o
