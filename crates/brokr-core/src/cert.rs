@@ -96,3 +96,4 @@ pub fn base64(data: &[u8]) -> String {
 }
 
 /// PEM-encode a chain of DER certificates.
+pub fn chain_pem(chain: &[Vec<u8>]) -> String {
