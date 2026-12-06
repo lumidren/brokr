@@ -57,3 +57,4 @@ pub fn render(r: &Report, color: bool) -> String {
     let _ = writeln!(
         o,
         "Summary: {} critical, {} high, {} medium, {} low, {} info | {} passed | {} skipped",
+        count(Severity::Critical),
