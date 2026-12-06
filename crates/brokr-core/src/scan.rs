@@ -8,3 +8,4 @@
 //!   unless the operator passes `--insecure`;
 //! * only credentials the operator supplied are used; nothing is guessed.
 
+use std::sync::Arc;
