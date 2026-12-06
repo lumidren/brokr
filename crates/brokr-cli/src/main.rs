@@ -217,3 +217,4 @@ struct LintArgs {
 struct DocsArgs {
     /// Output directory.
     #[arg(long, default_value = "docs")]
+    out: PathBuf,
