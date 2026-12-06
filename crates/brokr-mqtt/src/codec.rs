@@ -625,3 +625,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
     let kind = first >> 4;
     let p = match kind {
         1 => Packet::Connect(decode_connect(&mut r)?),
+        2 => {
