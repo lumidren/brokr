@@ -170,3 +170,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             };
             out.push(Finding::new("BRK-LINT-004").evidence(ev).at(file, l.line));
         }
+        if l.get("certfile").is_some() {
