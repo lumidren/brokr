@@ -38,3 +38,4 @@ def spans(line):
         rest = stripped[len(word):]
         # " HIGH     BRK-ACL-001  Title": color the label, bold the id.
         parts = rest.split("  ", 2)
+        body = html.escape(rest)
