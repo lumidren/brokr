@@ -65,3 +65,4 @@ const LISTENER_ONLY: &[&str] = &[
     "use_username_as_clientid",
     "require_certificate",
     "use_identity_as_username",
+    "use_subject_as_username",
