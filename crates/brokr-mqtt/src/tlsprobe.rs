@@ -258,3 +258,4 @@ pub async fn probe(
     let mut buf = Vec::new();
     loop {
         if let Some(r) = parse_server_flight(&buf, version) {
+            let _ = tcp.shutdown().await;
