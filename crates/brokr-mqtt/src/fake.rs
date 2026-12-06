@@ -204,3 +204,4 @@ fn server_config(t: &FakeTls) -> ServerConfig {
         }
         None => builder.with_no_client_auth(),
     };
+    let mut cfg = builder.with_single_cert(t.chain.clone(), t.key.as_ref().clone_key()).expect("server cert");
