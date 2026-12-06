@@ -443,3 +443,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 encode_props(&mut b, &d.properties);
             }
             frame(0xE0, b)
+        }
