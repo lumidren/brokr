@@ -234,3 +234,4 @@ impl Packet {
             Packet::UnsubAck(_) => "UNSUBACK",
             Packet::PingReq => "PINGREQ",
             Packet::PingResp => "PINGRESP",
+            Packet::Disconnect(_) => "DISCONNECT",
