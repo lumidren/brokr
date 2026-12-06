@@ -43,3 +43,4 @@ impl Kind {
             Kind::Emqx => "emqx",
             Kind::EmqxAcl => "emqx-acl",
             Kind::Env => "env",
+        }
