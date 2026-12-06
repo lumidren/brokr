@@ -861,3 +861,4 @@ mod tests {
                     filters: vec![("#".into(), 0), ("$SYS/#".into(), 1)],
                 }),
                 proto,
+            );
