@@ -89,3 +89,4 @@ def main():
 
     sock.sendall(packet(0x33, s(a.topic.encode()) + struct.pack("!H", 1) + a.payload.encode()))
     kind, body = read_packet(sock)
+    if kind >> 4 != 4:
