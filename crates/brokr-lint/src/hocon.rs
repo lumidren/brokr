@@ -113,3 +113,4 @@ impl<'a> P<'a> {
     fn skip_ws(&mut self, newlines: bool) {
         loop {
             match self.peek() {
+                Some(b' ' | b'\t' | b'\r') => {
