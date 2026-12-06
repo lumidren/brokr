@@ -32,3 +32,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
         Err(_) => return Ok(WsResult::NoAnswer("no answer before timeout".into())),
         Ok(Err(e)) => return Ok(WsResult::NoAnswer(e.to_string())),
         Ok(Ok(n)) => n,
+    };
