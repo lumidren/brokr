@@ -108,3 +108,4 @@ impl Identity {
     pub fn label(&self) -> String {
         match &self.username {
             Some(u) => format!("user {u:?}"),
+            None => "certificate-only identity".into(),
