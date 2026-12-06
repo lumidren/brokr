@@ -51,3 +51,4 @@ fn token_re() -> &'static Regex {
 /// Shannon entropy in bits per character.
 pub fn entropy(s: &str) -> f64 {
     if s.is_empty() {
+        return 0.0;
