@@ -604,3 +604,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
         None
     };
     let username = if flags & 0x80 != 0 { Some(r.str()?) } else { None };
+    let password = if flags & 0x40 != 0 { Some(r.bin()?) } else { None };
