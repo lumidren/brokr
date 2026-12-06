@@ -27,3 +27,4 @@ pub const MAX_CONNECTIONS: usize = 20;
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Target {
     pub tls: bool,
+    pub host: String,
