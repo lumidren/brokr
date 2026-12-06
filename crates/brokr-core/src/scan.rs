@@ -390,3 +390,4 @@ impl Ctx {
         &self,
         purpose: &str,
         cert: CertSel,
+    ) -> Result<(Box<dyn Stream>, Option<HandshakeInfo>), (Skip, Option<Box<HandshakeInfo>>)> {
