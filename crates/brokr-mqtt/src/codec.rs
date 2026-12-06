@@ -94,3 +94,4 @@ impl Properties {
         match self.get(id)? {
             PropValue::Byte(b) => Some(u32::from(*b)),
             PropValue::U16(v) => Some(u32::from(*v)),
+            PropValue::U32(v) | PropValue::VarInt(v) => Some(*v),
