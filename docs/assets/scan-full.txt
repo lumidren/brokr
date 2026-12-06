@@ -37,3 +37,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - identity 2's session ended: DISCONNECT 0x8e (session taken over)
           fix: Only the owner of a client id may take over its session: bind client ids to identities (see BRK-AUTH-002).
 
+ HIGH     BRK-CFG-003  Secrets in retained messages
