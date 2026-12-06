@@ -153,3 +153,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     for s in suites {
         cs.extend_from_slice(&s.to_be_bytes());
     }
+    cs.extend_from_slice(&0x00FFu16.to_be_bytes()); // TLS_EMPTY_RENEGOTIATION_INFO_SCSV
