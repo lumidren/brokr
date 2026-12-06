@@ -266,3 +266,4 @@ mod tests {
     }
 
     #[test]
+    fn hardened_lab_configs_are_clean() {
