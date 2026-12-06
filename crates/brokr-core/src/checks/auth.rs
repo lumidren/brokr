@@ -144,3 +144,4 @@ impl Check for Takeover {
                                 attacker.outcome.describe(p)
                             ))
                             .evidence(format!("identity 2's session ended: {how}")),
+                    );
