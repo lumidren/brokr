@@ -347,3 +347,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
     let pc = proto_cell.clone();
     let writer = tokio::spawn(async move {
         while let Some(o) = rx.recv().await {
+            match o {
