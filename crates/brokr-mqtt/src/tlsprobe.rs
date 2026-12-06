@@ -177,3 +177,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
         let algs: [u16; 7] = [0x0804, 0x0401, 0x0403, 0x0501, 0x0503, 0x0201, 0x0203];
         let mut body = ((algs.len() * 2) as u16).to_be_bytes().to_vec();
         for a in algs {
+            body.extend_from_slice(&a.to_be_bytes());
