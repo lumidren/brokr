@@ -253,3 +253,4 @@ impl ConnectSummary {
             ConnectOutcome::Closed(s) => ConnectSummary::Closed(s.clone()),
             ConnectOutcome::Timeout => ConnectSummary::Timeout,
         }
+    }
