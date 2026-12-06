@@ -11,3 +11,4 @@ authors.workspace = true
 brokr-mqtt.workspace = true
 tokio.workspace = true
 rustls-pki-types.workspace = true
+x509-parser.workspace = true
