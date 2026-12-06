@@ -183,3 +183,4 @@ the one remaining note is that neither negotiates ALPN.
 <details>
 <summary><b>What real brokers taught the tool</b></summary>
 
+- **EMQX rewrites client ids behind your back.** With `peer_cert_as_clientid = cn` it accepts any
