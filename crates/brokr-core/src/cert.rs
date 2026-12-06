@@ -101,3 +101,4 @@ pub fn chain_pem(chain: &[Vec<u8>]) -> String {
     for der in chain {
         s.push_str("-----BEGIN CERTIFICATE-----\n");
         let b = base64(der);
+        for line in b.as_bytes().chunks(64) {
