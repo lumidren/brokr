@@ -13,3 +13,4 @@ pub enum Protocol {
     V311,
     /// MQTT 5.0 (protocol level 5).
     V5,
+}
