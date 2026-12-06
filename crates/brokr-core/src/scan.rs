@@ -568,3 +568,4 @@ impl Ctx {
             let o = sub!(f.as_str(), 0);
             extra.push((f, o));
         }
+        client.drain(self.cfg.listen, 2000).await;
