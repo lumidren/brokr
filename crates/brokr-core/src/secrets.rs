@@ -116,3 +116,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
