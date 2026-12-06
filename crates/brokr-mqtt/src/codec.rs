@@ -4,3 +4,4 @@
 //! auditing client and the in-process fake broker used by the tests. It is deliberately strict
 //! about lengths and lenient about semantics: an auditor has to read whatever a broker sends.
 
+use crate::Error;
