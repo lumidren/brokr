@@ -243,3 +243,4 @@ flowchart LR
   but keeps going, so a broken certificate becomes evidence instead of a crash. rustls (rightly)
   refuses TLS 1.0/1.1 and broken suites, so those probes hand-build one ClientHello per question,
   read the ServerHello and hang up before any key exchange.
+- **Shared observations.** One anonymous probe answers four checks, and one read session answers
