@@ -26,3 +26,4 @@ impl Check for Anonymous {
                 c.describe(ctx.cfg.protocol)
             ))]),
             _ => Ok(vec![]),
+        }
