@@ -128,3 +128,4 @@ pub fn victim_topic(template: &str, victim: &str, leaf: &str) -> String {
             other => levels.push(other.to_string()),
         }
     }
+    levels.push(leaf.to_string());
