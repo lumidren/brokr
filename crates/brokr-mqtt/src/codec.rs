@@ -20,3 +20,4 @@ impl Protocol {
         match self {
             Protocol::V311 => 4,
             Protocol::V5 => 5,
+        }
