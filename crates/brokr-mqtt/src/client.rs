@@ -50,3 +50,4 @@ impl ConnectOptions {
         self.password = password;
         self
     }
+}
