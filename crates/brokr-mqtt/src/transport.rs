@@ -67,3 +67,4 @@ fn classify(e: &rustls::Error) -> CertProblem {
 
 /// What one TLS handshake revealed.
 #[derive(Debug, Clone, Default)]
+pub struct HandshakeInfo {
