@@ -81,3 +81,4 @@ fn stray_listener_options(text: &str) -> Vec<(String, usize)> {
             out.push((key.to_string(), i + 1));
         }
     }
+    // No explicit listener at all: Mosquitto 2 runs in local-only mode, nothing to report.
