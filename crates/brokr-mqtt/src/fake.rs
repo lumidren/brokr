@@ -181,3 +181,4 @@ impl FakeBroker {
     pub fn retained(&self) -> HashMap<String, Vec<u8>> {
         self.state.retained.lock().unwrap().clone()
     }
+
