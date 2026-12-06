@@ -769,3 +769,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x9B => "QoS not supported",
         0x9C => "use another server",
         0x9D => "server moved",
+        0x9E => "shared subscriptions not supported",
