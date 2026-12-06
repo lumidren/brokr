@@ -83,3 +83,4 @@ SECRET='{"ssid": "plant-3", "password": "Hunter2-Factory!"}'
 CONFIG='{"interval": 30}'
 seed_plain() { python3 "$LAB/seed.py" --port "$1" --topic "$2" --payload "$3"; }
 seed_tls() {
+  python3 "$LAB/seed.py" --port "$1" --tls --ca "$LAB/certs/ca.pem" --cert "$LAB/certs/seeder.pem" \
