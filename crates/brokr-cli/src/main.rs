@@ -445,3 +445,4 @@ fn lint(a: LintArgs) -> ExitCode {
     }
     let kind = match a.kind.as_deref().map(|k| (k, brokr_lint::Kind::parse(k))) {
         Some((k, None)) => return fail(format!("unknown --kind {k:?}")),
+        Some((_, k)) => k,
