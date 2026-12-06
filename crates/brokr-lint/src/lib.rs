@@ -30,3 +30,4 @@ impl Kind {
             "mosquitto" => Some(Kind::Mosquitto),
             "mosquitto-acl" => Some(Kind::MosquittoAcl),
             "emqx" => Some(Kind::Emqx),
+            "emqx-acl" => Some(Kind::EmqxAcl),
