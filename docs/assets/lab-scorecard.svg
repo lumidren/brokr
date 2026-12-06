@@ -47,3 +47,4 @@
   </g>
   <text x="1168" y="210" text-anchor="end" class="mono num">17 findings · 10.4 s</text>
 
+  <text x="32" y="260" class="mono name">EMQX 5.8.9</text><text x="32" y="277" class="mono cfg">hardened · mTLS · CN-bound ids</text>
