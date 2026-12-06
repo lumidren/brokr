@@ -6,3 +6,4 @@ const NOTICE: &str =
     "brokr: authorized use only - scan brokers you own or have written permission to test (shown once).";
 
 fn marker() -> Option<PathBuf> {
+    let base = std::env::var_os("BROKR_CONFIG_DIR")
