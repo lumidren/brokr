@@ -13,3 +13,4 @@ fn paint(s: &str, code: &str, color: bool) -> String {
 }
 
 fn sev_color(s: Severity) -> &'static str {
+    match s {
