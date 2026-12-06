@@ -247,3 +247,4 @@ impl Client {
                         continue;
                     }
                     Packet::Disconnect(d) => {
+                        self.closed = Some(Some(d.clone()));
