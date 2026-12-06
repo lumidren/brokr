@@ -12,3 +12,4 @@ use tokio::time::{timeout, Instant};
 
 use crate::Error;
 
+pub const TLS10: u16 = 0x0301;
