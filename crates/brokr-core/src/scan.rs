@@ -448,3 +448,4 @@ impl Ctx {
                     .await
                     .map_err(|e| format!("target unreachable: {}", e.0))?;
                 let tls_failed = self.cfg.target.tls
+                    && matches!(&s.outcome, ConnectSummary::Closed(r) if r.starts_with("TLS handshake failed"));
