@@ -98,3 +98,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
     for m in token_re().find_iter(&text) {
         if covered.iter().any(|(s, e)| m.start() < *e && *s < m.end()) {
             continue;
+        }
