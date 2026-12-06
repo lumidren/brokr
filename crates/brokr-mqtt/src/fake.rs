@@ -371,3 +371,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
             Ok(0) | Err(_) => break,
             Ok(n) => n,
         };
+        buf.extend_from_slice(&chunk[..n]);
