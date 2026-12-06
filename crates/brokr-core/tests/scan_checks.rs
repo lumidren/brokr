@@ -28,3 +28,4 @@ fn active(mut c: ScanConfig) -> ScanConfig {
     c.policy_max_qos = Some(1);
     c.max_packet_threshold = 64 * 1024;
     c
+}
