@@ -58,3 +58,4 @@ pub fn render(r: &Report) -> String {
     let _ = writeln!(o, "## brokr {}: `{}`\n", r.kind, r.target);
     if let Some(e) = &r.error {
         let _ = writeln!(o, "> **Error:** {}\n", esc(e));
+    }
