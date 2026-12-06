@@ -27,3 +27,4 @@ def s(b):
     return struct.pack("!H", len(b)) + b
 
 
+def packet(first, body):
