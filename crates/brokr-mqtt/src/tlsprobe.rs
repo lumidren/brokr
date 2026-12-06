@@ -121,3 +121,4 @@ pub fn version_name(v: u16) -> &'static str {
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum HelloResult {
+    /// The server answered with a ServerHello for this version and suite.
