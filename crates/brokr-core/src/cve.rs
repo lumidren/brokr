@@ -143,3 +143,4 @@ pub fn detect(topic: &str, payload: &[u8]) -> Option<(&'static str, String)> {
         // EMQX: "$SYS/brokers/<node>/version" -> "5.8.0"
         return version_of(text).map(|v| ("emqx", v));
     }
+    None
