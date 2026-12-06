@@ -14,3 +14,4 @@ First release.
 - Bundled NVD extract of Mosquitto and EMQX CVEs (`tools/nvd_sync.py`).
 - Reusable GitHub Action that runs brokr and uploads SARIF to code scanning.
 - Docker lab with bad and hardened Mosquitto and EMQX 5.8 plus HiveMQ CE, checked against golden
+  finding ids in CI.
