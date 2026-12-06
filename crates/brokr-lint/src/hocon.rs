@@ -289,3 +289,4 @@ impl<'a> P<'a> {
                             if v.is_empty() {
                                 self.bump();
                             } else {
+                                scalars.push(v);
