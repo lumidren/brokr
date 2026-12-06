@@ -35,3 +35,4 @@
   </g>
   <text x="1168" y="98" text-anchor="end" class="mono num">18 findings · 10.6 s</text>
 
+  <text x="32" y="148" class="mono name">Mosquitto 2.0.23</text><text x="32" y="165" class="mono cfg">hardened · dynsec · mTLS</text>
