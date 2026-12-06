@@ -171,3 +171,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-AUTH-002",
         title: "Client id not bound to identity",
+        severity: Medium,
