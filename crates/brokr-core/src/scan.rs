@@ -194,3 +194,4 @@ impl ScanConfig {
     pub fn server_name(&self) -> String {
         self.server_name.clone().unwrap_or_else(|| self.target.host.clone())
     }
+
