@@ -261,3 +261,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
                     _ => ("readwrite", rest),
                 };
                 if access == "deny" || topic != "#" {
+                    continue;
