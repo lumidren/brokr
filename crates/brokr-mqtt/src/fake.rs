@@ -172,3 +172,4 @@ impl FakeBroker {
         self.addr.port()
     }
 
+    /// Number of TCP connections accepted so far.
