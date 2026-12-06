@@ -433,3 +433,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
             c.id,
             c.severity.as_str(),
             if c.active { "active" } else { "passive" },
+            c.title
