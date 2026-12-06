@@ -267,3 +267,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
                     (_, "pattern") => "every client".to_string(),
                     (Some(u), _) => format!("user {u}"),
                     (None, _) => "anonymous clients".to_string(),
+                };
