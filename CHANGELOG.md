@@ -15,3 +15,4 @@ First release.
 - Reusable GitHub Action that runs brokr and uploads SARIF to code scanning.
 - Docker lab with bad and hardened Mosquitto and EMQX 5.8 plus HiveMQ CE, checked against golden
   finding ids in CI.
+- Generated hardening guides for Mosquitto, EMQX and HiveMQ CE (`brokr docs`).
