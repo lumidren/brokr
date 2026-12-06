@@ -47,3 +47,4 @@ fail_logs() {
   for s in mosquitto-bad mosquitto-hardened emqx-bad emqx-hardened hivemq; do
     id="$(docker compose -f "$LAB/docker-compose.yml" ps -aq "$s")"
     state="$(docker inspect -f '{{.State.Status}} exit={{.State.ExitCode}}' "$id" 2>/dev/null || echo missing)"
+    case "$state" in running*) continue ;; esac
