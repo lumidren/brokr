@@ -352,3 +352,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     Ok(c)
 }
 
+fn output_format(o: &OutputArgs) -> Result<Format, String> {
