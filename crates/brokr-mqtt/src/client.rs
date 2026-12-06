@@ -31,3 +31,4 @@ pub struct ConnectOptions {
     pub clean_start: bool,
     pub properties: Properties,
 }
+
