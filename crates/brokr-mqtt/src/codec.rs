@@ -201,3 +201,4 @@ pub struct Disconnect {
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum Packet {
+    Connect(Connect),
