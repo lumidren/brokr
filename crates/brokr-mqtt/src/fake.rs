@@ -377,3 +377,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 Ok(Some(x)) => x,
                 Ok(None) => break,
                 Err(crate::Error::TooLarge(_)) => {
+                    if proto.is_v5() {
