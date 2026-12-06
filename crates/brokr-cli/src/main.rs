@@ -439,3 +439,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
     ExitCode::SUCCESS
 }
 
+fn lint(a: LintArgs) -> ExitCode {
