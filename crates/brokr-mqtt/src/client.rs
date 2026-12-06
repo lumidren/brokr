@@ -36,3 +36,4 @@ impl ConnectOptions {
     pub fn new(protocol: Protocol, client_id: impl Into<String>) -> Self {
         Self {
             protocol,
+            client_id: client_id.into(),
