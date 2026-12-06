@@ -151,3 +151,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-CFG-004` | low → CVE | passive | Version in `$SYS`; takes the severity of matching CVEs |
 | `BRK-LINT-001` | high | lint | `allow_anonymous true`, no enabled EMQX authenticator, `enable_authn = false` |
 | `BRK-LINT-002` | medium | lint | TLS listener without required client certificates |
+| `BRK-LINT-003` | high | lint | ACL grants on `#`, `{allow, all}.`, or no ACL at all |
