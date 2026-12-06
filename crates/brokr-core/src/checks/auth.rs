@@ -48,3 +48,4 @@ impl Check for ClientIdBinding {
         }
         ctx.credential_gate().await?;
         let p = ctx.cfg.protocol;
+        // Session A on identity 1's own client id. Some brokers (EMQX `peer_cert_as_clientid`)
