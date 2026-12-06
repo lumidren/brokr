@@ -137,3 +137,4 @@ pub struct ConnAck {
     pub session_present: bool,
     /// MQTT 3.1.1 return code (0..=5) or MQTT 5 reason code.
     pub code: u8,
+    pub properties: Properties,
