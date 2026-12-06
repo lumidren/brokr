@@ -61,3 +61,4 @@ async fn legacy_versions_and_weak_suites() {
     c.ca = vec![pki.ca_der.clone()];
     let r = scan(c, &["BRK-TLS-002", "BRK-TLS-003"]).await;
     let f = finding(&r, "BRK-TLS-002");
+    assert_eq!(f.evidence.len(), 1);
