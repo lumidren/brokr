@@ -12,3 +12,4 @@ use crate::cve;
 use crate::model::{Finding, Severity};
 use crate::scan::{Check, CheckResult, Ctx, Skip};
 use crate::secrets;
+
