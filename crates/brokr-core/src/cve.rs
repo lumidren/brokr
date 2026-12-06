@@ -135,3 +135,4 @@ pub fn detect(topic: &str, payload: &[u8]) -> Option<(&'static str, String)> {
             .map(str::to_string)
     };
     if topic == "$SYS/broker/version" {
+        // "mosquitto version 2.0.18"
