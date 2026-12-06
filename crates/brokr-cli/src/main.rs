@@ -331,3 +331,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
         c.policy_max_qos = Some(q);
     }
     c.max_packet_threshold = a.max_packet;
+    c.probe_prefix = a.probe_prefix.clone();
