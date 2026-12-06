@@ -582,3 +582,4 @@ impl Ctx {
             None
         };
         if client.closed.is_none() {
+            for f in &granted {
