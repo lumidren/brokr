@@ -425,3 +425,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "`authorization.no_match = allow` (the EMQX default): anything no rule mentions is permitted.",
         fix: "`authorization.no_match = deny` and explicit allow rules.",
         mosquitto: "Not applicable (ACL files deny unlisted topics).",
+        emqx: "`authorization { no_match = deny, deny_action = disconnect }`.",
