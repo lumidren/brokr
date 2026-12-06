@@ -98,3 +98,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
         return Some(Kind::MosquittoAcl);
     }
     let mosq_keys =
+        ["listener", "allow_anonymous", "password_file", "acl_file", "persistence", "per_listener_settings"];
