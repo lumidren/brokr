@@ -124,3 +124,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
             let index = CATALOG.iter().position(|c| c.id == f.id).unwrap_or(0);
             result(f, r, anchor, index)
         })
+        .collect();
