@@ -177,3 +177,4 @@ struct ScanArgs {
     #[arg(long)]
     insecure: bool,
     /// Per-operation timeout in seconds.
+    #[arg(long, default_value_t = 5)]
