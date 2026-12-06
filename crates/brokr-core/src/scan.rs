@@ -140,3 +140,4 @@ pub struct ScanConfig {
     pub extra_topics: Vec<String>,
     pub policy_max_qos: Option<u8>,
     pub max_packet_threshold: usize,
+    pub probe_prefix: String,
