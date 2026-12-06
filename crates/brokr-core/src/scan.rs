@@ -377,3 +377,4 @@ impl Ctx {
             CertSel::Two => (self.cfg.client2_chain.clone(), self.cfg.client2_key.clone()),
         };
         TlsSettings {
+            ca: self.cfg.ca.clone(),
