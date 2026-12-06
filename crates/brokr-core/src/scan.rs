@@ -136,3 +136,4 @@ pub struct ScanConfig {
     /// Victim user name / client id for the namespace test; defaults to identity 2.
     pub victim: Option<String>,
     pub read_only_topic: Option<String>,
+    pub shared_topic: Option<String>,
