@@ -114,3 +114,4 @@ pub struct Report {
     pub started: String,
     pub duration_ms: u128,
     pub findings: Vec<Finding>,
+    /// Checks that ran and found nothing.
