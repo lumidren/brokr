@@ -141,3 +141,4 @@ lint() {
   cat "$OUT/$name.lint.txt"
 }
 (cd "$LAB/.." &&
+  lint mosquitto-bad lab/mosquitto/bad/mosquitto.conf &&
