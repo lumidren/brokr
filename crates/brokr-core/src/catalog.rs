@@ -121,3 +121,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Client certificate not required (mTLS off)",
         severity: High,
         category: Transport,
+        active: false,
