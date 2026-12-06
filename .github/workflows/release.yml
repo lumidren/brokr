@@ -54,3 +54,4 @@ jobs:
           name=brokr-${{ matrix.target }}
           mkdir -p dist/pkg
           cp LICENSE README.md dist/pkg/
+          if [ "${{ matrix.ext }}" = zip ]; then
