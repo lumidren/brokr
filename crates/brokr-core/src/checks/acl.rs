@@ -183,3 +183,4 @@ async fn retained_on(c: &mut Client, topic: &str, wait: Duration) -> Option<Vec<
 pub struct RetainedWrite;
 
 #[async_trait]
+impl Check for RetainedWrite {
