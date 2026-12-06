@@ -90,3 +90,4 @@ impl Properties {
     }
 
     /// Numeric value of a byte / u16 / u32 / varint property.
+    pub fn num(&self, id: u8) -> Option<u32> {
