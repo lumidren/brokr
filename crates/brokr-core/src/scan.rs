@@ -206,3 +206,4 @@ pub enum CertSel {
     None,
     /// Identity 1 (`--cert`).
     One,
+    /// Identity 2 (`--cert2`).
