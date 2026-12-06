@@ -99,3 +99,4 @@ pub fn parse(text: &str) -> Conf {
         let (key, val) = match line.split_once(char::is_whitespace) {
             Some((k, v)) => (k.to_string(), v.trim().to_string()),
             None => (line.to_string(), String::new()),
+        };
