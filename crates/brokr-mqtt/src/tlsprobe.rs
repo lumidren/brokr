@@ -268,3 +268,4 @@ pub async fn probe(
         let mut chunk = [0u8; 4096];
         match timeout(deadline - now, tcp.read(&mut chunk)).await {
             Err(_) => return Ok(HelloResult::Rejected("no answer before timeout".into())),
+            Ok(Ok(0)) => return Ok(HelloResult::Rejected("connection closed".into())),
