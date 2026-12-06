@@ -548,3 +548,4 @@ impl Ctx {
                     reconnects += 1;
                     messages.append(&mut client.inbox);
                     let (s2, _) = self.reader_session("read session (reconnect)").await?;
+                    match s2.client {
