@@ -7,3 +7,4 @@ use brokr_mqtt::transport::CertProblem;
 use brokr_mqtt::ws::{self, WsResult};
 
 use crate::cert;
+use crate::model::{Finding, Severity};
