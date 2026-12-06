@@ -170,3 +170,4 @@ impl Check for ForeignNamespace {
         }
     }
 }
+
