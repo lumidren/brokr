@@ -18,3 +18,4 @@ pub trait Stream: AsyncRead + AsyncWrite + Unpin + Send {}
 impl<T: AsyncRead + AsyncWrite + Unpin + Send> Stream for T {}
 
 /// Upper bound on an incoming packet. Retained payloads above this are not evidence worth the
+/// memory; the client fails the read instead of buffering them.
