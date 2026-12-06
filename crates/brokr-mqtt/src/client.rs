@@ -136,3 +136,4 @@ pub struct Client {
     next_id: u16,
     /// PUBLISH packets received while waiting for something else.
     pub inbox: Vec<Publish>,
+    /// Set once the broker sent DISCONNECT or closed the socket.
