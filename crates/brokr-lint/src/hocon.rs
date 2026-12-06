@@ -83,3 +83,4 @@ struct P<'a> {
 }
 
 impl<'a> P<'a> {
+    fn peek(&self) -> Option<u8> {
