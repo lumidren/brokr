@@ -344,3 +344,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
     let (mut rd, mut wr) = tokio::io::split(stream);
     let (tx, mut rx) = mpsc::unbounded_channel::<Out>();
     let proto_cell = Arc::new(Mutex::new(Protocol::V311));
+    let pc = proto_cell.clone();
