@@ -94,3 +94,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                 out.push(at(f, line));
             }
         }
+    }
