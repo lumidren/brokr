@@ -562,3 +562,4 @@ pub fn peek_header(buf: &[u8]) -> Result<Option<(u8, usize, usize)>, Error> {
         let Some(&b) = buf.get(1 + i) else {
             return Ok(None);
         };
+        value += usize::from(b & 0x7F) * mult;
