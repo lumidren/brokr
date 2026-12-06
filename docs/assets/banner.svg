@@ -12,3 +12,4 @@
     .cursor { animation: blink 1.05s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
     .a1 { animation: up .6s ease-out both; }
+    .a2 { animation: up .6s .25s ease-out both; }
