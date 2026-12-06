@@ -156,3 +156,4 @@ impl Report {
                 la.cmp(&lb)
             })
         });
+    }
