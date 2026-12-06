@@ -25,3 +25,4 @@ impl Category {
     }
 }
 
+#[derive(Debug, Clone, Copy)]
