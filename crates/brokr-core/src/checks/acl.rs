@@ -102,3 +102,4 @@ impl Check for SharedSubscription {
 fn accepted(o: &PublishOutcome, proto: Protocol) -> Option<bool> {
     match o {
         PublishOutcome::Acked(c) if *c >= 0x80 => Some(false),
+        PublishOutcome::Acked(_) if proto == Protocol::V5 => Some(true),
