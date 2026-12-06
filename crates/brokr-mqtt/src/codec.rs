@@ -34,3 +34,4 @@ pub mod prop {
     pub const MESSAGE_EXPIRY: u8 = 0x02;
     pub const CONTENT_TYPE: u8 = 0x03;
     pub const RESPONSE_TOPIC: u8 = 0x08;
+    pub const CORRELATION_DATA: u8 = 0x09;
