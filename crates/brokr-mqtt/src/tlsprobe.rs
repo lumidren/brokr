@@ -248,3 +248,4 @@ pub async fn probe(
     version: u16,
     suites: &[u16],
     sni: Option<&str>,
+    wait: Duration,
