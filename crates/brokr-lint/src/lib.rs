@@ -79,3 +79,4 @@ impl Kind {
     }
 }
 
+/// Guess what a file is from its name and content.
