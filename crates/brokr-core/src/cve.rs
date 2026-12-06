@@ -2,3 +2,4 @@
 //! (`crates/brokr-core/data/cves.json`, rebuilt by `tools/nvd_sync.py`).
 
 use std::cmp::Ordering;
+use std::sync::OnceLock;
