@@ -152,3 +152,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-LINT-001` | high | lint | `allow_anonymous true`, no enabled EMQX authenticator, `enable_authn = false` |
 | `BRK-LINT-002` | medium | lint | TLS listener without required client certificates |
 | `BRK-LINT-003` | high | lint | ACL grants on `#`, `{allow, all}.`, or no ACL at all |
+| `BRK-LINT-004` | high | lint | Plaintext listener on a public address, including the implicit default listener |
