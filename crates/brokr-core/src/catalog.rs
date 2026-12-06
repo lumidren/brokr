@@ -23,3 +23,4 @@ impl Category {
             Category::Lint => "Config lint (offline)",
         }
     }
+}
