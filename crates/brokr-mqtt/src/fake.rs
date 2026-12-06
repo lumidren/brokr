@@ -394,3 +394,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     if code != 0 {
                         send(
                             &tx,
+                            Packet::ConnAck(ConnAck { session_present: false, code, properties: Properties::new() }),
