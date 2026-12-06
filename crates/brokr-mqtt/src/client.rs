@@ -281,3 +281,4 @@ impl Client {
         if self.inbox.len() < self.inbox_limit {
             self.inbox.push(p);
         }
+    }
