@@ -110,3 +110,4 @@ async fn expired_and_wrong_name() {
 async fn expiring_soon_is_medium_and_chain_recorded() {
     let pki = TestPki::new();
     let b = FakeBroker::start(with_tls(pki.leaf(&["localhost"], -1, 10, false))).await;
+    let mut c = config(b.port(), true);
