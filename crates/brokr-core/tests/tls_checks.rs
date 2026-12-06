@@ -102,3 +102,4 @@ async fn expired_and_wrong_name() {
     let r = scan(c, &["BRK-TLS-005"]).await;
     let f = finding(&r, "BRK-TLS-005");
     assert_eq!(f.severity, Severity::High);
+    assert!(f.evidence.iter().any(|e| e.starts_with("expired on")), "{:?}", f.evidence);
