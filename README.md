@@ -86,3 +86,4 @@ Exit codes: `0` clean, `1` something at or above `--fail-on` (default `high`), `
 current shell, and `brokr docs` regenerates the hardening guides.
 
 </details>
+
