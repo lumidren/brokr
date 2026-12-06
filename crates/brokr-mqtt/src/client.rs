@@ -338,3 +338,4 @@ impl Client {
         let id = if qos > 0 { Some(self.packet_id()) } else { None };
         let p = Packet::Publish(Publish {
             dup: false,
+            qos,
