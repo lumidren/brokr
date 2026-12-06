@@ -362,3 +362,4 @@ impl Client {
                         // Wait briefly for PUBCOMP so the flow ends cleanly; its absence is not evidence.
                         let until = Instant::now() + wait.min(Duration::from_secs(2));
                         while let Ok(Some(p)) = self.recv_until(until).await {
+                            match p {
