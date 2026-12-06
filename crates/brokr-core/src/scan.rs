@@ -93,3 +93,4 @@ pub struct Identity {
     pub password: Option<Vec<u8>>,
     pub client_id: Option<String>,
 }
+
