@@ -609,3 +609,4 @@ impl Ctx {
 
     /// Victim for the namespace test: `--victim`, else identity 2's user name or client id.
     pub fn victim(&self) -> Option<String> {
+        self.cfg
