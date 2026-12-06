@@ -659,3 +659,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
     report.notes.extend(ctx.notes());
     report.connections = ctx.connections_used().await;
     report.duration_ms = started.elapsed().as_millis();
+    report.sort();
