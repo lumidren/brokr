@@ -193,3 +193,4 @@ impl Check for VersionExposed {
                 hits.len(),
                 cve::generated()
             ));
+            for (c, r) in hits.iter().take(8) {
