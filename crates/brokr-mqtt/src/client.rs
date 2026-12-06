@@ -53,3 +53,4 @@ impl ConnectOptions {
 }
 
 /// Outcome of a CONNECT attempt.
+#[derive(Debug)]
