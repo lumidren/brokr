@@ -92,3 +92,4 @@ pub fn render(r: &Report) -> String {
         o.push('\n');
     }
     if !r.skipped.is_empty() {
+        o.push_str("<details><summary>Skipped checks</summary>\n\n");
