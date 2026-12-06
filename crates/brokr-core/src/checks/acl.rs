@@ -67,3 +67,4 @@ impl Check for SysReadable {
         let sample: Vec<&str> = topics.iter().take(5).copied().collect();
         Ok(vec![Finding::new(self.id()).evidence(granted).evidence(format!(
             "received {} distinct $SYS topics, e.g. {}",
+            topics.len(),
