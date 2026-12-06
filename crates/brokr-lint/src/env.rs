@@ -124,3 +124,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
 mod tests {
     use super::*;
 
+    const COMPOSE: &str = r#"
