@@ -539,3 +539,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             .sessions
                             .lock()
                             .unwrap()
+                            .values()
