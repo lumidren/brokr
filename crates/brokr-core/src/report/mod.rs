@@ -26,3 +26,4 @@ impl Format {
             _ => None,
         }
     }
+}
