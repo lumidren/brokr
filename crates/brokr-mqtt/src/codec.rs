@@ -481,3 +481,4 @@ impl<'a> Reader<'a> {
         Ok(u16::from_be_bytes([s[0], s[1]]))
     }
 
+    fn u32(&mut self) -> Result<u32, Error> {
