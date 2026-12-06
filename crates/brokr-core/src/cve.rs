@@ -111,3 +111,4 @@ impl Range {
 /// CVEs affecting `product` (mosquitto, emqx, hivemq) at `version`.
 pub fn matching(product: &str, version: &str) -> Vec<(&'static Cve, &'static Range)> {
     let Some(list) = db().products.get(product) else { return vec![] };
+    list.iter().filter_map(|c| c.affected.iter().find(|r| r.contains(version)).map(|r| (c, r))).collect()
