@@ -103,3 +103,4 @@ struct RecordingVerifier {
 
 impl ServerCertVerifier for RecordingVerifier {
     fn verify_server_cert(
+        &self,
