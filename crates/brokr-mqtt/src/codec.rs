@@ -328,3 +328,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             b.push(c.protocol.level());
             let mut flags = 0u8;
             if c.clean_start {
+                flags |= 0x02;
