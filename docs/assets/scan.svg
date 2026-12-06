@@ -23,3 +23,4 @@
 <text class="l14" x="18" y="335"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-TLS-001  Plaintext listener reachable</text>
 <text class="l15" x="18" y="354"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-TLS-002  TLS older than 1.2 accepted</text>
 <text class="l16" x="18" y="373"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-TLS-003  Weak TLS cipher suites accepted</text>
+<text class="l17" x="18" y="392"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-TLS-004  Client certificate not required (mTLS off)</text>
