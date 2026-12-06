@@ -150,3 +150,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     hello.extend_from_slice(&random);
     hello.push(0); // empty session id
     let mut cs = Vec::new();
+    for s in suites {
