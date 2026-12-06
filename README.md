@@ -40,3 +40,4 @@ my EMQX-based IoT platform, or brokr's own lab, and each one is now a rule.
 | The bug | What actually happened | brokr now says |
 |---|---|---|
 | 🔑 **The env var that never arrived** | `EMQX_AUTHENTICATION__1__HEADERS__X-IRONMESH-HOOK-TOKEN` has hyphens, so it isn't a valid env var name. The OS dropped it, EMQX kept the placeholder, and every hook call got a 401 ([867606b](https://github.com/lumidren/IronMesh-IoT-security-framework/commit/867606b)). | `BRK-LINT-006` flags all three variables in the pre-fix compose file, lines 409, 410 and 413, and writes the whole-map fix for you |
+| 📜 **`${cert_pem}` is not PEM** | EMQX 5.8 renders it as base64 DER with no `-----BEGIN` armour. A PEM-only hook denied every certificate client ([82ef31a](https://github.com/lumidren/IronMesh-IoT-security-framework/commit/82ef31a)). | `BRK-LINT-007` flags every `${cert_pem}` template |
