@@ -351,3 +351,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             if let Some(w) = &c.will {
                 if c.protocol.is_v5() {
                     encode_props(&mut b, &w.properties);
+                }
