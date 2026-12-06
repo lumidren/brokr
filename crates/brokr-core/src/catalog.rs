@@ -480,3 +480,4 @@ mod tests {
         }
     }
 
+    #[test]
