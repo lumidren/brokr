@@ -726,3 +726,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         return match code {
             0 => "accepted",
             1 => "unacceptable protocol version",
+            2 => "identifier rejected",
