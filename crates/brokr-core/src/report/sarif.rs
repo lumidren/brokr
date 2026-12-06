@@ -80,3 +80,4 @@ fn stable(s: &str) -> String {
 }
 
 fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value {
+    let (uri, line, where_) = match (&f.location, anchor) {
