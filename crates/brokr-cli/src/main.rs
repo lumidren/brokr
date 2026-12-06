@@ -411,3 +411,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         (Some(t), Some(m)) if m >= t => ExitCode::from(1),
         _ => ExitCode::SUCCESS,
     }
+}
