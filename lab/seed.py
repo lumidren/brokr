@@ -40,3 +40,4 @@ def read_packet(sock):
         b = sock.recv(1)[0]
         length += (b & 0x7F) * mult
         mult *= 128
+        if not b & 0x80:
