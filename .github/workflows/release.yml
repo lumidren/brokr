@@ -51,3 +51,4 @@ jobs:
       - name: package
         shell: bash
         run: |
+          name=brokr-${{ matrix.target }}
