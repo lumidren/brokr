@@ -192,3 +192,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             out.push(at(Finding::new("BRK-LINT-010").evidence("dashboard.default_password = public"), line));
         }
     }
+
