@@ -173,3 +173,4 @@ impl Check for ForeignNamespace {
 
 /// Collect a retained message on `topic` that arrives within `wait` after subscribing.
 async fn retained_on(c: &mut Client, topic: &str, wait: Duration) -> Option<Vec<u8>> {
+    c.drain(wait, 50).await;
