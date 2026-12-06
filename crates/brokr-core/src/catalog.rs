@@ -149,3 +149,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Transport,
         active: false,
         catches: "The client offered ALPN `mqtt` and the server did not select it (matters when MQTT shares port 443 with HTTPS behind a load balancer).",
+        fix: "If MQTT shares a port or load balancer with other protocols, negotiate ALPN `mqtt` on the TLS terminator; otherwise no change is needed.",
