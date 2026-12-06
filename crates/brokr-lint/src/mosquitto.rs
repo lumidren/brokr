@@ -196,3 +196,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                         .evidence(format!(
                             "listener {}: ciphers contain @SECLEVEL=0 (re-enables broken suites)",
                             l.port
+                        ))
