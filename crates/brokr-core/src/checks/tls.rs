@@ -61,3 +61,4 @@ impl Check for PlaintextListener {
             }
             if let ConnectOutcome::Acked(a) = outcome {
                 let s = if a.accepted() { ConnectSummary::Accepted(a) } else { ConnectSummary::Refused(a) };
+                evidence.push(format!(
