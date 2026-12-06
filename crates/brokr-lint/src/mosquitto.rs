@@ -342,3 +342,4 @@ mod tests {
         assert!(is_acl(acl));
         let f = lint_acl(acl, "acl");
         assert_eq!(f.len(), 2);
+        assert!(f[0].evidence[0].contains("anonymous clients"));
