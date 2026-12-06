@@ -89,3 +89,4 @@ def build():
                 "cvss": score,
                 "severity": sev,
                 "summary": " ".join(desc.split())[:300],
+                "affected": rs,
