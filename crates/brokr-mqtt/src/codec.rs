@@ -793,3 +793,4 @@ mod tests {
     fn varint_boundaries() {
         for v in [0u32, 127, 128, 16_383, 16_384, 2_097_151, 2_097_152, 268_435_455] {
             let mut out = Vec::new();
+            put_varint(&mut out, v);
