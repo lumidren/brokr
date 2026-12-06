@@ -439,3 +439,4 @@ impl Ctx {
     /// The anonymous probe (cached): TLS handshake without a client certificate, then a CONNECT
     /// without credentials.
     pub async fn anon(&self) -> Result<&AnonProbe, Skip> {
+        let r = self
