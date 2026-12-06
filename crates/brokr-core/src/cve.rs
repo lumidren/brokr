@@ -87,3 +87,4 @@ impl Range {
             _ => true,
         };
         let hi_ok = match (&self.end_including, &self.end_excluding) {
+            (Some(e), _) => cmp_versions(v, e) != Ordering::Greater,
