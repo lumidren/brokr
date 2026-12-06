@@ -109,3 +109,4 @@ runs:
         [ -f "$RUNNER_TEMP/brokr.md" ] && cat "$RUNNER_TEMP/brokr.md" >> "$GITHUB_STEP_SUMMARY"
         echo "exit-code=$code" >> "$GITHUB_OUTPUT"
         exit 0
+
