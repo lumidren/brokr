@@ -142,3 +142,4 @@ impl Check for ForeignNamespace {
     }
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
+        let Some(tpl) = &ctx.cfg.namespace_template else {
