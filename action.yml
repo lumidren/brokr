@@ -6,3 +6,4 @@ branding:
   color: blue
 
 inputs:
+  command:
