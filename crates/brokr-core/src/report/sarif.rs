@@ -144,3 +144,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
                     "semanticVersion": r.version,
                     "informationUri": "https://github.com/lumidren/brokr",
                     "rules": rules,
+                }
