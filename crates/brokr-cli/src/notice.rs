@@ -11,3 +11,4 @@ fn marker() -> Option<PathBuf> {
         .or_else(|| std::env::var_os("APPDATA").map(|a| PathBuf::from(a).join("brokr")))
         .or_else(|| std::env::var_os("XDG_CONFIG_HOME").map(|x| PathBuf::from(x).join("brokr")))
         .or_else(|| std::env::var_os("HOME").map(|h| PathBuf::from(h).join(".config").join("brokr")))?;
+    Some(base.join("notice-shown"))
