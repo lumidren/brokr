@@ -117,3 +117,4 @@ struct State {
     connections: AtomicUsize,
     next_conn: AtomicUsize,
 }
+
