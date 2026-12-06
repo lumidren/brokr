@@ -338,3 +338,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "`<client-authentication-mode>REQUIRED</client-authentication-mode>`.",
         references: &[CWE295],
     },
+    CheckInfo {
