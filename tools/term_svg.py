@@ -65,3 +65,4 @@ def main(src, dst):
     total = TYPE_S + 0.6 + STEP_S * len(out) + HOLD_S
 
     def pct(t):
+        return f"{100 * t / total:.2f}%"
