@@ -229,3 +229,4 @@ pub trait Check: Send + Sync {
         crate::catalog::get(self.id()).map(|c| c.severity).unwrap_or(crate::model::Severity::Info)
     }
 
+    fn requires_active(&self) -> bool {
