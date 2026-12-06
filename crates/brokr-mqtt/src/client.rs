@@ -72,3 +72,4 @@ pub enum SubscribeOutcome {
 }
 
 impl SubscribeOutcome {
+    /// True when every filter was granted (return code below 0x80).
