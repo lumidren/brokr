@@ -46,3 +46,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
         ip_addrs,
         self_issued: cert.subject().as_raw() == cert.issuer().as_raw(),
         sha256: sha256_hex(der),
+    })
