@@ -20,3 +20,4 @@ def ids(report):
     return sorted({f["id"] for f in report["findings"]})
 
 
+def main(out, golden_dir):
