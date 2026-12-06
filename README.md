@@ -281,3 +281,4 @@ The authorized-use rules live in code, not in a disclaimer.
 
 ## 🗺️ Next up
 
+`wss://` targets and ALPN-multiplexed port 443 · VerneMQ, NanoMQ, RabbitMQ MQTT and AWS IoT Core
