@@ -239,3 +239,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Medium,
         category: Authorization,
         active: false,
+        catches: "The test identity may create a `$share/<group>/<filter>` subscription, so it could join a service's consumer group and divert part of its messages.",
