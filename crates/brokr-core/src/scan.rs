@@ -257,3 +257,4 @@ impl ConnectSummary {
 
     pub fn describe(&self, proto: Protocol) -> String {
         match self {
+            ConnectSummary::Accepted(_) => "CONNACK 0x00 (accepted)".into(),
