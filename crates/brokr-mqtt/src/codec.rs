@@ -804,3 +804,4 @@ mod tests {
         for proto in [Protocol::V311, Protocol::V5] {
             let props = if proto.is_v5() {
                 Properties::new().with(prop::SESSION_EXPIRY, PropValue::U32(0))
+            } else {
