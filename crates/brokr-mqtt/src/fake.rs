@@ -107,3 +107,4 @@ struct Session {
 
 enum Out {
     Packet(Packet),
+    Close,
