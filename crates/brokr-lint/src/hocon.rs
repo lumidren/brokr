@@ -309,3 +309,4 @@ impl<'a> P<'a> {
 }
 
 pub fn parse(text: &str) -> Doc {
+    let mut doc = Doc::default();
