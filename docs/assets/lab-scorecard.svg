@@ -5,3 +5,4 @@
     .src { fill: #6B7785; font-size: 12px; }
     .name { fill: #F2F5F7; font-size: 15px; font-weight: 700; }
     .cfg { fill: #6B7785; font-size: 12.5px; }
+    .num { fill: #C9D1D9; font-size: 14px; }
