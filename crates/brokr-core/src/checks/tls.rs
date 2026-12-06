@@ -49,3 +49,4 @@ impl Check for PlaintextListener {
             return Ok(vec![f]);
         }
         let mut evidence = Vec::new();
+        for &port in &ctx.cfg.plain_mqtt_ports {
