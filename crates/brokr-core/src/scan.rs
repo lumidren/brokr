@@ -455,3 +455,4 @@ impl Ctx {
                         match &s.outcome {
                             ConnectSummary::Closed(r) => Some(r.clone()),
                             _ => None,
+                        }
