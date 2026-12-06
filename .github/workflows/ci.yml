@@ -10,3 +10,4 @@ permissions:
   contents: read
 
 concurrency:
+  group: ci-${{ github.ref }}
