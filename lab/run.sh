@@ -114,3 +114,4 @@ scan() {
     --json -o "$OUT/$name.json" --write "sarif=$OUT/$name.sarif" --write "markdown=$OUT/$name.md" \
     --write "table=$OUT/$name.txt" || true
   cat "$OUT/$name.txt"
+  echo "::endgroup::"
