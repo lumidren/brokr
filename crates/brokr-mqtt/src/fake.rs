@@ -57,3 +57,4 @@ pub struct FakeTls {
 pub struct FakeConfig {
     pub allow_anonymous: bool,
     pub users: Vec<(String, String)>,
+    /// Client id must equal the user name (anonymous clients are exempt).
