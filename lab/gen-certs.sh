@@ -24,3 +24,4 @@ leaf() {
   } > "$name.ext"
   openssl x509 -req -sha256 -days 90 -in "$name.csr" -CA ca.pem -CAkey ca.key -CAcreateserial \
     -out "$name.pem" -extfile "$name.ext" 2>/dev/null
+  rm -f "$name.csr" "$name.ext"
