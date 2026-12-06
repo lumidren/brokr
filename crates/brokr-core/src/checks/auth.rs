@@ -24,3 +24,4 @@ impl Check for Anonymous {
                 "CONNECT with no user name, no password{}: {}",
                 if ctx.cfg.target.tls { " and no client certificate" } else { "" },
                 c.describe(ctx.cfg.protocol)
+            ))]),
