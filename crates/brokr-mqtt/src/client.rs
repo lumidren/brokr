@@ -271,3 +271,4 @@ impl Client {
                     if self.closed.is_none() {
                         self.closed = Some(None);
                     }
+                    return Err(Error::Io(e));
