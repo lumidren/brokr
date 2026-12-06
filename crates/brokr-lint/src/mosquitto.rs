@@ -178,3 +178,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                         .evidence(format!("TLS listener {} without require_certificate true", l.port))
                         .at(file, req.map(|x| x.1).unwrap_or(l.line)),
                 );
+            }
