@@ -410,3 +410,4 @@ impl Ctx {
         client_id: &str,
         cert: CertSel,
     ) -> Result<Session, Skip> {
+        // A TCP failure (or an exhausted budget) is an error; a TLS failure is an observation.
