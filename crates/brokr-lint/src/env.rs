@@ -22,3 +22,4 @@ pub struct EnvVar {
 
 fn assign_re() -> &'static Regex {
     static R: OnceLock<Regex> = OnceLock::new();
+    // `EMQX_X=v`, `export EMQX_X=v`, `- EMQX_X=v`, `EMQX_X: v`, `"EMQX_X": v`, `- name: EMQX_X`
