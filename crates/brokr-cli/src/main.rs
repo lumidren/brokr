@@ -172,3 +172,4 @@ struct ScanArgs {
 
     /// Confirm you own the broker or have written permission to test it; enables active checks.
     #[arg(long)]
+    i_am_authorized: bool,
