@@ -174,3 +174,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             let req = l.get("require_certificate");
             if !req.is_some_and(|(v, _)| v.eq_ignore_ascii_case("true")) {
                 out.push(
+                    Finding::new("BRK-LINT-002")
