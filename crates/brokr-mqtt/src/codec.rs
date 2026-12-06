@@ -519,3 +519,4 @@ impl<'a> Reader<'a> {
         }
         Err(Error::Malformed("variable byte integer longer than 4 bytes".into()))
     }
+
