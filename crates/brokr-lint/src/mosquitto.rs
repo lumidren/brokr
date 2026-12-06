@@ -210,3 +210,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                 .at(file, 1),
         ),
         Some((v, line)) => {
+            if v.parse::<u64>().map(|n| n == 0 || n > 1 << 20).unwrap_or(false) {
