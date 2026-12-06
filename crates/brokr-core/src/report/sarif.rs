@@ -100,3 +100,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
     );
     json!({
         "ruleId": f.id,
+        "ruleIndex": index,
