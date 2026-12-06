@@ -65,3 +65,4 @@ impl Check for MaxPacketSize {
                     reason_text(code, p)
                 ));
             }
+        }
