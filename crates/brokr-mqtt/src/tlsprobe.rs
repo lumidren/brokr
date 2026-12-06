@@ -50,3 +50,4 @@ impl SuiteClass {
         !matches!(self, SuiteClass::StaticRsa | SuiteClass::Modern)
     }
 }
+
