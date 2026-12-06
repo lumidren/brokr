@@ -24,3 +24,4 @@ pub enum Kind {
     Env,
 }
 
+impl Kind {
