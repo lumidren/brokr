@@ -335,3 +335,4 @@ impl Client {
         retain: bool,
         wait: Duration,
     ) -> PublishOutcome {
+        let id = if qos > 0 { Some(self.packet_id()) } else { None };
