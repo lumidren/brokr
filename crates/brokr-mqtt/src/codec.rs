@@ -612,3 +612,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
         keep_alive,
         username,
         password,
+        will,
