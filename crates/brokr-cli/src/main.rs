@@ -414,3 +414,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
 }
 
 async fn scan(a: ScanArgs) -> ExitCode {
+    let cfg = match build_config(&a) {
