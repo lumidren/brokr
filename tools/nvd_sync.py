@@ -36,3 +36,4 @@ def fetch(keyword):
         out.extend(v["cve"] for v in data.get("vulnerabilities", []))
         start += data.get("resultsPerPage", 0)
         time.sleep(6.5)
+        if start >= data.get("totalResults", 0) or data.get("resultsPerPage", 0) == 0:
