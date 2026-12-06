@@ -188,3 +188,4 @@ impl Check for RetainedWrite {
         "BRK-ACL-005"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
