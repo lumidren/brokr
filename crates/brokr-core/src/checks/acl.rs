@@ -243,3 +243,4 @@ impl Check for RetainedWrite {
             out.push(f.evidence(cleanup));
         } else if verdict.is_none() {
             c.disconnect().await;
+            return Err(Skip(format!("inconclusive: {} and the topic could not be read back", o.describe(p))));
