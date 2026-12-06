@@ -58,3 +58,4 @@ pub fn hardened() -> FakeConfig {
         client_id_from_username: false,
         cross_user_takeover: false,
         acl: vec![AclRule::new(None, "devices/%u/#", true, true), AclRule::new(None, "config/%u", true, false)],
+        default_allow: false,
