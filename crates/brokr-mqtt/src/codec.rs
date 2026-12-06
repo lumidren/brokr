@@ -231,3 +231,4 @@ impl Packet {
             Packet::Subscribe(_) => "SUBSCRIBE",
             Packet::SubAck(_) => "SUBACK",
             Packet::Unsubscribe(_) => "UNSUBSCRIBE",
+            Packet::UnsubAck(_) => "UNSUBACK",
