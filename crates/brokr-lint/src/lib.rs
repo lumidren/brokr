@@ -157,3 +157,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
                     if ty.is_some_and(|(t, _)| t.trim_matches('"') != "file") {
                         return None;
                     }
+                    v.as_str().map(str::to_string)
