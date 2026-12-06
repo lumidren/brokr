@@ -100,3 +100,4 @@ impl Default for FakeConfig {
 struct Session {
     user: Option<String>,
     proto: Protocol,
+    tx: mpsc::UnboundedSender<Out>,
