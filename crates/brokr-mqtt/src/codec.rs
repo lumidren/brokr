@@ -833,3 +833,4 @@ mod tests {
                 .with(prop::MAXIMUM_QOS, PropValue::Byte(1))
                 .with(prop::USER_PROPERTY, PropValue::Pair("a".into(), "b".into())),
         });
+        roundtrip(p.clone(), Protocol::V5);
