@@ -132,3 +132,4 @@ pub struct ScanConfig {
     pub plain_ws_ports: Vec<u16>,
     pub ws_path: String,
     /// e.g. `devices/{username}/#`; `{username}` and `{client_id}` are replaced by the victim's.
+    pub namespace_template: Option<String>,
