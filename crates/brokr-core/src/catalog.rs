@@ -274,3 +274,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-CFG-002",
+        title: "QoS above policy accepted",
