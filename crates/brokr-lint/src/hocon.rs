@@ -30,3 +30,4 @@ pub struct Doc {
     pub objects: BTreeMap<String, usize>,
 }
 
+impl Doc {
