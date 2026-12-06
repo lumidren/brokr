@@ -475,3 +475,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         let q = (opts & 3).min(st.cfg.max_qos);
                         codes.push(q);
                         granted.push(effective);
+                    }
