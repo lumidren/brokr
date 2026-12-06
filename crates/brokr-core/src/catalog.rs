@@ -218,3 +218,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "Do not grant `$SYS/#` in `acl_file` (users get only what is listed); dynsec: no `subscribePattern $SYS/#` in device roles.",
         emqx: "Keep `{deny, all, subscribe, [\"$SYS/#\"]}` in `acl.conf` and allow it only for the monitoring user.",
         hivemq: "HiveMQ CE publishes no `$SYS` tree; nothing to change.",
+        references: &[CWE200, EMQX_AUTHZ],
