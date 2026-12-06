@@ -264,3 +264,4 @@ fn read_password(env: &Option<String>, inline: &Option<String>, label: &str) -> 
     }
     Ok(inline.clone().map(String::into_bytes))
 }
+
