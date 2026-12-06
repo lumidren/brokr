@@ -303,3 +303,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Broker version exposed",
         severity: Low,
         category: Hygiene,
+        active: false,
