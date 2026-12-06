@@ -34,3 +34,4 @@ pub fn render(r: &Report, f: Format, color: bool, anchor: Option<&str>) -> Strin
         Format::Table => table::render(r, color),
         Format::Json => json(r),
         Format::Sarif => sarif::render(r, anchor),
+        Format::Markdown => markdown::render(r),
