@@ -48,3 +48,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           fix: Disable plaintext listeners, or bind them to loopback for local tooling only; every remote client should use TLS.
 
  HIGH     BRK-TLS-002  TLS older than 1.2 accepted
+          - ServerHello for TLS 1.1 with TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA (0xc014)
