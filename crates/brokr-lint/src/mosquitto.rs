@@ -311,3 +311,4 @@ mod tests {
             ids(&f),
             vec!["BRK-LINT-001", "BRK-LINT-002", "BRK-LINT-003", "BRK-LINT-004", "BRK-LINT-005", "BRK-LINT-008"]
         );
+        let plain: Vec<_> = f.iter().filter(|x| x.id == "BRK-LINT-004").collect();
