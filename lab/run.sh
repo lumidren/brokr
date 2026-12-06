@@ -98,3 +98,4 @@ done
 echo "::endgroup::"
 trap - ERR
 
+COMMON=(--username alice --password-env LAB_PW_ALICE --client-id alice
