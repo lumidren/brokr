@@ -247,3 +247,4 @@ fn main() -> ExitCode {
         Cmd::Docs(a) => docs(a),
     }
 }
+
