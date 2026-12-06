@@ -42,3 +42,4 @@ impl Conf {
 const GLOBAL: &[&str] = &[
     "allow_anonymous",
     "password_file",
+    "acl_file",
