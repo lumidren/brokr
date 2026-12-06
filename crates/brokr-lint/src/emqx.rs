@@ -48,3 +48,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                 .get("authentication")
                 .map(|x| x.1)
                 .or_else(|| doc.objects.get("authentication").copied())
+                .unwrap_or(1);
