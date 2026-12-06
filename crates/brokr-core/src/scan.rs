@@ -283,3 +283,4 @@ pub struct AnonProbe {
 #[derive(Debug, Clone)]
 pub struct ReadObs {
     pub who: String,
+    pub connack: ConnAck,
