@@ -101,3 +101,4 @@ impl Range {
         if let Some(e) = &self.end_including {
             return format!("affects up to {e}");
         }
+        if let Some(e) = &self.exact {
