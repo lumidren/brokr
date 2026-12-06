@@ -132,3 +132,4 @@ async fn self_signed_untrusted() {
     assert!(f.evidence.iter().any(|e| e.starts_with("self-signed")), "{:?}", f.evidence);
 }
 
+#[tokio::test]
