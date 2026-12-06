@@ -17,3 +17,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           fix: Grant each identity read access to its own topic namespace only; deny '#' to everything but trusted services.
 
  HIGH     BRK-ACL-003  Publish into another client's namespace
+          - identity 1 (user "alice") published (QoS 1, not retained) to "devices/bob/brokr-probe-abff57c108" in "bob"'s namespace
