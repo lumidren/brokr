@@ -130,3 +130,4 @@ impl Check for RetainedSecrets {
         "BRK-CFG-003"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
