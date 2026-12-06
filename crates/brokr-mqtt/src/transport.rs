@@ -73,3 +73,4 @@ pub struct HandshakeInfo {
     /// All problems WebPKI found; empty means the chain verified for the requested name.
     pub problems: Vec<CertProblem>,
     pub protocol: Option<String>,
+    pub cipher: Option<String>,
