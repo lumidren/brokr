@@ -210,3 +210,4 @@ pub enum CertSel {
     Two,
 }
 
+/// A check result that is neither a pass nor findings.
