@@ -402,3 +402,4 @@ impl Client {
         let deadline = Instant::now() + dur;
         loop {
             match self.recv_until(deadline).await {
+                Ok(Some(Packet::Disconnect(d))) => return Some(Some(d)),
