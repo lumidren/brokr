@@ -24,3 +24,4 @@ pub enum Error {
     #[error("timed out: {0}")]
     Timeout(String),
     #[error("malformed packet: {0}")]
+    Malformed(String),
