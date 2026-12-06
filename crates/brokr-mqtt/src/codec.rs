@@ -693,3 +693,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             if kind == 14 {
                 Packet::Disconnect(d)
             } else {
+                Packet::Auth(d)
