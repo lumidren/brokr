@@ -214,3 +214,4 @@ pub enum CertSel {
 #[derive(Debug, Clone)]
 pub struct Skip(pub String);
 
+pub type CheckResult = Result<Vec<Finding>, Skip>;
