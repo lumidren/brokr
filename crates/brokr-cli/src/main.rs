@@ -424,3 +424,4 @@ async fn scan(a: ScanArgs) -> ExitCode {
 
 fn checks(a: ChecksArgs) -> ExitCode {
     if a.markdown {
+        print!("{}", brokr_core::report::catalog_markdown());
