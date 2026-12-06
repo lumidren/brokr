@@ -21,3 +21,4 @@ impl Protocol {
             Protocol::V311 => 4,
             Protocol::V5 => 5,
         }
+    }
