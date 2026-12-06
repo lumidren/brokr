@@ -203,3 +203,4 @@ impl Check for RetainedWrite {
         let original = if readable { retained_on(&mut c, &topic, Duration::from_millis(800)).await } else { None };
         // 2. Try the retained write.
         let probe = format!("brokr retained probe {}", ctx.nonce).into_bytes();
+        let o = c.publish(&topic, probe.clone(), 1, true, t).await;
