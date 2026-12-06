@@ -334,3 +334,4 @@ listeners.ssl.default {
     versions = ["tlsv1.3", "tlsv1.2", tlsv1.1]
   }
 }
+authentication = [
