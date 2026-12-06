@@ -78,3 +78,4 @@ def main(src, dst):
     for i, line in enumerate(out):
         t = TYPE_S + 0.6 + STEP_S * i
         css.append(
+            f"@keyframes l{i}{{0%,{pct(t)}{{opacity:0}}{pct(t + 0.12)},{pct(total - 0.4)}{{opacity:1}}100%{{opacity:0}}}}"
