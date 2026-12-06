@@ -4,3 +4,4 @@
 #   BROKR=target/release/brokr lab/run.sh
 #
 # 1. throwaway PKI and random passwords      4. scan every broker with the same flags
+# 2. bring up five brokers                   5. lint the lab configs
