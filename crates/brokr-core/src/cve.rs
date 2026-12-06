@@ -36,3 +36,4 @@ pub struct Cve {
 }
 
 #[derive(Debug, Deserialize)]
+struct Db {
