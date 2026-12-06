@@ -188,3 +188,4 @@ the one remaining note is that neither negotiates ALPN.
   holds a session on your own id first: if the foreign-id CONNECT kicks it, the id was rewritten
   and the binding holds.
 - **EMQX grants QoS 2 subscriptions while capping publishes at QoS 1.** On MQTT 5 brokr judges by
+  CONNACK Maximum QoS, which is what the broker actually accepts.
