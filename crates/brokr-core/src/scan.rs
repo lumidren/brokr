@@ -322,3 +322,4 @@ pub fn random_nonce() -> String {
 }
 
 impl Ctx {
+    pub fn new(cfg: ScanConfig) -> Ctx {
