@@ -856,3 +856,4 @@ mod tests {
             );
             roundtrip(
                 Packet::Subscribe(Subscribe {
+                    packet_id: 3,
