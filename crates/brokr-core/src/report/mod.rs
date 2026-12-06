@@ -11,3 +11,4 @@ use crate::model::Report;
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Format {
     Table,
+    Json,
