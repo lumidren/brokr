@@ -149,3 +149,4 @@ impl Check for ForeignNamespace {
             return Err(Skip("needs a victim: --victim or identity 2 (--username2)".into()));
         };
         let topic = victim_topic(tpl, &victim, &format!("brokr-probe-{}", ctx.nonce));
+        let (mut c, who) = writer(ctx).await?;
