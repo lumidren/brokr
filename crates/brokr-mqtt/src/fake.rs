@@ -271,3 +271,4 @@ fn server_hello(version: u16, cipher: u16) -> Vec<u8> {
     rec
 }
 
+/// Topic filter matching (`+`, `#`), with `$` topics excluded from leading wildcards.
