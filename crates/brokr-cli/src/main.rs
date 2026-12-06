@@ -230,3 +230,4 @@ struct ChecksArgs {
     markdown: bool,
 }
 
+fn main() -> ExitCode {
