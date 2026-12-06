@@ -374,3 +374,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Allow TLS 1.2 and 1.3 only.",
         mosquitto: "`tls_version tlsv1.2`.",
         emqx: "`versions = [\"tlsv1.3\", \"tlsv1.2\"]`.",
+        hivemq: "`<protocols>` with TLSv1.3 and TLSv1.2 only.",
