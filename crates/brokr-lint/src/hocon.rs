@@ -133,3 +133,4 @@ impl<'a> P<'a> {
             while self.i < self.s.len() && !self.starts("\"\"\"") {
                 self.bump();
             }
+            let out = String::from_utf8_lossy(&self.s[start..self.i]).into_owned();
