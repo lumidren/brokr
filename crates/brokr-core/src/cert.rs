@@ -14,3 +14,4 @@ pub struct LeafInfo {
     pub not_after: i64,
     pub dns_names: Vec<String>,
     pub ip_addrs: Vec<IpAddr>,
+    pub self_issued: bool,
