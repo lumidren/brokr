@@ -235,3 +235,4 @@ impl Client {
                     }
                     Packet::Publish(pb) if pb.qos == 2 => {
                         if let Some(id) = pb.packet_id {
+                            self.send(&Packet::PubRec(Ack::new(id, 0))).await?;
