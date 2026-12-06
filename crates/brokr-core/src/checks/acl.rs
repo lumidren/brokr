@@ -49,3 +49,4 @@ impl Check for SysReadable {
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         let obs = ctx.read_obs().await?;
+        if !obs.sys.granted() {
