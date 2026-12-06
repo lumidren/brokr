@@ -126,3 +126,4 @@ mod tests {
 
     const COMPOSE: &str = r#"
 services:
+  emqx:
