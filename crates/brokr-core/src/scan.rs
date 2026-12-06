@@ -341,3 +341,4 @@ impl Ctx {
     pub fn notes(&self) -> Vec<String> {
         self.notes.lock().unwrap_or_else(|p| p.into_inner()).clone()
     }
+
