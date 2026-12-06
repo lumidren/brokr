@@ -89,3 +89,4 @@ impl Finding {
     pub fn at(mut self, file: &str, line: usize) -> Self {
         self.location = Some(Location { file: file.to_string(), line });
         self
+    }
