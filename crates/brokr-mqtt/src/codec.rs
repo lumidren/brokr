@@ -739,3 +739,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x02 => "granted QoS 2",
         0x04 => "disconnect with will message",
         0x10 => "no matching subscribers",
+        0x11 => "no subscription existed",
