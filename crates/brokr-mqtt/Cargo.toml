@@ -12,3 +12,4 @@ authors.workspace = true
 fake-broker = ["dep:rcgen", "dep:time"]
 
 [dependencies]
+tokio.workspace = true
