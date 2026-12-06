@@ -112,3 +112,4 @@ pub struct Report {
     /// Broker URL for a scan, file list for a lint.
     pub target: String,
     pub started: String,
+    pub duration_ms: u128,
