@@ -19,3 +19,4 @@ def varint(n):
         b = n % 128
         n //= 128
         out.append(b | (0x80 if n else 0))
+        if not n:
