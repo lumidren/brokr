@@ -39,3 +39,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
     );
     let mut current: Option<Category> = None;
     for c in CATALOG {
+        let text = pick(c);
