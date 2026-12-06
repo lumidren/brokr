@@ -47,3 +47,4 @@ impl Check for MaxPacketSize {
             (Protocol::V5, Some(m)) => format!("CONNACK Maximum Packet Size = {m} bytes"),
             (Protocol::V5, None) => "CONNACK advertised no Maximum Packet Size (unlimited)".into(),
             _ => "MQTT 3.1.1 has no Maximum Packet Size property".into(),
+        };
