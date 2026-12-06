@@ -48,3 +48,4 @@ runs:
     - name: Install brokr
       shell: bash
       env:
+        VERSION: ${{ inputs.version }}
