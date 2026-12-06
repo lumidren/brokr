@@ -728,3 +728,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
             1 => "unacceptable protocol version",
             2 => "identifier rejected",
             3 => "server unavailable",
+            4 => "bad user name or password",
