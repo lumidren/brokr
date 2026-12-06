@@ -271,3 +271,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`mqtt.max_packet_size = 1MB` (EMQX's default; check it was not raised).",
         hivemq: "`<mqtt><packets><max-packet-size>1048576</max-packet-size></packets></mqtt>`.",
         references: &[CWE770, MOSQ_CONF],
+    },
