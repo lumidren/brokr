@@ -162,3 +162,4 @@ impl Client {
             closed: None,
             connack: None,
             inbox_limit: 5000,
+        };
