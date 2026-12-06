@@ -692,3 +692,4 @@ impl FakeTls {
     }
 }
 
+#[cfg(test)]
