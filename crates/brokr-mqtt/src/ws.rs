@@ -17,3 +17,4 @@ pub enum WsResult {
     Http(String),
     /// Not HTTP, or no answer.
     NoAnswer(String),
+}
