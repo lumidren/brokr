@@ -39,3 +39,4 @@ impl ConnectOptions {
             client_id: client_id.into(),
             username: None,
             password: None,
+            keep_alive: 30,
