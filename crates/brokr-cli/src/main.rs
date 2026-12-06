@@ -74,3 +74,4 @@ struct OutputArgs {
     write: Vec<String>,
     /// Repository file that SARIF results without a source line point at (e.g. the workflow file).
     #[arg(long)]
+    sarif_anchor: Option<String>,
