@@ -123,3 +123,4 @@ async fn expiring_soon_is_medium_and_chain_recorded() {
     let _ = std::fs::remove_file(path);
 }
 
+#[tokio::test]
