@@ -66,3 +66,4 @@ pub fn render(r: &Report, color: bool) -> String {
         r.skipped.len()
     );
     if !r.skipped.is_empty() {
+        o.push_str("\nSkipped:\n");
