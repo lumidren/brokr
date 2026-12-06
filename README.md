@@ -89,3 +89,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 
 ## 🎯 What it hits
 
+<table>
