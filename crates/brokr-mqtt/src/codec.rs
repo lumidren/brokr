@@ -890,3 +890,4 @@ mod tests {
             }),
             Protocol::V311,
         );
+        assert!(matches!(decode(&big, Protocol::V311, 1024), Err(Error::TooLarge(_))));
