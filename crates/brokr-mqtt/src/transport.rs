@@ -120,3 +120,4 @@ impl ServerCertVerifier for RecordingVerifier {
         rec.chain = std::iter::once(end_entity).chain(intermediates.iter()).map(|c| c.as_ref().to_vec()).collect();
         rec.problems = problems;
         Ok(ServerCertVerified::assertion())
+    }
