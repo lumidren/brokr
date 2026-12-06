@@ -163,3 +163,4 @@ impl Check for WeakCiphers {
         f.evidence = out.into_iter().map(|x| x.1).collect();
         Ok(vec![f])
     }
+}
