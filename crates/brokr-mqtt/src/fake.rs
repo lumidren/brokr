@@ -182,3 +182,4 @@ impl FakeBroker {
         self.state.retained.lock().unwrap().clone()
     }
 
+    /// Client ids with a live session.
