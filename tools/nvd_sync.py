@@ -30,3 +30,4 @@ def fetch(keyword):
     start = 0
     while True:
         q = urllib.parse.urlencode({"keywordSearch": keyword, "startIndex": start, "resultsPerPage": 2000})
+        req = urllib.request.Request(f"{API}?{q}", headers={"User-Agent": "brokr-nvd-sync"})
