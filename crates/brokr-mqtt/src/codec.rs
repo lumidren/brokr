@@ -282,3 +282,4 @@ fn encode_props(out: &mut Vec<u8>, props: &Properties) {
     let mut body = Vec::new();
     for (id, v) in &props.0 {
         put_varint(&mut body, u32::from(*id));
+        match v {
