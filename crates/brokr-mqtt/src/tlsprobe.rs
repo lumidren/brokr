@@ -296,3 +296,4 @@ mod tests {
 
     fn server_hello(version: u16, cipher: u16) -> Vec<u8> {
         let mut body = version.to_be_bytes().to_vec();
+        body.extend_from_slice(&[0; 32]);
