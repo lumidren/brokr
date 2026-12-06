@@ -268,3 +268,4 @@ pub fn put_varint(out: &mut Vec<u8>, mut v: u32) {
     loop {
         let mut byte = (v % 128) as u8;
         v /= 128;
+        if v > 0 {
