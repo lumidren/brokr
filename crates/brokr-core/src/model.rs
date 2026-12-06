@@ -125,3 +125,4 @@ pub struct Report {
     pub error: Option<String>,
 }
 
+impl Report {
