@@ -152,3 +152,4 @@ impl FakeBroker {
         });
         let st = state.clone();
         let task = tokio::spawn(async move {
+            loop {
