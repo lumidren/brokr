@@ -108,3 +108,4 @@ pub fn legacy_version_suites() -> Vec<u16> {
     suites_of(&[SuiteClass::Modern, SuiteClass::StaticRsa, SuiteClass::TripleDes])
 }
 
+pub fn version_name(v: u16) -> &'static str {
