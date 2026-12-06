@@ -149,3 +149,4 @@ impl FakeBroker {
             retained: Mutex::new(retained),
             connections: AtomicUsize::new(0),
             next_conn: AtomicUsize::new(1),
+        });
