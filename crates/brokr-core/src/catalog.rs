@@ -382,3 +382,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "EMQX env override name is not a valid environment variable",
         severity: Medium,
         category: Lint,
+        active: false,
