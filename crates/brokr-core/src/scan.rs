@@ -356,3 +356,4 @@ impl Ctx {
             let next = last + self.cfg.connect_interval;
             let now = Instant::now();
             if next > now {
+                tokio::time::sleep(next - now).await;
