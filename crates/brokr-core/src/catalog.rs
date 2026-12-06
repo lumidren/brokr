@@ -466,3 +466,4 @@ pub fn id_matches(pattern: &str, id: &str) -> bool {
 mod tests {
     use super::*;
 
+    #[test]
