@@ -78,3 +78,4 @@ pub fn render(r: &Report, color: bool) -> String {
         }
     }
     o
+}
