@@ -408,3 +408,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     {
                         let mut sessions = st.sessions.lock().unwrap();
                         if let Some(old) = sessions.get(&client_id) {
+                            if old.user != c.username && !st.cfg.cross_user_takeover {
