@@ -230,3 +230,4 @@ async fn tls_inner(
     wait: Duration,
     record: Arc<Mutex<Record>>,
 ) -> Result<TlsStream, Error> {
+    let provider = ring_provider();
