@@ -172,3 +172,4 @@ impl<'a> P<'a> {
                 _ => break,
             }
         }
+        if !cur.is_empty() {
