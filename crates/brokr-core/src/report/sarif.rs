@@ -108,3 +108,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
                 "artifactLocation": { "uri": uri },
                 "region": { "startLine": line }
             }
+        }],
