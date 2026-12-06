@@ -58,3 +58,4 @@ async fn open_broker_trips_every_check() {
 
     let secret = finding(&r, "BRK-CFG-003");
     assert_eq!(secret.severity, Severity::High);
+    let text = format!("{:?}", secret.evidence);
