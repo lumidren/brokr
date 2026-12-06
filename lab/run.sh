@@ -86,3 +86,4 @@ seed_tls() {
   python3 "$LAB/seed.py" --port "$1" --tls --ca "$LAB/certs/ca.pem" --cert "$LAB/certs/seeder.pem" \
     --key "$LAB/certs/seeder.key" --user seeder --password-env LAB_PW_SEEDER --client-id seeder \
     --topic "$2" --payload "$3"
+}
