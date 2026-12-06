@@ -585,3 +585,4 @@ impl Ctx {
             for f in &granted {
                 client.unsubscribe(f, t).await;
             }
+        }
