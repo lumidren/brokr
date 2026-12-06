@@ -2,3 +2,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
 
  CRITICAL BRK-CFG-004  Broker version exposed
           - $SYS/broker/version reveals mosquitto 2.0.15
+          - 6 known CVEs affect mosquitto 2.0.15 (bundled NVD extract of 2026-12-06):
