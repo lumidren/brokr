@@ -445,3 +445,4 @@ impl Ctx {
                 let cid = format!("brokr-anon-{}", self.nonce);
                 let s = self
                     .session("anonymous probe", None, &cid, CertSel::None)
+                    .await
