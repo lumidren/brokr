@@ -89,3 +89,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - identity 1 (user "alice") sent one PUBLISH of 1049600 bytes (threshold 1048576) to "brokr/probe/abff57c108/size": acknowledged 0x10 (no matching subscribers)
           - CONNACK advertised no Maximum Packet Size (unlimited)
           fix: Set a maximum packet size that fits your largest legitimate message (1 MB or less is typical for telemetry).
+
