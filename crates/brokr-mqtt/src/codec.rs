@@ -259,3 +259,4 @@ fn put_bin(out: &mut Vec<u8>, b: &[u8]) {
     out.extend_from_slice(&b[..n]);
 }
 
+fn put_str(out: &mut Vec<u8>, s: &str) {
