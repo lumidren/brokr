@@ -15,3 +15,4 @@ use crate::scan::{fill_template, Check, CheckResult, Ctx, Skip};
 pub struct WildcardSubscribe;
 
 #[async_trait]
+impl Check for WildcardSubscribe {
