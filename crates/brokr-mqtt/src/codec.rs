@@ -800,3 +800,4 @@ mod tests {
     }
 
     #[test]
+    fn connect_roundtrip_both_versions() {
