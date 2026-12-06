@@ -62,3 +62,4 @@ sha256sum --ignore-missing -c SHA256SUMS && tar xzf brokr-x86_64-unknown-linux-g
 
 # 2. passive scan: connects, subscribes, reads. Writes nothing.
 ./brokr scan mqtts://broker.example.com:8883 --ca ca.pem
+
