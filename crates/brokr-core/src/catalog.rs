@@ -233,3 +233,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "File RBAC: `<topic>devices/${{clientid}}/#</topic>` with `<activity>PUBLISH</activity>`.",
         references: &[CWE639, CWE862, EMQX_AUTHZ],
     },
+    CheckInfo {
