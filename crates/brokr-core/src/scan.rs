@@ -402,3 +402,4 @@ impl Ctx {
         }
     }
 
+    /// Connect an MQTT session. `ident = None` means anonymous.
