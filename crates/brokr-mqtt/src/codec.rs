@@ -71,3 +71,4 @@ pub enum PropValue {
     Pair(String, String),
 }
 
+/// An ordered MQTT 5 property list (user properties may repeat).
