@@ -204,3 +204,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
     c.identity = Some(ident("alice", "pw-a", "alice"));
     c.identity2 = Some(ident("bob", "pw-b", "bob"));
     let r = scan(c, &["BRK-AUTH-002", "BRK-AUTH-003"]).await;
+    assert!(r.findings.is_empty(), "{:#?}", r.findings);
