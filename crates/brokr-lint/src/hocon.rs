@@ -164,3 +164,4 @@ impl<'a> P<'a> {
                 b'.' => {
                     self.bump();
                     parts.push(std::mem::take(&mut cur));
+                }
