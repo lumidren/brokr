@@ -85,3 +85,4 @@ def main(src, dst):
         tsp, _ = spans(line)
         body.append(f'<text class="l{i}" x="{PAD_X}" y="{y}">{tsp}</text>')
 
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="brokr scan of a deliberately misconfigured Mosquitto broker (excerpt of a CI lab run)">
