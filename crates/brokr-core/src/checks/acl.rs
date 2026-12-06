@@ -231,3 +231,4 @@ impl Check for RetainedWrite {
             let cleanup = match (&original, accepted(&r, p)) {
                 (Some(_), Some(false)) | (None, Some(false)) => format!("cleanup failed: {}", r.describe(p)),
                 (Some(o), _) => format!("cleanup: original retained value ({} bytes) restored", o.len()),
+                (None, _) => "cleanup: brokr's retained message cleared (empty retained publish)".into(),
