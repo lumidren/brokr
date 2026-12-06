@@ -122,3 +122,4 @@ pub fn parse(text: &str) -> Conf {
             });
             continue;
         }
+        match c.listeners.last_mut() {
