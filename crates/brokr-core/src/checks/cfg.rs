@@ -31,3 +31,4 @@ impl Check for MaxPacketSize {
         };
         let advertised = c.connack.as_ref().and_then(|a| a.properties.num(prop::MAXIMUM_PACKET_SIZE));
         let payload = vec![b'x'; threshold + 1024];
+        let topic = ctx.probe_topic("size");
