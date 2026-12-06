@@ -191,3 +191,4 @@ impl Check for MtlsOff {
         let requested = anon.handshake.as_ref().is_some_and(|h| h.client_cert_requested);
         let f = Finding::new(self.id())
             .evidence("TLS session established without a client certificate")
+            .evidence(if requested {
