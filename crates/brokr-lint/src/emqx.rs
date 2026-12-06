@@ -100,3 +100,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     for kind in ["tcp", "ws"] {
         let mut names: Vec<(String, usize)> =
             doc.objects_matching(&format!("listeners.{kind}.*")).map(|(k, l)| (k.clone(), l)).collect();
+        for (k, (_, line)) in doc.matching(&format!("listeners.{kind}.*.*")) {
