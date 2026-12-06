@@ -428,3 +428,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
         Packet::UnsubAck(s) => {
             let mut b = Vec::new();
             put_u16(&mut b, s.packet_id);
+            if proto.is_v5() {
