@@ -636,3 +636,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
             && !ctx.cfg.skip.iter().any(|p| crate::catalog::id_matches(p, id))
     };
     // Passive checks first so an active probe that ends a session cannot disturb them.
+    let (passive, active): (Vec<_>, Vec<_>) = checks.into_iter().partition(|c| !c.requires_active());
