@@ -252,3 +252,4 @@ flowchart LR
 
 ## 🚦 Rules it can't break
 
+The authorized-use rules live in code, not in a disclaimer.
