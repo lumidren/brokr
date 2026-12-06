@@ -206,3 +206,4 @@ struct LintArgs {
     /// Force the file kind: mosquitto, mosquitto-acl, emqx, emqx-acl, env.
     #[arg(long)]
     kind: Option<String>,
+    /// Also lint the EMQX_* variables of the current environment.
