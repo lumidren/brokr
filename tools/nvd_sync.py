@@ -12,3 +12,4 @@ Unauthenticated NVD access allows 5 requests per 30 seconds; the script sleeps b
 import json
 import sys
 import time
+import urllib.parse
