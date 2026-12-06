@@ -571,3 +571,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
     if let Some((cid, _)) = client {
         let mut sessions = st.sessions.lock().unwrap();
         if sessions.get(&cid).is_some_and(|s| s.conn_id == conn_id) {
+            sessions.remove(&cid);
