@@ -156,3 +156,4 @@ impl Client {
         let mut c = Client {
             stream,
             proto: opts.protocol,
+            buf: Vec::with_capacity(4096),
