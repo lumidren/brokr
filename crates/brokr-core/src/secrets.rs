@@ -41,3 +41,4 @@ fn patterns() -> &'static [Pattern] {
             ),
         ]
     })
+}
