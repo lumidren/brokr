@@ -279,3 +279,4 @@ impl Client {
 
     fn stash(&mut self, p: Publish) {
         if self.inbox.len() < self.inbox_limit {
+            self.inbox.push(p);
