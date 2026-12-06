@@ -163,3 +163,4 @@ pub static CATALOG: &[CheckInfo] = &[
         active: false,
         catches: "A CONNECT with no user name, no password and no client certificate is accepted.",
         fix: "Require authentication on every listener.",
+        mosquitto: "`allow_anonymous false` plus `password_file` or the dynamic security plugin (Mosquitto 2.x defaults to false; check for an explicit `true`).",
