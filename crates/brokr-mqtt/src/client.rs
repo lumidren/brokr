@@ -29,3 +29,4 @@ pub struct ConnectOptions {
     pub password: Option<Vec<u8>>,
     pub keep_alive: u16,
     pub clean_start: bool,
+    pub properties: Properties,
