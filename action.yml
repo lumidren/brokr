@@ -82,3 +82,4 @@ runs:
       id: run
       shell: bash
       env:
+        CMD: ${{ inputs.command }}
