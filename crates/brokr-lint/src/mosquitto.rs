@@ -71,3 +71,4 @@ const LISTENER_ONLY: &[&str] = &[
 
 /// Lines of listener-only options that precede the first `listener` line.
 fn stray_listener_options(text: &str) -> Vec<(String, usize)> {
+    let mut out = Vec::new();
