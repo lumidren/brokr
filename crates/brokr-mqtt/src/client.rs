@@ -25,3 +25,4 @@ pub const MAX_INCOMING: usize = 4 * 1024 * 1024;
 pub struct ConnectOptions {
     pub protocol: Protocol,
     pub client_id: String,
+    pub username: Option<String>,
