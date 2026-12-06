@@ -583,3 +583,4 @@ impl Ctx {
         };
         if client.closed.is_none() {
             for f in &granted {
+                client.unsubscribe(f, t).await;
