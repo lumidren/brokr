@@ -18,3 +18,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
         Box::new(tls::Alpn),
         Box::new(auth::Anonymous),
         Box::new(auth::ClientIdBinding),
+        Box::new(auth::Takeover),
