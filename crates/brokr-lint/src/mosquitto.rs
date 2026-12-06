@@ -338,3 +338,4 @@ mod tests {
 
     #[test]
     fn acl_wildcards() {
+        let acl = "# comment\ntopic read $SYS/#\ntopic readwrite #\nuser alice\ntopic devices/alice/#\npattern write #\nuser bob\ntopic deny #\n";
