@@ -139,3 +139,4 @@ pub struct ForeignNamespace;
 impl Check for ForeignNamespace {
     fn id(&self) -> &'static str {
         "BRK-ACL-003"
+    }
