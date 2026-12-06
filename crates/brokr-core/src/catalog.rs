@@ -105,3 +105,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-TLS-003",
+        title: "Weak TLS cipher suites accepted",
