@@ -87,3 +87,4 @@ impl Check for ClientIdBinding {
                     ),
                 },
             }
+        }
