@@ -70,3 +70,4 @@ impl Check for ClientIdBinding {
             let assigned = ack.properties.str(prop::ASSIGNED_CLIENT_ID).map(str::to_string);
             match assigned {
                 Some(x) if x != foreign => {
+                    ctx.note(format!("BRK-AUTH-002: broker replaced the requested client id with {x:?}"));
