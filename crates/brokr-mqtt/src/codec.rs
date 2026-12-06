@@ -725,3 +725,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
     if !proto.is_v5() {
         return match code {
             0 => "accepted",
+            1 => "unacceptable protocol version",
