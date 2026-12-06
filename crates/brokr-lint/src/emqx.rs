@@ -110,3 +110,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         if !partial && !names.iter().any(|(n, _)| *n == default) {
             names.push((default, 0));
         }
+        for (l, line) in names {
