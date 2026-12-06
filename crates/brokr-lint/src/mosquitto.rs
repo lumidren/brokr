@@ -293,3 +293,4 @@ pub fn is_acl(text: &str) -> bool {
     acl > 0 && other == 0
 }
 
+#[cfg(test)]
