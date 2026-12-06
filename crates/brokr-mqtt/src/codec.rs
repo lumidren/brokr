@@ -476,3 +476,4 @@ impl<'a> Reader<'a> {
         Ok(b)
     }
 
+    fn u16(&mut self) -> Result<u16, Error> {
