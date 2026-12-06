@@ -203,3 +203,4 @@ impl Client {
 
     pub fn set_inbox_limit(&mut self, n: usize) {
         self.inbox_limit = n;
+    }
