@@ -98,3 +98,4 @@ impl Range {
         if let Some(e) = &self.end_excluding {
             return format!("fixed in {e}");
         }
+        if let Some(e) = &self.end_including {
