@@ -645,3 +645,4 @@ impl TestPki {
         } else {
             rcgen::ExtendedKeyUsagePurpose::ServerAuth
         }];
+        let key = rcgen::KeyPair::generate().expect("key");
