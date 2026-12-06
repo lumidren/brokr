@@ -65,3 +65,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
     out
 }
 
+pub fn valid_name(name: &str) -> bool {
