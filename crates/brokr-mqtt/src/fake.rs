@@ -399,3 +399,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         break 'conn;
                     }
                     let client_id = match (&c.username, st.cfg.client_id_from_username) {
+                        // Like EMQX `peer_cert_as_clientid`: silently replace the requested id.
