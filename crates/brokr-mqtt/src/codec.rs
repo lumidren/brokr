@@ -176,3 +176,4 @@ pub struct Subscribe {
     pub packet_id: u16,
     pub properties: Properties,
     /// Topic filter and the subscription options byte (QoS in the low two bits).
+    pub filters: Vec<(String, u8)>,
