@@ -496,3 +496,4 @@ impl<'a> Reader<'a> {
     }
 
     fn bin(&mut self) -> Result<Vec<u8>, Error> {
+        let n = self.u16()? as usize;
