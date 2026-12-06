@@ -107,3 +107,4 @@ async fn expired_and_wrong_name() {
 }
 
 #[tokio::test]
+async fn expiring_soon_is_medium_and_chain_recorded() {
