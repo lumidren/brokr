@@ -8,3 +8,4 @@
     .sub { fill: #6B7785; font-size: 11.5px; }
     .t { animation: up .5s ease-out both; }
     .t1 { animation-delay: .05s } .t2 { animation-delay: .1s } .t3 { animation-delay: .15s } .t4 { animation-delay: .2s }
+    .t5 { animation-delay: .25s } .t6 { animation-delay: .3s } .t7 { animation-delay: .35s } .t8 { animation-delay: .4s }
