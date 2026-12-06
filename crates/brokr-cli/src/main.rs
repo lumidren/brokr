@@ -35,3 +35,4 @@ struct Cli {
 }
 
 #[derive(Subcommand)]
+enum Cmd {
