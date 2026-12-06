@@ -92,3 +92,4 @@ def main():
     if kind >> 4 != 4:
         sys.exit(f"expected PUBACK, got packet type {kind >> 4}")
     sock.sendall(packet(0xE0, b""))
+    sock.close()
