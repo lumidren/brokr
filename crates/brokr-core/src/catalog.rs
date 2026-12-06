@@ -85,3 +85,4 @@ pub static CATALOG: &[CheckInfo] = &[
         active: false,
         catches: "An unencrypted MQTT (1883) or MQTT-over-WebSocket (8083) listener answers next to the TLS one, or the scanned listener itself is plaintext.",
         fix: "Disable plaintext listeners, or bind them to loopback for local tooling only; every remote client should use TLS.",
+        mosquitto: "Remove `listener 1883` / `listener 8083` + `protocol websockets` blocks, or bind them to loopback: `listener 1883 127.0.0.1`.",
