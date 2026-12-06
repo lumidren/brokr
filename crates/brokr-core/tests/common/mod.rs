@@ -35,3 +35,4 @@ pub fn finding<'a>(r: &'a Report, id: &str) -> &'a brokr_core::Finding {
     r.findings.iter().find(|f| f.id == id).unwrap_or_else(|| panic!("no {id} in {:#?}", r.findings))
 }
 
+pub fn skipped(r: &Report, id: &str) -> bool {
