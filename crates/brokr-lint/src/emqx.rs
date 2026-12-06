@@ -235,3 +235,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
                     .evidence(format!("`{line}` allows every client every action on every topic not denied earlier")),
                 lineno,
             ));
+            continue;
