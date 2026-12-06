@@ -12,3 +12,4 @@
     @keyframes up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { .t { animation: none; } }
   </style>
+  <rect width="1200" height="290" rx="14" fill="#0B0F14"/>
