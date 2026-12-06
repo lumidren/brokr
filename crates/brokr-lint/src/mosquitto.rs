@@ -255,3 +255,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
         let rest = parts.next().unwrap_or("").trim();
         match kw {
             "user" => user = Some(rest.to_string()),
+            "topic" | "pattern" => {
