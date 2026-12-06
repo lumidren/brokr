@@ -378,3 +378,4 @@ impl Client {
                 Err(_) => return PublishOutcome::Disconnected(self.closed.clone().flatten()),
             }
         }
+    }
