@@ -11,3 +11,4 @@ cd "$d"
 
 openssl req -x509 -newkey rsa:2048 -nodes -sha256 -days 90 \
   -keyout ca.key -out ca.pem -subj "/CN=brokr lab CA" \
+  -addext "basicConstraints=critical,CA:TRUE" -addext "keyUsage=critical,keyCertSign,cRLSign" 2>/dev/null
