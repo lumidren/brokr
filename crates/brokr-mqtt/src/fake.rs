@@ -34,3 +34,4 @@ pub struct AclRule {
 }
 
 impl AclRule {
+    pub fn new(user: Option<&str>, pattern: &str, read: bool, write: bool) -> Self {
