@@ -291,3 +291,4 @@ fn load_pair(cert: &Option<PathBuf>, key: &Option<PathBuf>, what: &str) -> Resul
 
 fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     let target = Target::parse(&a.target)?;
+    let mut c = ScanConfig::new(target);
