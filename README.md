@@ -208,3 +208,4 @@ steps:
   - uses: lumidren/brokr@v0.1.0
     env: { BROKR_PASSWORD: "${{ secrets.BROKR_PASSWORD }}" }
     with:
+      target: mqtts://broker.example.com:8883
