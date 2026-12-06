@@ -230,3 +230,4 @@ impl Check for ServerCert {
         let Some(leaf) = cert::parse_leaf(&h.chain[0]) else {
             return Ok(vec![Finding::new(self.id()).evidence("leaf certificate could not be parsed as X.509")]);
         };
+        let name = ctx.cfg.server_name();
