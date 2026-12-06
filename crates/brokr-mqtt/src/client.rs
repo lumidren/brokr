@@ -213,3 +213,4 @@ impl Client {
 
     pub async fn send(&mut self, p: &Packet) -> Result<(), Error> {
         let bytes = codec::encode(p, self.proto);
+        self.send_raw(&bytes).await
