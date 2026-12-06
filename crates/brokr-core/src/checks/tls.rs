@@ -40,3 +40,4 @@ impl Check for PlaintextListener {
         let t = &ctx.cfg.target;
         if !t.tls {
             let anon = ctx.anon().await?;
+            let mut f = Finding::new(self.id()).evidence(format!(
