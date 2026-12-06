@@ -185,3 +185,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                 out.push(
                     Finding::new("BRK-LINT-005")
                         .evidence(format!("listener {}: tls_version {v}", l.port))
+                        .at(file, line),
