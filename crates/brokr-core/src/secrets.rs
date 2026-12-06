@@ -86,3 +86,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
     let mut hits = Vec::new();
     let mut covered: Vec<(usize, usize)> = Vec::new();
     for p in patterns() {
+        for c in p.re.captures_iter(&text) {
