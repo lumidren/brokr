@@ -74,3 +74,4 @@ def main(out, golden_dir):
             f.write("## brokr lab\n\n" + text)
     print(text)
     for msg in failures:
+        print(f"::error title=lab golden::{msg}")
