@@ -198,3 +198,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-ACL-001",
         title: "Subscribe to '#' allowed",
         severity: High,
+        category: Authorization,
