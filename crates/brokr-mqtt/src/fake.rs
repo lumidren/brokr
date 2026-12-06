@@ -424,3 +424,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             if old.proto.is_v5() {
                                 let _ = old.tx.send(Out::Packet(Packet::Disconnect(Disconnect {
                                     reason: 0x8E,
+                                    properties: Properties::new(),
