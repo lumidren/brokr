@@ -24,3 +24,4 @@ struct Pattern {
 
 fn patterns() -> &'static [Pattern] {
     static P: OnceLock<Vec<Pattern>> = OnceLock::new();
+    P.get_or_init(|| {
