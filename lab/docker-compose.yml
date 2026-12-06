@@ -3,3 +3,4 @@
 name: brokr-lab
 
 services:
+  mosquitto-bad:
