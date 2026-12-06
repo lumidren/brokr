@@ -510,3 +510,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     }
                     let codes = if proto.is_v5() { vec![0; u.filters.len()] } else { Vec::new() };
                     send(
+                        &tx,
