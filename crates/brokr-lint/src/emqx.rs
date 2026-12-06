@@ -41,3 +41,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         let configured = doc
             .objects
             .keys()
+            .filter(|k| segments_match("authentication.*", k))
