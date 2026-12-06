@@ -99,3 +99,4 @@ impl Check for QosPolicy {
             if max > u32::from(policy) {
                 evidence.push(format!(
                     "CONNACK Maximum QoS = {max}{} (policy: {policy})",
+                    if advertised.is_none() { " (property absent)" } else { "" }
