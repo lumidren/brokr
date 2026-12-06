@@ -38,3 +38,4 @@ def read_packet(sock):
     mult, length = 1, 0
     while True:
         b = sock.recv(1)[0]
+        length += (b & 0x7F) * mult
