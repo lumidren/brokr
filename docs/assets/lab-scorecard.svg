@@ -49,3 +49,4 @@
 
   <text x="32" y="260" class="mono name">EMQX 5.8.9</text><text x="32" y="277" class="mono cfg">hardened · mTLS · CN-bound ids</text>
   <g class="bar r4"><rect x="340" y="248" width="34" height="26" rx="4" fill="#4B5563"/></g>
+  <text x="1168" y="266" text-anchor="end" class="mono ok">✓ 0 high · 11.4 s</text>
