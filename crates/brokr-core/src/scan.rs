@@ -197,3 +197,4 @@ impl ScanConfig {
 
     pub fn has_client_cert(&self) -> bool {
         !self.client_chain.is_empty() && self.client_key.is_some()
+    }
