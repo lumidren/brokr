@@ -94,3 +94,4 @@ def main():
     sock.sendall(packet(0xE0, b""))
     sock.close()
     print(f"seeded retained {a.topic} on port {a.port}")
+
