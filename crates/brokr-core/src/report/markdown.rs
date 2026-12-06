@@ -10,3 +10,4 @@ fn esc(s: &str) -> String {
     s.replace('|', "\\|").replace('\n', " ")
 }
 
+/// The check catalogue as a Markdown table (README).
