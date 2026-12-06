@@ -168,3 +168,4 @@ mod tests {
 
     #[test]
     fn bundled_data_matches() {
+        let old = matching("mosquitto", "2.0.15");
