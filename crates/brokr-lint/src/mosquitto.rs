@@ -130,3 +130,4 @@ pub fn parse(text: &str) -> Conf {
     c
 }
 
+fn loopback(bind: &str) -> bool {
