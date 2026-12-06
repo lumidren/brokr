@@ -34,3 +34,4 @@ def main(out, golden_dir):
         want = sorted(golden["scan"])
         sev = {}
         for f in r["findings"]:
+            sev[f["severity"]] = sev.get(f["severity"], 0) + 1
