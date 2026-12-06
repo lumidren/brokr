@@ -52,3 +52,4 @@ fn rule(c: &CheckInfo) -> Value {
         props["security-severity"] = json!(s);
     }
     let refs: Vec<String> = c.references.iter().map(|r| format!("- <{r}>")).collect();
+    let markdown = format!(
