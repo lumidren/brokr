@@ -40,3 +40,4 @@ impl ConnectOptions {
             username: None,
             password: None,
             keep_alive: 30,
+            clean_start: true,
