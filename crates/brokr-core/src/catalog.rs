@@ -223,3 +223,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-ACL-003",
         title: "Publish into another client's namespace",
+        severity: High,
