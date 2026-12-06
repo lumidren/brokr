@@ -260,3 +260,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[CWE862, MQTT5],
     },
     CheckInfo {
+        id: "BRK-CFG-001",
