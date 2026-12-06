@@ -67,3 +67,4 @@ impl Check for ClientIdBinding {
         };
         let mut out = vec![];
         if let ConnectSummary::Accepted(ack) = &s.outcome {
+            let assigned = ack.properties.str(prop::ASSIGNED_CLIENT_ID).map(str::to_string);
