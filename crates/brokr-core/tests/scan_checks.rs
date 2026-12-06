@@ -194,3 +194,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
     let cfg = FakeConfig {
         allow_anonymous: false,
         users: vec![("alice".into(), "pw-a".into()), ("bob".into(), "pw-b".into())],
+        client_id_from_username: true,
