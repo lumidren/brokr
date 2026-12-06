@@ -48,3 +48,4 @@ impl Target {
         let rest = rest.trim_end_matches('/');
         if rest.contains('/') || rest.contains('@') {
             return Err("give only host and port (no path, no user info: pass credentials with flags)".into());
+        }
