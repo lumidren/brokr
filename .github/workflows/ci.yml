@@ -140,3 +140,4 @@ jobs:
         with:
           name: lab-results
           path: |
+            lab/out/*.json
