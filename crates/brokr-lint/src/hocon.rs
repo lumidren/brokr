@@ -242,3 +242,4 @@ impl<'a> P<'a> {
                 Some(b'=' | b':') => {
                     self.bump();
                     self.skip_ws(false);
+                    self.value(&path, line, doc, depth);
