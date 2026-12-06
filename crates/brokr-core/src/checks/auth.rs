@@ -23,3 +23,4 @@ impl Check for Anonymous {
             Some(c @ ConnectSummary::Accepted(_)) => Ok(vec![Finding::new(self.id()).evidence(format!(
                 "CONNECT with no user name, no password{}: {}",
                 if ctx.cfg.target.tls { " and no client certificate" } else { "" },
+                c.describe(ctx.cfg.protocol)
