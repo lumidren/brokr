@@ -389,3 +389,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             b.extend_from_slice(&p.payload);
             frame(first, b)
         }
+        Packet::PubAck(a) => encode_ack(0x40, a, proto),
