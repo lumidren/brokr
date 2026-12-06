@@ -16,3 +16,4 @@ fn marker() -> Option<PathBuf> {
 
 pub fn show_once() {
     let Some(m) = marker() else {
+        eprintln!("{NOTICE}");
