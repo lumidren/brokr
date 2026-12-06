@@ -614,3 +614,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
         password,
         will,
         properties,
+    })
