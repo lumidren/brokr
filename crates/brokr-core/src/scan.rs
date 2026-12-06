@@ -9,3 +9,4 @@
 //! * only credentials the operator supplied are used; nothing is guessed.
 
 use std::sync::Arc;
+use std::time::Duration;
