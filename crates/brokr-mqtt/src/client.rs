@@ -57,3 +57,4 @@ impl ConnectOptions {
 pub enum ConnectOutcome {
     /// The broker answered with CONNACK (accepted or refused).
     Acked(ConnAck),
+    /// The broker closed the connection (or the TLS layer failed) before any CONNACK.
