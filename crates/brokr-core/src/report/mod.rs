@@ -1,6 +1,7 @@
 //! Report formats: human table, JSON, SARIF 2.1.0 and Markdown.
 
 pub mod markdown;
+pub mod sarif;
 pub mod table;
 
 pub use markdown::{catalog_markdown, hardening_guide};
@@ -27,12 +28,12 @@ impl Format {
     }
 }
 
-pub fn render(r: &Report, f: Format, color: bool) -> String {
+/// Render `r`; `anchor` is the file SARIF results without a source location point at.
+pub fn render(r: &Report, f: Format, color: bool, anchor: Option<&str>) -> String {
     match f {
         Format::Table => table::render(r, color),
         Format::Json => json(r),
-        // SARIF lands with milestone 4; until then emit JSON.
-        Format::Sarif => json(r),
+        Format::Sarif => sarif::render(r, anchor),
         Format::Markdown => markdown::render(r),
     }
 }
