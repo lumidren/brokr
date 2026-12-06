@@ -123,3 +123,4 @@ impl PublishOutcome {
             PublishOutcome::Disconnected(Some(d)) => {
                 format!("DISCONNECT 0x{:02x} ({})", d.reason, codec::reason_text(d.reason, proto))
             }
+            PublishOutcome::Disconnected(None) => "connection closed by broker".into(),
