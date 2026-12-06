@@ -147,3 +147,4 @@ async fn connection_budget_is_a_hard_limit() {
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
     c.max_connections = 2;
+    let r = scan(c, &[]).await;
