@@ -654,3 +654,4 @@ impl TestPki {
     }
 
     /// Self-signed server certificate for `names`.
+    pub fn self_signed(names: &[&str]) -> Leaf {
