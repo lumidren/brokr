@@ -264,3 +264,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Maximum packet size unlimited or above 1 MB",
         severity: Medium,
         category: Hygiene,
+        active: true,
