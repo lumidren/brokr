@@ -49,3 +49,4 @@ enum Cmd {
 #[derive(Args)]
 struct OutputArgs {
     /// Output format: table, json, sarif, markdown.
+    #[arg(long, short = 'f', default_value = "table")]
