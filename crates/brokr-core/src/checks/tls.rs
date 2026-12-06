@@ -149,3 +149,4 @@ impl Check for WeakCiphers {
             let r =
                 tlsprobe::probe(tcp, tlsprobe::TLS12, &tlsprobe::suites_of(classes), sni.as_deref(), ctx.cfg.timeout)
                     .await
+                    .map_err(|e| Skip(e.to_string()))?;
