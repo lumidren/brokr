@@ -246,3 +246,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "`<mqtt><shared-subscriptions><enabled>false</enabled></shared-subscriptions></mqtt>` if unused, else scope with File RBAC.",
         references: &[CWE284, MQTT5],
     },
+    CheckInfo {
