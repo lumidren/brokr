@@ -268,3 +268,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "One PUBLISH just over the limit (default 1 MiB) is accepted instead of rejected; large packets let one client exhaust broker memory.",
         fix: "Set a maximum packet size that fits your largest legitimate message (1 MB or less is typical for telemetry).",
         mosquitto: "`max_packet_size 1048576` (the default is unlimited).",
+        emqx: "`mqtt.max_packet_size = 1MB` (EMQX's default; check it was not raised).",
