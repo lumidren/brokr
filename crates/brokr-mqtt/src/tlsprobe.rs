@@ -190,3 +190,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     hs.extend_from_slice(&hello);
 
     let mut rec = vec![0x16];
+    rec.extend_from_slice(&TLS10.to_be_bytes()); // record version 3.1 for maximum compatibility
