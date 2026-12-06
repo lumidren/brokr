@@ -314,3 +314,4 @@ mod tests {
         assert_eq!(parse_server_flight(&sh, TLS11), Some(HelloResult::Accepted { version: TLS11, cipher: 0xC013 }));
         assert!(matches!(parse_server_flight(&sh, TLS10), Some(HelloResult::Rejected(_))));
         assert!(parse_server_flight(&sh[..20], TLS11).is_none());
+        let alert = [0x15, 0x03, 0x03, 0, 2, 2, 70];
