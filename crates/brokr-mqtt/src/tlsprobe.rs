@@ -152,3 +152,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     let mut cs = Vec::new();
     for s in suites {
         cs.extend_from_slice(&s.to_be_bytes());
+    }
