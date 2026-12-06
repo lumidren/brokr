@@ -104,3 +104,4 @@ impl Properties {
             PropValue::Str(s) => Some(s),
             _ => None,
         }
+    }
