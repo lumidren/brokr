@@ -56,3 +56,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
 pub fn render(r: &Report) -> String {
     let mut o = String::new();
     let _ = writeln!(o, "## brokr {}: `{}`\n", r.kind, r.target);
+    if let Some(e) = &r.error {
