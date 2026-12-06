@@ -27,3 +27,4 @@ fn sni(ctx: &Ctx) -> Option<String> {
     }
 }
 
+/// BRK-TLS-001: plaintext listener next to the TLS one (or the target itself is plaintext).
