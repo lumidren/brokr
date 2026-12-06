@@ -16,3 +16,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
  HIGH     BRK-TLS-001  Plaintext listener reachable
  HIGH     BRK-TLS-002  TLS older than 1.2 accepted
  HIGH     BRK-TLS-003  Weak TLS cipher suites accepted
+ HIGH     BRK-TLS-004  Client certificate not required (mTLS off)
