@@ -116,3 +116,4 @@ struct ScanArgs {
     /// Client id of identity 1. Default: brokr-<random>.
     #[arg(long)]
     client_id: Option<String>,
+    /// User name of test identity 2 (for takeover and namespace tests).
