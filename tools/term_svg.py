@@ -75,3 +75,4 @@ def main(src, dst):
         ".type{animation:type %.2fs steps(%d,end) infinite}" % (total, len(cmd)),
     ]
     body = []
+    for i, line in enumerate(out):
