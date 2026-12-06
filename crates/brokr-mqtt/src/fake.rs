@@ -451,3 +451,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 }
                 _ if client.is_none() => break 'conn,
                 Packet::Subscribe(s) => {
+                    let (cid, user) = client.clone().unwrap();
