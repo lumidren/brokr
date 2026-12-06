@@ -114,3 +114,4 @@ pub fn parse(text: &str) -> Conf {
         if key == "port" {
             // Deprecated default listener.
             c.listeners.push(Listener {
+                port: val.clone(),
