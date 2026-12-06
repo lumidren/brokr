@@ -97,3 +97,4 @@ struct ScanArgs {
     /// Report BRK-TLS-004 when the broker does not require a client certificate.
     #[arg(long)]
     expect_mtls: bool,
+    /// Write the server certificate chain (PEM) to this file.
