@@ -196,3 +196,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     rec
 }
 
+fn push_ext(out: &mut Vec<u8>, ty: u16, body: &[u8]) {
