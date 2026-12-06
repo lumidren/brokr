@@ -145,3 +145,4 @@ impl ServerCertVerifier for RecordingVerifier {
     }
 }
 
+#[derive(Debug)]
