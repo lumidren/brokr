@@ -127,3 +127,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
         .collect();
     let mut notifications: Vec<Value> = r
         .skipped
+        .iter()
