@@ -541,3 +541,4 @@ impl<'a> Reader<'a> {
                 0x0B => PropValue::VarInt(r.varint()?),
                 0x03 | 0x08 | 0x12 | 0x15 | 0x1A | 0x1C | 0x1F => PropValue::Str(r.str()?),
                 0x09 | 0x16 => PropValue::Bin(r.bin()?),
+                0x26 => PropValue::Pair(r.str()?, r.str()?),
