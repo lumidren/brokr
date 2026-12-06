@@ -62,3 +62,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - MQTT CONNECT without certificate: CONNACK 0x00 (accepted)
           fix: Require and verify client certificates on the device listener.
 
+ HIGH     BRK-TLS-005  Server certificate problem
