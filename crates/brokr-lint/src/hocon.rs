@@ -323,3 +323,4 @@ mod tests {
     fn parses_emqx_style() {
         let d = parse(
             r#"
+node {
