@@ -510,3 +510,4 @@ impl<'a> Reader<'a> {
         let mut mult = 1u32;
         let mut value = 0u32;
         for _ in 0..4 {
+            let b = self.u8()?;
