@@ -27,3 +27,4 @@ pub async fn tcp(host: &str, port: u16, wait: Duration) -> Result<TcpStream, Err
     let _ = s.set_nodelay(true);
     Ok(s)
 }
+
