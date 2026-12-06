@@ -200,3 +200,4 @@ impl Check for RetainedWrite {
         let (mut c, who) = writer(ctx).await?;
         // 1. Remember the current retained value so it can be restored afterwards.
         let readable = c.subscribe(&topic, 0, t).await.granted();
+        let original = if readable { retained_on(&mut c, &topic, Duration::from_millis(800)).await } else { None };
