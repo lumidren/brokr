@@ -149,3 +149,4 @@ struct ScanArgs {
     shared_topic: Option<String>,
     /// Extra topic filters to read during the scan (for secret detection), comma separated.
     #[arg(long, value_delimiter = ',')]
+    topics: Vec<String>,
