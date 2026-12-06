@@ -2,3 +2,4 @@
 //!
 //! The verifier runs the normal WebPKI checks but does not abort the handshake when they fail:
 //! it records the server chain and the verification error so the auditor can report on an
+//! expired or mismatched certificate instead of only saying "handshake failed". Callers decide
