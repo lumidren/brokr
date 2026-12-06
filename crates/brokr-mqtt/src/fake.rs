@@ -578,3 +578,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
     let _ = writer.await;
 }
 
+fn authenticate(st: &State, c: &codec::Connect) -> u8 {
