@@ -39,3 +39,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     if !partial {
         let empty = matches!(doc.get("authentication"), Some((Value::List(l), _)) if l.is_empty());
         let configured = doc
+            .objects
