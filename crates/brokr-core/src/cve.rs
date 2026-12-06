@@ -124,3 +124,4 @@ pub fn cvss_severity(score: Option<f64>) -> Severity {
     }
 }
 
+/// Product and version announced on a `$SYS` topic, if this message carries one.
