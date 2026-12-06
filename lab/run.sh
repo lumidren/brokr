@@ -63,3 +63,4 @@ ctl() {
   docker compose -f "$LAB/docker-compose.yml" exec -T mosquitto-hardened \
     mosquitto_ctrl -h 127.0.0.1 -p 1883 -u admin -P "$LAB_PW_ADMIN" dynsec "$@" >/dev/null
 }
+for u in alice bob; do
