@@ -161,3 +161,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Authentication,
         active: false,
+        catches: "A CONNECT with no user name, no password and no client certificate is accepted.",
