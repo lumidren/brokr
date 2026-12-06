@@ -62,3 +62,4 @@ pub fn render(r: &Report, color: bool) -> String {
         count(Severity::Medium),
         count(Severity::Low),
         count(Severity::Info),
+        r.passed.len(),
