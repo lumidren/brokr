@@ -106,3 +106,4 @@ fn codes_text(code: u8, proto: Protocol) -> &'static str {
 
 /// Outcome of a PUBLISH.
 #[derive(Debug, Clone)]
+pub enum PublishOutcome {
