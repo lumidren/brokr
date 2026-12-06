@@ -505,3 +505,4 @@ impl<'a> Reader<'a> {
         // A broker may send invalid UTF-8; keep going with a lossy copy, it is only evidence.
         Ok(String::from_utf8_lossy(&b).into_owned())
     }
+
