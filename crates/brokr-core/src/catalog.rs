@@ -96,3 +96,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Transport,
         active: false,
+        catches: "The TLS listener completes a ServerHello for TLS 1.0 or TLS 1.1.",
