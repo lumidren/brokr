@@ -190,3 +190,4 @@ impl FakeBroker {
 
 fn server_config(t: &FakeTls) -> ServerConfig {
     let provider = Arc::new(rustls::crypto::ring::default_provider());
+    let builder = ServerConfig::builder_with_provider(provider.clone())
