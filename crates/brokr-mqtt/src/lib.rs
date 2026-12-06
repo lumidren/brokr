@@ -8,3 +8,4 @@ pub mod client;
 pub mod codec;
 #[cfg(feature = "fake-broker")]
 pub mod fake;
+pub mod tlsprobe;
