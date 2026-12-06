@@ -309,3 +309,4 @@ mod tests {
     }
 
     #[test]
+    fn parses_server_hello_and_alert() {
