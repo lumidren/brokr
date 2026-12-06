@@ -250,3 +250,4 @@ impl Check for RetainedWrite {
         }
         c.disconnect().await;
         Ok(out)
+    }
