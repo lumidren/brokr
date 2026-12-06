@@ -448,3 +448,4 @@ pub fn get(id: &str) -> Option<&'static CheckInfo> {
     CATALOG.iter().find(|c| c.id == id)
 }
 
+/// Shell-style glob over check ids (`*` and `?`), case-insensitive.
