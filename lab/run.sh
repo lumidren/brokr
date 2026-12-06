@@ -111,3 +111,4 @@ scan() {
   shift 2
   echo "::group::scan $name ($target)"
   "$BROKR" scan "$target" "${COMMON[@]}" "$@" \
+    --json -o "$OUT/$name.json" --write "sarif=$OUT/$name.sarif" --write "markdown=$OUT/$name.md" \
