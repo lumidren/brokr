@@ -126,3 +126,4 @@ pub fn parse(text: &str) -> Conf {
             Some(l) if !GLOBAL.contains(&key.as_str()) => l.opts.push((key, val, i + 1)),
             _ => c.global.push((key, val, i + 1)),
         }
+    }
