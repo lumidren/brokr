@@ -203,3 +203,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "The test identity may subscribe to the multi-level wildcard '#' and read every topic.",
         fix: "Grant each identity read access to its own topic namespace only; deny '#' to everything but trusted services.",
         mosquitto: "`acl_file` with `pattern read devices/%u/#` (no `topic read #`), or dynsec roles with narrow `subscribePattern` ACLs.",
+        emqx: "Authorization source with `{deny, all, subscribe, [{eq, \"#\"}]}` and `authorization.no_match = deny`.",
