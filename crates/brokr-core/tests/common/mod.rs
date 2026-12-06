@@ -25,3 +25,4 @@ pub async fn scan(cfg: ScanConfig, only: &[&str]) -> Report {
     let mut cfg = cfg;
     cfg.only = only.iter().map(|s| s.to_string()).collect();
     run_scan(cfg, brokr_core::checks::all()).await
+}
