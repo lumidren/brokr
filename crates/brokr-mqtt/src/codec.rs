@@ -512,3 +512,4 @@ impl<'a> Reader<'a> {
         for _ in 0..4 {
             let b = self.u8()?;
             value += u32::from(b & 0x7F) * mult;
+            if b & 0x80 == 0 {
