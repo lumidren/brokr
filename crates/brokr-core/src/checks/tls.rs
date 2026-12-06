@@ -244,3 +244,4 @@ impl Check for ServerCert {
         }
         if !cert::name_matches(&leaf, &name) {
             let mut names: Vec<String> = leaf.dns_names.clone();
+            names.extend(leaf.ip_addrs.iter().map(|i| i.to_string()));
