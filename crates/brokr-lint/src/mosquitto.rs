@@ -256,3 +256,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
         match kw {
             "user" => user = Some(rest.to_string()),
             "topic" | "pattern" => {
+                let (access, topic) = match rest.split_once(char::is_whitespace) {
