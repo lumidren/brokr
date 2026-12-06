@@ -278,3 +278,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Info,
         category: Hygiene,
         active: false,
+        catches: "With `--policy-max-qos`: the broker accepts client publishes above your policy (MQTT 5 CONNACK Maximum QoS; on 3.1.1 the SUBACK grant). QoS 2 costs a four-packet handshake per message.",
