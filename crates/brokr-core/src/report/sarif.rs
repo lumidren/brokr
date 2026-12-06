@@ -137,3 +137,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
         "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
         "version": "2.1.0",
         "runs": [{
+            "tool": {
