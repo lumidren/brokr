@@ -508,3 +508,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     if let Some(sess) = st.sessions.lock().unwrap().get_mut(&cid) {
                         sess.subs.retain(|s| !u.filters.contains(s));
                     }
+                    let codes = if proto.is_v5() { vec![0; u.filters.len()] } else { Vec::new() };
