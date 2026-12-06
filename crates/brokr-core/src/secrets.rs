@@ -56,3 +56,4 @@ pub fn entropy(s: &str) -> f64 {
     let mut counts = [0usize; 256];
     for b in s.bytes() {
         counts[b as usize] += 1;
+    }
