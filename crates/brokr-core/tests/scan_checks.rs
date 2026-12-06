@@ -88,3 +88,4 @@ async fn hardened_broker_is_clean() {
     assert_eq!(ids(&r), vec!["BRK-TLS-001"], "{:#?}", r.findings);
     for id in [
         "BRK-AUTH-001",
+        "BRK-AUTH-002",
