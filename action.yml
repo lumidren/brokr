@@ -123,3 +123,4 @@ runs:
         CODE: ${{ steps.run.outputs.exit-code }}
       run: |
         case "$CODE" in
+          0) echo "brokr: no finding at or above the fail-on threshold" ;;
