@@ -32,3 +32,4 @@ pub struct PlaintextListener;
 
 #[async_trait]
 impl Check for PlaintextListener {
+    fn id(&self) -> &'static str {
