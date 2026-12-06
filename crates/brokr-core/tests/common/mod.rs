@@ -52,3 +52,4 @@ pub async fn tls_broker(mut base: FakeConfig, tweak: impl FnOnce(&mut FakeTls, &
 pub fn hardened() -> FakeConfig {
     use brokr_mqtt::fake::AclRule;
     FakeConfig {
+        allow_anonymous: false,
