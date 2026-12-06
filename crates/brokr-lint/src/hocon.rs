@@ -320,3 +320,4 @@ mod tests {
     use super::*;
 
     #[test]
+    fn parses_emqx_style() {
