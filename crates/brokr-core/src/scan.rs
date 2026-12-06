@@ -150,3 +150,4 @@ pub struct ScanConfig {
     pub connect_interval: Duration,
     pub only: Vec<String>,
     pub skip: Vec<String>,
+    /// Write the server chain (PEM) here when the TLS handshake shows one.
