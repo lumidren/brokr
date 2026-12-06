@@ -23,3 +23,4 @@ impl Format {
             "json" => Some(Format::Json),
             "sarif" => Some(Format::Sarif),
             "markdown" | "md" => Some(Format::Markdown),
+            _ => None,
