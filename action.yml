@@ -27,3 +27,4 @@ inputs:
   sarif:
     description: Path of the SARIF file to write.
     default: brokr.sarif
+  upload-sarif:
