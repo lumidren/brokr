@@ -357,3 +357,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Lint,
         active: false,
+        catches: "A listener without TLS bound to a non-loopback address (Mosquitto `listener 1883`, EMQX `listeners.tcp` / `listeners.ws` enabled).",
