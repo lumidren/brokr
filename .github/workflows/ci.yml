@@ -72,3 +72,4 @@ jobs:
   supply-chain:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v5
