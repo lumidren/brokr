@@ -273,3 +273,4 @@ impl Check for ServerCert {
                 let text = if s.contains("CaUsedAsEndEntity") {
                     "the server certificate is a CA certificate (basicConstraints CA:TRUE) used as a leaf".to_string()
                 } else {
+                    format!("verification error: {s}")
