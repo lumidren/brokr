@@ -575,3 +575,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
         }
     }
     let _ = tx.send(Out::Close);
+    let _ = writer.await;
