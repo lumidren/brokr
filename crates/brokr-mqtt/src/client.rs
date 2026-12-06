@@ -299,3 +299,4 @@ impl Client {
                 Ok(Some(Packet::SubAck(s))) if s.packet_id == id => return SubscribeOutcome::Acked(s),
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
                 Ok(Some(Packet::Disconnect(d))) => return SubscribeOutcome::Disconnected(Some(d)),
+                Ok(Some(_)) => {}
