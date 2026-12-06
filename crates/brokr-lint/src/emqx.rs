@@ -234,3 +234,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
                 Finding::new("BRK-LINT-003")
                     .evidence(format!("`{line}` allows every client every action on every topic not denied earlier")),
                 lineno,
+            ));
