@@ -168,3 +168,4 @@ env:
         assert!(!valid_name("EMQX_A__X-Y"));
         assert!(!valid_name("EMQX_A.B"));
     }
+}
