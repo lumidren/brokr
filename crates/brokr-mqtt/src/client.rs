@@ -88,3 +88,4 @@ impl SubscribeOutcome {
                 format!("DISCONNECT 0x{:02x} ({})", d.reason, codec::reason_text(d.reason, proto))
             }
             SubscribeOutcome::Disconnected(None) => "connection closed by broker".into(),
+            SubscribeOutcome::Timeout => "no SUBACK before timeout".into(),
