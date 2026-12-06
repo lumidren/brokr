@@ -83,3 +83,4 @@ struct ScanArgs {
     target: String,
 
     /// CA certificate(s) to trust for the broker (PEM). Default: Mozilla roots.
+    #[arg(long)]
