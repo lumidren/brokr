@@ -396,3 +396,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Info,
         category: Lint,
         active: false,
+        catches: "An HTTP authn/authz body template sends `${cert_pem}`; EMQX 5.8 renders it as base64 of the DER certificate without PEM armour, so a hook that only parses PEM blocks denies every client.",
