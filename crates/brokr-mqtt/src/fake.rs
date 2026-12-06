@@ -93,3 +93,4 @@ impl Default for FakeConfig {
             sys_version: None,
             retained: Vec::new(),
             tls: None,
+        }
