@@ -87,3 +87,4 @@ seed_tls() {
     --key "$LAB/certs/seeder.key" --user seeder --password-env LAB_PW_SEEDER --client-id seeder \
     --topic "$2" --payload "$3"
 }
+for p in 11883 31883 51883; do
