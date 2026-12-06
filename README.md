@@ -235,3 +235,4 @@ flowchart LR
   MQTT -- "≤ 20 connections, rate limited" --> B[("your broker")]
 ```
 
+- **Its own MQTT codec, on purpose.** Client libraries hide exactly what an auditor needs: v5
