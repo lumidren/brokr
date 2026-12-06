@@ -50,3 +50,4 @@ runs:
       env:
         VERSION: ${{ inputs.version }}
         REPO: lumidren/brokr
+      run: |
