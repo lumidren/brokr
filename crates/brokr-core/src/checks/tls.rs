@@ -180,3 +180,4 @@ impl Check for MtlsOff {
             return Err(Skip("runs only with --expect-mtls".into()));
         }
         let anon = ctx.anon().await?;
+        let Some(conn) = &anon.connect else {
