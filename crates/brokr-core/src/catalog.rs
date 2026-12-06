@@ -250,3 +250,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-ACL-005",
         title: "Retained write on a read-only topic",
         severity: High,
+        category: Authorization,
