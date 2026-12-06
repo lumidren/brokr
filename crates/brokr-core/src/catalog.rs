@@ -37,3 +37,4 @@ pub struct CheckInfo {
     pub catches: &'static str,
     /// The fix, broker-neutral.
     pub fix: &'static str,
+    pub mosquitto: &'static str,
