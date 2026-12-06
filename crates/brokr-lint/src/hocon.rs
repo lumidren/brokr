@@ -187,3 +187,4 @@ impl<'a> P<'a> {
         let start = self.i;
         while let Some(c) = self.peek() {
             if matches!(c, b'\n' | b',' | b'}' | b']') || c == b'#' || self.starts("//") {
+                break;
