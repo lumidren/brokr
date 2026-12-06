@@ -221,3 +221,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[CWE200, EMQX_AUTHZ],
     },
     CheckInfo {
+        id: "BRK-ACL-003",
