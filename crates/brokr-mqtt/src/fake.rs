@@ -76,3 +76,4 @@ pub struct FakeConfig {
     pub tls: Option<FakeTls>,
 }
 
+impl Default for FakeConfig {
