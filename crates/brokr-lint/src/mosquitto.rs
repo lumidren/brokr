@@ -288,3 +288,4 @@ pub fn is_acl(text: &str) -> bool {
         match l.split_whitespace().next() {
             Some("topic" | "user" | "pattern") => acl += 1,
             _ => other += 1,
+        }
