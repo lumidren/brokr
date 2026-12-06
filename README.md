@@ -117,3 +117,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 **🧯 Hygiene**
 - No packet-size limit (one 1 MiB probe, no flooding)
 - QoS above your policy
+- Passwords, keys and JWTs sitting in retained messages (redacted)
