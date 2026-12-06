@@ -28,3 +28,4 @@ impl Format {
     }
 }
 
+/// Render `r`; `anchor` is the file SARIF results without a source location point at.
