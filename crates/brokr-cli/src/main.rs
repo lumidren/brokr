@@ -401,3 +401,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
                 return fail(format!("cannot write {}: {e}", p.display()));
             }
             eprintln!("brokr: report written to {}", p.display());
+        }
