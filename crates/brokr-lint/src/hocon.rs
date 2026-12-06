@@ -54,3 +54,4 @@ impl Doc {
     }
 
     pub fn set(&mut self, path: &str, v: Value, line: usize) {
+        let mut acc = String::new();
