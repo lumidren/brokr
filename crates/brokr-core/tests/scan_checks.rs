@@ -72,3 +72,4 @@ async fn open_broker_trips_every_check() {
     // Clean-up restored the original value and left nothing behind under the probe prefix.
     let store = b.retained();
     assert_eq!(store.get("config/alice").map(Vec::as_slice), Some(&b"{\"interval\": 30}"[..]));
+    assert!(store.keys().all(|k| !k.starts_with("brokr/")), "{:?}", store.keys());
