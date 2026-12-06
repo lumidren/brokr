@@ -195,3 +195,4 @@ impl Check for RetainedWrite {
         if topic.contains(['#', '+']) || topic.is_empty() {
             return Err(Skip("--read-only-topic must be a concrete topic without wildcards".into()));
         }
+        let p = ctx.cfg.protocol;
