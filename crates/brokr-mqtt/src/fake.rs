@@ -648,3 +648,4 @@ impl TestPki {
         let key = rcgen::KeyPair::generate().expect("key");
         let cert = params.signed_by(&key, &self.ca_issuer).expect("sign");
         Leaf {
+            chain: vec![cert.der().clone(), self.ca_der.clone()],
