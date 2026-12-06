@@ -534,3 +534,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             } else {
                                 r.insert(p.topic.clone(), p.payload.clone());
                             }
+                        }
