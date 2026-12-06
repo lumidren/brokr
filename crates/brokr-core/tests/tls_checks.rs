@@ -88,3 +88,4 @@ async fn mtls_not_enforced() {
     let f = finding(&r, "BRK-TLS-004");
     assert!(f.evidence.iter().any(|e| e.contains("never sent a CertificateRequest")));
     c.expect_mtls = false;
+    let r = scan(c, &["BRK-TLS-004"]).await;
