@@ -1,2 +1,3 @@
 [package]
 name = "brokr-cli"
+description = "brokr: audit MQTT brokers you own or may test (Mosquitto, EMQX, HiveMQ CE) and lint their configs"
