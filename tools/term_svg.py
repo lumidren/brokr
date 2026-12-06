@@ -62,3 +62,4 @@ def main(src, dst):
     width_chars = max(len(l) for l in lines) + 2
     width = int(PAD_X * 2 + width_chars * CHAR_W)
     height = TOP + LINE * (len(out) + 1) + 18
+    total = TYPE_S + 0.6 + STEP_S * len(out) + HOLD_S
