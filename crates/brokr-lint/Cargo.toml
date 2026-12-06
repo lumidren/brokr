@@ -1,3 +1,4 @@
 [package]
 name = "brokr-lint"
 description = "Offline config lint for Mosquitto and EMQX (brokr)"
+version.workspace = true
