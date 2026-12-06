@@ -1,2 +1,3 @@
 # brokr integration lab: two deliberately bad brokers, two hardened ones and HiveMQ CE defaults.
 # Runs in GitHub Actions only (lab/run.sh); host ports are chosen so nothing collides.
+name: brokr-lab
