@@ -251,3 +251,4 @@ async fn tls_inner(
                 .load_private_key(k.as_ref().clone_key())
                 .map_err(|e| Error::Config(format!("client key: {e}")))?;
             Some(Arc::new(CertifiedKey::new(settings.client_chain.clone(), signer)))
+        }
