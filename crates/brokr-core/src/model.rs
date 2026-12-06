@@ -117,3 +117,4 @@ pub struct Report {
     /// Checks that ran and found nothing.
     pub passed: Vec<String>,
     pub skipped: Vec<Skipped>,
+    pub notes: Vec<String>,
