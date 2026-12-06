@@ -51,3 +51,4 @@ const GLOBAL: &[&str] = &[
     "persistence",
 ];
 
+/// Options that configure a listener. Placed above the first `listener` line they configure the
