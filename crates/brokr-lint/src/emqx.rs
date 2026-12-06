@@ -88,3 +88,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                     None => format!("{l}.ssl_options.verify not set (default verify_none)"),
                 });
                 if !fail_ok {
+                    f = f.evidence(format!("{l}.ssl_options.fail_if_no_peer_cert is not true"));
