@@ -92,3 +92,4 @@ struct Record {
     chain: Vec<Vec<u8>>,
     problems: Vec<CertProblem>,
     requested: bool,
+    sent: bool,
