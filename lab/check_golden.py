@@ -56,3 +56,4 @@ def main(out, golden_dir):
                     print(f"::warning title={b} {f['id']} evidence::{' | '.join(f['evidence'])[:900]}")
         if "hardened" in b and high:
             failures.append(f"{b}: {high} high/critical findings on a hardened broker")
+        lint_path = os.path.join(out, f"{b}.lint.json")
