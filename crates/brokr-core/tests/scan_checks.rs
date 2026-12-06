@@ -132,3 +132,4 @@ async fn password_never_sent_in_cleartext_without_insecure() {
         assert!(s.reason.contains("plaintext"), "{}", s.reason);
     }
 }
+
