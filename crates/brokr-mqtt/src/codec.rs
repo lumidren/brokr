@@ -771,3 +771,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x9D => "server moved",
         0x9E => "shared subscriptions not supported",
         0x9F => "connection rate exceeded",
+        0xA0 => "maximum connect time",
