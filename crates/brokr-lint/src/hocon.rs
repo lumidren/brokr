@@ -294,3 +294,4 @@ impl<'a> P<'a> {
                         }
                     }
                 }
+                if index == 0 {
