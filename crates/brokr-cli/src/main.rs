@@ -76,3 +76,4 @@ struct OutputArgs {
     #[arg(long)]
     sarif_anchor: Option<String>,
 }
+
