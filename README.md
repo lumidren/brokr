@@ -169,3 +169,4 @@ and CI fails if they drift.
 ## 🧪 The lab doesn't lie
 
 Every push spins up **five real brokers** in GitHub Actions: deliberately broken Mosquitto and EMQX,
+hardened Mosquitto and EMQX, and HiveMQ CE out of the box. It seeds users, ACLs and a Wi-Fi password
