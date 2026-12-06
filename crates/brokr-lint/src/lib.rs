@@ -132,3 +132,4 @@ fn display(p: &Path) -> String {
 }
 
 /// Lint one file. Returns the kind used and the findings.
+pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>), String> {
