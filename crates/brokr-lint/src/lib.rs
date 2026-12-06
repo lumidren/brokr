@@ -50,3 +50,4 @@ impl Kind {
     fn rules(self) -> &'static [&'static str] {
         match self {
             Kind::Mosquitto => {
+                &["BRK-LINT-001", "BRK-LINT-002", "BRK-LINT-003", "BRK-LINT-004", "BRK-LINT-005", "BRK-LINT-008"]
