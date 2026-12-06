@@ -71,3 +71,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         let listeners: Vec<(String, usize)> =
             doc.objects_matching(&format!("listeners.{kind}.*")).map(|(k, l)| (k.clone(), l)).collect();
         for (l, line) in listeners {
+            if doc.str(&format!("{l}.enable")).is_some_and(|(v, _)| is_false(v)) {
