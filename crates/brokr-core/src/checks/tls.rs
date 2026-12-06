@@ -52,3 +52,4 @@ impl Check for PlaintextListener {
         for &port in &ctx.cfg.plain_mqtt_ports {
             if port == t.port {
                 continue;
+            }
