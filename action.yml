@@ -99,3 +99,4 @@ runs:
         out=(--sarif-anchor "$anchor" --write "sarif=$SARIF" --write "markdown=$RUNNER_TEMP/brokr.md" --fail-on "$FAIL_ON" --no-color)
         case "$CMD" in
           scan)
+            [ -n "$TARGET" ] || { echo "::error::input 'target' is required for scan"; exit 2; }
