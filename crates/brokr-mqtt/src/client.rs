@@ -220,3 +220,4 @@ impl Client {
         self.stream.write_all(bytes).await.map_err(Error::Io)?;
         self.stream.flush().await.map_err(Error::Io)
     }
+
