@@ -141,3 +141,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
     let findings = match kind {
         Kind::Mosquitto => {
             let conf = mosquitto::parse(&text);
+            let acl = conf.get("acl_file").and_then(|(p, _)| resolve(path, p));
