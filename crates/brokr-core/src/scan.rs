@@ -285,3 +285,4 @@ pub struct ReadObs {
     pub who: String,
     pub connack: ConnAck,
     pub all: SubscribeOutcome,
+    pub sys: SubscribeOutcome,
