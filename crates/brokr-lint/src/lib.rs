@@ -84,3 +84,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     let name = path.file_name().map(|n| n.to_string_lossy().to_ascii_lowercase()).unwrap_or_default();
     let ext = path.extension().map(|e| e.to_string_lossy().to_ascii_lowercase()).unwrap_or_default();
     if name.starts_with(".env") || name.ends_with(".env") || matches!(ext.as_str(), "yml" | "yaml" | "tpl" | "json") {
+        return Some(Kind::Env);
