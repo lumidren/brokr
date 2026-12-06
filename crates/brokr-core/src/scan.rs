@@ -460,3 +460,4 @@ impl Ctx {
                         None
                     },
                     connect: if tls_failed { None } else { Some(s.outcome.clone()) },
+                };
