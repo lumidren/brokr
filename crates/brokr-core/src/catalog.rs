@@ -210,3 +210,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-ACL-002",
         title: "$SYS topics readable",
+        severity: Medium,
