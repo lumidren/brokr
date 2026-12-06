@@ -38,3 +38,4 @@ impl Check for MaxPacketSize {
             PublishOutcome::Acked(_) => true,
             PublishOutcome::Disconnected(_) => false,
             PublishOutcome::Timeout | PublishOutcome::Sent => {
+                // No PUBACK: if the connection is still alive the broker swallowed the packet.
