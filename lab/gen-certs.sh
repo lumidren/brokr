@@ -21,3 +21,4 @@ leaf() {
     echo "keyUsage=critical,digitalSignature,keyEncipherment"
     echo "extendedKeyUsage=$eku"
     if [ -n "$san" ]; then echo "subjectAltName=$san"; fi
+  } > "$name.ext"
