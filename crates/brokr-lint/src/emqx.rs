@@ -18,3 +18,4 @@ pub fn parse_size(s: &str) -> Option<u64> {
     } else {
         (t.as_str(), 1)
     };
+    num.trim().parse::<u64>().ok().map(|n| n * mult)
