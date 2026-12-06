@@ -149,3 +149,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-CFG-002` | info | passive | Client publishes above `--policy-max-qos` accepted |
 | `BRK-CFG-003` | high | passive | Secrets in retained payloads (patterns + entropy, redacted) |
 | `BRK-CFG-004` | low → CVE | passive | Version in `$SYS`; takes the severity of matching CVEs |
+| `BRK-LINT-001` | high | lint | `allow_anonymous true`, no enabled EMQX authenticator, `enable_authn = false` |
