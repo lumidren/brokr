@@ -687,3 +687,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
         12 => Packet::PingReq,
         13 => Packet::PingResp,
         14 | 15 => {
+            let reason = if r.remaining() > 0 { r.u8()? } else { 0 };
