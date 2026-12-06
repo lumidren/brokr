@@ -109,3 +109,4 @@ fn accepted(o: &PublishOutcome, proto: Protocol) -> Option<bool> {
     }
 }
 
+async fn writer(ctx: &Ctx) -> Result<(Client, String), Skip> {
