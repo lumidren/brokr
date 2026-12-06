@@ -118,3 +118,4 @@ async fn passive_mode_never_writes() {
     }
     assert_eq!(b.retained(), before);
     // Without an identity the read checks ran as the anonymous client.
+    assert!(finding(&r, "BRK-ACL-001").evidence[0].starts_with("anonymous client"));
