@@ -24,3 +24,4 @@ impl Check for MaxPacketSize {
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         let p = ctx.cfg.protocol;
+        let threshold = ctx.cfg.max_packet_threshold;
