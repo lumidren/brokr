@@ -87,3 +87,4 @@ runs:
         FILES: ${{ inputs.files }}
         EXTRA: ${{ inputs.args }}
         FAIL_ON: ${{ inputs.fail-on }}
+        SARIF: ${{ inputs.sarif }}
