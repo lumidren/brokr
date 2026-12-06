@@ -516,3 +516,4 @@ impl<'a> Reader<'a> {
                 return Ok(value);
             }
             mult *= 128;
+        }
