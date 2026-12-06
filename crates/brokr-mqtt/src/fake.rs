@@ -375,3 +375,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
         loop {
             let decoded = match codec::decode(&buf, proto, limit) {
                 Ok(Some(x)) => x,
+                Ok(None) => break,
