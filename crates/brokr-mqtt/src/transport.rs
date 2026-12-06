@@ -122,3 +122,4 @@ impl ServerCertVerifier for RecordingVerifier {
         Ok(ServerCertVerified::assertion())
     }
 
+    fn verify_tls12_signature(
