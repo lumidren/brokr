@@ -52,3 +52,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
         if l.trim_start().starts_with('#') {
             continue;
         }
+        let Some(c) = assign_re().captures(l) else { continue };
