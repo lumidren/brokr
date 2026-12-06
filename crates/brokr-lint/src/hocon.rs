@@ -122,3 +122,4 @@ impl<'a> P<'a> {
                 Some(b'#') => self.skip_comment(),
                 Some(b'/') if self.starts("//") => self.skip_comment(),
                 _ => return,
+            }
