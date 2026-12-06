@@ -344,3 +344,4 @@ impl Ctx {
 
     pub async fn connections_used(&self) -> usize {
         self.budget.lock().await.used
+    }
