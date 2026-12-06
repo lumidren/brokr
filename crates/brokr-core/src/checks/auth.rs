@@ -43,3 +43,4 @@ impl Check for ClientIdBinding {
         let Some(id) = &ctx.cfg.identity else {
             return Err(Skip("needs test identity 1 (--username)".into()));
         };
+        if id.username.is_none() && !ctx.cfg.has_client_cert() {
