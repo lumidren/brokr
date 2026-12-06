@@ -72,3 +72,4 @@ Rust user? `cargo install --locked --git https://github.com/lumidren/brokr brokr
 <details>
 <summary><b>The full audit</b>: two test identities, namespace and takeover tests, every output format</summary>
 
+```sh
