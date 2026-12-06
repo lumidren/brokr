@@ -545,3 +545,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             .collect();
                         for t in targets {
                             let _ = t.send(Out::Packet(Packet::Publish(Publish {
+                                dup: false,
