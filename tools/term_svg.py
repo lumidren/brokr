@@ -70,3 +70,4 @@ def main(src, dst):
     css = [
         "text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;"
         f"font-size:{FONT}px;fill:#c9d1d9;white-space:pre}}",
+        ".dim{fill:#8b949e}.id{font-weight:700;fill:#e6edf3}",
