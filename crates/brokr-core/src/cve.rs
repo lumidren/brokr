@@ -152,3 +152,4 @@ mod tests {
 
     #[test]
     fn version_order() {
+        assert_eq!(cmp_versions("2.0.9", "2.0.16"), Ordering::Less);
