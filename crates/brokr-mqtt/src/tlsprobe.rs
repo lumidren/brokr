@@ -249,3 +249,4 @@ pub async fn probe(
     suites: &[u16],
     sni: Option<&str>,
     wait: Duration,
+) -> Result<HelloResult, Error> {
