@@ -1,3 +1,4 @@
 //! MQTT transport for the brokr auditor: a small MQTT 3.1.1 / 5.0 codec, an async client that
 //! surfaces every reason code, TCP/TLS transports with a recording certificate verifier, and raw
 //! ClientHello probes for legacy TLS.
+
