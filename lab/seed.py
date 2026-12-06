@@ -64,3 +64,4 @@ def main():
     ap.add_argument("--password-env")
     ap.add_argument("--client-id", default="brokr-lab-seeder")
     ap.add_argument("--topic", required=True)
+    ap.add_argument("--payload", required=True)
