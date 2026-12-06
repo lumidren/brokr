@@ -176,3 +176,4 @@ struct ScanArgs {
     /// Send credentials even when the server certificate does not verify, or over plaintext.
     #[arg(long)]
     insecure: bool,
+    /// Per-operation timeout in seconds.
