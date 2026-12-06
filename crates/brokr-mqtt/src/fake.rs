@@ -296,3 +296,4 @@ pub fn topic_matches(filter: &str, topic: &str) -> bool {
     f.len() == t.len()
 }
 
+/// Does ACL `pattern` cover every topic the subscription `filter` can match?
