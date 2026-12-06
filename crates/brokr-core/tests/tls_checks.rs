@@ -7,3 +7,4 @@ use brokr_mqtt::fake::{FakeBroker, FakeConfig, TestPki};
 use brokr_mqtt::tlsprobe;
 use common::*;
 
+fn with_tls(leaf: brokr_mqtt::fake::Leaf) -> FakeConfig {
