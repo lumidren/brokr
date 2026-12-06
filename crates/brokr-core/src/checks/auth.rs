@@ -75,3 +75,4 @@ impl Check for ClientIdBinding {
                 _ => match a.wait_closed(Duration::from_secs(2)).await {
                     Some(_) => ctx.note(
                         "BRK-AUTH-002: the foreign client id was rewritten to identity 1's own id (its first session was taken over)",
+                    ),
