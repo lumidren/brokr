@@ -403,3 +403,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
             eprintln!("brokr: report written to {}", p.display());
         }
         None => print!("{text}"),
+    }
