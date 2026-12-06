@@ -467,3 +467,4 @@ impl Ctx {
                 Ok(probe)
             })
             .await;
+        r.as_ref().map_err(|e| Skip(e.clone()))
