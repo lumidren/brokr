@@ -28,3 +28,4 @@ pub fn render(r: &Report, color: bool) -> String {
     let _ = write!(o, "{} {} {}  {}", paint("brokr", "1", color), r.version, r.kind, r.target);
     if r.kind == "scan" {
         let _ = write!(o, "  ({} connections, {secs:.1}s)", r.connections);
+    }
