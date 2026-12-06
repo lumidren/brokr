@@ -21,3 +21,4 @@ pub fn ident(user: &str, pass: &str, cid: &str) -> Identity {
     Identity { username: Some(user.into()), password: Some(pass.as_bytes().to_vec()), client_id: Some(cid.into()) }
 }
 
+pub async fn scan(cfg: ScanConfig, only: &[&str]) -> Report {
