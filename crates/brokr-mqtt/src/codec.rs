@@ -886,3 +886,4 @@ mod tests {
                 topic: "t".into(),
                 packet_id: None,
                 properties: Properties::new(),
+                payload: vec![0; 2048],
