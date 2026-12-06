@@ -506,3 +506,4 @@ impl Ctx {
             }
             None if self.cfg.has_client_cert() => {
                 let s = self.session(purpose, None, &self.client_id(), CertSel::One).await?;
+                Ok((s, "client certificate without user name".into()))
