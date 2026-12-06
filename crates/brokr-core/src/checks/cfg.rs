@@ -136,3 +136,4 @@ impl Check for RetainedSecrets {
         let mut seen = BTreeSet::new();
         let mut evidence = Vec::new();
         let mut sev = Severity::Info;
+        for m in &retained {
