@@ -83,3 +83,4 @@ pub fn render(r: &Report) -> String {
                 o,
                 "| {} | `{}` | {} | {} | {} |",
                 f.severity,
+                f.id,
