@@ -699,3 +699,4 @@ mod tests {
     #[test]
     fn matching() {
         assert!(topic_matches("#", "a/b"));
+        assert!(!topic_matches("#", "$SYS/x"));
