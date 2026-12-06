@@ -255,3 +255,4 @@ impl ConnectSummary {
         }
     }
 
+    pub fn describe(&self, proto: Protocol) -> String {
