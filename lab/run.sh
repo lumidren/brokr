@@ -11,3 +11,4 @@ set -euo pipefail
 LAB="$(cd "$(dirname "$0")" && pwd)"
 BROKR="$(realpath "${BROKR:-target/release/brokr}")"
 OUT="$LAB/out"
+rm -rf "$OUT"
