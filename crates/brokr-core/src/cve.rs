@@ -13,3 +13,4 @@ static DATA: &str = include_str!("../data/cves.json");
 #[derive(Debug, Clone, Deserialize)]
 pub struct Range {
     #[serde(rename = "versionStartIncluding")]
+    pub start_including: Option<String>,
