@@ -42,3 +42,4 @@ impl Target {
                 other => return Err(format!("unsupported scheme {other:?} (use mqtts:// or mqtt://)")),
             };
             (tls, rest)
+        } else {
