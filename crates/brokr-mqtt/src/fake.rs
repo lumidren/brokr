@@ -484,3 +484,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         .retained
                         .lock()
                         .unwrap()
+                        .iter()
