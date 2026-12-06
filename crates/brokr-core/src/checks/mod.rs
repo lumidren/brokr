@@ -20,3 +20,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
         Box::new(auth::ClientIdBinding),
         Box::new(auth::Takeover),
         Box::new(acl::WildcardSubscribe),
+        Box::new(acl::SysReadable),
