@@ -41,3 +41,4 @@ impl std::fmt::Display for Severity {
     }
 }
 
+/// Where a lint finding sits in a file.
