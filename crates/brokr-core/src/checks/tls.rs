@@ -142,3 +142,4 @@ impl Check for WeakCiphers {
             SuiteClass::Des,
             SuiteClass::TripleDes,
         ];
+        let mut out = Vec::new();
