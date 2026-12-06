@@ -11,3 +11,4 @@ authors = ["lumidren"]
 
 [workspace.dependencies]
 brokr-mqtt = { path = "crates/brokr-mqtt", version = "0.1.0" }
+brokr-core = { path = "crates/brokr-core", version = "0.1.0" }
