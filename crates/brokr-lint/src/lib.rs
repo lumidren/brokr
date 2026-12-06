@@ -130,3 +130,4 @@ fn resolve(conf: &Path, referenced: &str) -> Option<PathBuf> {
 fn display(p: &Path) -> String {
     p.to_string_lossy().replace('\\', "/")
 }
+
