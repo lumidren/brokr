@@ -13,3 +13,4 @@ pub fn config(port: u16, tls: bool) -> ScanConfig {
     c.timeout = Duration::from_secs(3);
     c.listen = Duration::from_millis(300);
     c.connect_interval = Duration::from_millis(5);
+    c.server_name = Some("localhost".into());
