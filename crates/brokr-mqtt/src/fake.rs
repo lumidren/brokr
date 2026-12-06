@@ -78,3 +78,4 @@ pub struct FakeConfig {
 
 impl Default for FakeConfig {
     /// A broker with no protection at all.
+    fn default() -> Self {
