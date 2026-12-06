@@ -23,3 +23,4 @@ pub fn show_once() {
         return;
     }
     eprintln!("{NOTICE}");
+    if let Some(dir) = m.parent() {
