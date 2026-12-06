@@ -31,3 +31,4 @@ fn sni(ctx: &Ctx) -> Option<String> {
 pub struct PlaintextListener;
 
 #[async_trait]
+impl Check for PlaintextListener {
