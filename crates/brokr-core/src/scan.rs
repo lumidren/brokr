@@ -409,3 +409,4 @@ impl Ctx {
         ident: Option<&Identity>,
         client_id: &str,
         cert: CertSel,
+    ) -> Result<Session, Skip> {
