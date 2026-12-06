@@ -235,3 +235,4 @@ pub trait Check: Send + Sync {
 
     async fn run(&self, ctx: &Ctx) -> CheckResult;
 }
+
