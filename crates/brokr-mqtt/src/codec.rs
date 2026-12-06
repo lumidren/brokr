@@ -205,3 +205,4 @@ pub enum Packet {
     ConnAck(ConnAck),
     Publish(Publish),
     PubAck(Ack),
+    PubRec(Ack),
