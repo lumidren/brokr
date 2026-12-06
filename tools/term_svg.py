@@ -66,3 +66,4 @@ def main(src, dst):
 
     def pct(t):
         return f"{100 * t / total:.2f}%"
+
