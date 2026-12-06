@@ -609,3 +609,4 @@ pub struct TestPki {
     ca_issuer: rcgen::Issuer<'static, rcgen::KeyPair>,
 }
 
+/// A leaf certificate and its key.
