@@ -161,3 +161,4 @@ impl Report {
     /// Distinct finding ids, sorted: the shape the golden lab tests compare.
     pub fn finding_ids(&self) -> Vec<String> {
         let mut ids: Vec<String> = self.findings.iter().map(|f| f.id.clone()).collect();
+        ids.sort();
