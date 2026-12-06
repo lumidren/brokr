@@ -145,3 +145,4 @@ impl Check for RetainedSecrets {
             }
         }
         if evidence.is_empty() {
+            if retained.is_empty() {
