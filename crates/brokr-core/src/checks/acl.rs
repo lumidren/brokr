@@ -262,3 +262,4 @@ mod tests {
         assert_eq!(victim_topic("devices/{username}/#", "bob", "p"), "devices/bob/p");
         assert_eq!(victim_topic("tenants/+/devices/{client_id}/cmd", "d7", "p"), "tenants/brokr/devices/d7/cmd/p");
     }
+}
