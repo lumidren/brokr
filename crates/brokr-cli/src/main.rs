@@ -96,3 +96,4 @@ struct ScanArgs {
     server_name: Option<String>,
     /// Report BRK-TLS-004 when the broker does not require a client certificate.
     #[arg(long)]
+    expect_mtls: bool,
