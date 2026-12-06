@@ -138,3 +138,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                         "{k} includes {}",
                         old.iter().map(|s| s.as_str()).collect::<Vec<_>>().join(", ")
                     )),
+                    *line,
