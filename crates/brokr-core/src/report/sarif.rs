@@ -27,3 +27,4 @@ fn security_severity(s: Severity) -> Option<&'static str> {
         Severity::Critical => Some("9.5"),
         Severity::High => Some("8.0"),
         Severity::Medium => Some("5.5"),
+        Severity::Low => Some("3.0"),
