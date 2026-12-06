@@ -129,3 +129,4 @@ pub struct ScanConfig {
     pub identity2: Option<Identity>,
     pub expect_mtls: bool,
     pub plain_mqtt_ports: Vec<u16>,
+    pub plain_ws_ports: Vec<u16>,
