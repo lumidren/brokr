@@ -482,3 +482,4 @@ impl<'a> Reader<'a> {
     }
 
     fn u32(&mut self) -> Result<u32, Error> {
+        let s = self.take(4)?;
