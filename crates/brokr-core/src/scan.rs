@@ -561,3 +561,4 @@ impl Ctx {
             }};
         }
 
+        let all = sub!("#", 0);
