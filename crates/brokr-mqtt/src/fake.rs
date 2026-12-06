@@ -679,3 +679,4 @@ impl TestPki {
     }
 }
 
+impl FakeTls {
