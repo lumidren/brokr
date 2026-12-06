@@ -175,3 +175,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             doc.objects.get("authorization").copied().unwrap_or(1),
         )),
         _ => {}
+    }
