@@ -90,3 +90,4 @@ impl std::fmt::Display for Target {
 #[derive(Clone, Default)]
 pub struct Identity {
     pub username: Option<String>,
+    pub password: Option<Vec<u8>>,
