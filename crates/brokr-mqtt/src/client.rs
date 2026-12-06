@@ -431,3 +431,4 @@ impl Client {
     pub async fn disconnect(mut self) {
         if self.closed.is_none() {
             let _ = self.send(&Packet::Disconnect(Disconnect { reason: 0, properties: Properties::new() })).await;
+        }
