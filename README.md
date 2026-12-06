@@ -121,3 +121,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - Broker version exposed, matched against bundled NVD CVEs
 
 </td></tr>
+</table>
