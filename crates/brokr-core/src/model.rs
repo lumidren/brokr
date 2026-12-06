@@ -30,3 +30,4 @@ impl Severity {
             "medium" | "moderate" => Some(Severity::Medium),
             "high" => Some(Severity::High),
             "critical" => Some(Severity::Critical),
+            _ => None,
