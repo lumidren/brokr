@@ -153,3 +153,4 @@ struct RecordingClientCert {
 
 impl ResolvesClientCert for RecordingClientCert {
     fn resolve(&self, _hints: &[&[u8]], _schemes: &[SignatureScheme]) -> Option<Arc<CertifiedKey>> {
+        let mut rec = self.record.lock().unwrap_or_else(|p| p.into_inner());
