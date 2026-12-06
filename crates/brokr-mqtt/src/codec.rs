@@ -548,3 +548,4 @@ impl<'a> Reader<'a> {
         }
         Ok(out)
     }
+}
