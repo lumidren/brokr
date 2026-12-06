@@ -689,3 +689,4 @@ impl FakeTls {
             legacy_versions: Vec::new(),
             legacy_suites: Vec::new(),
         }
+    }
