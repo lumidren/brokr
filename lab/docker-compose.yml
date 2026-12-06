@@ -25,3 +25,4 @@ services:
       - ./emqx/bad/emqx.conf:/opt/emqx/etc/emqx.conf:ro
       - ./emqx/bad/acl-lab.conf:/opt/emqx/etc/acl-lab.conf:ro
       - ./certs:/certs:ro
+    ports: ["31883:1883", "38083:8083", "38883:8883"]
