@@ -486,3 +486,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         .unwrap()
                         .iter()
                         .filter(|(t, _)| granted.iter().any(|f| topic_matches(f, t)))
+                        .map(|(t, p)| (t.clone(), p.clone()))
