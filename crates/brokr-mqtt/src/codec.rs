@@ -500,3 +500,4 @@ impl<'a> Reader<'a> {
         Ok(self.take(n)?.to_vec())
     }
 
+    fn str(&mut self) -> Result<String, Error> {
