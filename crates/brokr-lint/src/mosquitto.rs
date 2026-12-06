@@ -287,3 +287,4 @@ pub fn is_acl(text: &str) -> bool {
     for l in text.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#')) {
         match l.split_whitespace().next() {
             Some("topic" | "user" | "pattern") => acl += 1,
+            _ => other += 1,
