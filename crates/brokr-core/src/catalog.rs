@@ -8,3 +8,4 @@ use crate::model::Severity;
 pub enum Category {
     Transport,
     Authentication,
+    Authorization,
