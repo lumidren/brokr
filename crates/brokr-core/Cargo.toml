@@ -10,3 +10,4 @@ authors.workspace = true
 [dependencies]
 brokr-mqtt.workspace = true
 tokio.workspace = true
+rustls-pki-types.workspace = true
