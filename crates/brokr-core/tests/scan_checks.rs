@@ -20,3 +20,4 @@ fn open_broker() -> FakeConfig {
         ..FakeConfig::default()
     }
 }
+
