@@ -5,3 +5,4 @@
 //! `$SYS` version, shared subscriptions, a maximum packet size, a maximum QoS, TLS with optional
 //! client certificates, and canned answers to legacy ClientHello probes.
 
+use std::collections::HashMap;
