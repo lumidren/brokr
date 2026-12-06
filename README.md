@@ -81,3 +81,4 @@ brokr scan mqtts://broker.example.com:8883 --ca ca.pem --expect-mtls \
   --i-am-authorized --write sarif=brokr.sarif --write markdown=brokr.md --write json=brokr.json
 ```
 
+Exit codes: `0` clean, `1` something at or above `--fail-on` (default `high`), `2` tool error.
