@@ -601,3 +601,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
         }
     }
     0
+}
