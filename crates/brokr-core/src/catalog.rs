@@ -460,3 +460,4 @@ pub fn id_matches(pattern: &str, id: &str) -> bool {
         }
     }
     rec(pattern.as_bytes(), id.as_bytes())
+}
