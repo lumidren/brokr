@@ -888,3 +888,4 @@ mod tests {
                 properties: Properties::new(),
                 payload: vec![0; 2048],
             }),
+            Protocol::V311,
