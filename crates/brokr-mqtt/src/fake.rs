@@ -303,3 +303,4 @@ pub fn filter_covered(pattern: &str, filter: &str) -> bool {
     for (i, part) in p.iter().enumerate() {
         match *part {
             "#" => return !(i == 0 && filter.starts_with('$')),
+            "+" => match f.get(i) {
