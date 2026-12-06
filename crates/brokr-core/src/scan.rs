@@ -245,3 +245,4 @@ pub enum ConnectSummary {
     Timeout,
 }
 
+impl ConnectSummary {
