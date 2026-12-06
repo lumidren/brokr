@@ -388,3 +388,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
             return fail(format!("--write expects FORMAT=PATH, got {w:?}"));
         };
         let Some(f) = Format::parse(f) else {
+            return fail(format!("--write: unknown format {f:?}"));
