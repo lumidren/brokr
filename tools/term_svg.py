@@ -6,3 +6,4 @@
 The first line is typed out as the command; every following line fades in one after another,
 the screen holds, then the animation loops. Lines are colored by what they start with (severity
 labels, "- " evidence, "Summary:"). The transcript must be real brokr output: the README hero is
+an excerpt of a CI lab run, not a mock-up.
