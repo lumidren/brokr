@@ -512,3 +512,4 @@ impl Ctx {
                 let anon = self.anon().await?;
                 if !matches!(anon.connect, Some(ConnectSummary::Accepted(_))) {
                     return Err(Skip(
+                        "no test identity given (--username / --cert) and anonymous access is refused".into(),
