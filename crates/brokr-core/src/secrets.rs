@@ -43,3 +43,4 @@ fn patterns() -> &'static [Pattern] {
     })
 }
 
+fn token_re() -> &'static Regex {
