@@ -208,3 +208,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
     let mut applicable: Vec<&str> = Vec::new();
     for p in paths {
         match lint_file(p, kind) {
+            Ok((k, f)) => {
