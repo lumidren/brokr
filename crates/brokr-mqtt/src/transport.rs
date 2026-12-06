@@ -238,3 +238,4 @@ async fn tls_inner(
         for c in &settings.ca {
             roots.add(c.clone()).map_err(|e| Error::Config(format!("CA certificate rejected: {e}")))?;
         }
+    }
