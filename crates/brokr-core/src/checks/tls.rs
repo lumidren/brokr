@@ -257,3 +257,4 @@ impl Check for ServerCert {
         let verified = h.problems.is_empty();
         let unknown_issuer = h.problems.iter().any(|p| matches!(p, CertProblem::UnknownIssuer));
         if leaf.self_issued && h.chain.len() == 1 {
+            if verified {
