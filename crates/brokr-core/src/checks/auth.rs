@@ -127,3 +127,4 @@ impl Check for Takeover {
                 return Err(e);
             }
         };
+        let mut out = vec![];
