@@ -225,3 +225,4 @@ struct DocsArgs {
 
 #[derive(Args)]
 struct ChecksArgs {
+    /// Print the catalogue as a Markdown table.
