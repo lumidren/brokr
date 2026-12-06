@@ -96,3 +96,4 @@ pub fn parse(text: &str) -> Conf {
         if line.is_empty() || line.starts_with('#') {
             continue;
         }
+        let (key, val) = match line.split_once(char::is_whitespace) {
