@@ -34,3 +34,4 @@ pub fn render(r: &Report, color: bool) -> String {
         let _ = writeln!(o, "{} {e}\n", paint("error:", "1;31", color));
     }
     if r.findings.is_empty() && r.error.is_none() {
+        let _ = writeln!(o, "{}\n", paint("No findings.", "1;32", color));
