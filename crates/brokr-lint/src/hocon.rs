@@ -252,3 +252,4 @@ impl<'a> P<'a> {
                 _ => {
                     // `key` alone on a line: skip to end of line.
                     self.skip_comment();
+                }
