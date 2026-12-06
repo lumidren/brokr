@@ -133,3 +133,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
     if let Some(e) = &r.error {
         notifications.push(json!({ "level": "error", "message": { "text": e } }));
     }
+    let doc = json!({
