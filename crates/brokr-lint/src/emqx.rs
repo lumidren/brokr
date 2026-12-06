@@ -118,3 +118,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             if bind.is_some_and(|(b, _)| loopback(b)) {
                 continue;
             }
+            let port = if kind == "tcp" { "1883" } else { "8083" };
