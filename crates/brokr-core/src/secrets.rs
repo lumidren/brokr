@@ -105,3 +105,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
             t.bytes().any(|b| b.is_ascii_uppercase()),
             t.bytes().any(|b| b.is_ascii_digit()),
         ];
+        // Mixed-class strings with high entropy: keys and tokens, not words or hex counters.
