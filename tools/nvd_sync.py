@@ -16,3 +16,4 @@ import urllib.parse
 import urllib.request
 
 API = "https://services.nvd.nist.gov/rest/json/cves/2.0"
+
