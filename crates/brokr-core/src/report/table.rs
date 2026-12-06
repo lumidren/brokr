@@ -42,3 +42,4 @@ pub fn render(r: &Report, color: bool) -> String {
         let _ = writeln!(
             o,
             " {} {}  {}{}",
+            paint(&sev, sev_color(f.severity), color),
