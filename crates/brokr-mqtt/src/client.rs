@@ -398,3 +398,4 @@ impl Client {
     pub async fn wait_closed(&mut self, dur: Duration) -> Option<Option<Disconnect>> {
         if self.closed.is_some() {
             return self.closed.clone();
+        }
