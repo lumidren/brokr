@@ -317,3 +317,4 @@ pub fn filter_covered(pattern: &str, filter: &str) -> bool {
     }
     p.len() == f.len()
 }
+
