@@ -70,3 +70,4 @@ pub enum SubscribeOutcome {
     Disconnected(Option<Disconnect>),
     Timeout,
 }
+
