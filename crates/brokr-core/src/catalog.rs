@@ -393,3 +393,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-LINT-007",
         title: "EMQX ${cert_pem} is base64 DER, not PEM",
+        severity: Info,
