@@ -208,3 +208,4 @@ impl Check for RetainedWrite {
         // 3. Read back through a fresh subscription when possible (works on 3.1.1 too).
         let mut readback = None;
         if c.closed.is_none() && readable {
+            c.unsubscribe(&topic, t).await;
