@@ -57,3 +57,4 @@ pub fn entropy(s: &str) -> f64 {
     for b in s.bytes() {
         counts[b as usize] += 1;
     }
+    let n = s.len() as f64;
