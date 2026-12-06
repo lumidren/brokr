@@ -25,3 +25,4 @@ impl Check for WildcardSubscribe {
         if !obs.all.granted() {
             return Ok(vec![]);
         }
+        let topics: BTreeSet<&str> =
