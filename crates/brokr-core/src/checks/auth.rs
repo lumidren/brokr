@@ -61,3 +61,4 @@ impl Check for ClientIdBinding {
         let s = match s {
             Ok(s) => s,
             Err(e) => {
+                a.disconnect().await;
