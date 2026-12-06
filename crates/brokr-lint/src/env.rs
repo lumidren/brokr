@@ -95,3 +95,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
                         v.name, segs[bad]
                     ))
                     .remediation(format!(
+                        "Override the whole map in one valid variable: {parent}='{{\"{key}\": \"...\"}}' (include every other key of that map too)."
