@@ -28,3 +28,4 @@ PRODUCTS = {
 def fetch(keyword):
     out = []
     start = 0
+    while True:
