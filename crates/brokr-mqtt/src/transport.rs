@@ -5,3 +5,4 @@
 //! expired or mismatched certificate instead of only saying "handshake failed". Callers decide
 //! whether credentials may be sent over such a connection.
 
+use std::sync::{Arc, Mutex};
