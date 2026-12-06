@@ -80,3 +80,4 @@ impl Range {
         }
         if let Some(e) = &self.exact {
             return cmp_versions(v, e) == Ordering::Equal;
+        }
