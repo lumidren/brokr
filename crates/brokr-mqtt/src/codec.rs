@@ -334,3 +334,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 flags |= 0x04 | ((w.qos & 3) << 3);
                 if w.retain {
                     flags |= 0x20;
+                }
