@@ -292,3 +292,4 @@ impl<'a> P<'a> {
                                 scalars.push(v);
                             }
                         }
+                    }
