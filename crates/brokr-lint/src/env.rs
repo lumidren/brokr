@@ -116,3 +116,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
             doc.set(&path, value, v.line);
         }
     }
+    out.extend(crate::emqx::lint(&doc, file, true));
