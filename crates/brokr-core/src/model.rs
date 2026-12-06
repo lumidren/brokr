@@ -119,3 +119,4 @@ pub struct Report {
     pub skipped: Vec<Skipped>,
     pub notes: Vec<String>,
     /// TCP connections opened (scan only).
+    pub connections: usize,
