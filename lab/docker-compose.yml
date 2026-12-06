@@ -16,3 +16,4 @@ services:
     volumes:
       - ./mosquitto/hardened/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
       - ./out/mosquitto-hardened:/mosquitto/data
+      - ./certs:/certs:ro
