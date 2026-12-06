@@ -21,3 +21,4 @@ impl Format {
         match s.to_ascii_lowercase().as_str() {
             "table" | "human" | "text" => Some(Format::Table),
             "json" => Some(Format::Json),
+            "sarif" => Some(Format::Sarif),
