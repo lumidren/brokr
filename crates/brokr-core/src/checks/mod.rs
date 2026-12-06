@@ -12,3 +12,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
     vec![
         Box::new(tls::PlaintextListener),
         Box::new(tls::LegacyTls),
+        Box::new(tls::WeakCiphers),
