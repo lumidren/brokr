@@ -18,3 +18,4 @@ def varint(n):
     while True:
         b = n % 128
         n //= 128
+        out.append(b | (0x80 if n else 0))
