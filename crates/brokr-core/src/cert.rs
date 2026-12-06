@@ -49,3 +49,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
     })
 }
 
+pub fn sha256_hex(b: &[u8]) -> String {
