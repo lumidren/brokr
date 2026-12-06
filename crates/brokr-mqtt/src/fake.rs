@@ -48,3 +48,4 @@ pub struct FakeTls {
     pub client_ca: Option<Vec<CertificateDer<'static>>>,
     pub alpn: Vec<Vec<u8>>,
     /// Versions answered with a ServerHello by the legacy responder.
+    pub legacy_versions: Vec<u16>,
