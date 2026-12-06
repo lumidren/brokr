@@ -113,3 +113,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
     hits
 }
 
+#[cfg(test)]
