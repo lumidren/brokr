@@ -224,3 +224,4 @@ impl Client {
     /// Read the next packet, or `Ok(None)` at the deadline. Handles QoS acknowledgements and
     /// PINGs transparently so callers only see what matters.
     async fn recv_until(&mut self, deadline: Instant) -> Result<Option<Packet>, Error> {
+        loop {
