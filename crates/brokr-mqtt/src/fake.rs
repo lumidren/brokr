@@ -68,3 +68,4 @@ pub struct FakeConfig {
     /// Decision when no rule matches.
     pub default_allow: bool,
     pub max_packet_size: Option<u32>,
+    pub max_qos: u8,
