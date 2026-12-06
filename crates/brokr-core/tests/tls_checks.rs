@@ -160,3 +160,4 @@ async fn openssl_style_self_signed_ca_is_not_called_trusted() {
     let r = scan(config(b.port(), true), &["BRK-TLS-005"]).await;
     let f = finding(&r, "BRK-TLS-005");
     assert_eq!(f.severity, Severity::High);
+    assert!(f.evidence.iter().any(|e| e.starts_with("self-signed and not trusted")), "{:?}", f.evidence);
