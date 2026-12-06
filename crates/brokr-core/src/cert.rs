@@ -100,3 +100,4 @@ pub fn chain_pem(chain: &[Vec<u8>]) -> String {
     let mut s = String::new();
     for der in chain {
         s.push_str("-----BEGIN CERTIFICATE-----\n");
+        let b = base64(der);
