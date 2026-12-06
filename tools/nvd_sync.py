@@ -99,3 +99,4 @@ def build():
         "generated": time.strftime("%Y-%m-%d", time.gmtime()),
         "products": products,
     }
+
