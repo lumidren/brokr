@@ -100,3 +100,4 @@ impl<'a> P<'a> {
         self.s[self.i..].starts_with(t.as_bytes())
     }
 
+    fn skip_comment(&mut self) {
