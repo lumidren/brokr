@@ -65,3 +65,4 @@ pub struct FakeConfig {
     /// A client may take over a session held by a different user.
     pub cross_user_takeover: bool,
     pub acl: Vec<AclRule>,
+    /// Decision when no rule matches.
