@@ -24,3 +24,4 @@ pub struct Range {
     #[serde(default)]
     pub any: bool,
 }
+
