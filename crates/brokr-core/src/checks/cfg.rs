@@ -172,3 +172,4 @@ impl Check for VersionExposed {
     }
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
+        let obs = ctx.read_obs().await?;
