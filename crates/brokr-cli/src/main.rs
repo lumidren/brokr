@@ -60,3 +60,4 @@ struct OutputArgs {
     /// Shorthand for --format markdown.
     #[arg(long)]
     markdown: bool,
+    /// Write the report to this file instead of stdout.
