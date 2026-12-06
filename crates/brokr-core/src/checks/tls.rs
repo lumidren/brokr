@@ -246,3 +246,4 @@ impl Check for ServerCert {
             let mut names: Vec<String> = leaf.dns_names.clone();
             names.extend(leaf.ip_addrs.iter().map(|i| i.to_string()));
             out.push((
+                Severity::High,
