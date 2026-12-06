@@ -105,3 +105,4 @@ impl Range {
             return format!("affects {e}");
         }
         "all versions".into()
+    }
