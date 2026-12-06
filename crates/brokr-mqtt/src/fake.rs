@@ -422,3 +422,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 break 'conn;
                             }
                             if old.proto.is_v5() {
+                                let _ = old.tx.send(Out::Packet(Packet::Disconnect(Disconnect {
