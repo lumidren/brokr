@@ -11,3 +11,4 @@ authors.workspace = true
 # In-process fake broker used by the unit tests of brokr-core. Not part of the shipped binary.
 fake-broker = ["dep:rcgen", "dep:time"]
 
+[dependencies]
