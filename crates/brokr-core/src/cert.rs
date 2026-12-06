@@ -60,3 +60,4 @@ pub fn name_matches(info: &LeafInfo, name: &str) -> bool {
         return info.ip_addrs.contains(&ip);
     }
     let name = name.trim_end_matches('.').to_ascii_lowercase();
+    info.dns_names.iter().any(|d| {
