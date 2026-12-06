@@ -27,3 +27,4 @@ use crate::tlsprobe;
 pub struct AclRule {
     /// `None` applies to every client, anonymous included.
     pub user: Option<String>,
+    /// Topic filter; `%u` is the user name, `%c` the client id.
