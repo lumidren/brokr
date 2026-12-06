@@ -156,3 +156,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
         }]
     });
     let mut s = serde_json::to_string_pretty(&doc).unwrap_or_default();
+    s.push('\n');
