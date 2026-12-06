@@ -623,3 +623,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
 pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, Error> {
     let mut r = Reader::new(body);
     let kind = first >> 4;
+    let p = match kind {
