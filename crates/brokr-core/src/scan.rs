@@ -254,3 +254,4 @@ impl ConnectSummary {
             ConnectOutcome::Timeout => ConnectSummary::Timeout,
         }
     }
+
