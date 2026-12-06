@@ -81,3 +81,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-TLS-001",
         title: "Plaintext listener reachable",
         severity: High,
+        category: Transport,
