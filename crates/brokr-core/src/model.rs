@@ -46,3 +46,4 @@ impl std::fmt::Display for Severity {
 pub struct Location {
     pub file: String,
     pub line: usize,
+}
