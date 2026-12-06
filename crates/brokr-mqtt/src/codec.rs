@@ -6,3 +6,4 @@
 
 use crate::Error;
 
+/// Protocol level carried in CONNECT.
