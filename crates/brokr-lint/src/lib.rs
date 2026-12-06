@@ -264,3 +264,4 @@ mod tests {
         assert!(acl[0].location.as_ref().unwrap().file.ends_with("acl-lab.conf"));
         assert!(r.error.is_none());
     }
+
