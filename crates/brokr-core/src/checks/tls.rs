@@ -243,3 +243,4 @@ impl Check for ServerCert {
             out.push((Severity::High, format!("not valid before {}", cert::format_unix(leaf.not_before))));
         }
         if !cert::name_matches(&leaf, &name) {
+            let mut names: Vec<String> = leaf.dns_names.clone();
