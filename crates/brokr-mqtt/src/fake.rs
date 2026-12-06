@@ -446,3 +446,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             props = props.with(prop::ASSIGNED_CLIENT_ID, PropValue::Str(client_id.clone()));
                         }
                     }
+                    send(&tx, Packet::ConnAck(ConnAck { session_present: false, code: 0, properties: props }));
