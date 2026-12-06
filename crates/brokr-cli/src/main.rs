@@ -441,3 +441,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
 
 fn lint(a: LintArgs) -> ExitCode {
     if a.files.is_empty() && !a.env {
+        return fail("nothing to lint: give files and/or --env");
