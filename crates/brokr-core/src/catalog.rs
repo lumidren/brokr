@@ -387,3 +387,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Override the whole map in one valid variable, e.g. `EMQX_AUTHENTICATION__1__HEADERS='{\"content-type\": \"application/json\", \"x-api-token\": \"...\"}'`.",
         mosquitto: "Not applicable.",
         emqx: "Set the parent map as a HOCON object in a single variable whose name has only `[A-Z0-9_]`.",
+        hivemq: "Not applicable.",
