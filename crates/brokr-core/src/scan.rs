@@ -307,3 +307,4 @@ pub struct Ctx {
     read: OnceCell<Result<ReadObs, Skip>>,
 }
 
+/// A connected MQTT session plus what the transport saw.
