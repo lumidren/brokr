@@ -154,3 +154,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
                 .matching("authorization.sources.*.path")
                 .filter_map(|(k, (v, _))| {
                     let ty = doc.str(&format!("{}.type", k.rsplit_once('.').map(|x| x.0).unwrap_or("")));
+                    if ty.is_some_and(|(t, _)| t.trim_matches('"') != "file") {
