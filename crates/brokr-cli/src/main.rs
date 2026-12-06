@@ -100,3 +100,4 @@ struct ScanArgs {
     /// Write the server certificate chain (PEM) to this file.
     #[arg(long)]
     record_chain: Option<PathBuf>,
+
