@@ -88,3 +88,4 @@ seed_tls() {
     --topic "$2" --payload "$3"
 }
 for p in 11883 31883 51883; do
+  seed_plain "$p" config/alice "$CONFIG"
