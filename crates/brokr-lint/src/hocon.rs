@@ -264,3 +264,4 @@ impl<'a> P<'a> {
                 doc.objects.entry(path.to_string()).or_insert(line);
                 self.object(path, doc, depth + 1);
             }
+            Some(b'[') => {
