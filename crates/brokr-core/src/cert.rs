@@ -33,3 +33,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
                         ip_addrs.push(IpAddr::from(a));
                     }
                 }
+                _ => {}
