@@ -214,3 +214,4 @@ impl<'a> P<'a> {
             return;
         }
         loop {
+            self.skip_ws(true);
