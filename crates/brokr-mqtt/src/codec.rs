@@ -747,3 +747,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x84 => "unsupported protocol version",
         0x85 => "client identifier not valid",
         0x86 => "bad user name or password",
+        0x87 => "not authorized",
