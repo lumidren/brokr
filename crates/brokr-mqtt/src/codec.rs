@@ -162,3 +162,4 @@ pub struct Publish {
 pub struct Ack {
     pub packet_id: u16,
     pub reason: u8,
+    pub properties: Properties,
