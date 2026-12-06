@@ -107,3 +107,4 @@ impl Check for Takeover {
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         let (Some(id1), Some(id2)) = (&ctx.cfg.identity, &ctx.cfg.identity2) else {
+            return Err(Skip("needs identities 1 and 2 (--username, --username2, --client-id2)".into()));
