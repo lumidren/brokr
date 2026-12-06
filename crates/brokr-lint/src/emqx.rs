@@ -162,3 +162,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     for (k, v, line) in sizes {
         if parse_size(&v).is_some_and(|n| n > 1 << 20) {
             out.push(at(Finding::new("BRK-LINT-008").evidence(format!("{k} = {v} (above 1MB)")), line));
+        }
