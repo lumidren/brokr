@@ -162,3 +162,4 @@ jobs:
           command: lint
           files: lab/mosquitto/hardened/mosquitto.conf lab/emqx/hardened/emqx.conf
           version: latest
+          upload-sarif: "false"
