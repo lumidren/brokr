@@ -41,3 +41,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
         subject: cert.subject().to_string(),
         issuer: cert.issuer().to_string(),
         not_before: cert.validity().not_before.timestamp(),
+        not_after: cert.validity().not_after.timestamp(),
