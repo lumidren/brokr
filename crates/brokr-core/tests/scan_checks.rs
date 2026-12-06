@@ -7,3 +7,4 @@ use brokr_mqtt::fake::{FakeBroker, FakeConfig};
 use brokr_mqtt::Protocol;
 use common::*;
 
+const SECRET: &[u8] = br#"{"wifi": {"ssid": "plant-3", "password": "Hunter2-Factory!"}}"#;
