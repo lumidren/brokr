@@ -18,3 +18,4 @@ impl Value {
         match self {
             Value::Scalar(s) => Some(s),
             Value::List(_) => None,
+        }
