@@ -31,3 +31,4 @@ def packet(first, body):
     return bytes([first]) + varint(len(body)) + body
 
 
+def read_packet(sock):
