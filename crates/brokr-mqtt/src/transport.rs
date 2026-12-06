@@ -114,3 +114,4 @@ impl ServerCertVerifier for RecordingVerifier {
         // parsed leaf so that, for example, an expired certificate for the wrong host reports both.
         let mut problems = Vec::new();
         if let Err(e) = self.inner.verify_server_cert(end_entity, intermediates, server_name, ocsp, now) {
+            problems.push(classify(&e));
