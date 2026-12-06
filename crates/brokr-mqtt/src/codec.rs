@@ -819,3 +819,4 @@ mod tests {
                     properties: props,
                 }),
                 proto,
+            );
