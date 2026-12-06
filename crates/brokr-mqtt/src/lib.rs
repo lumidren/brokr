@@ -28,3 +28,4 @@ pub enum Error {
     #[error("incoming packet of {0} bytes exceeds the client limit")]
     TooLarge(usize),
     #[error("TLS: {0}")]
+    Tls(String),
