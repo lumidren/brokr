@@ -125,3 +125,4 @@ pub struct FakeBroker {
     task: tokio::task::JoinHandle<()>,
 }
 
+impl Drop for FakeBroker {
