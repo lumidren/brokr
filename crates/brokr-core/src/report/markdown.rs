@@ -99,3 +99,4 @@ pub fn render(r: &Report) -> String {
         o.push_str("\n</details>\n");
     }
     o
+}
