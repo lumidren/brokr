@@ -88,3 +88,4 @@ pub fn render(r: &Report) -> String {
                 esc(&f.evidence.join("; ")),
                 esc(&f.remediation)
             );
+        }
