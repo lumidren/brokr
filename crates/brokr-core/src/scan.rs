@@ -102,3 +102,4 @@ impl std::fmt::Debug for Identity {
             .field("client_id", &self.client_id)
             .finish()
     }
+}
