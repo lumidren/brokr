@@ -378,3 +378,4 @@ impl Ctx {
         };
         TlsSettings {
             ca: self.cfg.ca.clone(),
+            client_chain,
