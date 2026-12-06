@@ -4,3 +4,4 @@
 #   server.pem / server.key    broker certificate for localhost and 127.0.0.1 (hardened brokers)
 #   bad-server.pem / .key      self-signed certificate for the wrong name (bad brokers)
 #   alice, bob, seeder         client certificates, CN = user name
+set -euo pipefail
