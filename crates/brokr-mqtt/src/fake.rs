@@ -71,3 +71,4 @@ pub struct FakeConfig {
     pub max_qos: u8,
     /// Users allowed to use `$share/...`; `None` means everybody.
     pub shared_sub_users: Option<Vec<String>>,
+    pub sys_version: Option<String>,
