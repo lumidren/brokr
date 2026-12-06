@@ -272,3 +272,4 @@ impl<'a> P<'a> {
                     self.skip_ws(true);
                     match self.peek() {
                         None => break,
+                        Some(b']') => {
