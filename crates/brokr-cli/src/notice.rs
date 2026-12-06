@@ -26,3 +26,4 @@ pub fn show_once() {
     if let Some(dir) = m.parent() {
         let _ = std::fs::create_dir_all(dir);
     }
+    let _ = std::fs::write(&m, "1\n");
