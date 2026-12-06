@@ -54,3 +54,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
  HIGH     BRK-TLS-003  Weak TLS cipher suites accepted
           - TLS 1.2 ServerHello picked TLS_ECDH_anon_WITH_AES_256_CBC_SHA (0xc019): anonymous key exchange (no server authentication)
           - TLS 1.2 ServerHello picked TLS_RSA_WITH_AES_256_GCM_SHA384 (0x009d): static RSA key exchange (no forward secrecy)
+          fix: Offer only ECDHE suites with AEAD ciphers (AES-GCM, ChaCha20-Poly1305) for TLS 1.2; TLS 1.3 suites are all fine.
