@@ -138,3 +138,4 @@ impl Report {
             passed: Vec::new(),
             skipped: Vec::new(),
             notes: Vec::new(),
+            connections: 0,
