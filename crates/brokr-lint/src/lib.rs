@@ -195,3 +195,4 @@ pub fn lint_process_env() -> Vec<Finding> {
             f
         })
         .collect()
+}
