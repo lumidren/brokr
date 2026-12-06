@@ -325,3 +325,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.shared_topic = a.shared_topic.clone();
     c.extra_topics = a.topics.iter().filter(|t| !t.is_empty()).cloned().collect();
     if let Some(q) = a.policy_max_qos {
+        if q > 2 {
