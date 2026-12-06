@@ -114,3 +114,4 @@ struct State {
     cfg: FakeConfig,
     sessions: Mutex<HashMap<String, Session>>,
     retained: Mutex<HashMap<String, Vec<u8>>>,
+    connections: AtomicUsize,
