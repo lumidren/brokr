@@ -48,3 +48,4 @@ const MOSQ_DYNSEC: &str = "https://mosquitto.org/documentation/dynamic-security/
 const EMQX_AUTHN: &str = "https://docs.emqx.com/en/emqx/latest/access-control/authn/authn.html";
 const EMQX_AUTHZ: &str = "https://docs.emqx.com/en/emqx/latest/access-control/authz/authz.html";
 const EMQX_TLS: &str = "https://docs.emqx.com/en/emqx/latest/network/emqx-mqtt-tls.html";
+const EMQX_CONF: &str = "https://docs.emqx.com/en/emqx/latest/configuration/configuration.html";
