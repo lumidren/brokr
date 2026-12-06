@@ -89,3 +89,4 @@ impl Check for SharedSubscription {
             return Ok(vec![]);
         }
         let mut f = Finding::new(self.id())
+            .evidence(format!("{} subscribed to {filter:?}: {}", obs.who, o.describe(ctx.cfg.protocol)))
