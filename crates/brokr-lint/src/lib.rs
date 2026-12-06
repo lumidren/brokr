@@ -275,3 +275,4 @@ mod tests {
     #[test]
     fn unknown_file_is_a_tool_error() {
         let r = lint(&[PathBuf::from("does/not/exist.conf")], None, false);
+        assert!(r.error.is_some());
