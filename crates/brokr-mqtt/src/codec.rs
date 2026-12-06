@@ -474,3 +474,4 @@ impl<'a> Reader<'a> {
         let b = *self.buf.get(self.pos).ok_or_else(|| Error::Malformed("truncated byte".into()))?;
         self.pos += 1;
         Ok(b)
+    }
