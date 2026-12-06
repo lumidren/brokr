@@ -117,3 +117,4 @@ async fn expiring_soon_is_medium_and_chain_recorded() {
     let r = scan(c, &["BRK-TLS-005"]).await;
     let f = finding(&r, "BRK-TLS-005");
     assert_eq!(f.severity, Severity::Medium);
+    assert!(f.evidence[0].starts_with("expires in"));
