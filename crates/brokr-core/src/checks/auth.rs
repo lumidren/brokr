@@ -129,3 +129,4 @@ impl Check for Takeover {
         };
         let mut out = vec![];
         if let ConnectSummary::Accepted(_) = &attacker.outcome {
+            match a.wait_closed(Duration::from_secs(3)).await {
