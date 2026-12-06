@@ -150,3 +150,4 @@ jobs:
   action-release:
     if: github.event_name == 'push'
     strategy:
+      fail-fast: false
