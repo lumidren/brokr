@@ -66,3 +66,4 @@ pub fn hardened() -> FakeConfig {
         retained: vec![("config/alice".into(), b"{\"interval\": 30}".to_vec())],
         tls: None,
     }
+}
