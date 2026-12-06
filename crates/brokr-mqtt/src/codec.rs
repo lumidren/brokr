@@ -237,3 +237,4 @@ impl Packet {
             Packet::Disconnect(_) => "DISCONNECT",
             Packet::Auth(_) => "AUTH",
         }
+    }
