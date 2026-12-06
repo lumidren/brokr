@@ -149,3 +149,4 @@ async fn connection_budget_is_a_hard_limit() {
     c.max_connections = 2;
     let r = scan(c, &[]).await;
     assert!(r.connections <= 2, "used {}", r.connections);
+    assert!(b.connections() <= 2);
