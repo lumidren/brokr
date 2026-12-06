@@ -708,3 +708,4 @@ mod tests {
         assert!(!filter_covered("devices/+/state", "devices/#"));
         assert!(filter_covered("#", "a/#"));
         assert!(!filter_covered("#", "$SYS/#"));
+    }
