@@ -534,3 +534,4 @@ impl Ctx {
         };
         let connack = client.connack.clone().unwrap_or(ConnAck {
             session_present: false,
+            code: 0,
