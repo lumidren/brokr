@@ -293,3 +293,4 @@ mod tests {
         let f = lint(&d, "emqx.conf", false);
         assert!(f.is_empty(), "{f:#?}");
     }
+}
