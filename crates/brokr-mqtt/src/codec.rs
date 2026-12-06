@@ -330,3 +330,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             if c.clean_start {
                 flags |= 0x02;
             }
+            if let Some(w) = &c.will {
