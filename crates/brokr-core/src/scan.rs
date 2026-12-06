@@ -591,3 +591,4 @@ impl Ctx {
         if reconnects > 0 {
             self.note(format!(
                 "the broker closed the read session after a denied subscription; reconnected {reconnects} time(s)"
+            ));
