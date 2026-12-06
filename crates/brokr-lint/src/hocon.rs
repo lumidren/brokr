@@ -63,3 +63,4 @@ impl Doc {
             acc.push_str(p);
             self.objects.entry(acc.clone()).or_insert(line);
         }
+        // A new scalar replaces an older object at the same path and vice versa.
