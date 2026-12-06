@@ -88,3 +88,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
             (format!("brokr/{synthetic}"), 1, r.target.clone())
         }
     };
+    let mut text = format!("{} ({})", f.title, where_);
