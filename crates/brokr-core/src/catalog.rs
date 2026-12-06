@@ -305,3 +305,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Hygiene,
         active: false,
         catches: "`$SYS` reveals the broker product and version; the finding lists CVEs that affect that version (bundled NVD data) and takes their highest severity.",
+        fix: "Hide `$SYS` from clients (BRK-ACL-002) and upgrade to a release without known CVEs.",
