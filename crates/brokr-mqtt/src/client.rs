@@ -310,3 +310,4 @@ impl Client {
         let id = self.packet_id();
         let p = Packet::Unsubscribe(Unsubscribe {
             packet_id: id,
+            properties: Properties::new(),
