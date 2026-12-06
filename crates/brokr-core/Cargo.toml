@@ -1,2 +1,3 @@
 [package]
 name = "brokr-core"
+description = "Checks, finding model and reports of the brokr MQTT broker security auditor"
