@@ -36,3 +36,4 @@ pub fn render(r: &Report, f: Format, color: bool, anchor: Option<&str>) -> Strin
         Format::Sarif => sarif::render(r, anchor),
         Format::Markdown => markdown::render(r),
     }
+}
