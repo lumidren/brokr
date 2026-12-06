@@ -37,3 +37,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
     let text = String::from_utf8_lossy(&buf[..n]);
     let status = text.lines().next().unwrap_or("").trim().to_string();
     if !status.starts_with("HTTP/") {
+        return Ok(WsResult::NoAnswer("answer is not HTTP".into()));
