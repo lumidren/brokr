@@ -109,3 +109,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
                         .map(|s| s.trim().trim_matches('"').to_string())
                         .filter(|s| !s.is_empty())
                         .collect(),
+                )
