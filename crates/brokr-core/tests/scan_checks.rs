@@ -39,3 +39,4 @@ async fn open_broker_trips_every_check() {
     c.insecure = true; // plaintext fake broker
     let r = scan(c, &[]).await;
     let expected = [
+        "BRK-ACL-001",
