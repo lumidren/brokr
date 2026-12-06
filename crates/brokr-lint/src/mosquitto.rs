@@ -4,3 +4,4 @@ use brokr_core::Finding;
 
 #[derive(Debug, Default, Clone)]
 pub struct Listener {
+    pub port: String,
