@@ -224,3 +224,4 @@ struct DocsArgs {
 }
 
 #[derive(Args)]
+struct ChecksArgs {
