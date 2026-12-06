@@ -245,3 +245,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "Deny `$share/#` in authorization for device identities, or `mqtt.shared_subscription = false` if unused.",
         hivemq: "`<mqtt><shared-subscriptions><enabled>false</enabled></shared-subscriptions></mqtt>` if unused, else scope with File RBAC.",
         references: &[CWE284, MQTT5],
+    },
