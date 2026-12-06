@@ -68,3 +68,4 @@ pub fn entropy(s: &str) -> f64 {
         .sum()
 }
 
+pub fn redact(s: &str) -> String {
