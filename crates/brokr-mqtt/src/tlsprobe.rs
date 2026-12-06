@@ -189,3 +189,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     hs.extend_from_slice(&l.to_be_bytes()[1..]);
     hs.extend_from_slice(&hello);
 
+    let mut rec = vec![0x16];
