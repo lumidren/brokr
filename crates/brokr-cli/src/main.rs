@@ -220,3 +220,4 @@ struct DocsArgs {
     out: PathBuf,
     /// Exit 1 if a generated file differs from what is on disk (for CI).
     #[arg(long)]
+    check: bool,
