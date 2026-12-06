@@ -189,3 +189,4 @@ impl ScanConfig {
             skip: Vec::new(),
             record_chain: None,
         }
+    }
