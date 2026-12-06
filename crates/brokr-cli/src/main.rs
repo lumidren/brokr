@@ -85,3 +85,4 @@ struct ScanArgs {
     /// CA certificate(s) to trust for the broker (PEM). Default: Mozilla roots.
     #[arg(long)]
     ca: Option<PathBuf>,
+    /// Client certificate chain (PEM) for mTLS.
