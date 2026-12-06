@@ -140,3 +140,4 @@ impl FakeBroker {
             retained.insert(t.clone(), p.clone());
         }
         if let Some(v) = &cfg.sys_version {
+            retained.insert("$SYS/broker/version".to_string(), v.clone().into_bytes());
