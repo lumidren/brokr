@@ -358,3 +358,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
             }
         }
         let _ = wr.shutdown().await;
+    });
