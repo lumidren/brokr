@@ -91,3 +91,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           fix: Set a maximum packet size that fits your largest legitimate message (1 MB or less is typical for telemetry).
 
  INFO     BRK-CFG-002  QoS above policy accepted
+          - CONNACK Maximum QoS = 2 (property absent) (policy: 1)
