@@ -114,3 +114,4 @@ jobs:
         run: |
           test "${{ steps.brokr.outputs.exit-code }}" = "0"
           python3 - <<'PY'
+          import json
