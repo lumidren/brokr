@@ -133,3 +133,4 @@ pub struct Client {
     stream: Box<dyn Stream>,
     proto: Protocol,
     buf: Vec<u8>,
+    next_id: u16,
