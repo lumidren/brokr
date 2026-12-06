@@ -33,3 +33,4 @@ def main(out, golden_dir):
         got = ids(r)
         want = sorted(golden["scan"])
         sev = {}
+        for f in r["findings"]:
