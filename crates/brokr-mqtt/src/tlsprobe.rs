@@ -49,3 +49,4 @@ impl SuiteClass {
     pub fn broken(self) -> bool {
         !matches!(self, SuiteClass::StaticRsa | SuiteClass::Modern)
     }
+}
