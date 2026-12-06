@@ -79,3 +79,4 @@ impl Check for PlaintextListener {
                     t.host, ctx.cfg.ws_path
                 ));
             }
+        }
