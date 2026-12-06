@@ -23,3 +23,4 @@ use crate::codec::{self, prop, Ack, ConnAck, Disconnect, Packet, PropValue, Prop
 use crate::tlsprobe;
 
 /// One ACL rule; the first rule whose user and pattern match decides.
+#[derive(Debug, Clone)]
