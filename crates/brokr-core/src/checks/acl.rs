@@ -210,3 +210,4 @@ impl Check for RetainedWrite {
         if c.closed.is_none() && readable {
             c.unsubscribe(&topic, t).await;
             c.inbox.clear();
+            if c.subscribe(&topic, 0, t).await.granted() {
