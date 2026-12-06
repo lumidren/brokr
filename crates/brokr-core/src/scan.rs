@@ -262,3 +262,4 @@ impl ConnectSummary {
                 format!("CONNACK 0x{:02x} ({})", a.code, brokr_mqtt::codec::reason_text(a.code, proto))
             }
             ConnectSummary::Closed(s) => format!("closed before CONNACK: {s}"),
+            ConnectSummary::Timeout => "no CONNACK before timeout".into(),
