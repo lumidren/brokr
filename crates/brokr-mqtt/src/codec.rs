@@ -745,3 +745,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x82 => "protocol error",
         0x83 => "implementation specific error",
         0x84 => "unsupported protocol version",
+        0x85 => "client identifier not valid",
