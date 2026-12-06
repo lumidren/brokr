@@ -109,3 +109,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
                 "region": { "startLine": line }
             }
         }],
+        "partialFingerprints": { "brokrFinding/v1": &fp[..32] },
