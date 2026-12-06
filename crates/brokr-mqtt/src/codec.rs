@@ -866,3 +866,4 @@ mod tests {
                 Packet::SubAck(SubAck { packet_id: 3, properties: Properties::new(), codes: vec![0, 0x80] }),
                 proto,
             );
+        }
