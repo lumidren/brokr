@@ -10,3 +10,4 @@
 <text class="l1" x="18" y="88"></text>
 <text class="l2" x="18" y="107"> <tspan fill="#d77cf7" font-weight="700">CRITICAL</tspan> BRK-CFG-004  Broker version exposed</text>
 <text class="l3" x="18" y="126"><tspan class="dim">          - $SYS/broker/version reveals mosquitto 2.0.15</tspan></text>
+<text class="l4" x="18" y="145"><tspan class="dim">          - CVE-2024-10525 (CVSS 9.8, fixed in 2.0.19): https://nvd.nist.gov/vuln/detail/CVE-2024-10525</tspan></text>
