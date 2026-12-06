@@ -412,3 +412,4 @@ impl Client {
     }
 
     /// Send a ping and wait for the answer: a cheap liveness check.
+    pub async fn ping(&mut self, wait: Duration) -> bool {
