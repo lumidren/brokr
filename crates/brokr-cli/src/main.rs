@@ -161,3 +161,4 @@ struct ScanArgs {
     probe_prefix: String,
 
     /// Plaintext MQTT ports to probe next to a TLS target, comma separated.
+    #[arg(long, value_delimiter = ',', default_value = "1883")]
