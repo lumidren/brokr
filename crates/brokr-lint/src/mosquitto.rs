@@ -158,3 +158,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             let ev = if l.implicit {
                 let first = l.opts.first().map(|o| o.0.as_str()).unwrap_or("a listener option");
                 format!(
+                    "`{first}` above the first `listener` line configures Mosquitto's default listener: \
