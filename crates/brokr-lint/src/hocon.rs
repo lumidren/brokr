@@ -369,3 +369,4 @@ body = """{"cert": "${cert_pem}"}"""
         let d = parse("authentication = []\na { b = 1 }\na.b = 2\n");
         assert_eq!(d.get("authentication").map(|x| &x.0), Some(&Value::List(vec![])));
         assert_eq!(d.str("a.b"), Some(("2", 3)));
+    }
