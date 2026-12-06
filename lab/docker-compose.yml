@@ -39,3 +39,4 @@ services:
       - ./certs:/certs:ro
     ports: ["48883:8883"]
 
+  hivemq:
