@@ -151,3 +151,4 @@ impl Check for WeakCiphers {
                     .await
                     .map_err(|e| Skip(e.to_string()))?;
             if let HelloResult::Accepted { cipher, .. } = r {
+                let (name, class) = tlsprobe::suite_info(cipher).unwrap_or(("unknown suite", SuiteClass::Modern));
