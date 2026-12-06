@@ -82,3 +82,4 @@ impl Range {
             return cmp_versions(v, e) == Ordering::Equal;
         }
         let lo_ok = match (&self.start_including, &self.start_excluding) {
+            (Some(s), _) => cmp_versions(v, s) != Ordering::Less,
