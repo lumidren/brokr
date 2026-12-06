@@ -113,3 +113,4 @@ def main():
         f.write(text)
     print({k: len(v) for k, v in data["products"].items()})
 
+
