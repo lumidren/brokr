@@ -222,3 +222,4 @@ impl Check for ServerCert {
         if let Some(path) = &ctx.cfg.record_chain {
             match std::fs::write(path, cert::chain_pem(&h.chain)) {
                 Ok(()) => {
+                    ctx.note(format!("server chain ({} certificates) written to {}", h.chain.len(), path.display()))
