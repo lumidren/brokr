@@ -40,3 +40,4 @@ outputs:
     value: ${{ steps.run.outputs.exit-code }}
   sarif:
     description: Path of the SARIF file.
+    value: ${{ inputs.sarif }}
