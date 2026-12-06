@@ -45,3 +45,4 @@ const GLOBAL: &[&str] = &[
     "acl_file",
     "plugin",
     "auth_plugin",
+    "per_listener_settings",
