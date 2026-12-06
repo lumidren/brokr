@@ -30,3 +30,4 @@ fn active(mut c: ScanConfig) -> ScanConfig {
     c
 }
 
+#[tokio::test]
