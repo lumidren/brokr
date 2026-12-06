@@ -31,3 +31,4 @@ fn patterns() -> &'static [Pattern] {
             p("AWS access key id", Severity::High, r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b", 0),
             p("GitHub token", Severity::High, r"\bgh[pousr]_[A-Za-z0-9]{36,}\b", 0),
             p("Slack token", Severity::High, r"\bxox[abprs]-[A-Za-z0-9-]{10,}\b", 0),
+            p("JSON web token", Severity::High, r"\beyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}", 0),
