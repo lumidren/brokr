@@ -394,3 +394,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
             return fail(format!("cannot write {path}: {e}"));
         }
     }
+    let text = report::render(r, fmt, color, anchor);
