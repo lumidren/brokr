@@ -321,3 +321,4 @@ pub fn filter_covered(pattern: &str, filter: &str) -> bool {
 impl State {
     fn acl(&self, user: Option<&str>, client_id: &str, topic: &str, write: bool, subscribe: bool) -> bool {
         for r in &self.cfg.acl {
+            if let Some(u) = &r.user {
