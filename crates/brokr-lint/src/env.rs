@@ -35,3 +35,4 @@ fn value_re() -> &'static Regex {
 }
 
 fn unquote(v: &str) -> String {
+    let v = v.trim();
