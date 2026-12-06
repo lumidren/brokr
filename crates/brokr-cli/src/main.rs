@@ -343,3 +343,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
         eprintln!("brokr: --max-connections capped at {}", brokr_core::scan::MAX_CONNECTIONS);
     }
     c.max_connections = a.max_connections.clamp(1, brokr_core::scan::MAX_CONNECTIONS);
+    if a.rate.is_nan() || a.rate <= 0.0 {
