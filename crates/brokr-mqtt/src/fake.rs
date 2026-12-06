@@ -687,3 +687,4 @@ impl FakeTls {
             client_ca: None,
             alpn: Vec::new(),
             legacy_versions: Vec::new(),
+            legacy_suites: Vec::new(),
