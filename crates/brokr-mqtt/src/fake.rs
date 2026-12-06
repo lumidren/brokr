@@ -22,3 +22,4 @@ use crate::client::Stream;
 use crate::codec::{self, prop, Ack, ConnAck, Disconnect, Packet, PropValue, Properties, Protocol, Publish, SubAck};
 use crate::tlsprobe;
 
+/// One ACL rule; the first rule whose user and pattern match decides.
