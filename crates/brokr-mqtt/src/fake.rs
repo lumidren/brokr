@@ -282,3 +282,4 @@ pub fn topic_matches(filter: &str, topic: &str) -> bool {
         match *part {
             "#" => return true,
             "+" => {
+                if i >= t.len() {
