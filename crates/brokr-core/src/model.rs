@@ -143,3 +143,4 @@ impl Report {
         }
     }
 
+    pub fn max_severity(&self) -> Option<Severity> {
