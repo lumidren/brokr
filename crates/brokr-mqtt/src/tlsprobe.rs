@@ -246,3 +246,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
 pub async fn probe(
     mut tcp: TcpStream,
     version: u16,
+    suites: &[u16],
