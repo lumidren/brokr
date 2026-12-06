@@ -192,3 +192,4 @@ impl Check for RetainedWrite {
         let Some(topic) = ctx.cfg.read_only_topic.clone() else {
             return Err(Skip("needs --read-only-topic (a concrete topic identity 1 may only read)".into()));
         };
+        if topic.contains(['#', '+']) || topic.is_empty() {
