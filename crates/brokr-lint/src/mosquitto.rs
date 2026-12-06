@@ -58,3 +58,4 @@ const LISTENER_ONLY: &[&str] = &[
     "bind_interface",
     "max_connections",
     "max_qos",
+    "max_topic_alias",
