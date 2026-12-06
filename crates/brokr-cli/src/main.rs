@@ -267,3 +267,4 @@ fn read_password(env: &Option<String>, inline: &Option<String>, label: &str) -> 
 
 fn load_certs(path: &PathBuf) -> Result<Vec<CertificateDer<'static>>, String> {
     let certs: Result<Vec<_>, _> =
+        CertificateDer::pem_file_iter(path).map_err(|e| format!("{}: {e}", path.display()))?.collect();
