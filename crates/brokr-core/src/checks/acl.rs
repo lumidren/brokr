@@ -150,3 +150,4 @@ impl Check for ForeignNamespace {
         };
         let topic = victim_topic(tpl, &victim, &format!("brokr-probe-{}", ctx.nonce));
         let (mut c, who) = writer(ctx).await?;
+        if c.connack.as_ref().and_then(|a| a.properties.num(prop::MAXIMUM_QOS)) == Some(0) {
