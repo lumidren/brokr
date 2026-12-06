@@ -555,3 +555,4 @@ impl Ctx {
                 }
                 let o = client.subscribe($filter, $qos, t).await;
                 if o.granted() {
+                    granted.push($filter.to_string());
