@@ -245,3 +245,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
 pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
     let mut out = Vec::new();
     let mut user: Option<String> = None;
+    for (i, raw) in text.lines().enumerate() {
