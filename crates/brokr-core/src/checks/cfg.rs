@@ -102,3 +102,4 @@ impl Check for QosPolicy {
                     if advertised.is_none() { " (property absent)" } else { "" }
                 ));
                 if let Some((topic, g)) = &granted {
+                    evidence.push(format!("SUBSCRIBE {topic:?} at QoS 2 was granted QoS {g}"));
