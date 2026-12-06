@@ -51,3 +51,4 @@ impl Check for SysReadable {
         let obs = ctx.read_obs().await?;
         if !obs.sys.granted() {
             return Ok(vec![]);
+        }
