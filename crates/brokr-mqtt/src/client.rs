@@ -261,3 +261,4 @@ impl Client {
             match timeout(deadline - now, self.stream.read(&mut chunk)).await {
                 Err(_) => return Ok(None),
                 Ok(Ok(0)) => {
+                    if self.closed.is_none() {
