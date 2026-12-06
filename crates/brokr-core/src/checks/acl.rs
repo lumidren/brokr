@@ -199,3 +199,4 @@ impl Check for RetainedWrite {
         let t = ctx.cfg.timeout;
         let (mut c, who) = writer(ctx).await?;
         // 1. Remember the current retained value so it can be restored afterwards.
+        let readable = c.subscribe(&topic, 0, t).await.granted();
