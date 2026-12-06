@@ -352,3 +352,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let proto = *pc.lock().unwrap();
                     if wr.write_all(&codec::encode(&p, proto)).await.is_err() {
                         break;
+                    }
