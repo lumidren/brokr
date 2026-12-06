@@ -116,3 +116,4 @@ async fn passive_mode_never_writes() {
         let s = r.skipped.iter().find(|s| s.id == id).unwrap_or_else(|| panic!("{id} not skipped"));
         assert!(s.reason.contains("--i-am-authorized"));
     }
+    assert_eq!(b.retained(), before);
