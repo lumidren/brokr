@@ -149,3 +149,4 @@ jobs:
   # The action's default path: download the latest release binary, verify SHA256SUMS, run it.
   action-release:
     if: github.event_name == 'push'
+    strategy:
