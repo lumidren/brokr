@@ -328,3 +328,4 @@ node {
   cookie = "emqxsecretcookie"   # default!
 }
 listeners.ssl.default {
+  bind = "0.0.0.0:8883"
