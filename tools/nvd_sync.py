@@ -33,3 +33,4 @@ def fetch(keyword):
         req = urllib.request.Request(f"{API}?{q}", headers={"User-Agent": "brokr-nvd-sync"})
         with urllib.request.urlopen(req, timeout=60) as r:
             data = json.load(r)
+        out.extend(v["cve"] for v in data.get("vulnerabilities", []))
