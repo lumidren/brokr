@@ -380,3 +380,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             }
             let mut b = Vec::with_capacity(p.payload.len() + p.topic.len() + 8);
             put_str(&mut b, &p.topic);
+            if p.qos > 0 {
