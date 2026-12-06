@@ -467,3 +467,4 @@ fn docs(a: DocsArgs) -> ExitCode {
             }
             continue;
         }
+        if let Some(dir) = path.parent() {
