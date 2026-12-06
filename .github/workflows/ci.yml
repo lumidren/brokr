@@ -121,3 +121,4 @@ jobs:
           assert n > 10, n
           PY
 
+  # Integration lab: Mosquitto (bad, hardened), EMQX 5.8 (bad, hardened) and HiveMQ CE in Docker.
