@@ -82,3 +82,4 @@ impl Kind {
 /// Guess what a file is from its name and content.
 pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     let name = path.file_name().map(|n| n.to_string_lossy().to_ascii_lowercase()).unwrap_or_default();
+    let ext = path.extension().map(|e| e.to_string_lossy().to_ascii_lowercase()).unwrap_or_default();
