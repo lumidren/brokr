@@ -533,3 +533,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 r.remove(&p.topic);
                             } else {
                                 r.insert(p.topic.clone(), p.payload.clone());
+                            }
