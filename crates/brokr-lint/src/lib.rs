@@ -167,3 +167,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
                         f.extend(emqx::acl_conf(&t, &n).into_iter().map(|(x, l)| x.at(&n, l)));
                     }
                 }
+            }
