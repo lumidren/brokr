@@ -464,3 +464,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 None => true,
                                 Some(list) => user.as_ref().is_some_and(|u| list.contains(u)),
                             };
+                        if !shared_ok {
