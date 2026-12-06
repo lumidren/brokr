@@ -518,3 +518,4 @@ impl<'a> Reader<'a> {
             mult *= 128;
         }
         Err(Error::Malformed("variable byte integer longer than 4 bytes".into()))
+    }
