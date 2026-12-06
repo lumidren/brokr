@@ -80,3 +80,4 @@ def main():
         flags |= 0x80
         payload += s(a.user.encode())
     if a.password_env:
+        flags |= 0x40
