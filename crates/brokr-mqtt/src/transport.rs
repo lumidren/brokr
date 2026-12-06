@@ -60,3 +60,4 @@ fn classify(e: &rustls::Error) -> CertProblem {
             }
             CertificateError::UnknownIssuer => CertProblem::UnknownIssuer,
             other => CertProblem::Other(format!("{other:?}")),
+        },
