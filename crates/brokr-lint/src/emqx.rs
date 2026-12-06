@@ -251,3 +251,4 @@ mod tests {
     use super::*;
     use crate::hocon::parse;
 
+    fn ids(f: &[Finding]) -> Vec<&str> {
