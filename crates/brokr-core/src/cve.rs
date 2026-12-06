@@ -6,3 +6,4 @@ use std::sync::OnceLock;
 
 use serde::Deserialize;
 
+use crate::model::Severity;
