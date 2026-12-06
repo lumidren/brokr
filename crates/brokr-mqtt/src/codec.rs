@@ -661,3 +661,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
                 let f = r.str()?;
                 let o = r.u8()?;
                 filters.push((f, o));
+            }
