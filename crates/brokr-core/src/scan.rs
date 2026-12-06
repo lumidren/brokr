@@ -159,3 +159,4 @@ impl ScanConfig {
         ScanConfig {
             target,
             protocol: Protocol::V5,
+            server_name: None,
