@@ -132,3 +132,4 @@ pub fn detect(topic: &str, payload: &[u8]) -> Option<(&'static str, String)> {
         s.split_whitespace()
             .map(|w| w.trim_start_matches(['v', 'V']))
             .find(|w| w.chars().next().is_some_and(|c| c.is_ascii_digit()) && w.contains('.'))
+            .map(str::to_string)
