@@ -64,3 +64,4 @@ def main(out, golden_dir):
 
     md = ["| Broker | Findings | High+ | Medium | Low | Info | Passed | Skipped | Connections | Duration |",
           "|---|---|---|---|---|---|---|---|---|---|"]
+    for row in rows:
