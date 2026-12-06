@@ -119,3 +119,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - QoS above your policy
 - Passwords, keys and JWTs sitting in retained messages (redacted)
 - Broker version exposed, matched against bundled NVD CVEs
+
