@@ -114,3 +114,4 @@ def main():
     print({k: len(v) for k, v in data["products"].items()})
 
 
+if __name__ == "__main__":
