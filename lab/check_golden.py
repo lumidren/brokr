@@ -17,3 +17,4 @@ BROKERS = ["mosquitto-bad", "mosquitto-hardened", "emqx-bad", "emqx-hardened", "
 
 
 def ids(report):
+    return sorted({f["id"] for f in report["findings"]})
