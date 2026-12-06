@@ -412,3 +412,4 @@ impl Ctx {
     ) -> Result<Session, Skip> {
         // A TCP failure (or an exhausted budget) is an error; a TLS failure is an observation.
         let (stream, handshake) = match self.stream(purpose, cert).await {
+            Ok(x) => x,
