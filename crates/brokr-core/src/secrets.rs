@@ -65,3 +65,4 @@ pub fn entropy(s: &str) -> f64 {
             let p = *c as f64 / n;
             -p * p.log2()
         })
+        .sum()
