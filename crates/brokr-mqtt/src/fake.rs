@@ -211,3 +211,4 @@ fn server_config(t: &FakeTls) -> ServerConfig {
 
 async fn serve_tls(st: Arc<State>, mut tcp: TcpStream, acc: TlsAcceptor) {
     // Peek at the ClientHello: hand-built legacy probes get canned answers, everything else goes
+    // to rustls.
