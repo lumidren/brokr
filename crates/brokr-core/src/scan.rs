@@ -370,3 +370,4 @@ impl Ctx {
         transport::tcp(&self.cfg.target.host, port, self.cfg.timeout).await.map_err(|e| Skip(e.to_string()))
     }
 
+    pub fn tls_settings(&self, cert: CertSel) -> TlsSettings {
