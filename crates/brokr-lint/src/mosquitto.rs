@@ -12,3 +12,4 @@ pub struct Listener {
     /// Created by listener options above the first `listener` line.
     pub implicit: bool,
 }
+
