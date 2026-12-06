@@ -137,3 +137,4 @@ pub struct ScanConfig {
     pub victim: Option<String>,
     pub read_only_topic: Option<String>,
     pub shared_topic: Option<String>,
+    pub extra_topics: Vec<String>,
