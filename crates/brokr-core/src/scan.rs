@@ -109,3 +109,4 @@ impl Identity {
         match &self.username {
             Some(u) => format!("user {u:?}"),
             None => "certificate-only identity".into(),
+        }
