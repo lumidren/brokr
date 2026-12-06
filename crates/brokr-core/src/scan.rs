@@ -57,3 +57,4 @@ impl Target {
             (h.to_string(), Some(p.to_string()))
         } else {
             (rest.to_string(), None)
+        };
