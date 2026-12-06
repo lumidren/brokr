@@ -141,3 +141,4 @@ fn loopback(bind: &str) -> bool {
 /// Lint `mosquitto.conf`. `acl` is the content of the referenced `acl_file`, if it was readable.
 pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
     let c = parse(text);
+    let mut out = Vec::new();
