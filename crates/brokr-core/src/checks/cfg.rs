@@ -18,3 +18,4 @@ pub struct MaxPacketSize;
 
 #[async_trait]
 impl Check for MaxPacketSize {
+    fn id(&self) -> &'static str {
