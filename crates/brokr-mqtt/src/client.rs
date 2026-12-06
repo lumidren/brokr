@@ -157,3 +157,4 @@ impl Client {
             stream,
             proto: opts.protocol,
             buf: Vec::with_capacity(4096),
+            next_id: 1,
