@@ -43,3 +43,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             .keys()
             .filter(|k| segments_match("authentication.*", k))
             .any(|k| !doc.str(&format!("{k}.enable")).is_some_and(|(v, _)| is_false(v)));
+        if empty || !configured {
