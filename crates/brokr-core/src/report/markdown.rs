@@ -18,3 +18,4 @@ pub fn catalog_markdown() -> String {
             (Category::Lint, _) => "lint",
             (_, true) => "active",
             (_, false) => "passive",
+        };
