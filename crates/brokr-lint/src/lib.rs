@@ -138,3 +138,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
         .or_else(|| detect(path, &text))
         .ok_or_else(|| format!("{}: cannot tell what this file is; pass --kind", path.display()))?;
     let name = display(path);
+    let findings = match kind {
