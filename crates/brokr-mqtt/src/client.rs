@@ -181,3 +181,4 @@ impl Client {
             match c.recv_until(deadline).await {
                 Ok(Some(Packet::ConnAck(ack))) => {
                     c.connack = Some(ack.clone());
+                    let ok = ack.accepted();
