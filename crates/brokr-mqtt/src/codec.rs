@@ -58,3 +58,4 @@ pub mod prop {
     pub const SUB_ID_AVAILABLE: u8 = 0x29;
     pub const SHARED_SUB_AVAILABLE: u8 = 0x2A;
 }
+
