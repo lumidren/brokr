@@ -17,3 +17,4 @@ fn open_broker() -> FakeConfig {
             ("config/alice".into(), b"{\"interval\": 30}".to_vec()),
             ("site/3/wifi".into(), SECRET.to_vec()),
         ],
+        ..FakeConfig::default()
