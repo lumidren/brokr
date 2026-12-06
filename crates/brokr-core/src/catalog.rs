@@ -207,3 +207,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "File RBAC permissions scoped to `devices/${{clientid}}/#` instead of `#`.",
         references: &[CWE862, EMQX_AUTHZ, MOSQ_CONF],
     },
+    CheckInfo {
