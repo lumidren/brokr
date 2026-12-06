@@ -713,3 +713,4 @@ pub fn decode(buf: &[u8], proto: Protocol, max_len: usize) -> Result<Option<(Pac
     if len > max_len {
         return Err(Error::TooLarge(len));
     }
+    if buf.len() < hdr + len {
