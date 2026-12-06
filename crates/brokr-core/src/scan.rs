@@ -146,3 +146,4 @@ pub struct ScanConfig {
     pub timeout: Duration,
     pub listen: Duration,
     pub max_connections: usize,
+    /// Minimum delay between two new connections.
