@@ -98,3 +98,4 @@ impl Check for LegacyTls {
         "BRK-TLS-002"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
