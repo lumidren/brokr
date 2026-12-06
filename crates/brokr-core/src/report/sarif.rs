@@ -81,3 +81,4 @@ fn stable(s: &str) -> String {
 
 fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value {
     let (uri, line, where_) = match (&f.location, anchor) {
+        (Some(l), _) => (l.file.clone(), l.line.max(1), format!("{}:{}", l.file, l.line)),
