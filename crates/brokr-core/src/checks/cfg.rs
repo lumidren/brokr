@@ -200,3 +200,4 @@ impl Check for VersionExposed {
             if hits.len() > 8 {
                 f = f.evidence(format!("... and {} more", hits.len() - 8));
             }
+        }
