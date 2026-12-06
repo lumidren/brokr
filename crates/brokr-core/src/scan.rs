@@ -246,3 +246,4 @@ pub enum ConnectSummary {
 }
 
 impl ConnectSummary {
+    fn from(o: &ConnectOutcome) -> Self {
