@@ -71,3 +71,4 @@ impl Check for ClientIdBinding {
             match assigned {
                 Some(x) if x != foreign => {
                     ctx.note(format!("BRK-AUTH-002: broker replaced the requested client id with {x:?}"));
+                }
