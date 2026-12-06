@@ -220,3 +220,4 @@ pub type CheckResult = Result<Vec<Finding>, Skip>;
 #[async_trait]
 pub trait Check: Send + Sync {
     fn id(&self) -> &'static str;
+
