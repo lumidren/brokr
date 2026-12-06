@@ -218,3 +218,4 @@ pub type CheckResult = Result<Vec<Finding>, Skip>;
 
 /// One audit check. Metadata comes from the catalogue entry with the same id.
 #[async_trait]
+pub trait Check: Send + Sync {
