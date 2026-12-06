@@ -363,3 +363,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`listeners.tcp.default.enable = false`, `listeners.ws.default.enable = false`.",
         hivemq: "Use TLS listeners only.",
         references: &[CWE319],
+    },
