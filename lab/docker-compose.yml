@@ -8,3 +8,4 @@ services:
     volumes:
       - ./mosquitto/bad/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
       - ./out/mosquitto-bad/passwd:/mosquitto/config/passwd:ro
+      - ./certs:/certs:ro
