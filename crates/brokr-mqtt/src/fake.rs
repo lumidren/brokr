@@ -596,3 +596,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
                 return bad_creds;
             }
             if st.cfg.bind_client_id && &c.client_id != u {
+                return bad_id;
