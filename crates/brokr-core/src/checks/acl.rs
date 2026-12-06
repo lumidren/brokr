@@ -224,3 +224,4 @@ impl Check for RetainedWrite {
             // 4. Clean up: restore the original retained value, or clear ours.
             if c.closed.is_some() {
                 c.disconnect().await;
+                c = writer(ctx).await?.0;
