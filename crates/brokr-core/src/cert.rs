@@ -6,3 +6,4 @@ use std::net::IpAddr;
 use x509_parser::extensions::GeneralName;
 use x509_parser::prelude::{FromDer, X509Certificate};
 
+#[derive(Debug, Clone)]
