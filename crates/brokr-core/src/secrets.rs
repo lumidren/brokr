@@ -90,3 +90,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
             let Some(m) = c.get(p.group).or_else(|| c.get(0)) else { continue };
             if looks_benign(m.as_str()) {
                 continue;
+            }
