@@ -95,3 +95,4 @@ impl Default for FakeConfig {
             tls: None,
         }
     }
+}
