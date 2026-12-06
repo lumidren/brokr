@@ -76,3 +76,4 @@ fn stray_listener_options(text: &str) -> Vec<(String, usize)> {
         let key = raw.split_whitespace().next().unwrap_or("");
         if key == "listener" || key == "port" {
             return out;
+        }
