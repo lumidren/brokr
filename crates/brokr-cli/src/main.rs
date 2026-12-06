@@ -193,3 +193,4 @@ struct ScanArgs {
     only: Vec<String>,
     /// Skip these check ids (globs, comma separated).
     #[arg(long, value_delimiter = ',')]
+    skip: Vec<String>,
