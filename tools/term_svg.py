@@ -73,3 +73,4 @@ def main(src, dst):
         ".dim{fill:#8b949e}.id{font-weight:700;fill:#e6edf3}",
         f"@keyframes type{{0%{{width:0}}{pct(TYPE_S)}{{width:{len(cmd) * CHAR_W + 4:.0f}px}}100%{{width:{len(cmd) * CHAR_W + 4:.0f}px}}}}",
         ".type{animation:type %.2fs steps(%d,end) infinite}" % (total, len(cmd)),
+    ]
