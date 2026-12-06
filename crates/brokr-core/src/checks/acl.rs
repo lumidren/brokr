@@ -21,3 +21,4 @@ impl Check for WildcardSubscribe {
     }
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
+        let obs = ctx.read_obs().await?;
