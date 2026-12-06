@@ -48,3 +48,4 @@ const GLOBAL: &[&str] = &[
     "per_listener_settings",
     "max_packet_size",
     "sys_interval",
+    "persistence",
