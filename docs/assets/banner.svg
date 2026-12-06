@@ -8,3 +8,4 @@
     .hl { fill: #38BDAE; font-weight: 700; }
     .side { fill: #8B98A5; font-size: 15px; }
     .val { fill: #F2F5F7; font-size: 15px; font-weight: 700; }
+    .bad { fill: #FF6B6B; font-weight: 700; }
