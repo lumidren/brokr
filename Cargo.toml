@@ -13,3 +13,4 @@ authors = ["lumidren"]
 brokr-mqtt = { path = "crates/brokr-mqtt", version = "0.1.0" }
 brokr-core = { path = "crates/brokr-core", version = "0.1.0" }
 brokr-lint = { path = "crates/brokr-lint", version = "0.1.0" }
+tokio = { version = "1.40", features = ["net", "io-util", "time", "rt-multi-thread", "macros", "sync"] }
