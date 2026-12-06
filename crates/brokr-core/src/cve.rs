@@ -128,3 +128,4 @@ pub fn cvss_severity(score: Option<f64>) -> Severity {
 pub fn detect(topic: &str, payload: &[u8]) -> Option<(&'static str, String)> {
     let text = String::from_utf8_lossy(payload);
     let text = text.trim();
+    let version_of = |s: &str| -> Option<String> {
