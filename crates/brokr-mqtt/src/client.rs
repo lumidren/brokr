@@ -134,3 +134,4 @@ pub struct Client {
     proto: Protocol,
     buf: Vec<u8>,
     next_id: u16,
+    /// PUBLISH packets received while waiting for something else.
