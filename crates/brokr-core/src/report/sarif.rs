@@ -12,3 +12,4 @@ use serde_json::{json, Value};
 use crate::catalog::{CheckInfo, CATALOG};
 use crate::cert::sha256_hex;
 use crate::model::{Finding, Report, Severity};
+
