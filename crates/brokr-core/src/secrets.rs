@@ -122,3 +122,4 @@ mod tests {
         let h = scan(br#"{"wifi":{"ssid":"plant","password":"hunter2-Factory!"}}"#);
         assert_eq!(h.len(), 1);
         assert_eq!(h[0].kind, "password or key field");
+        assert_eq!(h[0].redacted, "hunt... (16 chars)");
