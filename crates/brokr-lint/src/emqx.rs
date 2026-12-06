@@ -134,3 +134,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             let old: Vec<&String> = vs.iter().filter(|x| matches!(x.trim_matches('"'), "tlsv1" | "tlsv1.1")).collect();
             if !old.is_empty() {
                 out.push(at(
+                    Finding::new("BRK-LINT-005").evidence(format!(
