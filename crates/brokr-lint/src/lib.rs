@@ -228,3 +228,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
             continue;
         }
         if applicable.contains(&c.id) {
+            report.passed.push(c.id.to_string());
