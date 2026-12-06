@@ -710,3 +710,4 @@ pub fn decode(buf: &[u8], proto: Protocol, max_len: usize) -> Result<Option<(Pac
     let Some((first, len, hdr)) = peek_header(buf)? else {
         return Ok(None);
     };
+    if len > max_len {
