@@ -203,3 +203,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
     let mut names: Vec<String> = paths.iter().map(|p| display(p)).collect();
     if process_env {
         names.push("environment".into());
+    }
