@@ -227,3 +227,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
         return Some(HelloResult::Rejected(format!("first handshake message type {} is not ServerHello", hs[0])));
     }
     let version = u16::from_be_bytes([hs[4], hs[5]]);
+    let sid_len = usize::from(hs[38]);
