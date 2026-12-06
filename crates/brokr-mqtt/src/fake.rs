@@ -405,3 +405,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         _ => c.client_id.clone(),
                     };
                     // Takeover rules.
+                    {
