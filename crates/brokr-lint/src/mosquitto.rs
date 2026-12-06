@@ -127,3 +127,4 @@ pub fn parse(text: &str) -> Conf {
             _ => c.global.push((key, val, i + 1)),
         }
     }
+    c
