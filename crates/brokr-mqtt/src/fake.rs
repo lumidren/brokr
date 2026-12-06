@@ -413,3 +413,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 let code = if proto.is_v5() { 0x85 } else { 2 };
                                 send(
                                     &tx,
+                                    Packet::ConnAck(ConnAck {
