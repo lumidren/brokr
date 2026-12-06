@@ -144,3 +144,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
     let mut out = Vec::new();
 
     for (v, line) in c.all("allow_anonymous") {
+        if v.eq_ignore_ascii_case("true") {
