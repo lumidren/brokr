@@ -310,3 +310,4 @@ pub struct Ctx {
 /// A connected MQTT session plus what the transport saw.
 pub struct Session {
     pub client: Option<Client>,
+    pub outcome: ConnectSummary,
