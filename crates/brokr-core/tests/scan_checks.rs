@@ -134,3 +134,4 @@ async fn password_never_sent_in_cleartext_without_insecure() {
 }
 
 #[tokio::test]
+async fn credentials_withheld_when_certificate_does_not_verify() {
