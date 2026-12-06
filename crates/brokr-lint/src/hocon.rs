@@ -44,3 +44,4 @@ impl Doc {
         self.entries.iter().filter(move |(k, _)| segments_match(pattern, k))
     }
 
+    pub fn objects_matching<'a>(&'a self, pattern: &'a str) -> impl Iterator<Item = (&'a String, usize)> + 'a {
