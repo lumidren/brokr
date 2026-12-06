@@ -78,3 +78,4 @@ use Severity::*;
 
 pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
+        id: "BRK-TLS-001",
