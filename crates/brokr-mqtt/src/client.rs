@@ -388,3 +388,4 @@ impl Client {
             match self.recv_until(deadline).await {
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
                 Ok(Some(_)) => {}
+                Ok(None) | Err(_) => return,
