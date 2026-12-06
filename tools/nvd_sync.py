@@ -112,3 +112,4 @@ def main():
     with open("crates/brokr-core/data/cves.json", "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
     print({k: len(v) for k, v in data["products"].items()})
+
