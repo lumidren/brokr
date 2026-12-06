@@ -61,3 +61,4 @@ pub fn name_matches(info: &LeafInfo, name: &str) -> bool {
     }
     let name = name.trim_end_matches('.').to_ascii_lowercase();
     info.dns_names.iter().any(|d| {
+        let d = d.trim_end_matches('.').to_ascii_lowercase();
