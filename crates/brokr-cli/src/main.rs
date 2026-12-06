@@ -464,3 +464,4 @@ fn docs(a: DocsArgs) -> ExitCode {
         if a.check {
             if std::fs::read_to_string(&path).map(|t| t.replace("\r\n", "\n")).ok().as_deref() != Some(text.as_str()) {
                 stale.push(path.display().to_string());
+            }
