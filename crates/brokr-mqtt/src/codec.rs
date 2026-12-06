@@ -813,3 +813,4 @@ mod tests {
                     client_id: "brokr-1".into(),
                     clean_start: true,
                     keep_alive: 30,
+                    username: Some("u".into()),
