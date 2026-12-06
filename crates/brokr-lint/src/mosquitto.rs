@@ -290,3 +290,4 @@ pub fn is_acl(text: &str) -> bool {
             _ => other += 1,
         }
     }
+    acl > 0 && other == 0
