@@ -313,3 +313,4 @@ fn encode_ack(first: u8, a: &Ack, proto: Protocol) -> Vec<u8> {
     if proto.is_v5() && (a.reason != 0 || !a.properties.is_empty()) {
         b.push(a.reason);
         if !a.properties.is_empty() {
+            encode_props(&mut b, &a.properties);
