@@ -184,3 +184,4 @@ struct ScanArgs {
     listen: u64,
     /// Maximum TCP connections for the whole scan (hard limit 20).
     #[arg(long, default_value_t = 20)]
+    max_connections: usize,
