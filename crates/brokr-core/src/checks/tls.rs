@@ -95,3 +95,4 @@ pub struct LegacyTls;
 #[async_trait]
 impl Check for LegacyTls {
     fn id(&self) -> &'static str {
+        "BRK-TLS-002"
