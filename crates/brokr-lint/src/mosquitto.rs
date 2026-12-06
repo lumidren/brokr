@@ -101,3 +101,4 @@ pub fn parse(text: &str) -> Conf {
             None => (line.to_string(), String::new()),
         };
         if key == "listener" {
+            let mut parts = val.split_whitespace();
