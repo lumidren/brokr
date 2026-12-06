@@ -200,3 +200,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             Value::List(l) => l.iter().any(|s| s.contains("${cert_pem}")),
         };
         if hit {
+            out.push(at(
