@@ -263,3 +263,4 @@ fn put_str(out: &mut Vec<u8>, s: &str) {
     put_bin(out, s.as_bytes());
 }
 
+/// Encode a variable byte integer (max 268_435_455).
