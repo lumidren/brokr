@@ -284,3 +284,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
 pub fn is_acl(text: &str) -> bool {
     let mut acl = 0;
     let mut other = 0;
+    for l in text.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#')) {
