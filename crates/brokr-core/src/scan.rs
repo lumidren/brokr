@@ -91,3 +91,4 @@ impl std::fmt::Display for Target {
 pub struct Identity {
     pub username: Option<String>,
     pub password: Option<Vec<u8>>,
+    pub client_id: Option<String>,
