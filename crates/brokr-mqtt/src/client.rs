@@ -262,3 +262,4 @@ impl Client {
                 Err(_) => return Ok(None),
                 Ok(Ok(0)) => {
                     if self.closed.is_none() {
+                        self.closed = Some(None);
