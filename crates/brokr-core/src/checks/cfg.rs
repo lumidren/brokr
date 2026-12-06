@@ -15,3 +15,4 @@ use crate::secrets;
 
 /// BRK-CFG-001: one PUBLISH just above the threshold must be rejected.
 pub struct MaxPacketSize;
+
