@@ -233,3 +233,4 @@ impl Client {
                             self.send(&Packet::PubAck(Ack::new(id, 0))).await?;
                         }
                     }
+                    Packet::Publish(pb) if pb.qos == 2 => {
