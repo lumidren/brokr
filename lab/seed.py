@@ -6,3 +6,4 @@
         --key certs/seeder.key --user seeder --password-env LAB_PW_SEEDER --topic config/alice ...
 """
 import argparse
+import os
