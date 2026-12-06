@@ -137,3 +137,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-TLS-004` | high | passive | With `--expect-mtls`: no client certificate, still a CONNACK |
 | `BRK-TLS-005` | high | passive | Expired, not yet valid, expiring < 30 days (medium), wrong host, self-signed / untrusted |
 | `BRK-TLS-006` | info | passive | ALPN `mqtt` offered, not selected |
+| `BRK-AUTH-001` | high | passive | CONNECT with no user, password or certificate accepted |
