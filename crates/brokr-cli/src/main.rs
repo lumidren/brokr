@@ -266,3 +266,4 @@ fn read_password(env: &Option<String>, inline: &Option<String>, label: &str) -> 
 }
 
 fn load_certs(path: &PathBuf) -> Result<Vec<CertificateDer<'static>>, String> {
+    let certs: Result<Vec<_>, _> =
