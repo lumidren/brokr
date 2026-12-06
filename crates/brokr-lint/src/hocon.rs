@@ -339,3 +339,4 @@ authentication = [
   { mechanism = jwt
     secret = "x" }
 ]
+authorization { no_match: allow
