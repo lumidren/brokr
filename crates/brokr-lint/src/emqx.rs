@@ -291,3 +291,4 @@ mod tests {
     fn hardened_config_is_clean() {
         let d = parse(include_str!("../../../lab/emqx/hardened/emqx.conf"));
         let f = lint(&d, "emqx.conf", false);
+        assert!(f.is_empty(), "{f:#?}");
