@@ -137,3 +137,4 @@ fn alert_text(desc: u8) -> &'static str {
         70 => "protocol_version",
         71 => "insufficient_security",
         80 => "internal_error",
+        86 => "inappropriate_fallback",
