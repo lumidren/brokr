@@ -100,3 +100,4 @@ runs:
         case "$CMD" in
           scan)
             [ -n "$TARGET" ] || { echo "::error::input 'target' is required for scan"; exit 2; }
+            brokr scan "$TARGET" ${extra[@]+"${extra[@]}"} "${out[@]}"; code=$? ;;
