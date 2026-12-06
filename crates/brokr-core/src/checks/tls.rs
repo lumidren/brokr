@@ -43,3 +43,4 @@ impl Check for PlaintextListener {
             let mut f = Finding::new(self.id()).evidence(format!(
                 "the scanned listener {t} is plaintext MQTT: credentials and payloads cross the network unencrypted"
             ));
+            if let Some(c) = &anon.connect {
