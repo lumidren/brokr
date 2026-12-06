@@ -467,3 +467,4 @@ mod tests {
     use super::*;
 
     #[test]
+    fn ids_unique_and_well_formed() {
