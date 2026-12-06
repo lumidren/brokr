@@ -218,3 +218,4 @@ impl<'a> P<'a> {
             match self.peek() {
                 None => return,
                 Some(b'}') => {
+                    self.bump();
