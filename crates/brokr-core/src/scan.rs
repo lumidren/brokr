@@ -668,3 +668,4 @@ mod tests {
     use super::*;
 
     #[test]
+    fn parses_targets() {
