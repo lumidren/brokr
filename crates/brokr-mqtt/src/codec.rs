@@ -110,3 +110,4 @@ impl Properties {
         self.0.is_empty()
     }
 }
+
