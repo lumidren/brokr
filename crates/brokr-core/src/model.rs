@@ -80,3 +80,4 @@ impl Finding {
         self.severity = s;
         self
     }
+
