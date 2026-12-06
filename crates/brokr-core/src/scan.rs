@@ -545,3 +545,4 @@ impl Ctx {
         macro_rules! sub {
             ($filter:expr, $qos:expr) => {{
                 if client.closed.is_some() && reconnects < 3 {
+                    reconnects += 1;
