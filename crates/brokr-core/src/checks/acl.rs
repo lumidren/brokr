@@ -204,3 +204,4 @@ impl Check for RetainedWrite {
         // 2. Try the retained write.
         let probe = format!("brokr retained probe {}", ctx.nonce).into_bytes();
         let o = c.publish(&topic, probe.clone(), 1, true, t).await;
+        let mut verdict = accepted(&o, p);
