@@ -247,3 +247,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
 }
 
 #[cfg(test)]
+mod tests {
