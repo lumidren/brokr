@@ -21,3 +21,4 @@ impl Category {
             Category::Authorization => "Authorization",
             Category::Hygiene => "Hygiene / DoS surface",
             Category::Lint => "Config lint (offline)",
+        }
