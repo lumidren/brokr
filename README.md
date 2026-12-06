@@ -270,3 +270,4 @@ The authorized-use rules live in code, not in a disclaimer.
 
 | Threat | Mitigation | Residual risk |
 |---|---|---|
+| Fake broker or MITM harvests test credentials | Withheld over plaintext and unverified TLS; env-var passwords; redacted in debug output | `--insecure` turns this off on purpose |
