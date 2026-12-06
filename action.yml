@@ -69,3 +69,4 @@ runs:
           if [ "$VERSION" = "latest" ]; then base="https://github.com/$REPO/releases/latest/download"
           else base="https://github.com/$REPO/releases/download/$VERSION"; fi
           asset="brokr-$target.$ext"
+          cd "$RUNNER_TEMP"
