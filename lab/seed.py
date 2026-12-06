@@ -87,3 +87,4 @@ def main():
     if kind >> 4 != 2 or body[1] != 0:
         sys.exit(f"CONNACK refused: {body.hex()}")
 
+    sock.sendall(packet(0x33, s(a.topic.encode()) + struct.pack("!H", 1) + a.payload.encode()))
