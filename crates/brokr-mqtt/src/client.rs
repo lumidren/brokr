@@ -307,3 +307,4 @@ impl Client {
     }
 
     pub async fn unsubscribe(&mut self, filter: &str, wait: Duration) -> bool {
+        let id = self.packet_id();
