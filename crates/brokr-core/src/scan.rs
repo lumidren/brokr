@@ -334,3 +334,4 @@ impl Ctx {
         }
     }
 
+    pub fn note(&self, s: impl Into<String>) {
