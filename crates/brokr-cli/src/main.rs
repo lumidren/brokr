@@ -50,3 +50,4 @@ enum Cmd {
 struct OutputArgs {
     /// Output format: table, json, sarif, markdown.
     #[arg(long, short = 'f', default_value = "table")]
+    format: String,
