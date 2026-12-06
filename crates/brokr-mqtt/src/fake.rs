@@ -43,3 +43,4 @@ impl AclRule {
 #[derive(Clone)]
 pub struct FakeTls {
     pub chain: Vec<CertificateDer<'static>>,
+    pub key: Arc<PrivateKeyDer<'static>>,
