@@ -38,3 +38,4 @@ async fn open_broker_trips_every_check() {
     c.identity2 = Some(ident("bob", "pw-b", "bob"));
     c.insecure = true; // plaintext fake broker
     let r = scan(c, &[]).await;
+    let expected = [
