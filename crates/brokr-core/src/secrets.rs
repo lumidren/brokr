@@ -34,3 +34,4 @@ fn patterns() -> &'static [Pattern] {
             p("JSON web token", Severity::High, r"\beyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}", 0),
             p("credentials in URL", Severity::High, r"\b[a-z][a-z0-9+.-]*://[^/\s:@]+:([^@\s/]{3,})@", 1),
             p(
+                "password or key field",
