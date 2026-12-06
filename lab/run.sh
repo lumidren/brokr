@@ -102,3 +102,4 @@ COMMON=(--username alice --password-env LAB_PW_ALICE --client-id alice
   --username2 bob --password2-env LAB_PW_BOB --client-id2 bob
   --namespace-template 'devices/{username}/#' --read-only-topic config/alice --policy-max-qos 1
   --i-am-authorized --listen 4 --timeout 5 --fail-on none --no-color)
+CERTS=(--ca "$LAB/certs/ca.pem" --server-name localhost --expect-mtls)
