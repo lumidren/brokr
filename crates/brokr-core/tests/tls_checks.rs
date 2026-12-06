@@ -33,3 +33,4 @@ async fn plaintext_listener_next_to_tls() {
     assert!(f.evidence[0].contains("speaks plaintext MQTT"), "{:?}", f.evidence);
 }
 
+#[tokio::test]
