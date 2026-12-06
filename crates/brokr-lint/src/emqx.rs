@@ -227,3 +227,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
         let compact: String = line.chars().filter(|c| !c.is_whitespace()).collect();
         if !compact.starts_with("{allow,") {
             continue;
+        }
