@@ -23,3 +23,4 @@ pub struct Range {
     pub exact: Option<String>,
     #[serde(default)]
     pub any: bool,
+}
