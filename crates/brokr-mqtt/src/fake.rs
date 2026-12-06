@@ -330,3 +330,4 @@ impl State {
             let hit = if subscribe { filter_covered(&pat, topic) } else { topic_matches(&pat, topic) };
             if hit {
                 return if write { r.write } else { r.read };
+            }
