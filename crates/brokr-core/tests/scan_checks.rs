@@ -153,3 +153,4 @@ async fn takeover_and_unbound_client_ids() {
         allow_anonymous: false,
         users: vec![("alice".into(), "pw-a".into()), ("bob".into(), "pw-b".into())],
         ..FakeConfig::default()
+    };
