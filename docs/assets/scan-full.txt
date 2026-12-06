@@ -12,3 +12,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           fix: Hide `$SYS` from clients (BRK-ACL-002) and upgrade to a release without known CVEs.
 
  HIGH     BRK-ACL-001  Subscribe to '#' allowed
+          - identity 1 (user "alice") subscribed to '#': SUBACK 0x00 (success)
