@@ -109,3 +109,4 @@ def main():
             old = json.load(f)
         old["generated"] = data["generated"]
         sys.exit(0 if old == data else 1)
+    with open("crates/brokr-core/data/cves.json", "w", encoding="utf-8", newline="\n") as f:
