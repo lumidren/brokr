@@ -124,3 +124,4 @@ pub fn victim_topic(template: &str, victim: &str, leaf: &str) -> String {
     for l in filled.split('/') {
         match l {
             "#" => break,
+            "+" => levels.push("brokr".into()),
