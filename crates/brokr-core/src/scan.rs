@@ -427,3 +427,4 @@ impl Ctx {
     }
 
     /// Client id for identity 1.
+    pub fn client_id(&self) -> String {
