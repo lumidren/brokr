@@ -45,3 +45,4 @@ pub struct FakeTls {
     pub chain: Vec<CertificateDer<'static>>,
     pub key: Arc<PrivateKeyDer<'static>>,
     /// When set, client certificates issued by these CAs are required.
+    pub client_ca: Option<Vec<CertificateDer<'static>>>,
