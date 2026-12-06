@@ -445,3 +445,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         if c.client_id.is_empty() {
                             props = props.with(prop::ASSIGNED_CLIENT_ID, PropValue::Str(client_id.clone()));
                         }
+                    }
