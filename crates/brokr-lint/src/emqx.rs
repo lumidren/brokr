@@ -29,3 +29,4 @@ fn loopback(bind: &str) -> bool {
     let b = bind.trim_matches('"');
     b.starts_with("127.") || b.starts_with("localhost") || b.starts_with("[::1]") || b.starts_with("::1")
 }
+
