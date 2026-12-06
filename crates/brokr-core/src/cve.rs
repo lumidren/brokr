@@ -145,3 +145,4 @@ pub fn detect(topic: &str, payload: &[u8]) -> Option<(&'static str, String)> {
     }
     None
 }
+
