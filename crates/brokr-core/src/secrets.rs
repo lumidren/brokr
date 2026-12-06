@@ -95,3 +95,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
             hits.push(SecretHit { kind: p.kind, severity: p.severity, redacted: redact(m.as_str()) });
         }
     }
+    for m in token_re().find_iter(&text) {
