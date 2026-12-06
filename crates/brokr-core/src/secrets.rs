@@ -32,3 +32,4 @@ fn patterns() -> &'static [Pattern] {
             p("GitHub token", Severity::High, r"\bgh[pousr]_[A-Za-z0-9]{36,}\b", 0),
             p("Slack token", Severity::High, r"\bxox[abprs]-[A-Za-z0-9-]{10,}\b", 0),
             p("JSON web token", Severity::High, r"\beyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}", 0),
+            p("credentials in URL", Severity::High, r"\b[a-z][a-z0-9+.-]*://[^/\s:@]+:([^@\s/]{3,})@", 1),
