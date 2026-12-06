@@ -207,3 +207,4 @@ fn server_config(t: &FakeTls) -> ServerConfig {
     let mut cfg = builder.with_single_cert(t.chain.clone(), t.key.as_ref().clone_key()).expect("server cert");
     cfg.alpn_protocols = t.alpn.clone();
     cfg
+}
