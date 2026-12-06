@@ -113,3 +113,4 @@ async fn writer(ctx: &Ctx) -> Result<(Client, String), Skip> {
     let (s, who) = ctx.reader_session("writer session").await?;
     match s.client {
         Some(c) => Ok((c, who)),
+        None => Err(Skip(format!("{who} could not connect: {}", s.outcome.describe(ctx.cfg.protocol)))),
