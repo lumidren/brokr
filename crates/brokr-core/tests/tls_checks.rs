@@ -151,3 +151,4 @@ async fn connection_budget_is_a_hard_limit() {
     assert!(r.connections <= 2, "used {}", r.connections);
     assert!(b.connections() <= 2);
     assert!(r.skipped.iter().any(|s| s.reason.contains("budget")), "{:?}", r.skipped);
+}
