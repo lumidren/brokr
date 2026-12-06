@@ -415,3 +415,4 @@ impl Ctx {
             Ok(x) => x,
             Err((e, Some(hs))) => {
                 return Ok(Session { client: None, outcome: ConnectSummary::Closed(e.0), handshake: Some(*hs) });
+            }
