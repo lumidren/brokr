@@ -143,3 +143,4 @@ env:
     #[test]
     fn collects_all_forms() {
         let v = collect(COMPOSE);
+        let names: Vec<&str> = v.iter().map(|x| x.name.as_str()).collect();
