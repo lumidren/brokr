@@ -21,3 +21,4 @@
 | `BRK-LINT-001` | high | lint | Mosquitto `allow_anonymous true`; EMQX with no authenticator configured or `enable_authn = false` on a listener. | Turn anonymous access off and configure an authenticator. |
 | `BRK-LINT-002` | medium | lint | Mosquitto TLS listener without `require_certificate true`; EMQX SSL listener with `verify = verify_none` or without `fail_if_no_peer_cert = true`. | Require client certificates on device listeners. |
 | `BRK-LINT-003` | high | lint | ACL lines that grant `#` (Mosquitto `topic readwrite #`, EMQX `{allow, all}` / `{allow, all, all, ["#"]}`), or authenticated clients with no ACL at all. | Grant per-identity namespaces with placeholders and deny by default. |
+| `BRK-LINT-004` | high | lint | A listener without TLS bound to a non-loopback address (Mosquitto `listener 1883`, EMQX `listeners.tcp` / `listeners.ws` enabled). | Disable plaintext listeners or bind them to 127.0.0.1. |
