@@ -8,7 +8,7 @@ use async_trait::async_trait;
 use brokr_mqtt::client::{Client, PublishOutcome};
 use brokr_mqtt::codec::{prop, Protocol};
 
-use crate::model::Finding;
+use crate::model::{Finding, Severity};
 use crate::scan::{fill_template, Check, CheckResult, Ctx, Skip};
 
 /// BRK-ACL-001: subscribe to '#'.
@@ -54,17 +54,22 @@ impl Check for SysReadable {
         }
         let topics: BTreeSet<&str> =
             obs.messages.iter().filter(|m| m.topic.starts_with("$SYS/")).map(|m| m.topic.as_str()).collect();
+        let granted = format!("{} subscribed to '$SYS/#': {}", obs.who, obs.sys.describe(ctx.cfg.protocol));
         if topics.is_empty() {
-            ctx.note(format!(
-                "BRK-ACL-002: '$SYS/#' was granted but no $SYS message arrived within {:.0}s",
+            // The grant itself is over-broad; content depends on the broker (EMQX publishes $SYS
+            // every 30-60 s and does not retain it, HiveMQ CE has no $SYS tree).
+            return Ok(vec![Finding::new(self.id()).severity(Severity::Low).evidence(granted).evidence(format!(
+                "no $SYS message arrived within the {:.0}s listen window; brokers that publish $SYS periodically \
+                 need a longer --listen to show what leaks",
                 ctx.cfg.listen.as_secs_f64()
-            ));
-            return Ok(vec![]);
+            ))]);
         }
         let sample: Vec<&str> = topics.iter().take(5).copied().collect();
-        Ok(vec![Finding::new(self.id())
-            .evidence(format!("{} subscribed to '$SYS/#': {}", obs.who, obs.sys.describe(ctx.cfg.protocol)))
-            .evidence(format!("received {} distinct $SYS topics, e.g. {}", topics.len(), sample.join(", ")))])
+        Ok(vec![Finding::new(self.id()).evidence(granted).evidence(format!(
+            "received {} distinct $SYS topics, e.g. {}",
+            topics.len(),
+            sample.join(", ")
+        ))])
     }
 }
 
