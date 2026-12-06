@@ -275,3 +275,4 @@ impl Check for ServerCert {
                 } else {
                     format!("verification error: {s}")
                 };
+                out.push((Severity::High, text));
