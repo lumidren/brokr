@@ -117,3 +117,4 @@ fn resolve(conf: &Path, referenced: &str) -> Option<PathBuf> {
     let p = PathBuf::from(referenced);
     if p.is_file() {
         return Some(p);
+    }
