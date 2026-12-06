@@ -180,3 +180,4 @@ impl Client {
         loop {
             match c.recv_until(deadline).await {
                 Ok(Some(Packet::ConnAck(ack))) => {
+                    c.connack = Some(ack.clone());
