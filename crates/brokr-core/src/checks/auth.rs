@@ -37,3 +37,4 @@ pub struct ClientIdBinding;
 impl Check for ClientIdBinding {
     fn id(&self) -> &'static str {
         "BRK-AUTH-002"
+    }
