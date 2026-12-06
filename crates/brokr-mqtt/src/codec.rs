@@ -639,3 +639,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             let topic = r.str()?;
             let packet_id = if qos > 0 { Some(r.u16()?) } else { None };
             let properties = if proto.is_v5() { r.props()? } else { Properties::new() };
+            Packet::Publish(Publish {
