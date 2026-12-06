@@ -18,3 +18,4 @@ impl Severity {
             Severity::Info => "info",
             Severity::Low => "low",
             Severity::Medium => "medium",
+            Severity::High => "high",
