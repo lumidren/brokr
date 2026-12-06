@@ -134,3 +134,4 @@ fn loopback(bind: &str) -> bool {
     bind.starts_with("127.")
         || bind == "localhost"
         || bind == "::1"
+        || bind.starts_with("unix:")
