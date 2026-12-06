@@ -154,3 +154,4 @@ impl Check for ForeignNamespace {
             c.disconnect().await;
             return Err(Skip("broker allows only QoS 0, so a publish cannot be acknowledged".into()));
         }
+        let o = c
