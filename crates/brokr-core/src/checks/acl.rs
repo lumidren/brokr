@@ -212,3 +212,4 @@ impl Check for RetainedWrite {
             c.inbox.clear();
             if c.subscribe(&topic, 0, t).await.granted() {
                 readback = retained_on(&mut c, &topic, Duration::from_millis(800)).await;
+                if readback.as_deref() == Some(&probe[..]) {
