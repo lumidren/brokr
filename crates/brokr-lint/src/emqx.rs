@@ -111,3 +111,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             names.push((default, 0));
         }
         for (l, line) in names {
+            if doc.str(&format!("{l}.enable")).is_some_and(|(v, _)| is_false(v)) {
