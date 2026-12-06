@@ -635,3 +635,4 @@ impl TestPki {
     /// Leaf for `names` valid from `not_before_days` to `not_after_days` relative to now.
     pub fn leaf(&self, names: &[&str], not_before_days: i64, not_after_days: i64, client: bool) -> Leaf {
         let mut params =
+            rcgen::CertificateParams::new(names.iter().map(|s| s.to_string()).collect::<Vec<_>>()).expect("params");
