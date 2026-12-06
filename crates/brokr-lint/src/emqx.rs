@@ -197,3 +197,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     for (k, (v, line)) in &doc.entries {
         let hit = match v {
             Value::Scalar(s) => s.contains("${cert_pem}"),
+            Value::List(l) => l.iter().any(|s| s.contains("${cert_pem}")),
