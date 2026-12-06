@@ -557,3 +557,4 @@ pub fn peek_header(buf: &[u8]) -> Result<Option<(u8, usize, usize)>, Error> {
         return Ok(None);
     }
     let mut mult = 1usize;
+    let mut value = 0usize;
