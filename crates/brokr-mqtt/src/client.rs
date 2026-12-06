@@ -267,3 +267,4 @@ impl Client {
                     return Err(Error::Closed);
                 }
                 Ok(Ok(n)) => self.buf.extend_from_slice(&chunk[..n]),
+                Ok(Err(e)) => {
