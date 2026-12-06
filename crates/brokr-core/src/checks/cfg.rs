@@ -147,3 +147,4 @@ impl Check for RetainedSecrets {
         if evidence.is_empty() {
             if retained.is_empty() {
                 ctx.note("BRK-CFG-003: no retained message was readable by the test identity");
+            }
