@@ -383,3 +383,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Medium,
         category: Lint,
         active: false,
+        catches: "An `EMQX_...` override whose name contains characters other than letters, digits and `_` (e.g. `..._HEADERS__X-API-TOKEN`). Shells and container runtimes do not pass it, so EMQX silently keeps the file value.",
