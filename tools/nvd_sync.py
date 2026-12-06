@@ -39,3 +39,4 @@ def fetch(keyword):
         if start >= data.get("totalResults", 0) or data.get("resultsPerPage", 0) == 0:
             return out
 
+
