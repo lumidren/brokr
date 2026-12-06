@@ -139,3 +139,4 @@ struct ScanArgs {
     #[arg(long)]
     namespace_template: Option<String>,
     /// Victim user name / client id for the namespace test (default: identity 2).
+    #[arg(long)]
