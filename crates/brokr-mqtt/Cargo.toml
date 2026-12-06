@@ -2,3 +2,4 @@
 name = "brokr-mqtt"
 description = "Minimal MQTT 3.1.1 / 5.0 codec, async client and TLS probes used by the brokr auditor"
 version.workspace = true
+edition.workspace = true
