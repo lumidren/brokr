@@ -364,3 +364,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             frame(0x10, b)
         }
         Packet::ConnAck(c) => {
+            let mut b = vec![u8::from(c.session_present), c.code];
