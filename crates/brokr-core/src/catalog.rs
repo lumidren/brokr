@@ -160,3 +160,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Anonymous CONNECT accepted",
         severity: High,
         category: Authentication,
+        active: false,
