@@ -25,3 +25,4 @@ pub struct Range {
     pub any: bool,
 }
 
+#[derive(Debug, Clone, Deserialize)]
