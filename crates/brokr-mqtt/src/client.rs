@@ -33,3 +33,4 @@ pub struct ConnectOptions {
 }
 
 impl ConnectOptions {
+    pub fn new(protocol: Protocol, client_id: impl Into<String>) -> Self {
