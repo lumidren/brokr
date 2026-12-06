@@ -22,3 +22,4 @@ export LAB_EMQX_COOKIE="$(pw)$(pw)" LAB_EMQX_DASHBOARD="$(pw)"
 
 echo "::group::certificates and credentials"
 bash "$LAB/gen-certs.sh" "$LAB/certs"
+docker run --rm --user 1883:1883 -v "$OUT/mosquitto-bad:/work" eclipse-mosquitto:2.0.15 \
