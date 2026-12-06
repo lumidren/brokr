@@ -55,3 +55,4 @@ def ranges(cve, prefixes):
     found = []
     for conf in cve.get("configurations", []):
         for node in conf.get("nodes", []):
+            for m in node.get("cpeMatch", []):
