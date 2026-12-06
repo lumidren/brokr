@@ -527,3 +527,4 @@ impl<'a> Reader<'a> {
     }
 
     fn props(&mut self) -> Result<Properties, Error> {
+        let len = self.varint()? as usize;
