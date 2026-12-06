@@ -436,3 +436,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
             c.title
         );
     }
+    ExitCode::SUCCESS
