@@ -332,3 +332,4 @@ impl Client {
         topic: &str,
         payload: Vec<u8>,
         qos: u8,
+        retain: bool,
