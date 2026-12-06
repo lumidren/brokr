@@ -4,3 +4,4 @@
 all-features = true
 
 [advisories]
+version = 2
