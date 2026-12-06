@@ -27,3 +27,4 @@ pub enum Kind {
 impl Kind {
     pub fn parse(s: &str) -> Option<Kind> {
         match s.to_ascii_lowercase().as_str() {
+            "mosquitto" => Some(Kind::Mosquitto),
