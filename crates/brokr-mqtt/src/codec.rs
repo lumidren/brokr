@@ -236,3 +236,4 @@ impl Packet {
             Packet::PingResp => "PINGRESP",
             Packet::Disconnect(_) => "DISCONNECT",
             Packet::Auth(_) => "AUTH",
+        }
