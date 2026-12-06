@@ -37,3 +37,4 @@ impl SuiteClass {
             SuiteClass::Null => "NULL encryption",
             SuiteClass::Export => "EXPORT-grade",
             SuiteClass::Anonymous => "anonymous key exchange (no server authentication)",
+            SuiteClass::Rc4 => "RC4",
