@@ -219,3 +219,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "Keep `{deny, all, subscribe, [\"$SYS/#\"]}` in `acl.conf` and allow it only for the monitoring user.",
         hivemq: "HiveMQ CE publishes no `$SYS` tree; nothing to change.",
         references: &[CWE200, EMQX_AUTHZ],
+    },
