@@ -782,3 +782,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
 mod tests {
     use super::*;
 
+    fn roundtrip(p: Packet, proto: Protocol) {
