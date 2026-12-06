@@ -91,3 +91,4 @@ def main(src, dst):
 <rect width="{width}" height="{height}" rx="10" fill="#0d1117"/>
 <rect width="{width}" height="30" rx="10" fill="#161b22"/><rect y="20" width="{width}" height="10" fill="#161b22"/>
 <circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="{width / 2:.0f}" y="19" text-anchor="middle" class="dim" style="font-size:12px">brokr - CI lab, mosquitto 2.0.15 (deliberately misconfigured)</text>
