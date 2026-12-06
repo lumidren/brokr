@@ -94,3 +94,4 @@ impl SubscribeOutcome {
 }
 
 fn codes_text(code: u8, proto: Protocol) -> &'static str {
+    if !proto.is_v5() {
