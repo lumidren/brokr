@@ -62,3 +62,4 @@ struct OutputArgs {
     markdown: bool,
     /// Write the report to this file instead of stdout.
     #[arg(long, short = 'o')]
+    output: Option<PathBuf>,
