@@ -137,3 +137,4 @@ mod tests {
 
     #[test]
     fn entropy_fallback_and_benign() {
+        assert!(scan(b"k=Zx9qL2mN8vB4cT7wR1yH6jK3pF0sD5gA").iter().any(|h| h.kind == "high-entropy string"));
