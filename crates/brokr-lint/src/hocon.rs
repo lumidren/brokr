@@ -13,3 +13,4 @@ pub enum Value {
     List(Vec<String>),
 }
 
+impl Value {
