@@ -59,3 +59,4 @@ pub enum ConnectOutcome {
     Acked(ConnAck),
     /// The broker closed the connection (or the TLS layer failed) before any CONNACK.
     Closed(String),
+    /// No answer within the timeout.
