@@ -38,3 +38,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
          the brokr check that verifies it; run `brokr scan` (live) or `brokr lint` (config) afterwards.\n"
     );
     let mut current: Option<Category> = None;
+    for c in CATALOG {
