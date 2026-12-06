@@ -153,3 +153,4 @@ impl FakeBroker {
         let st = state.clone();
         let task = tokio::spawn(async move {
             loop {
+                let Ok((tcp, _)) = listener.accept().await else { return };
