@@ -112,3 +112,4 @@ fn accepted(o: &PublishOutcome, proto: Protocol) -> Option<bool> {
 async fn writer(ctx: &Ctx) -> Result<(Client, String), Skip> {
     let (s, who) = ctx.reader_session("writer session").await?;
     match s.client {
+        Some(c) => Ok((c, who)),
