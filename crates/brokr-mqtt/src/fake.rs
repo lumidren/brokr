@@ -101,3 +101,4 @@ struct Session {
     user: Option<String>,
     proto: Protocol,
     tx: mpsc::UnboundedSender<Out>,
+    subs: Vec<String>,
