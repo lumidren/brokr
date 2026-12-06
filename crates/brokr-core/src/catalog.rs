@@ -320,3 +320,4 @@ pub static CATALOG: &[CheckInfo] = &[
         active: false,
         catches: "Mosquitto `allow_anonymous true`; EMQX with no authenticator configured or `enable_authn = false` on a listener.",
         fix: "Turn anonymous access off and configure an authenticator.",
+        mosquitto: "`allow_anonymous false` and a `password_file` or the dynamic security plugin.",
