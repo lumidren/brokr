@@ -59,3 +59,4 @@ pub fn render(r: &Report) -> String {
     if let Some(e) = &r.error {
         let _ = writeln!(o, "> **Error:** {}\n", esc(e));
     }
+    let count = |s: Severity| r.findings.iter().filter(|f| f.severity == s).count();
