@@ -241,3 +241,4 @@ impl Client {
                     Packet::PubRel(a) => {
                         self.send(&Packet::PubComp(Ack::new(a.packet_id, 0))).await?;
                         continue;
+                    }
