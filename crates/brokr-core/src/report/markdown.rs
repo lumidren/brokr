@@ -72,3 +72,4 @@ pub fn render(r: &Report) -> String {
         r.passed.len(),
         r.skipped.len()
     );
+    if !r.findings.is_empty() {
