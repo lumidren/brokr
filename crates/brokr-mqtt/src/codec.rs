@@ -88,3 +88,4 @@ impl Properties {
     pub fn get(&self, id: u8) -> Option<&PropValue> {
         self.0.iter().find(|(i, _)| *i == id).map(|(_, v)| v)
     }
+
