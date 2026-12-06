@@ -170,3 +170,4 @@ impl<'a> P<'a> {
                     self.bump();
                 }
                 _ => break,
+            }
