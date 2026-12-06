@@ -274,3 +274,4 @@ impl Client {
                     return Err(Error::Io(e));
                 }
             }
+        }
