@@ -183,3 +183,4 @@ impl std::fmt::Debug for TlsSettings {
             .field("client_cert", &!self.client_chain.is_empty())
             .field("server_name", &self.server_name)
             .finish()
+    }
