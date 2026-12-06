@@ -195,3 +195,4 @@ mod tests {
             a["runs"][0]["results"][0]["locations"][0]["physicalLocation"]["artifactLocation"]["uri"],
             ".github/workflows/mqtt.yml"
         );
+        let mut r2 = report();
