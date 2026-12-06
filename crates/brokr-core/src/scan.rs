@@ -40,3 +40,4 @@ impl Target {
                 "mqtts" | "ssl" | "tls" | "mqtt+ssl" => true,
                 "mqtt" | "tcp" => false,
                 other => return Err(format!("unsupported scheme {other:?} (use mqtts:// or mqtt://)")),
+            };
