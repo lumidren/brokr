@@ -106,3 +106,4 @@ impl ServerCertVerifier for RecordingVerifier {
         &self,
         end_entity: &CertificateDer<'_>,
         intermediates: &[CertificateDer<'_>],
+        server_name: &ServerName<'_>,
