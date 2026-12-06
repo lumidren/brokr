@@ -253,3 +253,4 @@ async fn tls_inner(
             Some(Arc::new(CertifiedKey::new(settings.client_chain.clone(), signer)))
         }
         _ => None,
+    };
