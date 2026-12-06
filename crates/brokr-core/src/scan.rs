@@ -593,3 +593,4 @@ impl Ctx {
                 "the broker closed the read session after a denied subscription; reconnected {reconnects} time(s)"
             ));
         }
+        Ok(ReadObs { who, connack, all, sys, shared, qos_probe, extra, messages })
