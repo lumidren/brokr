@@ -128,3 +128,4 @@ pub struct Connect {
     pub keep_alive: u16,
     pub username: Option<String>,
     pub password: Option<Vec<u8>>,
+    pub will: Option<Will>,
