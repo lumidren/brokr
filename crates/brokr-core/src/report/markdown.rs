@@ -89,3 +89,4 @@ pub fn render(r: &Report) -> String {
                 esc(&f.remediation)
             );
         }
+        o.push('\n');
