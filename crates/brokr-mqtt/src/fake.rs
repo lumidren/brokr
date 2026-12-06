@@ -421,3 +421,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 );
                                 break 'conn;
                             }
+                            if old.proto.is_v5() {
