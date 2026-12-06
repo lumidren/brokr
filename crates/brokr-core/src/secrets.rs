@@ -17,3 +17,4 @@ pub struct SecretHit {
 struct Pattern {
     kind: &'static str,
     severity: Severity,
+    re: Regex,
