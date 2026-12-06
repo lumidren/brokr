@@ -443,3 +443,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             props = props.with(prop::MAXIMUM_QOS, PropValue::Byte(st.cfg.max_qos));
                         }
                         if c.client_id.is_empty() {
+                            props = props.with(prop::ASSIGNED_CLIENT_ID, PropValue::Str(client_id.clone()));
