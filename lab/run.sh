@@ -73,3 +73,4 @@ ctl createRole seeder
 ctl addRoleACL seeder publishClientSend "config/#" allow
 ctl addRoleACL seeder publishClientSend "site/#" allow
 ctl createClient alice -c alice -p "$LAB_PW_ALICE"
+ctl addClientRole alice device-alice
