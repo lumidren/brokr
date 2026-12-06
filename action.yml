@@ -8,3 +8,4 @@ branding:
 inputs:
   command:
     description: "scan (live broker) or lint (config files)."
+    default: scan
