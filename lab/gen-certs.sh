@@ -38,3 +38,4 @@ openssl req -x509 -newkey rsa:2048 -nodes -sha256 -days 90 \
 
 # Brokers run as unprivileged users inside their containers; lab keys only.
 chmod 644 ./*.pem ./*.key
+echo "lab certificates in $d"
