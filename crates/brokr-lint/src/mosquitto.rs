@@ -214,3 +214,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                 out.push(Finding::new("BRK-LINT-008").evidence(format!("max_packet_size {v}")).at(file, line));
             }
         }
+    }
