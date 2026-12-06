@@ -165,3 +165,4 @@ impl Check for RetainedSecrets {
 /// BRK-CFG-004: broker version exposed via `$SYS`, with known CVEs.
 pub struct VersionExposed;
 
+#[async_trait]
