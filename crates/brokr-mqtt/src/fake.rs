@@ -49,3 +49,4 @@ pub struct FakeTls {
     pub alpn: Vec<Vec<u8>>,
     /// Versions answered with a ServerHello by the legacy responder.
     pub legacy_versions: Vec<u16>,
+    /// Suites the legacy responder picks from (first offered match wins).
