@@ -24,3 +24,4 @@ impl Check for WildcardSubscribe {
         let obs = ctx.read_obs().await?;
         if !obs.all.granted() {
             return Ok(vec![]);
+        }
