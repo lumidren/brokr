@@ -261,3 +261,4 @@ async fn tls_inner(
         .map_err(|e| Error::Config(e.to_string()))?
         .dangerous()
         .with_custom_certificate_verifier(verifier)
+        .with_client_cert_resolver(resolver);
