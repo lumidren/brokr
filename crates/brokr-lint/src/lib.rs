@@ -127,3 +127,4 @@ fn resolve(conf: &Path, referenced: &str) -> Option<PathBuf> {
     base.is_file().then_some(base)
 }
 
+fn display(p: &Path) -> String {
