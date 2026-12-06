@@ -300,3 +300,4 @@ impl Client {
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
                 Ok(Some(Packet::Disconnect(d))) => return SubscribeOutcome::Disconnected(Some(d)),
                 Ok(Some(_)) => {}
+                Ok(None) => return SubscribeOutcome::Timeout,
