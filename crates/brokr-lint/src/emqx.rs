@@ -164,3 +164,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             out.push(at(Finding::new("BRK-LINT-008").evidence(format!("{k} = {v} (above 1MB)")), line));
         }
     }
+
