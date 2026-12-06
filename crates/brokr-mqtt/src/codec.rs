@@ -207,3 +207,4 @@ pub enum Packet {
     PubAck(Ack),
     PubRec(Ack),
     PubRel(Ack),
+    PubComp(Ack),
