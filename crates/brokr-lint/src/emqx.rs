@@ -203,3 +203,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             out.push(at(
                 Finding::new("BRK-LINT-007")
                     .evidence(format!("{k} sends ${{cert_pem}}: EMQX 5.8 renders it as base64 DER without PEM armour")),
+                *line,
