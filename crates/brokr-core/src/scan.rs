@@ -514,3 +514,4 @@ impl Ctx {
                     return Err(Skip(
                         "no test identity given (--username / --cert) and anonymous access is refused".into(),
                     ));
+                }
