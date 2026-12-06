@@ -46,3 +46,4 @@ def cvss(cve):
         for item in m.get(key, []):
             d = item.get("cvssData", {})
             if "baseScore" in d:
+                sev = d.get("baseSeverity") or item.get("baseSeverity") or ""
