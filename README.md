@@ -265,3 +265,4 @@ The authorized-use rules live in code, not in a disclaimer.
   client-id probe uses a random id (so no real device gets kicked), and the takeover test only
   touches your own second identity.
 
+<details>
