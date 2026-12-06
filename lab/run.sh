@@ -109,3 +109,4 @@ MTLS=(--cert "$LAB/certs/alice.pem" --key "$LAB/certs/alice.key"
 scan() {
   local name="$1" target="$2"
   shift 2
+  echo "::group::scan $name ($target)"
