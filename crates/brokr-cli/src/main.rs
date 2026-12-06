@@ -34,3 +34,4 @@ struct Cli {
     cmd: Cmd,
 }
 
+#[derive(Subcommand)]
