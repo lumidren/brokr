@@ -259,3 +259,4 @@ mod tests {
 
     #[test]
     fn victim_topics() {
+        assert_eq!(victim_topic("devices/{username}/#", "bob", "p"), "devices/bob/p");
