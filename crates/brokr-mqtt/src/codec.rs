@@ -655,3 +655,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
         7 => Packet::PubComp(decode_ack(&mut r, proto)?),
         8 => {
             let packet_id = r.u16()?;
+            let properties = if proto.is_v5() { r.props()? } else { Properties::new() };
