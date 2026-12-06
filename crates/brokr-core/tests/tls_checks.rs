@@ -68,3 +68,4 @@ async fn legacy_versions_and_weak_suites() {
     assert!(w.evidence.iter().any(|e| e.contains("3DES")));
     assert!(w.evidence.iter().any(|e| e.contains("no forward secrecy")));
 }
+
