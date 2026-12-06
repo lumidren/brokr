@@ -249,3 +249,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
         let line = raw.trim();
         if line.is_empty() || line.starts_with('#') {
             continue;
+        }
