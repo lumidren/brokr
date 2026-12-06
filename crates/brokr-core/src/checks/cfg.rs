@@ -21,3 +21,4 @@ impl Check for MaxPacketSize {
     fn id(&self) -> &'static str {
         "BRK-CFG-001"
     }
+
