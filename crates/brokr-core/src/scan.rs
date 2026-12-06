@@ -281,3 +281,4 @@ pub struct AnonProbe {
 
 /// What the read session (identity 1, or anonymous when no identity was given) could see.
 #[derive(Debug, Clone)]
+pub struct ReadObs {
