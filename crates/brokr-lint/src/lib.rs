@@ -6,3 +6,4 @@
 
 pub mod emqx;
 pub mod env;
+pub mod hocon;
