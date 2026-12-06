@@ -43,3 +43,4 @@
   <g class="a4">
     <rect x="870" y="70" width="296" height="160" rx="10" fill="#111821" stroke="#1F2933"/>
     <text x="890" y="100" class="mono side">live checks</text><text x="1146" y="100" text-anchor="end" class="mono val">18</text>
+    <text x="890" y="127" class="mono side">offline lint rules</text><text x="1146" y="127" text-anchor="end" class="mono val">10</text>
