@@ -18,3 +18,4 @@
 
 ## 🧨 Your broker is lying to you
 
+A broker with anonymous access, a `#` grant and a self-signed certificate **keeps working**. That's
