@@ -95,3 +95,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - SUBSCRIBE "brokr/probe/abff57c108/qos" at QoS 2 was granted QoS 2
           fix: Cap the maximum QoS at the broker so clients cannot opt into more expensive delivery than planned.
 
+ INFO     BRK-TLS-006  ALPN "mqtt" not negotiated
