@@ -277,3 +277,4 @@ The authorized-use rules live in code, not in a disclaimer.
 | Supply chain | `Cargo.lock`, `cargo audit` + `cargo deny` in CI, checksummed releases verified by the action | Artifacts aren't signed yet |
 | Misuse against others | Authorization flag, notice, no guessing; client ids start with `brokr-`, so operators can spot it in their logs | Forks exist |
 
+</details>
