@@ -221,3 +221,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
         (Some(_), Some((acl_text, acl_name))) => out.extend(lint_acl(acl_text, acl_name)),
         (Some((path, line)), None) => {
             out.push(
+                Finding::new("BRK-LINT-003")
