@@ -60,3 +60,4 @@ impl Target {
         };
         if host.is_empty() {
             return Err("missing host".into());
+        }
