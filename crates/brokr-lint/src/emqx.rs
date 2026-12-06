@@ -171,3 +171,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             out.push(at(Finding::new("BRK-LINT-009").evidence("authorization.no_match = allow"), line))
         }
         None if !partial => out.push(at(
+            Finding::new("BRK-LINT-009").evidence("authorization.no_match not set: EMQX defaults to allow"),
