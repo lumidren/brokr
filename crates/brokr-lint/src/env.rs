@@ -125,3 +125,4 @@ mod tests {
     use super::*;
 
     const COMPOSE: &str = r#"
+services:
