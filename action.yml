@@ -117,3 +117,4 @@ runs:
         sarif_file: ${{ inputs.sarif }}
         category: ${{ inputs.category }}
 
+    - name: Apply fail-on
