@@ -154,3 +154,4 @@ impl Client {
         wait: Duration,
     ) -> (Option<Client>, ConnectOutcome) {
         let mut c = Client {
+            stream,
