@@ -82,3 +82,4 @@ async fn static_rsa_only_is_medium() {
 async fn mtls_not_enforced() {
     let (b, pki) = tls_broker(FakeConfig::default(), |_, _| {}).await;
     let mut c = config(b.port(), true);
+    c.ca = vec![pki.ca_der.clone()];
