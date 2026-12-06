@@ -339,3 +339,4 @@ impl Client {
         let p = Packet::Publish(Publish {
             dup: false,
             qos,
+            retain,
