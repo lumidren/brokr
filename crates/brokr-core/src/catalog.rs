@@ -11,3 +11,4 @@ pub enum Category {
     Authorization,
     Hygiene,
     Lint,
+}
