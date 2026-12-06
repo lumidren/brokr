@@ -196,3 +196,4 @@ impl<'a> P<'a> {
 
     fn scalar(&mut self) -> String {
         if self.peek() == Some(b'"') {
+            let s = self.quoted();
