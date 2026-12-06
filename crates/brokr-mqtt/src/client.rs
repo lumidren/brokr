@@ -61,3 +61,4 @@ pub enum ConnectOutcome {
     Closed(String),
     /// No answer within the timeout.
     Timeout,
+}
