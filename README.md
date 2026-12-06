@@ -187,3 +187,4 @@ the one remaining note is that neither negotiates ALPN.
   id, swaps in the certificate CN and never says so. A naive check calls that "unbound". brokr now
   holds a session on your own id first: if the foreign-id CONNECT kicks it, the id was rewritten
   and the binding holds.
+- **EMQX grants QoS 2 subscriptions while capping publishes at QoS 1.** On MQTT 5 brokr judges by
