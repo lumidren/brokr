@@ -373,3 +373,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "Mosquitto `tls_version tlsv1` / `tlsv1.1`; EMQX `versions` containing `tlsv1` or `tlsv1.1`; `@SECLEVEL=0` in a cipher string.",
         fix: "Allow TLS 1.2 and 1.3 only.",
         mosquitto: "`tls_version tlsv1.2`.",
+        emqx: "`versions = [\"tlsv1.3\", \"tlsv1.2\"]`.",
