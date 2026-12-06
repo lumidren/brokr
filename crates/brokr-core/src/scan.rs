@@ -372,3 +372,4 @@ impl Ctx {
 
     pub fn tls_settings(&self, cert: CertSel) -> TlsSettings {
         let (client_chain, client_key) = match cert {
+            CertSel::None => (Vec::new(), None),
