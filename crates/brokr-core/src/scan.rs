@@ -272,3 +272,4 @@ impl ConnectSummary {
 }
 
 /// The first connection of every scan: no credentials, no client certificate.
+#[derive(Debug, Clone)]
