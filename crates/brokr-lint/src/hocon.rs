@@ -176,3 +176,4 @@ impl<'a> P<'a> {
             parts.push(cur);
         }
         if parts.is_empty() {
+            None
