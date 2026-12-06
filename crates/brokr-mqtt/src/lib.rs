@@ -31,3 +31,4 @@ pub enum Error {
     Tls(String),
     #[error("configuration: {0}")]
     Config(String),
+}
