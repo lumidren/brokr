@@ -602,3 +602,4 @@ impl Ctx {
             return t.clone();
         }
         if let (Some(tpl), Some(v)) = (&self.cfg.namespace_template, self.victim()) {
+            return fill_template(tpl, &v);
