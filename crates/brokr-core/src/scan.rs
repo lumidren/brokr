@@ -481,3 +481,4 @@ impl Ctx {
                 .any(|i| i.as_ref().is_some_and(|i| i.password.is_some()));
             if has_password {
                 return Err(Skip(
+                    "refusing to send a password over plaintext MQTT; pass --insecure to override".into(),
