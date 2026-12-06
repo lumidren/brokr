@@ -168,3 +168,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                     if ws { "MQTT over WebSocket" } else { "MQTT" }
                 )
             };
+            out.push(Finding::new("BRK-LINT-004").evidence(ev).at(file, l.line));
