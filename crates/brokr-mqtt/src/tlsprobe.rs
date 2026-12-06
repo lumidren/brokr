@@ -99,3 +99,4 @@ pub fn suite_info(id: u16) -> Option<(&'static str, SuiteClass)> {
 }
 
 /// Suites of the given classes.
+pub fn suites_of(classes: &[SuiteClass]) -> Vec<u16> {
