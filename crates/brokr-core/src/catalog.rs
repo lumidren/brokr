@@ -113,3 +113,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Offer only ECDHE suites with AEAD ciphers (AES-GCM, ChaCha20-Poly1305) for TLS 1.2; TLS 1.3 suites are all fine.",
         mosquitto: "`ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305` and never append `@SECLEVEL=0`.",
         emqx: "`listeners.ssl.default.ssl_options.ciphers = [\"TLS_AES_256_GCM_SHA384\", \"TLS_AES_128_GCM_SHA256\", \"TLS_CHACHA20_POLY1305_SHA256\", \"ECDHE-ECDSA-AES256-GCM-SHA384\", \"ECDHE-RSA-AES256-GCM-SHA384\", \"ECDHE-ECDSA-AES128-GCM-SHA256\", \"ECDHE-RSA-AES128-GCM-SHA256\"]`.",
+        hivemq: "List only AEAD ECDHE suites in `<tls><cipher-suites>` (for example `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256`).",
