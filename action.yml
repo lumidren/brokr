@@ -103,3 +103,4 @@ runs:
             brokr scan "$TARGET" ${extra[@]+"${extra[@]}"} "${out[@]}"; code=$? ;;
           lint)
             read -r -a files <<< "$FILES"
+            brokr lint ${files[@]+"${files[@]}"} ${extra[@]+"${extra[@]}"} "${out[@]}"; code=$? ;;
