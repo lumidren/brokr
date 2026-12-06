@@ -449,3 +449,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     send(&tx, Packet::ConnAck(ConnAck { session_present: false, code: 0, properties: props }));
                     client = Some((client_id, c.username));
                 }
+                _ if client.is_none() => break 'conn,
