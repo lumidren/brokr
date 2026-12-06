@@ -28,3 +28,4 @@ def main(out, golden_dir):
         path = os.path.join(out, f"{b}.json")
         if not os.path.exists(path):
             failures.append(f"{b}: no scan report")
+            continue
