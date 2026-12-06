@@ -125,3 +125,4 @@ impl PublishOutcome {
             }
             PublishOutcome::Disconnected(None) => "connection closed by broker".into(),
             PublishOutcome::Timeout => "no acknowledgement before timeout".into(),
+        }
