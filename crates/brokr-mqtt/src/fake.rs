@@ -60,3 +60,4 @@ pub struct FakeConfig {
     /// Client id must equal the user name (anonymous clients are exempt).
     pub bind_client_id: bool,
     /// Replace the requested client id with the user name without telling the client (EMQX
+    /// `peer_cert_as_clientid` behaves like this).
