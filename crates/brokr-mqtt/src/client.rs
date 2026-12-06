@@ -194,3 +194,4 @@ impl Client {
                         )),
                     )
                 }
+                Ok(Some(_)) => continue,
