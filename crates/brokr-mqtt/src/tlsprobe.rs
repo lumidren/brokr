@@ -247,3 +247,4 @@ pub async fn probe(
     mut tcp: TcpStream,
     version: u16,
     suites: &[u16],
+    sni: Option<&str>,
