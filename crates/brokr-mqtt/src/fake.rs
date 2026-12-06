@@ -121,3 +121,4 @@ struct State {
 /// A running fake broker. Dropping it stops accepting new connections.
 pub struct FakeBroker {
     pub addr: SocketAddr,
+    state: Arc<State>,
