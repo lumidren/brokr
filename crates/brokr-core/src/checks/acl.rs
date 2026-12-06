@@ -238,3 +238,4 @@ impl Check for RetainedWrite {
                 o.describe(p)
             ));
             if readback.as_deref() == Some(&probe[..]) {
+                f = f.evidence("a new subscription received brokr's retained probe payload: the write was stored");
