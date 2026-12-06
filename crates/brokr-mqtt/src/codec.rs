@@ -532,3 +532,4 @@ impl<'a> Reader<'a> {
         let mut r = Reader::new(body);
         let mut out = Properties::new();
         while r.remaining() > 0 {
+            let id = r.varint()?;
