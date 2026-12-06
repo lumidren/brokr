@@ -19,3 +19,4 @@ struct Pattern {
     severity: Severity,
     re: Regex,
     /// Capture group holding the secret value (0 = whole match).
+    group: usize,
