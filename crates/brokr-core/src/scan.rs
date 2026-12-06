@@ -244,3 +244,4 @@ pub enum ConnectSummary {
     Closed(String),
     Timeout,
 }
+
