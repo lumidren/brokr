@@ -639,3 +639,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
     let (passive, active): (Vec<_>, Vec<_>) = checks.into_iter().partition(|c| !c.requires_active());
     for c in passive.into_iter().chain(active) {
         if !selected(c.id()) {
+            continue;
