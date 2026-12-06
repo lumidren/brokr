@@ -103,3 +103,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
         }
         if let (Some(path), Some(val)) = (to_path(&v.name), &v.value) {
             let value = if val.starts_with('[') && val.ends_with(']') {
+                Value::List(
