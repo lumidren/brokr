@@ -78,3 +78,4 @@ impl Finding {
 
     pub fn severity(mut self, s: Severity) -> Self {
         self.severity = s;
+        self
