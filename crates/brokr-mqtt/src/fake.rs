@@ -84,3 +84,4 @@ impl Default for FakeConfig {
             users: Vec::new(),
             bind_client_id: false,
             client_id_from_username: false,
+            cross_user_takeover: true,
