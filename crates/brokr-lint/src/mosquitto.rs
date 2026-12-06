@@ -32,3 +32,4 @@ impl Conf {
         all.rfind(|(n, _, _)| n == k).map(|(_, v, l)| (v.as_str(), *l))
     }
 
+    pub fn all(&self, k: &str) -> Vec<(&str, usize)> {
