@@ -90,3 +90,4 @@ impl Check for QosPolicy {
                 s.codes.first().filter(|g| **g < 0x80).map(|g| (topic.clone(), *g))
             }
             _ => None,
+        };
