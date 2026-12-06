@@ -80,3 +80,4 @@ pub fn render(r: &Report) -> String {
                 None => f.title.clone(),
             };
             let _ = writeln!(
+                o,
