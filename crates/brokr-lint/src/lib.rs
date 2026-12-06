@@ -97,3 +97,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     if mosquitto::is_acl(text) {
         return Some(Kind::MosquittoAcl);
     }
+    let mosq_keys =
