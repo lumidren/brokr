@@ -19,3 +19,4 @@
 
   <g class="t t1"><rect x="32" y="58" width="270" height="100" rx="10" fill="#111821" stroke="#1F2933"/>
     <text x="52" y="108" class="mono big">18</text><text x="52" y="132" class="mono lbl">live checks</text><text x="52" y="148" class="mono sub">TLS · auth · ACL · hygiene</text></g>
+  <g class="t t2"><rect x="318" y="58" width="270" height="100" rx="10" fill="#111821" stroke="#1F2933"/>
