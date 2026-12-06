@@ -52,3 +52,4 @@ impl Check for SysReadable {
         if !obs.sys.granted() {
             return Ok(vec![]);
         }
+        let topics: BTreeSet<&str> =
