@@ -130,3 +130,4 @@ mod tests {
     fn known_formats() {
         assert_eq!(scan(b"AKIAIOSFODNN7EXAMPLE")[0].kind, "AWS access key id");
         assert_eq!(scan(b"-----BEGIN PRIVATE KEY-----\nMIIE")[0].kind, "private key");
+        assert_eq!(scan(b"mqtts://svc:S3cretPw@broker:8883")[0].kind, "credentials in URL");
