@@ -322,3 +322,4 @@ fn encode_ack(first: u8, a: &Ack, proto: Protocol) -> Vec<u8> {
 /// Encode a packet for the given protocol version.
 pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
     match p {
+        Packet::Connect(c) => {
