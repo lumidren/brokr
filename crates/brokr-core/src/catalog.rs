@@ -351,3 +351,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Scope File RBAC permissions to placeholders.",
         references: &[CWE862, EMQX_AUTHZ],
     },
+    CheckInfo {
