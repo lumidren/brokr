@@ -23,3 +23,4 @@ impl Severity {
         }
     }
 
+    pub fn parse(s: &str) -> Option<Severity> {
