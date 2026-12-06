@@ -111,3 +111,4 @@ pub enum PublishOutcome {
     Sent,
     /// QoS 1 / 2: PUBACK or PUBREC with its reason code (0 for MQTT 3.1.1).
     Acked(u8),
+    Disconnected(Option<Disconnect>),
