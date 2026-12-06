@@ -136,3 +136,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                 out.push(at(
                     Finding::new("BRK-LINT-005").evidence(format!(
                         "{k} includes {}",
+                        old.iter().map(|s| s.as_str()).collect::<Vec<_>>().join(", ")
