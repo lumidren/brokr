@@ -282,3 +282,4 @@ impl<'a> P<'a> {
                             let l = self.line;
                             self.bump();
                             doc.objects.entry(p.clone()).or_insert(l);
+                            self.object(&p, doc, depth + 1);
