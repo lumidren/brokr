@@ -15,3 +15,4 @@ rm -rf "$OUT"
 mkdir -p "$OUT/mosquitto-bad" "$OUT/mosquitto-hardened" "$OUT/emqx-hardened"
 chmod 777 "$OUT/mosquitto-bad" "$OUT/mosquitto-hardened"
 export BROKR_CONFIG_DIR="$OUT/.brokr"
+
