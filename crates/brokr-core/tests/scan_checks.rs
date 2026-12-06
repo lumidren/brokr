@@ -201,3 +201,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
     let mut c = config(b.port(), false);
     c.authorized = true;
     c.insecure = true;
+    c.identity = Some(ident("alice", "pw-a", "alice"));
