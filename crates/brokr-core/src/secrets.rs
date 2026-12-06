@@ -62,3 +62,4 @@ pub fn entropy(s: &str) -> f64 {
         .iter()
         .filter(|c| **c > 0)
         .map(|c| {
+            let p = *c as f64 / n;
