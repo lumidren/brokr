@@ -494,3 +494,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             Packet::Publish(Publish {
                                 dup: false,
                                 qos: 0,
+                                retain: true,
