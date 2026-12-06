@@ -153,3 +153,4 @@ env:
     #[test]
     fn flags_invalid_names_and_bad_values() {
         let f = lint(&collect(COMPOSE), "docker-compose.yml");
+        let mut ids: Vec<&str> = f.iter().map(|x| x.id.as_str()).collect();
