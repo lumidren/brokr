@@ -57,3 +57,4 @@ runs:
         if [ "$VERSION" = "source" ]; then
           cargo install --locked --quiet --path "$GITHUB_ACTION_PATH/crates/brokr-cli" --root "$RUNNER_TEMP/brokr-src"
           cp "$RUNNER_TEMP/brokr-src/bin/"brokr* "$dest/"
+        else
