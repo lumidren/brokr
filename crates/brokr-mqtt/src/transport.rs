@@ -256,3 +256,4 @@ async fn tls_inner(
     };
     let resolver = Arc::new(RecordingClientCert { key, record: record.clone() });
 
+    let mut cfg = ClientConfig::builder_with_provider(provider)
