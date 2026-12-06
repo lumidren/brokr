@@ -450,3 +450,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             frame(0xF0, b)
         }
     }
+}
