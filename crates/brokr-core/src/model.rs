@@ -140,3 +140,4 @@ impl Report {
             notes: Vec::new(),
             connections: 0,
             error: None,
+        }
