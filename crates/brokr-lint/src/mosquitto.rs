@@ -34,3 +34,4 @@ impl Conf {
 
     pub fn all(&self, k: &str) -> Vec<(&str, usize)> {
         let all = self.global.iter().chain(self.listeners.iter().flat_map(|l| l.opts.iter()));
+        all.filter(|(n, _, _)| n == k).map(|(_, v, l)| (v.as_str(), *l)).collect()
