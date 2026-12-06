@@ -440,3 +440,4 @@ impl Ctx {
     /// without credentials.
     pub async fn anon(&self) -> Result<&AnonProbe, Skip> {
         let r = self
+            .anon
