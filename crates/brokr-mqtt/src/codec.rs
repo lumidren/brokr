@@ -93,3 +93,4 @@ impl Properties {
     pub fn num(&self, id: u8) -> Option<u32> {
         match self.get(id)? {
             PropValue::Byte(b) => Some(u32::from(*b)),
+            PropValue::U16(v) => Some(u32::from(*v)),
