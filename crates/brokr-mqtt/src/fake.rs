@@ -511,3 +511,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let codes = if proto.is_v5() { vec![0; u.filters.len()] } else { Vec::new() };
                     send(
                         &tx,
+                        Packet::UnsubAck(SubAck { packet_id: u.packet_id, properties: Properties::new(), codes }),
