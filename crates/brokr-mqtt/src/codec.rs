@@ -415,3 +415,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             frame(0x90, b)
         }
         Packet::Unsubscribe(u) => {
+            let mut b = Vec::new();
