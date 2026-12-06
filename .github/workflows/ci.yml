@@ -70,3 +70,4 @@ jobs:
         run: grep -E "panicked|FAILED|^error" test.log | head -20 | while IFS= read -r l; do echo "::error::$l"; done
 
   supply-chain:
+    runs-on: ubuntu-latest
