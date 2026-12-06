@@ -25,3 +25,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
         Box::new(acl::SharedSubscription),
         Box::new(acl::RetainedWrite),
         Box::new(cfg::MaxPacketSize),
+        Box::new(cfg::QosPolicy),
