@@ -342,3 +342,4 @@ impl Client {
             retain,
             topic: topic.to_string(),
             packet_id: id,
+            properties: Properties::new(),
