@@ -56,3 +56,4 @@ impl Kind {
             Kind::Emqx => &[
                 "BRK-LINT-001",
                 "BRK-LINT-002",
+                "BRK-LINT-003",
