@@ -390,3 +390,4 @@ impl Client {
                 Ok(Some(_)) => {}
                 Ok(None) | Err(_) => return,
             }
+        }
