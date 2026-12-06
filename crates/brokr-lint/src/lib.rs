@@ -136,3 +136,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
     let text = std::fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))?;
     let kind = kind
         .or_else(|| detect(path, &text))
+        .ok_or_else(|| format!("{}: cannot tell what this file is; pass --kind", path.display()))?;
