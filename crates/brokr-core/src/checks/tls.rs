@@ -231,3 +231,4 @@ impl Check for ServerCert {
             return Ok(vec![Finding::new(self.id()).evidence("leaf certificate could not be parsed as X.509")]);
         };
         let name = ctx.cfg.server_name();
+        let now = time::OffsetDateTime::now_utc().unix_timestamp();
