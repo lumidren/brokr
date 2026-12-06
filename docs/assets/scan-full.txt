@@ -22,3 +22,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           fix: Scope write ACLs with the identity placeholder (`%u`, `%c`, `${username}`, `${clientid}`) instead of a wildcard.
 
  HIGH     BRK-ACL-005  Retained write on a read-only topic
+          - identity 1 (user "alice") published a retained message to read-only topic "config/alice": acknowledged 0x00 (success)
