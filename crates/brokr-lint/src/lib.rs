@@ -244,3 +244,4 @@ mod tests {
 
     fn lab(p: &str) -> PathBuf {
         Path::new(env!("CARGO_MANIFEST_DIR")).join("../../lab").join(p)
+    }
