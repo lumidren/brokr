@@ -106,3 +106,4 @@ async fn hardened_broker_is_clean() {
 }
 
 #[tokio::test]
+async fn passive_mode_never_writes() {
