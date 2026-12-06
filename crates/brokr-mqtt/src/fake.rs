@@ -194,3 +194,4 @@ fn server_config(t: &FakeTls) -> ServerConfig {
         .with_protocol_versions(&[&rustls::version::TLS13, &rustls::version::TLS12])
         .expect("versions");
     let builder = match &t.client_ca {
+        Some(cas) => {
