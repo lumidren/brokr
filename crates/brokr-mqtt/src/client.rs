@@ -377,3 +377,4 @@ impl Client {
                 Ok(None) => return PublishOutcome::Timeout,
                 Err(_) => return PublishOutcome::Disconnected(self.closed.clone().flatten()),
             }
+        }
