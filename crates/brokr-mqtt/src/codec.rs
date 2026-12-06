@@ -158,3 +158,4 @@ pub struct Publish {
 }
 
 /// PUBACK, PUBREC, PUBREL and PUBCOMP share one layout.
+#[derive(Debug, Clone, PartialEq, Eq)]
