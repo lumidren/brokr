@@ -312,3 +312,4 @@ pub struct Session {
     pub client: Option<Client>,
     pub outcome: ConnectSummary,
     pub handshake: Option<HandshakeInfo>,
+}
