@@ -59,3 +59,4 @@ impl Doc {
         for p in &parts[..parts.len().saturating_sub(1)] {
             if !acc.is_empty() {
                 acc.push('.');
+            }
