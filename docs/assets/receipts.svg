@@ -11,3 +11,4 @@
     .t5 { animation-delay: .25s } .t6 { animation-delay: .3s } .t7 { animation-delay: .35s } .t8 { animation-delay: .4s }
     @keyframes up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
     @media (prefers-reduced-motion: reduce) { .t { animation: none; } }
+  </style>
