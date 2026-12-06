@@ -111,3 +111,4 @@ pub static CATALOG: &[CheckInfo] = &[
         active: false,
         catches: "The listener picks a NULL, EXPORT, anonymous, RC4, DES or 3DES suite (high), or a static-RSA suite without forward secrecy (medium).",
         fix: "Offer only ECDHE suites with AEAD ciphers (AES-GCM, ChaCha20-Poly1305) for TLS 1.2; TLS 1.3 suites are all fine.",
+        mosquitto: "`ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305` and never append `@SECLEVEL=0`.",
