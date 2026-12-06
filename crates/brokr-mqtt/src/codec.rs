@@ -311,3 +311,4 @@ fn encode_ack(first: u8, a: &Ack, proto: Protocol) -> Vec<u8> {
     let mut b = Vec::new();
     put_u16(&mut b, a.packet_id);
     if proto.is_v5() && (a.reason != 0 || !a.properties.is_empty()) {
+        b.push(a.reason);
