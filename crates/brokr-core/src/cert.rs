@@ -80,3 +80,4 @@ pub fn format_unix(ts: i64) -> String {
         .unwrap_or_else(|| ts.to_string())
 }
 
+const B64: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
