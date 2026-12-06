@@ -42,3 +42,4 @@ def read_packet(sock):
         mult *= 128
         if not b & 0x80:
             break
+    body = b""
