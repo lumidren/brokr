@@ -193,3 +193,4 @@ impl Check for RetainedWrite {
             return Err(Skip("needs --read-only-topic (a concrete topic identity 1 may only read)".into()));
         };
         if topic.contains(['#', '+']) || topic.is_empty() {
+            return Err(Skip("--read-only-topic must be a concrete topic without wildcards".into()));
