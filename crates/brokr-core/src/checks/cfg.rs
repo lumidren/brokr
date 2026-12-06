@@ -36,3 +36,4 @@ impl Check for MaxPacketSize {
         let o = c.publish(&topic, payload, 1, false, wait).await;
         let accepted = match &o {
             PublishOutcome::Acked(_) => true,
+            PublishOutcome::Disconnected(_) => false,
