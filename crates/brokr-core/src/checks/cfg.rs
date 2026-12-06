@@ -203,3 +203,4 @@ impl Check for VersionExposed {
         }
         Ok(vec![f.severity(sev)])
     }
+}
