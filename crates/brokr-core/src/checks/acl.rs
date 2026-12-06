@@ -34,3 +34,4 @@ impl Check for WildcardSubscribe {
                 "{n} messages on {} distinct topics arrived during the {:.0}s listen window (payloads not stored)",
                 topics.len(),
                 ctx.cfg.listen.as_secs_f64()
+            ))])
