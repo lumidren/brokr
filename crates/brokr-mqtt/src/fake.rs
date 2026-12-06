@@ -489,3 +489,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         .map(|(t, p)| (t.clone(), p.clone()))
                         .collect();
                     for (t, p) in retained {
+                        send(
