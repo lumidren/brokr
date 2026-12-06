@@ -41,3 +41,4 @@ def main(out, golden_dir):
         print(f"::notice title={b} scan::{len(got)} ids: {' '.join(i.replace('BRK-', '') for i in got)} | "
               f"{r['connections']} connections, {r['duration_ms'] / 1000:.1f}s, high+critical={high}")
         if r.get("error"):
+            failures.append(f"{b}: tool error {r['error']}")
