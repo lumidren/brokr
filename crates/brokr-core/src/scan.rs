@@ -670,3 +670,4 @@ mod tests {
     #[test]
     fn parses_targets() {
         assert_eq!(Target::parse("mqtts://b:8883").unwrap(), Target { tls: true, host: "b".into(), port: 8883 });
+        assert_eq!(Target::parse("mqtt://b").unwrap(), Target { tls: false, host: "b".into(), port: 1883 });
