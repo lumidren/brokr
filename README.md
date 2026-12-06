@@ -115,3 +115,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - Retained writes on read-only topics
 
 **🧯 Hygiene**
+- No packet-size limit (one 1 MiB probe, no flooding)
