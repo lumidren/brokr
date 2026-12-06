@@ -156,3 +156,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-LINT-005` | high | lint | TLS 1.0 / 1.1 or `@SECLEVEL=0` |
 | `BRK-LINT-006` | medium | lint | `EMQX_*` override with an invalid env var name |
 | `BRK-LINT-007` | info | lint | `${cert_pem}` template (base64 DER in EMQX 5.8) |
+| `BRK-LINT-008` | low | lint | Packet size unlimited or > 1 MB |
