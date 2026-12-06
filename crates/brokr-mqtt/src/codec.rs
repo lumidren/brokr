@@ -691,3 +691,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             let properties = if proto.is_v5() && r.remaining() > 0 { r.props()? } else { Properties::new() };
             let d = Disconnect { reason, properties };
             if kind == 14 {
+                Packet::Disconnect(d)
