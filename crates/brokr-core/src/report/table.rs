@@ -20,3 +20,4 @@ fn sev_color(s: Severity) -> &'static str {
         Severity::Low => "1;36",
         Severity::Info => "2",
     }
+}
