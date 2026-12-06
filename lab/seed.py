@@ -85,3 +85,4 @@ def main():
     sock.sendall(packet(0x10, s(b"MQTT") + bytes([4, flags]) + struct.pack("!H", 30) + payload))
     kind, body = read_packet(sock)
     if kind >> 4 != 2 or body[1] != 0:
+        sys.exit(f"CONNACK refused: {body.hex()}")
