@@ -59,3 +59,4 @@ fn rule(c: &CheckInfo) -> Value {
         c.fix,
         c.mosquitto.replace('|', "\\|"),
         c.emqx.replace('|', "\\|"),
+        c.hivemq.replace('|', "\\|"),
