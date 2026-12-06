@@ -61,3 +61,4 @@ pub fn cmp_versions(a: &str, b: &str) -> Ordering {
             })
             .collect()
     };
+    let (pa, pb) = (parts(a), parts(b));
