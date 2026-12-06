@@ -157,3 +157,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
         if !tls && !bind.as_deref().is_some_and(loopback) {
             let ev = if l.implicit {
                 let first = l.opts.first().map(|o| o.0.as_str()).unwrap_or("a listener option");
+                format!(
