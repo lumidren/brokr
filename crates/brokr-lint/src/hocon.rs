@@ -25,3 +25,4 @@ impl Value {
 #[derive(Debug, Clone, Default)]
 pub struct Doc {
     /// Leaf path -> (value, 1-based line).
+    pub entries: BTreeMap<String, (Value, usize)>,
