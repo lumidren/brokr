@@ -176,3 +176,4 @@ impl FakeBroker {
     pub fn connections(&self) -> usize {
         self.state.connections.load(Ordering::SeqCst)
     }
+
