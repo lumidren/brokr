@@ -82,3 +82,4 @@ impl Default for FakeConfig {
         Self {
             allow_anonymous: true,
             users: Vec::new(),
+            bind_client_id: false,
