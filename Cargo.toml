@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = ["crates/brokr-mqtt", "crates/brokr-core", "crates/brokr-lint", "crates/brokr-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/lumidren/brokr"
+authors = ["lumidren"]
+
+[workspace.dependencies]
+brokr-mqtt = { path = "crates/brokr-mqtt", version = "0.1.0" }
+brokr-core = { path = "crates/brokr-core", version = "0.1.0" }
+brokr-lint = { path = "crates/brokr-lint", version = "0.1.0" }
+tokio = { version = "1.40", features = ["net", "io-util", "time", "rt-multi-thread", "macros", "sync"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+rustls-pki-types = { version = "1.10", features = ["std"] }
+webpki-roots = "1"
+x509-parser = "0.18"
+ring = "0.17"
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1"
+async-trait = "0.1"
+thiserror = "2"
+time = { version = "0.3", features = ["formatting", "macros"] }
+rcgen = { version = "0.14", default-features = false, features = ["crypto", "pem", "ring"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

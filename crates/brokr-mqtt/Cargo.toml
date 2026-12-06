@@ -1,0 +1,25 @@
+[package]
+name = "brokr-mqtt"
+description = "Minimal MQTT 3.1.1 / 5.0 codec, async client and TLS probes used by the brokr auditor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[features]
+# In-process fake broker used by the unit tests of brokr-core. Not part of the shipped binary.
+fake-broker = ["dep:rcgen", "dep:time"]
+
+[dependencies]
+tokio.workspace = true
+rustls.workspace = true
+tokio-rustls.workspace = true
+rustls-pki-types.workspace = true
+webpki-roots.workspace = true
+thiserror.workspace = true
+rcgen = { workspace = true, optional = true }
+time = { workspace = true, optional = true }
+
+[dev-dependencies]
+rcgen.workspace = true
