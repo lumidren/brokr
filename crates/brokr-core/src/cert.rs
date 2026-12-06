@@ -141,3 +141,4 @@ mod tests {
     }
 
     #[test]
+    fn b64() {
