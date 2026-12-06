@@ -148,3 +148,4 @@ impl<'a> P<'a> {
                     Some(o) => out.push(o),
                     None => break,
                 },
+                b'\n' => break,
