@@ -35,3 +35,4 @@ One binary. Around ten seconds. No Docker, no Python, no agent.
 ## 🩸 Born from real bugs
 
 These aren't hypotheticals. Each of these bit [IronMesh](https://github.com/lumidren/IronMesh-IoT-security-framework),
+my EMQX-based IoT platform, or brokr's own lab, and each one is now a rule.
