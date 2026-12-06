@@ -433,3 +433,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             client_id.clone(),
                             Session { user: c.username.clone(), proto, tx: tx.clone(), subs: Vec::new(), conn_id },
                         );
+                    }
