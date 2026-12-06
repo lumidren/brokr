@@ -95,3 +95,4 @@ pub fn base64(data: &[u8]) -> String {
     out
 }
 
+/// PEM-encode a chain of DER certificates.
