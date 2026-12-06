@@ -37,3 +37,4 @@ impl Check for PlaintextListener {
     }
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
+        let t = &ctx.cfg.target;
