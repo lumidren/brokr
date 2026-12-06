@@ -871,3 +871,4 @@ mod tests {
 
     #[test]
     fn v5_acks_and_disconnect() {
+        roundtrip(Packet::PubAck(Ack::new(9, 0x87)), Protocol::V5);
