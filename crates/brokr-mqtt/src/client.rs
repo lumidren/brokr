@@ -409,3 +409,4 @@ impl Client {
                 Err(_) => return self.closed.clone().or(Some(None)),
             }
         }
+    }
