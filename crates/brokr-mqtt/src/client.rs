@@ -229,3 +229,4 @@ impl Client {
                 self.buf.drain(..used);
                 match &p {
                     Packet::Publish(pb) if pb.qos == 1 => {
+                        if let Some(id) = pb.packet_id {
