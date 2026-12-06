@@ -64,3 +64,4 @@ def main(src, dst):
     height = TOP + LINE * (len(out) + 1) + 18
     total = TYPE_S + 0.6 + STEP_S * len(out) + HOLD_S
 
+    def pct(t):
