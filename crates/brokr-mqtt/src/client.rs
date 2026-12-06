@@ -334,3 +334,4 @@ impl Client {
         qos: u8,
         retain: bool,
         wait: Duration,
+    ) -> PublishOutcome {
