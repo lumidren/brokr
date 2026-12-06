@@ -78,3 +78,4 @@ async fn open_broker_trips_every_check() {
 #[tokio::test]
 async fn hardened_broker_is_clean() {
     let b = FakeBroker::start(hardened()).await;
+    let mut c = active(config(b.port(), false));
