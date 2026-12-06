@@ -100,3 +100,4 @@ impl std::fmt::Debug for Identity {
             .field("username", &self.username)
             .field("password", &self.password.as_ref().map(|_| "<redacted>"))
             .field("client_id", &self.client_id)
+            .finish()
