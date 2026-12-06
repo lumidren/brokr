@@ -366,3 +366,4 @@ body = """{"cert": "${cert_pem}"}"""
 
     #[test]
     fn empty_array_and_override() {
+        let d = parse("authentication = []\na { b = 1 }\na.b = 2\n");
