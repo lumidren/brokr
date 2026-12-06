@@ -105,3 +105,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
         "message": { "text": text },
         "locations": [{
             "physicalLocation": {
+                "artifactLocation": { "uri": uri },
