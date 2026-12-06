@@ -99,3 +99,4 @@ impl Range {
             return format!("fixed in {e}");
         }
         if let Some(e) = &self.end_including {
+            return format!("affects up to {e}");
