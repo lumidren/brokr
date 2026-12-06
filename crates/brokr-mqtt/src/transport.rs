@@ -33,3 +33,4 @@ pub async fn tcp(host: &str, port: u16, wait: Duration) -> Result<TcpStream, Err
 pub enum CertProblem {
     Expired,
     NotYetValid,
+    NameMismatch,
