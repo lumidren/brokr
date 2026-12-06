@@ -36,3 +36,4 @@ pub enum CertProblem {
     NameMismatch,
     UnknownIssuer,
     Other(String),
+}
