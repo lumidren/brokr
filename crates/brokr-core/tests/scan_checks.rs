@@ -133,3 +133,4 @@ async fn password_never_sent_in_cleartext_without_insecure() {
     }
 }
 
+#[tokio::test]
