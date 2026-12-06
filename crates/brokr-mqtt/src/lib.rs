@@ -13,3 +13,4 @@ pub mod transport;
 pub mod ws;
 
 pub use client::{Client, ConnectOptions, ConnectOutcome, PublishOutcome, SubscribeOutcome};
+pub use codec::{Packet, Protocol};
