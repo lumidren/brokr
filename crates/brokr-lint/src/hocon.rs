@@ -250,3 +250,4 @@ impl<'a> P<'a> {
                     self.object(&path, doc, depth + 1);
                 }
                 _ => {
+                    // `key` alone on a line: skip to end of line.
