@@ -3,3 +3,4 @@
 
     python3 lab/seed.py --port 11883 --topic config/alice --payload '{"interval": 30}'
     python3 lab/seed.py --port 48883 --tls --ca certs/ca.pem --cert certs/seeder.pem \
+        --key certs/seeder.key --user seeder --password-env LAB_PW_SEEDER --topic config/alice ...
