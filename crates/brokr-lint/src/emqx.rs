@@ -194,3 +194,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     }
 
     // BRK-LINT-007: ${cert_pem} in an HTTP body template.
+    for (k, (v, line)) in &doc.entries {
