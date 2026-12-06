@@ -18,3 +18,4 @@ pub enum Format {
 
 impl Format {
     pub fn parse(s: &str) -> Option<Format> {
+        match s.to_ascii_lowercase().as_str() {
