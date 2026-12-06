@@ -232,3 +232,4 @@ pub trait Check: Send + Sync {
     fn requires_active(&self) -> bool {
         crate::catalog::get(self.id()).map(|c| c.active).unwrap_or(true)
     }
+
