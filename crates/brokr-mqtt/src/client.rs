@@ -116,3 +116,4 @@ pub enum PublishOutcome {
 }
 
 impl PublishOutcome {
+    pub fn describe(&self, proto: Protocol) -> String {
