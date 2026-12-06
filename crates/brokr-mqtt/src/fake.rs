@@ -81,3 +81,4 @@ impl Default for FakeConfig {
     fn default() -> Self {
         Self {
             allow_anonymous: true,
+            users: Vec::new(),
