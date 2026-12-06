@@ -236,3 +236,4 @@ flowchart LR
 ```
 
 - **Its own MQTT codec, on purpose.** Client libraries hide exactly what an auditor needs: v5
+  reason codes, CONNACK properties, and the DISCONNECT that ended a session (`0x8E session taken
