@@ -13,3 +13,4 @@ pub struct SecretHit {
     pub severity: Severity,
     pub redacted: String,
 }
+
