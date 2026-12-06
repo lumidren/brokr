@@ -46,3 +46,4 @@ impl Kind {
         }
     }
 
+    /// Lint rules that can fire for this kind of input.
