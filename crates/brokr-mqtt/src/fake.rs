@@ -302,3 +302,4 @@ pub fn filter_covered(pattern: &str, filter: &str) -> bool {
     let f: Vec<&str> = filter.split('/').collect();
     for (i, part) in p.iter().enumerate() {
         match *part {
+            "#" => return !(i == 0 && filter.starts_with('$')),
