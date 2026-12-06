@@ -145,3 +145,4 @@ pub struct ScanConfig {
     pub insecure: bool,
     pub timeout: Duration,
     pub listen: Duration,
+    pub max_connections: usize,
