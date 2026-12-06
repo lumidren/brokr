@@ -72,3 +72,4 @@ def main():
         ctx = ssl.create_default_context(cafile=a.ca)
         if a.cert:
             ctx.load_cert_chain(a.cert, a.key)
+        sock = ctx.wrap_socket(sock, server_hostname=a.server_name)
