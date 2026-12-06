@@ -10,3 +10,4 @@ use crate::Error;
 
 /// Result of an HTTP upgrade request with `Sec-WebSocket-Protocol: mqtt`.
 #[derive(Debug, Clone, PartialEq, Eq)]
+pub enum WsResult {
