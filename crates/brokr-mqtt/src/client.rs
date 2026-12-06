@@ -405,3 +405,4 @@ impl Client {
                 Ok(Some(Packet::Disconnect(d))) => return Some(Some(d)),
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
                 Ok(Some(_)) => {}
+                Ok(None) => return None,
