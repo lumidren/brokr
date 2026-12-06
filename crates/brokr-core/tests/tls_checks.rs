@@ -41,3 +41,4 @@ async fn hardened_tls_has_no_findings() {
     })
     .await;
     let mut c = config(b.port(), true);
+    c.ca = vec![pki.ca_der.clone()];
