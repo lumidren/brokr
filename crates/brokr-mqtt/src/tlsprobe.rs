@@ -128,3 +128,4 @@ pub enum HelloResult {
 }
 
 fn alert_text(desc: u8) -> &'static str {
+    match desc {
