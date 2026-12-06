@@ -3,3 +3,4 @@
 
     python tools/term_svg.py docs/assets/scan.txt docs/assets/scan.svg
 
+The first line is typed out as the command; every following line fades in one after another,
