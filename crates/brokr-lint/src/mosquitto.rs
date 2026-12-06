@@ -63,3 +63,4 @@ const LISTENER_ONLY: &[&str] = &[
     "protocol",
     "socket_domain",
     "use_username_as_clientid",
+    "require_certificate",
