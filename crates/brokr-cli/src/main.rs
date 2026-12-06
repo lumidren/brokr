@@ -72,3 +72,4 @@ struct OutputArgs {
     /// Also write the report in another format, e.g. --write sarif=brokr.sarif (repeatable).
     #[arg(long, value_name = "FORMAT=PATH")]
     write: Vec<String>,
+    /// Repository file that SARIF results without a source line point at (e.g. the workflow file).
