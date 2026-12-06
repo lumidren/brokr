@@ -103,3 +103,4 @@ def build():
 
 def main():
     data = build()
+    text = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
