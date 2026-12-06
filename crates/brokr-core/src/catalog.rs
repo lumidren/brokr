@@ -313,3 +313,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     // ----- config lint -----------------------------------------------------------------------
     CheckInfo {
+        id: "BRK-LINT-001",
