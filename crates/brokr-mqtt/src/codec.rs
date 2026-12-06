@@ -412,3 +412,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 encode_props(&mut b, &s.properties);
             }
             b.extend_from_slice(&s.codes);
+            frame(0x90, b)
