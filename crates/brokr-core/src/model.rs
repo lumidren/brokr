@@ -70,3 +70,4 @@ impl Finding {
             title: info.title.to_string(),
             severity: info.severity,
             evidence: Vec::new(),
+            remediation: info.fix.to_string(),
