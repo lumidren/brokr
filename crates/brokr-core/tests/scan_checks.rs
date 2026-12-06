@@ -186,3 +186,33 @@ async fn secrets_only_from_retained_messages() {
     let r = scan(config(b.port(), false), &["BRK-CFG-003"]).await;
     assert!(r.passed.contains(&"BRK-CFG-003".to_string()));
 }
+
+#[tokio::test]
+async fn silently_rewritten_client_ids_count_as_bound() {
+    // EMQX with `peer_cert_as_clientid` accepts any requested id and replaces it, without an
+    // Assigned Client Identifier in the CONNACK.
+    let cfg = FakeConfig {
+        allow_anonymous: false,
+        users: vec![("alice".into(), "pw-a".into()), ("bob".into(), "pw-b".into())],
+        client_id_from_username: true,
+        ..FakeConfig::default()
+    };
+    let b = FakeBroker::start(cfg).await;
+    let mut c = config(b.port(), false);
+    c.authorized = true;
+    c.insecure = true;
+    c.identity = Some(ident("alice", "pw-a", "alice"));
+    c.identity2 = Some(ident("bob", "pw-b", "bob"));
+    let r = scan(c, &["BRK-AUTH-002", "BRK-AUTH-003"]).await;
+    assert!(r.findings.is_empty(), "{:#?}", r.findings);
+    assert!(r.notes.iter().any(|n| n.contains("rewritten to identity 1's own id")), "{:?}", r.notes);
+}
+
+#[tokio::test]
+async fn sys_grant_without_messages_is_low() {
+    let b = FakeBroker::start(FakeConfig::default()).await;
+    let r = scan(config(b.port(), false), &["BRK-ACL-002"]).await;
+    let f = finding(&r, "BRK-ACL-002");
+    assert_eq!(f.severity, Severity::Low);
+    assert!(f.evidence[1].starts_with("no $SYS message arrived"));
+}
