@@ -32,3 +32,4 @@ pub struct ConnectOptions {
     pub properties: Properties,
 }
 
+impl ConnectOptions {
