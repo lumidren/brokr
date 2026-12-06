@@ -125,3 +125,4 @@ struct ScanArgs {
     /// Identity 2's password (prefer --password2-env).
     #[arg(long)]
     password2: Option<String>,
+    /// Client id of identity 2 (required for the takeover test).
