@@ -170,3 +170,4 @@ impl Ack {
         Self { packet_id, reason, properties: Properties::new() }
     }
 }
+
