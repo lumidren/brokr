@@ -60,3 +60,4 @@ async fn open_broker_trips_every_check() {
     assert_eq!(secret.severity, Severity::High);
     let text = format!("{:?}", secret.evidence);
     assert!(text.contains("Hunt... (16 chars)"), "{text}");
+    assert!(!text.contains("Hunter2-Factory"), "secret leaked: {text}");
