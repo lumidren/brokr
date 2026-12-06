@@ -97,3 +97,4 @@ def main(src, dst):
 </svg>
 """
     with open(dst, "w", encoding="utf-8", newline="\n") as f:
+        f.write(svg)
