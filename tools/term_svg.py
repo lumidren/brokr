@@ -82,3 +82,4 @@ def main(src, dst):
             f".l{i}{{opacity:0;animation:l{i} {total:.2f}s linear infinite}}"
         )
         y = TOP + LINE * (i + 1) + 4
+        tsp, _ = spans(line)
