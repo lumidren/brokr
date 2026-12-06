@@ -122,3 +122,4 @@ scan() {
       echo '```text'
       cat "$OUT/$name.txt"
       echo '```'
+      echo "</details>"
