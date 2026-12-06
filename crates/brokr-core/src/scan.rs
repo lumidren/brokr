@@ -186,3 +186,4 @@ impl ScanConfig {
             max_connections: MAX_CONNECTIONS,
             connect_interval: Duration::from_millis(250),
             only: Vec::new(),
+            skip: Vec::new(),
