@@ -222,3 +222,4 @@ impl Check for RetainedWrite {
         let mut out = vec![];
         if verdict == Some(true) {
             // 4. Clean up: restore the original retained value, or clear ours.
+            if c.closed.is_some() {
