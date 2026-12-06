@@ -225,3 +225,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Publish into another client's namespace",
         severity: High,
         category: Authorization,
+        active: true,
