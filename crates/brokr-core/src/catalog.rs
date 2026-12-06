@@ -432,3 +432,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-LINT-010",
         title: "EMQX default secret in config",
+        severity: High,
