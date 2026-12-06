@@ -161,3 +161,4 @@ mod tests {
 
     #[test]
     fn detects_versions() {
+        assert_eq!(detect("$SYS/broker/version", b"mosquitto version 2.0.15"), Some(("mosquitto", "2.0.15".into())));
