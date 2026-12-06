@@ -3,3 +3,4 @@
 
 use std::net::IpAddr;
 
+use x509_parser::extensions::GeneralName;
