@@ -98,3 +98,4 @@ impl std::fmt::Debug for Identity {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         f.debug_struct("Identity")
             .field("username", &self.username)
+            .field("password", &self.password.as_ref().map(|_| "<redacted>"))
