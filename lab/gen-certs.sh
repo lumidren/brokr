@@ -32,3 +32,4 @@ for user in alice bob seeder; do
   leaf "$user" "$user" clientAuth
 done
 
+openssl req -x509 -newkey rsa:2048 -nodes -sha256 -days 90 \
