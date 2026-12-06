@@ -45,3 +45,4 @@ impl Check for MaxPacketSize {
         c.disconnect().await;
         let adv = match (p, advertised) {
             (Protocol::V5, Some(m)) => format!("CONNACK Maximum Packet Size = {m} bytes"),
+            (Protocol::V5, None) => "CONNACK advertised no Maximum Packet Size (unlimited)".into(),
