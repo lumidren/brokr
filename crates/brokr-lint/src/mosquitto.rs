@@ -111,3 +111,4 @@ pub fn parse(text: &str) -> Conf {
             });
             continue;
         }
+        if key == "port" {
