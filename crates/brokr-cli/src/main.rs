@@ -466,3 +466,4 @@ fn docs(a: DocsArgs) -> ExitCode {
                 stale.push(path.display().to_string());
             }
             continue;
+        }
