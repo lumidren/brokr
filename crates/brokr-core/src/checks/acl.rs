@@ -217,3 +217,4 @@ impl Check for RetainedWrite {
                 } else if verdict.is_none() {
                     verdict = Some(false);
                 }
+            }
