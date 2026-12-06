@@ -294,3 +294,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     let mut c = ScanConfig::new(target);
     c.protocol = match a.protocol.as_str() {
         "5" | "5.0" | "v5" => Protocol::V5,
+        "3.1.1" | "311" | "4" | "v3" => Protocol::V311,
