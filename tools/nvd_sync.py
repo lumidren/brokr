@@ -90,3 +90,4 @@ def build():
                 "severity": sev,
                 "summary": " ".join(desc.split())[:300],
                 "affected": rs,
+                "source": f"https://nvd.nist.gov/vuln/detail/{cve['id']}",
