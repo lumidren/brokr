@@ -21,3 +21,4 @@ pub struct EnvVar {
 }
 
 fn assign_re() -> &'static Regex {
+    static R: OnceLock<Regex> = OnceLock::new();
