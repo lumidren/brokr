@@ -77,3 +77,4 @@ pub fn segments_match(pattern: &str, path: &str) -> bool {
 }
 
 struct P<'a> {
+    s: &'a [u8],
