@@ -81,3 +81,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
 
  MEDIUM   BRK-AUTH-002  Client id not bound to identity
           - identity 1 (user "alice") connected with the unrelated client id "brokr-foreign-abff57c108"
+          - CONNACK 0x00 (accepted)
