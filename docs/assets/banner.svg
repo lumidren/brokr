@@ -48,3 +48,4 @@
     <text x="890" y="181" class="mono side">connections, hard cap</text><text x="1146" y="181" text-anchor="end" class="mono val">≤ 20</text>
     <text x="890" y="208" class="mono side">passwords guessed</text><text x="1146" y="208" text-anchor="end" class="mono val bad">never</text>
   </g>
+</svg>
