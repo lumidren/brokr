@@ -239,3 +239,4 @@ impl Check for ServerCert {
             let days = (leaf.not_after - now) / 86_400;
             out.push((Severity::Medium, format!("expires in {days} days ({})", cert::format_unix(leaf.not_after))));
         }
+        if leaf.not_before > now {
