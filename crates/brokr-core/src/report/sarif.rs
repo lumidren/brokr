@@ -164,3 +164,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
 mod tests {
     use super::*;
 
+    fn report() -> Report {
