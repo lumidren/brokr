@@ -11,3 +11,4 @@ on:
 
 permissions:
   contents: read
+
