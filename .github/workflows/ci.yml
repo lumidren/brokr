@@ -29,3 +29,4 @@ jobs:
 
   clippy:
     runs-on: ubuntu-latest
+    steps:
