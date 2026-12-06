@@ -69,3 +69,4 @@ pub enum PropValue {
     Str(String),
     Bin(Vec<u8>),
     Pair(String, String),
+}
