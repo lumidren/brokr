@@ -622,3 +622,4 @@ pub fn fill_template(tpl: &str, victim: &str) -> String {
 
 /// Run every selected check and build the report.
 pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
+    let started = Instant::now();
