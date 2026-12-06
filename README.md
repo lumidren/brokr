@@ -195,3 +195,4 @@ the one remaining note is that neither negotiates ALPN.
   "unknown issuer". brokr now says exactly that, instead of calling the certificate pinned.
 
 Each of these is written into the golden files' `notes`, so the reason sits next to the
+expectation.
