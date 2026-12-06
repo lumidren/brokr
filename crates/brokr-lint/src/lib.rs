@@ -119,3 +119,4 @@ fn resolve(conf: &Path, referenced: &str) -> Option<PathBuf> {
         return Some(p);
     }
     let dir = conf.parent()?;
+    let rel = dir.join(&p);
