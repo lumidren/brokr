@@ -10,3 +10,4 @@ week.
 
 brokr is for brokers you own or have written permission to test. Passive checks connect, subscribe
 and read; active checks (`--i-am-authorized`) publish one probe message, send one oversize packet
+and briefly take over a session of your second test identity. See the README sections "Safety
