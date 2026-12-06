@@ -105,3 +105,4 @@ def main():
     data = build()
     text = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
     if "--check" in sys.argv:
+        with open("crates/brokr-core/data/cves.json", encoding="utf-8") as f:
