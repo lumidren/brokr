@@ -313,3 +313,4 @@ pub fn parse(text: &str) -> Doc {
     let mut p = P { s: text.as_bytes(), i: 0, line: 1 };
     p.object("", &mut doc, 0);
     doc
+}
