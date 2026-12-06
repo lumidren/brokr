@@ -140,3 +140,4 @@ pub struct ConnAck {
     pub properties: Properties,
 }
 
+impl ConnAck {
