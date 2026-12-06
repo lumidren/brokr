@@ -59,3 +59,4 @@ struct OutputArgs {
     sarif: bool,
     /// Shorthand for --format markdown.
     #[arg(long)]
+    markdown: bool,
