@@ -273,3 +273,4 @@ mod tests {
     }
 
     #[test]
+    fn unknown_file_is_a_tool_error() {
