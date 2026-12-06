@@ -445,3 +445,4 @@ pub static CATALOG: &[CheckInfo] = &[
 ];
 
 pub fn get(id: &str) -> Option<&'static CheckInfo> {
+    CATALOG.iter().find(|c| c.id == id)
