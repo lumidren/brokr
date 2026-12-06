@@ -168,3 +168,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     // BRK-LINT-009: authorization.no_match.
     match doc.str("authorization.no_match") {
         Some((v, line)) if v.trim_matches('"') == "allow" => {
+            out.push(at(Finding::new("BRK-LINT-009").evidence("authorization.no_match = allow"), line))
