@@ -56,3 +56,4 @@ def spans(line):
     return html.escape(line), len(line)
 
 
+def main(src, dst):
