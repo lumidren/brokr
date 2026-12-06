@@ -131,3 +131,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     // BRK-LINT-005: old TLS versions or @SECLEVEL=0.
     for (k, (v, line)) in doc.matching("listeners.*.*.ssl_options.versions") {
         if let Value::List(vs) = v {
+            let old: Vec<&String> = vs.iter().filter(|x| matches!(x.trim_matches('"'), "tlsv1" | "tlsv1.1")).collect();
