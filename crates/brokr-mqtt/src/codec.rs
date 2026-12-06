@@ -515,3 +515,4 @@ impl<'a> Reader<'a> {
             if b & 0x80 == 0 {
                 return Ok(value);
             }
+            mult *= 128;
