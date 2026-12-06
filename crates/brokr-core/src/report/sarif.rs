@@ -36,3 +36,4 @@ fn pascal(title: &str) -> String {
     title
         .split(|c: char| !c.is_ascii_alphanumeric())
         .filter(|w| !w.is_empty())
+        .map(|w| {
