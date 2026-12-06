@@ -7,3 +7,4 @@ const NOTICE: &str =
 
 fn marker() -> Option<PathBuf> {
     let base = std::env::var_os("BROKR_CONFIG_DIR")
+        .map(PathBuf::from)
