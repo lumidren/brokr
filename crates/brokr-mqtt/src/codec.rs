@@ -835,3 +835,4 @@ mod tests {
         });
         roundtrip(p.clone(), Protocol::V5);
         if let Packet::ConnAck(c) = p {
+            assert_eq!(c.properties.num(prop::MAXIMUM_PACKET_SIZE), Some(1024));
