@@ -277,3 +277,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "QoS above policy accepted",
         severity: Info,
         category: Hygiene,
+        active: false,
