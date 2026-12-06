@@ -217,3 +217,4 @@ impl<'a> P<'a> {
             self.skip_ws(true);
             match self.peek() {
                 None => return,
+                Some(b'}') => {
