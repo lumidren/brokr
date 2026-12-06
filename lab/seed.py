@@ -47,3 +47,4 @@ def read_packet(sock):
         chunk = sock.recv(length - len(body))
         if not chunk:
             raise ConnectionError("closed")
+        body += chunk
