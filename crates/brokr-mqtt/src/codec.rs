@@ -121,3 +121,4 @@ pub struct Will {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Connect {
