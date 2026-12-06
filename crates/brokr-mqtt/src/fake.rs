@@ -112,3 +112,4 @@ enum Out {
 
 struct State {
     cfg: FakeConfig,
+    sessions: Mutex<HashMap<String, Session>>,
