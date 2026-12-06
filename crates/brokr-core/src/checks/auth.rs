@@ -21,3 +21,4 @@ impl Check for Anonymous {
         let anon = ctx.anon().await?;
         match &anon.connect {
             Some(c @ ConnectSummary::Accepted(_)) => Ok(vec![Finding::new(self.id()).evidence(format!(
+                "CONNECT with no user name, no password{}: {}",
