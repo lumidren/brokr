@@ -27,3 +27,4 @@ fn assign_re() -> &'static Regex {
         Regex::new(r#"^\s*(?:-\s*)?(?:export\s+)?(?:name:\s*)?["']?(EMQX_[^\s"'=:]+)["']?\s*(?:[:=]\s*(.*))?$"#)
             .expect("regex")
     })
+}
