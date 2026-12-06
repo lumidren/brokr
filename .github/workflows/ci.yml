@@ -144,3 +144,4 @@ jobs:
             lab/out/*.sarif
             lab/out/*.md
             lab/out/*.txt
+          if-no-files-found: ignore
