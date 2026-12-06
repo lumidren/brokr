@@ -37,3 +37,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
             }
         }
     }
+    Some(LeafInfo {
