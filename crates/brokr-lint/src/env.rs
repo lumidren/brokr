@@ -36,3 +36,4 @@ fn value_re() -> &'static Regex {
 
 fn unquote(v: &str) -> String {
     let v = v.trim();
+    let v = v.strip_suffix(',').unwrap_or(v).trim();
