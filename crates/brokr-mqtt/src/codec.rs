@@ -650,3 +650,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             })
         }
         4 => Packet::PubAck(decode_ack(&mut r, proto)?),
+        5 => Packet::PubRec(decode_ack(&mut r, proto)?),
