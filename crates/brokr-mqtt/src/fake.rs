@@ -556,3 +556,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         }
                     }
                     match (p.qos, p.packet_id) {
+                        (1, Some(id)) => send(&tx, Packet::PubAck(Ack::new(id, reason))),
