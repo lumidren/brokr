@@ -260,3 +260,4 @@ fn server_hello(version: u16, cipher: u16) -> Vec<u8> {
     let mut body = version.to_be_bytes().to_vec();
     body.extend_from_slice(&[7u8; 32]);
     body.push(0);
+    body.extend_from_slice(&cipher.to_be_bytes());
