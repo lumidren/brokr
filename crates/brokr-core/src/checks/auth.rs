@@ -145,3 +145,4 @@ impl Check for Takeover {
                             ))
                             .evidence(format!("identity 2's session ended: {how}")),
                     );
+                }
