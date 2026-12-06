@@ -53,3 +53,4 @@ impl Doc {
         self.entries.keys().any(|k| k == prefix || k.starts_with(&p))
     }
 
+    pub fn set(&mut self, path: &str, v: Value, line: usize) {
