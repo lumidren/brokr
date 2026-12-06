@@ -278,3 +278,4 @@ pub async fn probe(
             Ok(Err(e)) => return Ok(HelloResult::Rejected(format!("connection error: {e}"))),
         }
     }
+}
