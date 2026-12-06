@@ -706,3 +706,4 @@ mod tests {
         assert!(filter_covered("devices/u1/#", "devices/u1/x/#"));
         assert!(!filter_covered("devices/u1/#", "#"));
         assert!(!filter_covered("devices/+/state", "devices/#"));
+        assert!(filter_covered("#", "a/#"));
