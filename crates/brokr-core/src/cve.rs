@@ -16,3 +16,4 @@ pub struct Range {
     pub start_including: Option<String>,
     #[serde(rename = "versionStartExcluding")]
     pub start_excluding: Option<String>,
+    #[serde(rename = "versionEndIncluding")]
