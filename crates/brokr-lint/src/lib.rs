@@ -103,3 +103,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
         return Some(Kind::Mosquitto);
     }
     if text.contains('{') && (text.contains('=') || text.contains(':')) {
+        return Some(Kind::Emqx);
