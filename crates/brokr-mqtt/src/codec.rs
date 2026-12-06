@@ -7,3 +7,4 @@
 use crate::Error;
 
 /// Protocol level carried in CONNECT.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
