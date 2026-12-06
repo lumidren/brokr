@@ -216,3 +216,4 @@ struct LintArgs {
 #[derive(Args)]
 struct DocsArgs {
     /// Output directory.
+    #[arg(long, default_value = "docs")]
