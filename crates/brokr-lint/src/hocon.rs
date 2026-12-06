@@ -131,3 +131,4 @@ impl<'a> P<'a> {
             self.i += 3;
             let start = self.i;
             while self.i < self.s.len() && !self.starts("\"\"\"") {
+                self.bump();
