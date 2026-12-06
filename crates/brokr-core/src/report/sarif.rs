@@ -63,3 +63,4 @@ fn rule(c: &CheckInfo) -> Value {
         refs.join("\n")
     );
     json!({
+        "id": c.id,
