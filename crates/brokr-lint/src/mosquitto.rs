@@ -91,3 +91,4 @@ pub fn parse(text: &str) -> Conf {
     if let Some((_, line)) = stray.first() {
         c.listeners.push(Listener { port: "1883".into(), bind: None, line: *line, opts: Vec::new(), implicit: true });
     }
+    for (i, raw) in text.lines().enumerate() {
