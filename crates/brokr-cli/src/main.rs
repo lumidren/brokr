@@ -142,3 +142,4 @@ struct ScanArgs {
     #[arg(long)]
     victim: Option<String>,
     /// A concrete topic identity 1 may read but must not write (retained-write test).
+    #[arg(long)]
