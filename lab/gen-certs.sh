@@ -30,3 +30,4 @@ leaf() {
 leaf server localhost serverAuth "DNS:localhost,IP:127.0.0.1"
 for user in alice bob seeder; do
   leaf "$user" "$user" clientAuth
+done
