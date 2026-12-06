@@ -33,3 +33,4 @@ impl Conf {
     }
 
     pub fn all(&self, k: &str) -> Vec<(&str, usize)> {
+        let all = self.global.iter().chain(self.listeners.iter().flat_map(|l| l.opts.iter()));
