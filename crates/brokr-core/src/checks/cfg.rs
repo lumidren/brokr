@@ -39,3 +39,4 @@ impl Check for MaxPacketSize {
             PublishOutcome::Disconnected(_) => false,
             PublishOutcome::Timeout | PublishOutcome::Sent => {
                 // No PUBACK: if the connection is still alive the broker swallowed the packet.
+                c.closed.is_none() && c.ping(ctx.cfg.timeout).await
