@@ -171,3 +171,4 @@ and CI fails if they drift.
 Every push spins up **five real brokers** in GitHub Actions: deliberately broken Mosquitto and EMQX,
 hardened Mosquitto and EMQX, and HiveMQ CE out of the box. It seeds users, ACLs and a Wi-Fi password
 in a retained message, scans all five with the same flags, and **fails the build** unless every
+broker reports exactly the finding ids in [`lab/golden/`](lab/golden) and the hardened ones report
