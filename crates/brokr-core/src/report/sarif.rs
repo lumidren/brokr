@@ -170,3 +170,4 @@ mod tests {
         r.findings.push(Finding::new("BRK-LINT-001").evidence("allow_anonymous true").at("conf/mosquitto.conf", 3));
         r
     }
+
