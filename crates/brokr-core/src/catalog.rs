@@ -364,3 +364,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Use TLS listeners only.",
         references: &[CWE319],
     },
+    CheckInfo {
