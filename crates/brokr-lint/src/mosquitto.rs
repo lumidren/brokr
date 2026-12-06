@@ -312,3 +312,4 @@ mod tests {
             vec!["BRK-LINT-001", "BRK-LINT-002", "BRK-LINT-003", "BRK-LINT-004", "BRK-LINT-005", "BRK-LINT-008"]
         );
         let plain: Vec<_> = f.iter().filter(|x| x.id == "BRK-LINT-004").collect();
+        assert_eq!(plain.len(), 2, "1883 and 8083");
