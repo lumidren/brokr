@@ -24,3 +24,4 @@ pub fn catalog_markdown() -> String {
     o
 }
 
+/// Hardening guide for one broker, generated from the remediation texts.
