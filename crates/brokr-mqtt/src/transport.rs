@@ -112,3 +112,4 @@ impl ServerCertVerifier for RecordingVerifier {
     ) -> Result<ServerCertVerified, rustls::Error> {
         // WebPKI stops at the first error; brokr-core re-checks validity dates and names on the
         // parsed leaf so that, for example, an expired certificate for the wrong host reports both.
+        let mut problems = Vec::new();
