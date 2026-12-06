@@ -90,3 +90,4 @@ impl Finding {
         self.location = Some(Location { file: file.to_string(), line });
         self
     }
+
