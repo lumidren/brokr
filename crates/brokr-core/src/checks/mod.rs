@@ -16,3 +16,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
         Box::new(tls::MtlsOff),
         Box::new(tls::ServerCert),
         Box::new(tls::Alpn),
+        Box::new(auth::Anonymous),
