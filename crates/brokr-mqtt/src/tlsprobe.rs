@@ -264,3 +264,4 @@ pub async fn probe(
         let now = Instant::now();
         if now >= deadline {
             return Ok(HelloResult::Rejected("no answer before timeout".into()));
+        }
