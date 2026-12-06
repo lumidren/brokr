@@ -240,3 +240,4 @@ fn main() -> ExitCode {
             return ExitCode::from(2);
         }
     };
+    match cli.cmd {
