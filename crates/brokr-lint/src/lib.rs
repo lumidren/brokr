@@ -29,3 +29,4 @@ impl Kind {
         match s.to_ascii_lowercase().as_str() {
             "mosquitto" => Some(Kind::Mosquitto),
             "mosquitto-acl" => Some(Kind::MosquittoAcl),
+            "emqx" => Some(Kind::Emqx),
