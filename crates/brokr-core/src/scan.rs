@@ -456,3 +456,4 @@ impl Ctx {
                             ConnectSummary::Closed(r) => Some(r.clone()),
                             _ => None,
                         }
+                    } else {
