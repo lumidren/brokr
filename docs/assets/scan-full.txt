@@ -65,3 +65,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
  HIGH     BRK-TLS-005  Server certificate problem
           - not valid for "localhost"; subjectAltName: [wrong.example]
           - self-signed and not trusted by the given CA / Mozilla roots
+          - the server certificate is a CA certificate (basicConstraints CA:TRUE) used as a leaf
