@@ -37,3 +37,4 @@ pub fn finding<'a>(r: &'a Report, id: &str) -> &'a brokr_core::Finding {
 
 pub fn skipped(r: &Report, id: &str) -> bool {
     r.skipped.iter().any(|s| s.id == id)
+}
