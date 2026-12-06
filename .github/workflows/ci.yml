@@ -109,3 +109,4 @@ jobs:
           version: source
           fail-on: none
           category: brokr-lab-lint
+      - name: check outputs
