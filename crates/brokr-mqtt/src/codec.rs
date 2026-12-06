@@ -596,3 +596,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
     let properties = if protocol.is_v5() { r.props()? } else { Properties::new() };
     let client_id = r.str()?;
     let will = if flags & 0x04 != 0 {
+        let wprops = if protocol.is_v5() { r.props()? } else { Properties::new() };
