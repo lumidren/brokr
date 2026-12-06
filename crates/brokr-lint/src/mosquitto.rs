@@ -344,3 +344,4 @@ mod tests {
         assert_eq!(f.len(), 2);
         assert!(f[0].evidence[0].contains("anonymous clients"));
         assert!(f[1].evidence[0].contains("every client"));
+        assert!(!is_acl("listener 1883\ntopic #"));
