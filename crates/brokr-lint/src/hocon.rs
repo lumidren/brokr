@@ -232,3 +232,4 @@ impl<'a> P<'a> {
             }
             let line = self.line;
             let Some(k) = self.key() else {
+                // Unparseable character: skip it to stay lenient.
