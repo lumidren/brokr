@@ -88,3 +88,4 @@ impl<'a> P<'a> {
     }
 
     fn bump(&mut self) -> Option<u8> {
+        let c = self.peek()?;
