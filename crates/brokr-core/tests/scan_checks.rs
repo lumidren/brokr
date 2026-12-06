@@ -174,3 +174,4 @@ async fn mqtt311_publish_checks_are_inconclusive_not_false_positives() {
     c.victim = Some("bob".into());
     let r = scan(c, &["BRK-ACL-003", "BRK-ACL-005"]).await;
     let s = r.skipped.iter().find(|s| s.id == "BRK-ACL-003").expect("ACL-003 skipped");
+    assert!(s.reason.contains("inconclusive"));
