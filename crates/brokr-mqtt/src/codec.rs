@@ -526,3 +526,4 @@ impl<'a> Reader<'a> {
         s
     }
 
+    fn props(&mut self) -> Result<Properties, Error> {
