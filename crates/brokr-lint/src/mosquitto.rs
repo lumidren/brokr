@@ -179,3 +179,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                         .at(file, req.map(|x| x.1).unwrap_or(l.line)),
                 );
             }
+        }
