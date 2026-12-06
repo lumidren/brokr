@@ -599,3 +599,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
                 return bad_id;
             }
         }
+    }
