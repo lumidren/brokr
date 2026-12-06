@@ -86,3 +86,4 @@ impl HandshakeInfo {
         self.problems.is_empty() && !self.chain.is_empty()
     }
 }
+
