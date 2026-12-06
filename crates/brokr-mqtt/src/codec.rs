@@ -778,3 +778,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
     }
 }
 
+#[cfg(test)]
