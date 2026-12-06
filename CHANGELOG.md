@@ -11,3 +11,4 @@ First release.
   `acl.conf` and `EMQX_*` environment overrides in `.env`, compose, Kubernetes and Helm files.
 - Output as a terminal table, JSON, SARIF 2.1.0 or Markdown; `--write FORMAT=PATH` for several at
   once; exit codes 0 / 1 (`--fail-on`) / 2.
+- Bundled NVD extract of Mosquitto and EMQX CVEs (`tools/nvd_sync.py`).
