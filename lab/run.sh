@@ -115,3 +115,4 @@ scan() {
     --write "table=$OUT/$name.txt" || true
   cat "$OUT/$name.txt"
   echo "::endgroup::"
+  if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
