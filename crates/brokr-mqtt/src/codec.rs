@@ -434,3 +434,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             }
             frame(0xB0, b)
         }
+        Packet::PingReq => vec![0xC0, 0],
