@@ -111,3 +111,4 @@ async fn passive_mode_never_writes() {
     let before = b.retained();
     let mut c = active(config(b.port(), false));
     c.authorized = false;
+    let r = scan(c, &[]).await;
