@@ -406,3 +406,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
     }
     if r.error.is_some() {
         return ExitCode::from(2);
+    }
