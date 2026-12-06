@@ -513,3 +513,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         &tx,
                         Packet::UnsubAck(SubAck { packet_id: u.packet_id, properties: Properties::new(), codes }),
                     );
+                }
