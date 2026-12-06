@@ -17,3 +17,4 @@ PAD_X = 18
 TOP = 46
 CHAR_W = 7.83  # monospace advance at 13 px
 TYPE_S = 2.2  # seconds to type the command
+STEP_S = 0.16  # seconds between output lines
