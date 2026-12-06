@@ -116,3 +116,4 @@ jobs:
           python3 - <<'PY'
           import json
           run = json.load(open("brokr.sarif"))["runs"][0]
+          n = len(run["results"])
