@@ -426,3 +426,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             frame(0xA2, b)
         }
         Packet::UnsubAck(s) => {
+            let mut b = Vec::new();
