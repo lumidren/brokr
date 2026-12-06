@@ -68,3 +68,4 @@ def main(src, dst):
         return f"{100 * t / total:.2f}%"
 
     css = [
+        "text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;"
