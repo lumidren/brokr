@@ -123,3 +123,4 @@ struct ScanArgs {
     #[arg(long, value_name = "VAR")]
     password2_env: Option<String>,
     /// Identity 2's password (prefer --password2-env).
+    #[arg(long)]
