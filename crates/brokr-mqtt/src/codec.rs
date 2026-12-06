@@ -759,3 +759,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x90 => "topic name invalid",
         0x91 => "packet identifier in use",
         0x93 => "receive maximum exceeded",
+        0x94 => "topic alias invalid",
