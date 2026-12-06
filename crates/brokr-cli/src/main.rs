@@ -69,3 +69,4 @@ struct OutputArgs {
     /// Disable ANSI colours (also honoured: NO_COLOR).
     #[arg(long)]
     no_color: bool,
+    /// Also write the report in another format, e.g. --write sarif=brokr.sarif (repeatable).
