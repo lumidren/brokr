@@ -244,3 +244,4 @@ fn main() -> ExitCode {
         Cmd::Scan(a) => rt.block_on(scan(*a)),
         Cmd::Checks(a) => checks(a),
         Cmd::Lint(a) => lint(a),
+        Cmd::Docs(a) => docs(a),
