@@ -441,3 +441,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`EMQX_NODE__COOKIE` and `EMQX_DASHBOARD__DEFAULT_PASSWORD` from a secret store.",
         hivemq: "Not applicable.",
         references: &[CWE798, CWE1188],
+    },
