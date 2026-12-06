@@ -196,3 +196,4 @@ impl Check for RetainedWrite {
             return Err(Skip("--read-only-topic must be a concrete topic without wildcards".into()));
         }
         let p = ctx.cfg.protocol;
+        let t = ctx.cfg.timeout;
