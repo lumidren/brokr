@@ -155,3 +155,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
 
     // BRK-LINT-008: max packet size above 1 MB.
     let sizes: Vec<(String, String, usize)> = doc
+        .matching("mqtt.max_packet_size")
