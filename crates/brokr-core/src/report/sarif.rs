@@ -44,3 +44,4 @@ fn pascal(title: &str) -> String {
 }
 
 fn rule(c: &CheckInfo) -> Value {
+    let mut props = json!({
