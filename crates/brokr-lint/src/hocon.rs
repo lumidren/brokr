@@ -288,3 +288,4 @@ impl<'a> P<'a> {
                             let v = self.scalar();
                             if v.is_empty() {
                                 self.bump();
+                            } else {
