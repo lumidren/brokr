@@ -154,3 +154,4 @@ pub struct Publish {
     pub topic: String,
     pub packet_id: Option<u16>,
     pub properties: Properties,
+    pub payload: Vec<u8>,
