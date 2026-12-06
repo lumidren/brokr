@@ -174,3 +174,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
         Kind::Env => env::lint(&env::collect(&text), &name),
     };
     Ok((kind, findings))
+}
