@@ -107,3 +107,4 @@ pub fn parse(text: &str) -> Conf {
                 bind: parts.next().map(str::to_string),
                 line: i + 1,
                 opts: Vec::new(),
+                implicit: false,
