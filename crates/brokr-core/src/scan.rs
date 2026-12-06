@@ -641,3 +641,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
         if !selected(c.id()) {
             continue;
         }
+        if c.requires_active() && !ctx.cfg.authorized {
