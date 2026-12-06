@@ -41,3 +41,4 @@ outputs:
   sarif:
     description: Path of the SARIF file.
     value: ${{ inputs.sarif }}
+
