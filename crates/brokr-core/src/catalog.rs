@@ -251,3 +251,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Retained write on a read-only topic",
         severity: High,
         category: Authorization,
+        active: true,
