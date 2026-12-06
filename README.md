@@ -244,3 +244,4 @@ flowchart LR
   refuses TLS 1.0/1.1 and broken suites, so those probes hand-build one ClientHello per question,
   read the ServerHello and hang up before any key exchange.
 - **Shared observations.** One anonymous probe answers four checks, and one read session answers
+  six. That's how a full 18-check scan fits in 15 connections.
