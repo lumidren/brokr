@@ -322,3 +322,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Turn anonymous access off and configure an authenticator.",
         mosquitto: "`allow_anonymous false` and a `password_file` or the dynamic security plugin.",
         emqx: "Add an `authentication` entry and keep `enable_authn = true` on every listener.",
+        hivemq: "Remove the allow-all extension.",
