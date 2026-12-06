@@ -632,3 +632,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             Packet::ConnAck(ConnAck { session_present, code, properties })
         }
         3 => {
+            let qos = (first >> 1) & 3;
