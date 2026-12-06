@@ -260,3 +260,4 @@ The authorized-use rules live in code, not in a disclaimer.
   oversize packet. No floods, no fuzzing.
 - **Never guesses credentials.** It uses only the credentials you pass, reads passwords from env
   vars, and refuses to send them over plaintext or unverified TLS without `--insecure`.
+- **Leaves no mess.** Probe topics are unique per scan, the original retained value is restored,
