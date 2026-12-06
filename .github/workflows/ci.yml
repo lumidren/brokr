@@ -125,3 +125,4 @@ jobs:
   # Hardened brokers must have zero high findings; every broker must match lab/golden/*.json.
   lab:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
