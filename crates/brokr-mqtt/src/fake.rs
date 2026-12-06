@@ -458,3 +458,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         let (effective, shared) = match filter.strip_prefix("$share/") {
                             Some(rest) => (rest.split_once('/').map(|x| x.1).unwrap_or("").to_string(), true),
                             None => (filter.clone(), false),
+                        };
