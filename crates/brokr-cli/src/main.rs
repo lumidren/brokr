@@ -67,3 +67,4 @@ struct OutputArgs {
     #[arg(long, default_value = "high")]
     fail_on: String,
     /// Disable ANSI colours (also honoured: NO_COLOR).
+    #[arg(long)]
