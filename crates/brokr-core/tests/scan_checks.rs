@@ -102,3 +102,4 @@ async fn hardened_broker_is_clean() {
     ] {
         assert!(r.passed.contains(&id.to_string()), "{id} did not pass: skipped {:?}", r.skipped);
     }
+    assert_eq!(b.retained().get("config/alice").map(Vec::as_slice), Some(&b"{\"interval\": 30}"[..]));
