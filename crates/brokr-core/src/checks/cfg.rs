@@ -135,3 +135,4 @@ impl Check for RetainedSecrets {
         let retained: Vec<_> = obs.messages.iter().filter(|m| m.retain).collect();
         let mut seen = BTreeSet::new();
         let mut evidence = Vec::new();
+        let mut sev = Severity::Info;
