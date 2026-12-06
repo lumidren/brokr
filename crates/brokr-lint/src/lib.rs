@@ -19,3 +19,4 @@ use brokr_core::{Finding, Report, Skipped};
 pub enum Kind {
     Mosquitto,
     MosquittoAcl,
+    Emqx,
