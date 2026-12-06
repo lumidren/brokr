@@ -53,3 +53,4 @@ async fn hardened_tls_has_no_findings() {
 #[tokio::test]
 async fn legacy_versions_and_weak_suites() {
     let (b, pki) = tls_broker(FakeConfig::default(), |t, _| {
+        t.legacy_versions = vec![tlsprobe::TLS11];
