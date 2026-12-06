@@ -9,3 +9,4 @@ use std::collections::BTreeMap;
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum Value {
+    Scalar(String),
