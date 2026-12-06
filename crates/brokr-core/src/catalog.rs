@@ -39,3 +39,4 @@ pub struct CheckInfo {
     pub fix: &'static str,
     pub mosquitto: &'static str,
     pub emqx: &'static str,
+    pub hivemq: &'static str,
