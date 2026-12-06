@@ -48,3 +48,4 @@ pub struct Location {
     pub line: usize,
 }
 
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
