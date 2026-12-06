@@ -31,3 +31,4 @@ fn security_severity(s: Severity) -> Option<&'static str> {
         Severity::Info => None,
     }
 }
+
