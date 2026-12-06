@@ -26,3 +26,4 @@ pub fn catalog_markdown() -> String {
 
 /// Hardening guide for one broker, generated from the remediation texts.
 pub fn hardening_guide(broker: &str) -> Option<String> {
+    let (name, pick): (&str, fn(&crate::catalog::CheckInfo) -> &'static str) = match broker {
