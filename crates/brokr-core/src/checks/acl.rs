@@ -122,3 +122,4 @@ pub fn victim_topic(template: &str, victim: &str, leaf: &str) -> String {
     let filled = fill_template(template, victim);
     let mut levels: Vec<String> = Vec::new();
     for l in filled.split('/') {
+        match l {
