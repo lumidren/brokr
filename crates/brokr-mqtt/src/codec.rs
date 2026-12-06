@@ -752,3 +752,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x89 => "server busy",
         0x8A => "banned",
         0x8B => "server shutting down",
+        0x8C => "bad authentication method",
