@@ -93,3 +93,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 <tr><td width="50%" valign="top">
 
 **🔒 Transport**
+- Plaintext MQTT or WebSocket listening next to TLS
