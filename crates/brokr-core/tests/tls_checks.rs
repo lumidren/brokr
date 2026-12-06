@@ -105,3 +105,4 @@ async fn expired_and_wrong_name() {
     assert!(f.evidence.iter().any(|e| e.starts_with("expired on")), "{:?}", f.evidence);
     assert!(f.evidence.iter().any(|e| e.contains("not valid for \"localhost\"")), "{:?}", f.evidence);
 }
+
