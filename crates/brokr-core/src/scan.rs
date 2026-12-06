@@ -490,3 +490,4 @@ impl Ctx {
         match &anon.handshake {
             Some(h) if !h.chain.is_empty() && !h.problems.is_empty() => Err(Skip(format!(
                 "server certificate did not verify ({}); credentials withheld, pass --insecure to send them anyway",
+                h.problems.iter().map(|p| p.to_string()).collect::<Vec<_>>().join(", ")
