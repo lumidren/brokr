@@ -19,3 +19,4 @@ inputs:
     description: "Extra brokr arguments, e.g. '--ca ca.pem --username ci-probe --password-env BROKR_PASSWORD'. Put secrets in env, never here."
     default: ""
   fail-on:
+    description: "Fail the job when a finding has at least this severity (info, low, medium, high, critical, none)."
