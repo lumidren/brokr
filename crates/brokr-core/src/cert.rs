@@ -18,3 +18,4 @@ pub struct LeafInfo {
     pub sha256: String,
 }
 
+pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
