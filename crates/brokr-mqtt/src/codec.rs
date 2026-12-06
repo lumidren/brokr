@@ -160,3 +160,4 @@ pub struct Publish {
 /// PUBACK, PUBREC, PUBREL and PUBCOMP share one layout.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Ack {
+    pub packet_id: u16,
