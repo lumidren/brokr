@@ -106,3 +106,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - One identity kicking another off its session
 
 </td><td width="50%" valign="top">
+
