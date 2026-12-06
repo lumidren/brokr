@@ -448,3 +448,4 @@ fn lint(a: LintArgs) -> ExitCode {
         Some((_, k)) => k,
         None => None,
     };
+    let report = brokr_lint::lint(&a.files, kind, a.env);
