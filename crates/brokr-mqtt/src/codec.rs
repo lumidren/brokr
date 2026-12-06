@@ -383,3 +383,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             if p.qos > 0 {
                 put_u16(&mut b, p.packet_id.unwrap_or(1));
             }
+            if proto.is_v5() {
