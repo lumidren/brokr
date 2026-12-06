@@ -54,3 +54,4 @@ def main(out, golden_dir):
             for f in r["findings"]:
                 if f["id"] in extra:
                     print(f"::warning title={b} {f['id']} evidence::{' | '.join(f['evidence'])[:900]}")
+        if "hardened" in b and high:
