@@ -8,3 +8,4 @@ First release.
   passive by default, active probes behind `--i-am-authorized`, at most 20 connections per scan,
   credentials withheld over plaintext or unverified TLS unless `--insecure`.
 - `brokr lint`: offline rules for `mosquitto.conf`, Mosquitto ACL files, `emqx.conf`, EMQX
+  `acl.conf` and `EMQX_*` environment overrides in `.env`, compose, Kubernetes and Helm files.
