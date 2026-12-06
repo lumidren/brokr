@@ -193,3 +193,4 @@ pub struct Unsubscribe {
     pub filters: Vec<String>,
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
