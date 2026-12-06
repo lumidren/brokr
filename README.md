@@ -55,3 +55,4 @@ $ brokr lint docker-compose.yml          # IronMesh, before the fix
 ## ⚡ Sixty seconds to your first finding
 
 ```sh
+# 1. grab the binary (Linux x64 shown; macOS, Windows and arm64 builds are on the release page)
