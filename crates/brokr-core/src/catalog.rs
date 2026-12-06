@@ -486,3 +486,4 @@ mod tests {
         assert!(id_matches("brk-acl-00?", "BRK-ACL-004"));
         assert!(!id_matches("BRK-TLS-*", "BRK-AUTH-001"));
     }
+}
