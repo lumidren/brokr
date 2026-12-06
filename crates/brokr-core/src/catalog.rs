@@ -470,3 +470,4 @@ mod tests {
     fn ids_unique_and_well_formed() {
         let mut ids: Vec<&str> = CATALOG.iter().map(|c| c.id).collect();
         ids.sort();
+        let n = ids.len();
