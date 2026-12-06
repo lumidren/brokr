@@ -219,3 +219,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     out
 }
 
+/// EMQX `acl.conf` (Erlang terms): rules that grant everything.
