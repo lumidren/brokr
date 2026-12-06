@@ -380,3 +380,4 @@ impl Ctx {
             ca: self.cfg.ca.clone(),
             client_chain,
             client_key,
+            server_name: self.cfg.server_name(),
