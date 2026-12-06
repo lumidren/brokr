@@ -239,3 +239,4 @@ fn main() -> ExitCode {
             eprintln!("brokr: cannot start runtime: {e}");
             return ExitCode::from(2);
         }
+    };
