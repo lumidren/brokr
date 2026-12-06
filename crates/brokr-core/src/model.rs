@@ -141,3 +141,4 @@ impl Report {
             connections: 0,
             error: None,
         }
+    }
