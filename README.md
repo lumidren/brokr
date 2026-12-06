@@ -12,3 +12,4 @@
 
 <img src="docs/assets/scan.svg" width="100%" alt="brokr tearing through a deliberately misconfigured Mosquitto 2.0.15 in the CI lab (excerpt of real output)" />
 
+<sub>Real output from the CI lab, not a mock-up. Full transcript: <a href="docs/assets/scan-full.txt">scan-full.txt</a>.</sub>
