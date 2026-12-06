@@ -170,3 +170,4 @@ impl ResolvesClientCert for RecordingClientCert {
 pub struct TlsSettings {
     /// Extra trust anchors (PEM `--ca`). When empty, the Mozilla roots are used.
     pub ca: Vec<CertificateDer<'static>>,
+    pub client_chain: Vec<CertificateDer<'static>>,
