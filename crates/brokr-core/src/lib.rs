@@ -13,3 +13,4 @@ pub mod scan;
 pub mod secrets;
 
 pub use model::{Finding, Location, Report, Severity, Skipped};
+pub use scan::{run_scan, Check, CheckResult, Ctx, Identity, ScanConfig, Skip, Target};
