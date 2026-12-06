@@ -72,3 +72,4 @@ def ranges(cve, prefixes):
                 if r not in found:
                     found.append(r)
     return found
+
