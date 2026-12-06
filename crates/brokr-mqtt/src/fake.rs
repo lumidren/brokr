@@ -38,3 +38,4 @@ impl AclRule {
         Self { user: user.map(str::to_string), pattern: pattern.into(), read, write }
     }
 }
+
