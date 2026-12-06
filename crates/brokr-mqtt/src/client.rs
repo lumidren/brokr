@@ -118,3 +118,4 @@ pub enum PublishOutcome {
 impl PublishOutcome {
     pub fn describe(&self, proto: Protocol) -> String {
         match self {
+            PublishOutcome::Sent => "sent at QoS 0 (no acknowledgement in the protocol)".into(),
