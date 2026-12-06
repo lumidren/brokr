@@ -326,3 +326,4 @@ mod tests {
         assert_eq!(suite_info(0x000A).unwrap().1, SuiteClass::TripleDes);
         assert!(SuiteClass::Rc4.broken());
         assert!(!SuiteClass::StaticRsa.broken());
+    }
