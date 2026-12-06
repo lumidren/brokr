@@ -163,3 +163,4 @@ impl<'a> P<'a> {
                 b'"' => cur.push_str(&self.quoted()),
                 b'.' => {
                     self.bump();
+                    parts.push(std::mem::take(&mut cur));
