@@ -99,3 +99,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     // BRK-LINT-004: plaintext listeners (EMQX enables tcp:default and ws:default unless told not to).
     for kind in ["tcp", "ws"] {
         let mut names: Vec<(String, usize)> =
+            doc.objects_matching(&format!("listeners.{kind}.*")).map(|(k, l)| (k.clone(), l)).collect();
