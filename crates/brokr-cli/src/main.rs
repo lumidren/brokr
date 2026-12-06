@@ -461,3 +461,4 @@ fn docs(a: DocsArgs) -> ExitCode {
     }
     let mut stale = Vec::new();
     for (path, text) in files {
+        if a.check {
