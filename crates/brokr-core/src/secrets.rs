@@ -124,3 +124,4 @@ mod tests {
         assert_eq!(h[0].kind, "password or key field");
         assert_eq!(h[0].redacted, "hunt... (16 chars)");
         assert!(!format!("{h:?}").contains("hunter2-Factory"));
+    }
