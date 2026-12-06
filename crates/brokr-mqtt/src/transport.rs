@@ -239,3 +239,4 @@ async fn tls_inner(
             roots.add(c.clone()).map_err(|e| Error::Config(format!("CA certificate rejected: {e}")))?;
         }
     }
+    let inner = WebPkiServerVerifier::builder_with_provider(Arc::new(roots), provider.clone())
