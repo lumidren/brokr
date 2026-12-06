@@ -308,3 +308,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Hide `$SYS` from clients (BRK-ACL-002) and upgrade to a release without known CVEs.",
         mosquitto: "Upgrade to the latest 2.0.x release; deny `$SYS/#` in the ACL.",
         emqx: "Upgrade to the latest 5.x patch release; keep `$SYS/#` denied in `acl.conf`.",
+        hivemq: "Upgrade to the latest HiveMQ CE release.",
