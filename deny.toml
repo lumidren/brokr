@@ -24,3 +24,4 @@ allow = [
 ]
 
 [bans]
+multiple-versions = "warn"
