@@ -44,3 +44,4 @@ impl SuiteClass {
             SuiteClass::Modern => "modern",
         }
     }
+
