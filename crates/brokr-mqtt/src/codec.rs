@@ -662,3 +662,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
                 let o = r.u8()?;
                 filters.push((f, o));
             }
+            Packet::Subscribe(Subscribe { packet_id, properties, filters })
