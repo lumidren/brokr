@@ -1,3 +1,4 @@
 //! A lenient HOCON reader for `emqx.conf`, flattened to dotted paths.
 //!
 //! Supported: `key = v`, `key: v`, `key { ... }`, dotted keys, quoted keys and strings, triple-quoted
+//! strings, arrays of scalars or objects (objects flatten with a 1-based index, the same numbering
