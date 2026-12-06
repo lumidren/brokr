@@ -287,3 +287,4 @@ mod tests {
         assert!(f.iter().any(|x| x.severity == brokr_core::Severity::Info && x.id == "BRK-LINT-007"));
     }
 
+    #[test]
