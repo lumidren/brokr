@@ -289,3 +289,4 @@ mod tests {
         let h = client_hello(TLS11, &[0xC013], Some("broker.local"), [0; 32]);
         assert_eq!(h[0], 0x16);
         let rec_len = usize::from(u16::from_be_bytes([h[3], h[4]]));
+        assert_eq!(rec_len, h.len() - 5);
