@@ -147,3 +147,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         let text = match v {
             Value::Scalar(s) => s.clone(),
             Value::List(l) => l.join(":"),
+        };
