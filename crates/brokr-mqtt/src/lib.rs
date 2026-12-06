@@ -16,3 +16,4 @@ pub use client::{Client, ConnectOptions, ConnectOutcome, PublishOutcome, Subscri
 pub use codec::{Packet, Protocol};
 
 #[derive(Debug, thiserror::Error)]
+pub enum Error {
