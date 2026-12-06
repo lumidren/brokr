@@ -135,3 +135,4 @@ impl<'a> P<'a> {
             }
             let out = String::from_utf8_lossy(&self.s[start..self.i]).into_owned();
             self.i = (self.i + 3).min(self.s.len());
+            return out;
