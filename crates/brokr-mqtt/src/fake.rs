@@ -54,3 +54,4 @@ pub struct FakeTls {
 }
 
 #[derive(Clone)]
+pub struct FakeConfig {
