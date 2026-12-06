@@ -14,3 +14,4 @@ permissions:
 
 env:
   CARGO_TERM_COLOR: never
+  TAG: ${{ github.event.inputs.tag || github.ref_name }}
