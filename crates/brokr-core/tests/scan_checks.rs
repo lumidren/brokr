@@ -83,3 +83,4 @@ async fn hardened_broker_is_clean() {
     c.identity2 = Some(ident("bob", "pw-b", "bob"));
     c.probe_prefix = "devices/alice/brokr".into();
     c.insecure = true;
+    let r = scan(c, &[]).await;
