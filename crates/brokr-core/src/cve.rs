@@ -90,3 +90,4 @@ impl Range {
             (Some(e), _) => cmp_versions(v, e) != Ordering::Greater,
             (None, Some(e)) => cmp_versions(v, e) == Ordering::Less,
             _ => true,
+        };
