@@ -35,3 +35,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
                 }
                 _ => {}
             }
+        }
