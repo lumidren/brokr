@@ -40,3 +40,4 @@ async fn open_broker_trips_every_check() {
     let r = scan(c, &[]).await;
     let expected = [
         "BRK-ACL-001",
+        "BRK-ACL-002",
