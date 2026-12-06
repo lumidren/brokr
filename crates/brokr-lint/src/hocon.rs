@@ -94,3 +94,4 @@ impl<'a> P<'a> {
             self.line += 1;
         }
         Some(c)
+    }
