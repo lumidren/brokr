@@ -144,3 +144,4 @@ impl Check for RetainedSecrets {
                 }
             }
         }
+        if evidence.is_empty() {
