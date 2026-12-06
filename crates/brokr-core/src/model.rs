@@ -109,3 +109,4 @@ pub struct Report {
     pub version: String,
     /// `scan` or `lint`.
     pub kind: String,
+    /// Broker URL for a scan, file list for a lint.
