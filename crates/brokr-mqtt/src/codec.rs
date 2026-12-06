@@ -530,3 +530,4 @@ impl<'a> Reader<'a> {
         let len = self.varint()? as usize;
         let body = self.take(len)?;
         let mut r = Reader::new(body);
+        let mut out = Properties::new();
