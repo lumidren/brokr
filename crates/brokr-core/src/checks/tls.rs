@@ -250,3 +250,4 @@ impl Check for ServerCert {
                 format!(
                     "not valid for {name:?}; subjectAltName: [{}]",
                     if names.is_empty() { "none".to_string() } else { names.join(", ") }
+                ),
