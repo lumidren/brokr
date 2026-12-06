@@ -63,3 +63,4 @@ pub mod prop {
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum PropValue {
     Byte(u8),
+    U16(u16),
