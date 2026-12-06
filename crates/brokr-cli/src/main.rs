@@ -360,3 +360,4 @@ fn output_format(o: &OutputArgs) -> Result<Format, String> {
         return Ok(Format::Sarif);
     }
     if o.markdown {
+        return Ok(Format::Markdown);
