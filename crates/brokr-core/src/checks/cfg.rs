@@ -143,3 +143,4 @@ impl Check for RetainedSecrets {
                     evidence.push(format!("retained on {:?}: {} {}", m.topic, h.kind, h.redacted));
                 }
             }
+        }
