@@ -95,3 +95,4 @@ runs:
         # Results without a source line (live scan) point at the workflow file that ran the scan.
         anchor="${WORKFLOW_REF#"$REPOSITORY"/}"
         anchor="${anchor%%@*}"
+        eval "extra=($EXTRA)"
