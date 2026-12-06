@@ -31,3 +31,4 @@ impl Check for Anonymous {
 }
 
 /// BRK-AUTH-002: identity 1 may connect with a client id that is not its own.
+pub struct ClientIdBinding;
