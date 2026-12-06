@@ -54,3 +54,4 @@ pub struct Finding {
     pub title: String,
     pub severity: Severity,
     /// Facts observed on the wire or in the file, one per entry. Secrets are redacted.
+    pub evidence: Vec<String>,
