@@ -158,3 +158,4 @@ impl Check for ForeignNamespace {
             .publish(&topic, format!("brokr authorization probe {}", ctx.nonce).into_bytes(), 1, false, ctx.cfg.timeout)
             .await;
         c.disconnect().await;
+        match accepted(&o, ctx.cfg.protocol) {
