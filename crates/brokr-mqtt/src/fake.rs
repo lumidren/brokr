@@ -248,3 +248,4 @@ fn parse_client_hello(b: &[u8]) -> Option<(u16, Vec<u16>)> {
     let cs_at = 35 + sid;
     let cs_len = usize::from(u16::from_be_bytes([*hs.get(cs_at)?, *hs.get(cs_at + 1)?]));
     let list = hs.get(cs_at + 2..cs_at + 2 + cs_len)?;
+    let suites = list
