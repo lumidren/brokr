@@ -273,3 +273,4 @@ impl<'a> P<'a> {
                     match self.peek() {
                         None => break,
                         Some(b']') => {
+                            self.bump();
