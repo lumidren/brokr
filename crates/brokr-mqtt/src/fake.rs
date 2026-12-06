@@ -274,3 +274,4 @@ fn server_hello(version: u16, cipher: u16) -> Vec<u8> {
 /// Topic filter matching (`+`, `#`), with `$` topics excluded from leading wildcards.
 pub fn topic_matches(filter: &str, topic: &str) -> bool {
     if topic.starts_with('$') && (filter.starts_with('#') || filter.starts_with('+')) {
+        return false;
