@@ -147,3 +147,4 @@ impl Report {
         self.findings.iter().map(|f| f.severity).max()
     }
 
+    /// Sort findings by severity (highest first), then id, then location.
