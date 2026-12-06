@@ -637,3 +637,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
     };
     // Passive checks first so an active probe that ends a session cannot disturb them.
     let (passive, active): (Vec<_>, Vec<_>) = checks.into_iter().partition(|c| !c.requires_active());
+    for c in passive.into_iter().chain(active) {
