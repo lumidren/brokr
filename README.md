@@ -84,3 +84,4 @@ brokr scan mqtts://broker.example.com:8883 --ca ca.pem --expect-mtls \
 Exit codes: `0` clean, `1` something at or above `--fail-on` (default `high`), `2` tool error.
 `brokr checks` lists the catalogue, `brokr lint --env` lints the `EMQX_*` variables of your
 current shell, and `brokr docs` regenerates the hardening guides.
+
