@@ -65,3 +65,4 @@ impl Kind {
                 "BRK-LINT-010",
             ],
             Kind::Env => &[
+                "BRK-LINT-001",
