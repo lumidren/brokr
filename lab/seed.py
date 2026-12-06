@@ -37,3 +37,4 @@ def read_packet(sock):
         raise ConnectionError("closed")
     mult, length = 1, 0
     while True:
+        b = sock.recv(1)[0]
