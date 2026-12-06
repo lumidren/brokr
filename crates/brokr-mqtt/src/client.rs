@@ -192,3 +192,4 @@ impl Client {
                             d.reason,
                             codec::reason_text(d.reason, opts.protocol)
                         )),
+                    )
