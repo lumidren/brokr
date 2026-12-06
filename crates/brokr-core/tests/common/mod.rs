@@ -56,3 +56,4 @@ pub fn hardened() -> FakeConfig {
         users: vec![("alice".into(), "pw-a".into()), ("bob".into(), "pw-b".into())],
         bind_client_id: true,
         client_id_from_username: false,
+        cross_user_takeover: false,
