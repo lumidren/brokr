@@ -144,3 +144,4 @@ env:
     fn collects_all_forms() {
         let v = collect(COMPOSE);
         let names: Vec<&str> = v.iter().map(|x| x.name.as_str()).collect();
+        assert_eq!(names.len(), 6);
