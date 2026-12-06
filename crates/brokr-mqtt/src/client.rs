@@ -352,3 +352,4 @@ impl Client {
             return PublishOutcome::Sent;
         };
         let deadline = Instant::now() + wait;
+        loop {
