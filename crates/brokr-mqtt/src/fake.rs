@@ -160,3 +160,4 @@ impl FakeBroker {
                 tokio::spawn(async move {
                     match acceptor {
                         None => serve(st, Box::new(tcp)).await,
+                        Some(acc) => serve_tls(st, tcp, acc).await,
