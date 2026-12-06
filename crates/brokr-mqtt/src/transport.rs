@@ -194,3 +194,4 @@ impl TlsSettings {
 }
 
 pub fn ring_provider() -> Arc<rustls::crypto::CryptoProvider> {
+    Arc::new(rustls::crypto::ring::default_provider())
