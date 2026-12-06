@@ -436,3 +436,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Lint,
         active: false,
         catches: "`node.cookie = emqxsecretcookie` (Erlang distribution: cluster takeover) or `dashboard.default_password = public`.",
+        fix: "Set a long random node cookie and dashboard password, and keep the distribution port off the network.",
