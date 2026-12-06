@@ -444,3 +444,4 @@ impl Ctx {
             .get_or_init(|| async {
                 let cid = format!("brokr-anon-{}", self.nonce);
                 let s = self
+                    .session("anonymous probe", None, &cid, CertSel::None)
