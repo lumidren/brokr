@@ -32,3 +32,4 @@ impl Severity {
             "critical" => Some(Severity::Critical),
             _ => None,
         }
+    }
