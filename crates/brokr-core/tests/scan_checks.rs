@@ -34,3 +34,4 @@ fn active(mut c: ScanConfig) -> ScanConfig {
 async fn open_broker_trips_every_check() {
     let b = FakeBroker::start(open_broker()).await;
     let mut c = active(config(b.port(), false));
+    c.identity = Some(ident("alice", "pw-a", "alice"));
