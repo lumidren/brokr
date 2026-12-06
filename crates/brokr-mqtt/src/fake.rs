@@ -535,3 +535,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 r.insert(p.topic.clone(), p.payload.clone());
                             }
                         }
+                        let targets: Vec<mpsc::UnboundedSender<Out>> = st
