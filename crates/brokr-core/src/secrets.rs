@@ -5,3 +5,4 @@ use std::sync::OnceLock;
 
 use regex::Regex;
 
+use crate::model::Severity;
