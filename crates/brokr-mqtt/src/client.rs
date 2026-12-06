@@ -183,3 +183,4 @@ impl Client {
                     c.connack = Some(ack.clone());
                     let ok = ack.accepted();
                     return (if ok { Some(c) } else { None }, ConnectOutcome::Acked(ack));
+                }
