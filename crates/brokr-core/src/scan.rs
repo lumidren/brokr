@@ -81,3 +81,4 @@ impl std::fmt::Display for Target {
         if self.host.contains(':') {
             write!(f, "{scheme}://[{}]:{}", self.host, self.port)
         } else {
+            write!(f, "{scheme}://{}:{}", self.host, self.port)
