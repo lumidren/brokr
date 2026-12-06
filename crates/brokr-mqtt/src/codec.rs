@@ -156,3 +156,4 @@ pub struct Publish {
     pub properties: Properties,
     pub payload: Vec<u8>,
 }
+
