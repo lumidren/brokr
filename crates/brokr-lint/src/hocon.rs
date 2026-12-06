@@ -206,3 +206,4 @@ impl<'a> P<'a> {
             }
         } else {
             self.unquoted()
+        }
