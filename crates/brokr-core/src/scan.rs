@@ -110,3 +110,4 @@ impl Identity {
             Some(u) => format!("user {u:?}"),
             None => "certificate-only identity".into(),
         }
+    }
