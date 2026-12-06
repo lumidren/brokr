@@ -50,3 +50,4 @@ jobs:
         run: cargo run --locked -q -p brokr-cli -- docs --check || { echo "::error::docs/ is stale; run 'brokr docs'"; exit 1; }
 
   test:
+    strategy:
