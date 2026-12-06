@@ -72,3 +72,4 @@ runs:
           cd "$RUNNER_TEMP"
           curl -sSfL --retry 3 -o "$asset" "$base/$asset"
           curl -sSfL --retry 3 -o SHA256SUMS "$base/SHA256SUMS"
+          grep " $asset\$" SHA256SUMS > brokr.sha256 || { echo "::error::$asset not listed in SHA256SUMS"; exit 2; }
