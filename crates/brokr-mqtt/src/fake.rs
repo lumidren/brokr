@@ -483,3 +483,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let retained: Vec<(String, Vec<u8>)> = st
                         .retained
                         .lock()
+                        .unwrap()
