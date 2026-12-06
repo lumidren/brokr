@@ -80,3 +80,4 @@ runs:
 
     - name: Run brokr
       id: run
+      shell: bash
