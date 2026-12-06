@@ -2,3 +2,4 @@
 //!
 //! * Every catalogue entry becomes a rule with `security-severity`, so GitHub ranks alerts.
 //! * Lint findings point at the config file and line. Scan findings have no source line; they
+//!   point at an anchor file (`--sarif-anchor`, the GitHub Action passes its workflow file) or at a
