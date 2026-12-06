@@ -177,3 +177,4 @@ impl Client {
             return (None, ConnectOutcome::Closed(e.to_string()));
         }
         let deadline = Instant::now() + wait;
+        loop {
