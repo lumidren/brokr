@@ -17,3 +17,4 @@ impl Severity {
         match self {
             Severity::Info => "info",
             Severity::Low => "low",
+            Severity::Medium => "medium",
