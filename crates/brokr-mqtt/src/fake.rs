@@ -658,3 +658,4 @@ impl TestPki {
         Self::self_signed_with(names, false)
     }
 
+    /// Self-signed certificate marked as a CA, as `openssl req -x509` produces by default.
