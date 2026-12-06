@@ -32,3 +32,4 @@ inputs:
     default: "true"
   category:
     description: Code scanning category, to keep several brokers apart.
+    default: brokr
