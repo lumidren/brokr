@@ -103,3 +103,4 @@ jobs:
       - uses: Swatinem/rust-cache@v2
       - id: brokr
         uses: ./
+        with:
