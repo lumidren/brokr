@@ -28,3 +28,4 @@ inputs:
     description: Path of the SARIF file to write.
     default: brokr.sarif
   upload-sarif:
+    description: Upload the SARIF file to GitHub code scanning (needs permissions security-events write).
