@@ -122,3 +122,4 @@ struct State {
 pub struct FakeBroker {
     pub addr: SocketAddr,
     state: Arc<State>,
+    task: tokio::task::JoinHandle<()>,
