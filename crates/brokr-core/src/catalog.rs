@@ -285,3 +285,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "`<mqtt><quality-of-service><max-qos>1</max-qos></quality-of-service></mqtt>`.",
         references: &[MQTT5],
     },
+    CheckInfo {
