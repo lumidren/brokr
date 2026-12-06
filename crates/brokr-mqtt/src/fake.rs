@@ -37,3 +37,4 @@ impl AclRule {
     pub fn new(user: Option<&str>, pattern: &str, read: bool, write: bool) -> Self {
         Self { user: user.map(str::to_string), pattern: pattern.into(), read, write }
     }
+}
