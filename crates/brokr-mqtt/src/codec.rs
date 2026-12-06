@@ -210,3 +210,4 @@ pub enum Packet {
     PubComp(Ack),
     Subscribe(Subscribe),
     SubAck(SubAck),
+    Unsubscribe(Unsubscribe),
