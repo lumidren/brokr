@@ -22,3 +22,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
         Box::new(acl::WildcardSubscribe),
         Box::new(acl::SysReadable),
         Box::new(acl::ForeignNamespace),
+        Box::new(acl::SharedSubscription),
