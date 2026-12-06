@@ -641,3 +641,4 @@ impl TestPki {
         params.not_before = now + time::Duration::days(not_before_days);
         params.not_after = now + time::Duration::days(not_after_days);
         params.extended_key_usages = vec![if client {
+            rcgen::ExtendedKeyUsagePurpose::ClientAuth
