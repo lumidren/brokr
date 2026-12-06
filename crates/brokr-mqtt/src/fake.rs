@@ -540,3 +540,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             .lock()
                             .unwrap()
                             .values()
+                            .filter(|s| s.subs.iter().any(|f| topic_matches(f, &p.topic)))
