@@ -85,3 +85,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                 let mut f = Finding::new("BRK-LINT-002");
                 f = f.evidence(match verify {
                     Some((v, _)) => format!("{l}.ssl_options.verify = {v}"),
+                    None => format!("{l}.ssl_options.verify not set (default verify_none)"),
