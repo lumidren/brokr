@@ -440,3 +440,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             props = props.with(prop::MAXIMUM_PACKET_SIZE, PropValue::U32(m));
                         }
                         if st.cfg.max_qos < 2 {
+                            props = props.with(prop::MAXIMUM_QOS, PropValue::Byte(st.cfg.max_qos));
