@@ -242,3 +242,4 @@ async fn tls_inner(
     let inner = WebPkiServerVerifier::builder_with_provider(Arc::new(roots), provider.clone())
         .build()
         .map_err(|e| Error::Config(format!("verifier: {e}")))?;
+    let verifier = Arc::new(RecordingVerifier { inner, record: record.clone() });
