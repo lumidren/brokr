@@ -268,3 +268,4 @@ async fn tls_inner(
         .map_err(|_| Error::Config(format!("invalid server name {:?}", settings.server_name)))?;
     timeout(wait, connector.connect(name, tcp))
         .await
+        .map_err(|_| Error::Timeout("TLS handshake".into()))?
