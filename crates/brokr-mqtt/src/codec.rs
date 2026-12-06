@@ -172,3 +172,4 @@ impl Ack {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Subscribe {
