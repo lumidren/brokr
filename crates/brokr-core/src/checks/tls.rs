@@ -258,3 +258,4 @@ impl Check for ServerCert {
         let unknown_issuer = h.problems.iter().any(|p| matches!(p, CertProblem::UnknownIssuer));
         if leaf.self_issued && h.chain.len() == 1 {
             if verified {
+                out.push((Severity::Medium, "self-signed leaf (trusted only because it is pinned with --ca)".into()));
