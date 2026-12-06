@@ -130,3 +130,4 @@ impl Report {
         Report {
             tool: "brokr".into(),
             version: env!("CARGO_PKG_VERSION").into(),
+            kind: kind.into(),
