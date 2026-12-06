@@ -19,3 +19,4 @@ impl Check for Anonymous {
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         let anon = ctx.anon().await?;
+        match &anon.connect {
