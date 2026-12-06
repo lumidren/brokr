@@ -39,3 +39,4 @@ pub fn skipped(r: &Report, id: &str) -> bool {
     r.skipped.iter().any(|s| s.id == id)
 }
 
+/// A TLS fake broker with a valid certificate for `localhost`, plus its PKI.
