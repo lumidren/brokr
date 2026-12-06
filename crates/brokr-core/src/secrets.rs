@@ -77,3 +77,4 @@ fn looks_benign(v: &str) -> bool {
     let l = v.to_ascii_lowercase();
     matches!(l.as_str(), "true" | "false" | "null" | "none" | "required" | "optional" | "enabled" | "disabled")
         || l.chars().all(|c| c == '*' || c == 'x')
+        || l.starts_with("${")
