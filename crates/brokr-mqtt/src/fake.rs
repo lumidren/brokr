@@ -173,3 +173,4 @@ impl FakeBroker {
     }
 
     /// Number of TCP connections accepted so far.
+    pub fn connections(&self) -> usize {
