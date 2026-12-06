@@ -453,3 +453,4 @@ fn lint(a: LintArgs) -> ExitCode {
 }
 
 fn docs(a: DocsArgs) -> ExitCode {
+    let mut files = vec![(a.out.join("checks.md"), brokr_core::report::catalog_markdown())];
