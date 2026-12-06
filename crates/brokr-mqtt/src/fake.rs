@@ -256,3 +256,4 @@ fn parse_client_hello(b: &[u8]) -> Option<(u16, Vec<u16>)> {
     Some((version, suites))
 }
 
+fn server_hello(version: u16, cipher: u16) -> Vec<u8> {
