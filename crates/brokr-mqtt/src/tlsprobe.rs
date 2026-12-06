@@ -148,3 +148,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     let mut hello = Vec::new();
     hello.extend_from_slice(&version.to_be_bytes());
     hello.extend_from_slice(&random);
+    hello.push(0); // empty session id
