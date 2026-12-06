@@ -230,3 +230,4 @@ impl Packet {
             Packet::PubComp(_) => "PUBCOMP",
             Packet::Subscribe(_) => "SUBSCRIBE",
             Packet::SubAck(_) => "SUBACK",
+            Packet::Unsubscribe(_) => "UNSUBSCRIBE",
