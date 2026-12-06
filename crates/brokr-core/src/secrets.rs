@@ -101,3 +101,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
         }
         let t = m.as_str();
         let classes = [
+            t.bytes().any(|b| b.is_ascii_lowercase()),
