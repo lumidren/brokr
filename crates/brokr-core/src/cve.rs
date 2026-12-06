@@ -151,3 +151,4 @@ mod tests {
     use super::*;
 
     #[test]
+    fn version_order() {
