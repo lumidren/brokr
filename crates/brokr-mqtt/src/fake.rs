@@ -383,3 +383,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     break 'conn;
                 }
                 Err(_) => break 'conn,
+            };
