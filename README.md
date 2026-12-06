@@ -123,3 +123,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 </td></tr>
 </table>
 
+**🧾 Plus 10 offline lint rules** for `mosquitto.conf`, ACL files, `emqx.conf`, EMQX `acl.conf` and
