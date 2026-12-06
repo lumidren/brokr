@@ -19,3 +19,4 @@ impl Value {
             Value::Scalar(s) => Some(s),
             Value::List(_) => None,
         }
+    }
