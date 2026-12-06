@@ -63,3 +63,4 @@ impl Check for MaxPacketSize {
                 f = f.evidence(format!(
                     "the broker read the whole packet before refusing it ({}), so the size limit is above the threshold",
                     reason_text(code, p)
+                ));
