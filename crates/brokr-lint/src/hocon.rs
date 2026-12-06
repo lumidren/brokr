@@ -231,3 +231,4 @@ impl<'a> P<'a> {
                 }
             }
             let line = self.line;
+            let Some(k) = self.key() else {
