@@ -555,3 +555,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             })));
                         }
                     }
+                    match (p.qos, p.packet_id) {
