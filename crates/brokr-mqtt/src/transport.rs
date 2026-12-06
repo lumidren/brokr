@@ -211,3 +211,4 @@ pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Res
         chain: rec.chain.clone(),
         problems: rec.problems.clone(),
         client_cert_requested: rec.requested,
+        client_cert_sent: rec.sent,
