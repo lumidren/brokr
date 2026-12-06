@@ -137,3 +137,4 @@ struct ScanArgs {
 
     /// Topic namespace template of a client, e.g. 'devices/{username}/#'.
     #[arg(long)]
+    namespace_template: Option<String>,
