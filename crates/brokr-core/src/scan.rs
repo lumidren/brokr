@@ -566,3 +566,4 @@ impl Ctx {
         let mut extra = Vec::new();
         for f in self.cfg.extra_topics.clone() {
             let o = sub!(f.as_str(), 0);
+            extra.push((f, o));
