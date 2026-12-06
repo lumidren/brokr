@@ -81,3 +81,4 @@ pub fn to_path(name: &str) -> Option<String> {
 pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
     let mut out = Vec::new();
     let mut doc = Doc::default();
+    for v in vars {
