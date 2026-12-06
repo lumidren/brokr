@@ -295,3 +295,4 @@ impl<'a> P<'a> {
                     }
                 }
                 if index == 0 {
+                    doc.set(path, Value::List(scalars), line);
