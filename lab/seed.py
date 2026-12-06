@@ -51,3 +51,4 @@ def read_packet(sock):
     return first[0], body
 
 
+def main():
