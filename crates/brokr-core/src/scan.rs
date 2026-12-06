@@ -243,3 +243,4 @@ pub enum ConnectSummary {
     Refused(ConnAck),
     Closed(String),
     Timeout,
+}
