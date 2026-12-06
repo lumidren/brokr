@@ -34,3 +34,4 @@
     <text x="624" y="222" class="mono big">63</text><text x="624" y="246" class="mono lbl">tests, no Docker needed</text><text x="624" y="262" class="mono sub">Linux · macOS · Windows</text></g>
   <g class="t t8"><rect x="890" y="172" width="278" height="100" rx="10" fill="#111821" stroke="#1F2933"/>
     <text x="910" y="222" class="mono big">0</text><text x="910" y="246" class="mono lbl">lines of unsafe Rust</text><text x="910" y="262" class="mono sub">#![forbid(unsafe_code)]</text></g>
+</svg>
