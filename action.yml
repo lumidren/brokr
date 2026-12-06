@@ -12,3 +12,4 @@ inputs:
   target:
     description: "Broker URL for scan, e.g. mqtts://broker.example.com:8883."
     default: ""
+  files:
