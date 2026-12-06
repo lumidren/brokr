@@ -137,3 +137,4 @@ impl FakeBroker {
         let addr = listener.local_addr().expect("addr");
         let mut retained = HashMap::new();
         for (t, p) in &cfg.retained {
+            retained.insert(t.clone(), p.clone());
