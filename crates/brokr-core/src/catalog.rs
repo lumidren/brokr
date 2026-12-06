@@ -35,3 +35,4 @@ pub struct CheckInfo {
     pub active: bool,
     /// One line: what the check catches.
     pub catches: &'static str,
+    /// The fix, broker-neutral.
