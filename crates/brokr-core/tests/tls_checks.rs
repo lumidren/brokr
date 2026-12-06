@@ -59,3 +59,4 @@ async fn legacy_versions_and_weak_suites() {
     .await;
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
+    let r = scan(c, &["BRK-TLS-002", "BRK-TLS-003"]).await;
