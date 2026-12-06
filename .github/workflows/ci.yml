@@ -85,3 +85,4 @@ jobs:
           set -o pipefail
           cargo deny --locked check 2>&1 | tee deny.log
       - name: annotate
+        if: failure()
