@@ -159,3 +159,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                 let first = l.opts.first().map(|o| o.0.as_str()).unwrap_or("a listener option");
                 format!(
                     "`{first}` above the first `listener` line configures Mosquitto's default listener: \
+                     plaintext MQTT on port 1883, all interfaces (move it below a `listener` line)"
