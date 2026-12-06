@@ -706,3 +706,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
 /// Returns `Ok(None)` when more bytes are needed, or `(packet, consumed)` on success. Packets
 /// larger than `max_len` are rejected so a hostile broker cannot make the auditor buffer
 /// unbounded data.
+pub fn decode(buf: &[u8], proto: Protocol, max_len: usize) -> Result<Option<(Packet, usize)>, Error> {
