@@ -185,3 +185,4 @@ impl FakeBroker {
     /// Client ids with a live session.
     pub fn sessions(&self) -> Vec<String> {
         self.state.sessions.lock().unwrap().keys().cloned().collect()
+    }
