@@ -394,3 +394,4 @@ impl Client {
     }
 
     /// Wait up to `dur` for the broker to end this connection. Returns the DISCONNECT if one was
+    /// sent, `Some(None)` for a bare close, and `None` if the connection stayed up.
