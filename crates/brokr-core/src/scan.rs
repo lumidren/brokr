@@ -182,3 +182,4 @@ impl ScanConfig {
             authorized: false,
             insecure: false,
             timeout: Duration::from_secs(5),
+            listen: Duration::from_secs(3),
