@@ -26,3 +26,4 @@ leaf() {
     -out "$name.pem" -extfile "$name.ext" 2>/dev/null
   rm -f "$name.csr" "$name.ext"
 }
+
