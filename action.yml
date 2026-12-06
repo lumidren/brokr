@@ -106,3 +106,4 @@ runs:
             brokr lint ${files[@]+"${files[@]}"} ${extra[@]+"${extra[@]}"} "${out[@]}"; code=$? ;;
           *) echo "::error::command must be scan or lint"; exit 2 ;;
         esac
+        [ -f "$RUNNER_TEMP/brokr.md" ] && cat "$RUNNER_TEMP/brokr.md" >> "$GITHUB_STEP_SUMMARY"
