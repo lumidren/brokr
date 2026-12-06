@@ -232,3 +232,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
         } else {
             report.skipped.push(Skipped { id: c.id.into(), reason: "no input of a kind this rule reads".into() });
         }
+    }
