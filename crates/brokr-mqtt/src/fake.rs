@@ -254,3 +254,4 @@ fn parse_client_hello(b: &[u8]) -> Option<(u16, Vec<u16>)> {
         .filter(|s| *s != 0x00FF && (*s & 0x0F0F) != 0x0A0A)
         .collect();
     Some((version, suites))
+}
