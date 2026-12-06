@@ -114,3 +114,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - Shared subscriptions for non-service identities
 - Retained writes on read-only topics
 
+**🧯 Hygiene**
