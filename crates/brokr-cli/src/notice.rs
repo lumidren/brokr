@@ -3,3 +3,4 @@
 use std::path::PathBuf;
 
 const NOTICE: &str =
+    "brokr: authorized use only - scan brokers you own or have written permission to test (shown once).";
