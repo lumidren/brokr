@@ -48,3 +48,4 @@ def spans(line):
     if stripped.startswith("- "):
         return f'<tspan class="dim">{html.escape(line)}</tspan>', len(line)
     if stripped.startswith("fix:"):
+        return f'{html.escape(lead)}<tspan fill="#3fb950">fix:</tspan>{html.escape(stripped[4:])}', len(line)
