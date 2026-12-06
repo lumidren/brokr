@@ -246,3 +246,4 @@ impl Client {
                         self.send(&Packet::PingResp).await?;
                         continue;
                     }
+                    Packet::Disconnect(d) => {
