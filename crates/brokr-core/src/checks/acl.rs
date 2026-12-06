@@ -18,3 +18,4 @@ pub struct WildcardSubscribe;
 impl Check for WildcardSubscribe {
     fn id(&self) -> &'static str {
         "BRK-ACL-001"
+    }
