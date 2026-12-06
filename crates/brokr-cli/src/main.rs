@@ -214,3 +214,4 @@ struct LintArgs {
 }
 
 #[derive(Args)]
+struct DocsArgs {
