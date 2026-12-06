@@ -157,3 +157,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-LINT-006` | medium | lint | `EMQX_*` override with an invalid env var name |
 | `BRK-LINT-007` | info | lint | `${cert_pem}` template (base64 DER in EMQX 5.8) |
 | `BRK-LINT-008` | low | lint | Packet size unlimited or > 1 MB |
+| `BRK-LINT-009` | medium | lint | EMQX `authorization.no_match = allow` |
