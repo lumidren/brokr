@@ -277,3 +277,4 @@ pub fn topic_matches(filter: &str, topic: &str) -> bool {
         return false;
     }
     let f: Vec<&str> = filter.split('/').collect();
+    let t: Vec<&str> = topic.split('/').collect();
