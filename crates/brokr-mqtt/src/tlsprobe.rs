@@ -119,3 +119,4 @@ pub fn version_name(v: u16) -> &'static str {
     }
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
