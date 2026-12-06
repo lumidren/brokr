@@ -317,3 +317,4 @@ mod tests {
         let alert = [0x15, 0x03, 0x03, 0, 2, 2, 70];
         assert_eq!(
             parse_server_flight(&alert, TLS10),
+            Some(HelloResult::Rejected("alert 70 (protocol_version)".into()))
