@@ -179,3 +179,4 @@ async fn retained_on(c: &mut Client, topic: &str, wait: Duration) -> Option<Vec<
     found
 }
 
+/// BRK-ACL-005: retained write on a read-only topic.
