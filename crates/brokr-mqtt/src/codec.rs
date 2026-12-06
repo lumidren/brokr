@@ -627,3 +627,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
         1 => Packet::Connect(decode_connect(&mut r)?),
         2 => {
             let session_present = r.u8()? & 1 == 1;
+            let code = r.u8()?;
