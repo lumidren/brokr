@@ -204,3 +204,4 @@ expectation.
 ```yaml
 permissions: { contents: read, security-events: write }
 steps:
+  - uses: actions/checkout@v5
