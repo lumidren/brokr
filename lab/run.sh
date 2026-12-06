@@ -16,3 +16,4 @@ mkdir -p "$OUT/mosquitto-bad" "$OUT/mosquitto-hardened" "$OUT/emqx-hardened"
 chmod 777 "$OUT/mosquitto-bad" "$OUT/mosquitto-hardened"
 export BROKR_CONFIG_DIR="$OUT/.brokr"
 
+pw() { openssl rand -hex 12; }
