@@ -359,3 +359,4 @@ impl Client {
                     let reason = a.reason;
                     if reason < 0x80 {
                         let _ = self.send(&Packet::PubRel(Ack::new(id, 0))).await;
+                        // Wait briefly for PUBCOMP so the flow ends cleanly; its absence is not evidence.
