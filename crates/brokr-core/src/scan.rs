@@ -259,3 +259,4 @@ impl ConnectSummary {
         match self {
             ConnectSummary::Accepted(_) => "CONNACK 0x00 (accepted)".into(),
             ConnectSummary::Refused(a) => {
+                format!("CONNACK 0x{:02x} ({})", a.code, brokr_mqtt::codec::reason_text(a.code, proto))
