@@ -258,3 +258,4 @@ mod tests {
     use super::victim_topic;
 
     #[test]
+    fn victim_topics() {
