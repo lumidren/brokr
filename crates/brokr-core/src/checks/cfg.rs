@@ -97,3 +97,4 @@ impl Check for QosPolicy {
             let advertised = obs.connack.properties.num(prop::MAXIMUM_QOS);
             let max = advertised.unwrap_or(2);
             if max > u32::from(policy) {
+                evidence.push(format!(
