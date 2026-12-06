@@ -93,3 +93,4 @@ struct Record {
     problems: Vec<CertProblem>,
     requested: bool,
     sent: bool,
+}
