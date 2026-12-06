@@ -104,3 +104,4 @@ jobs:
       - id: brokr
         uses: ./
         with:
+          command: lint
