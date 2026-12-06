@@ -104,3 +104,4 @@ pub struct Skipped {
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Report {
