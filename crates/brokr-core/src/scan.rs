@@ -462,3 +462,4 @@ impl Ctx {
                     connect: if tls_failed { None } else { Some(s.outcome.clone()) },
                 };
                 if let Some(c) = s.client {
+                    c.disconnect().await;
