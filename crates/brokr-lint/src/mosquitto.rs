@@ -46,3 +46,4 @@ const GLOBAL: &[&str] = &[
     "plugin",
     "auth_plugin",
     "per_listener_settings",
+    "max_packet_size",
