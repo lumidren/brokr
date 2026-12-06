@@ -83,3 +83,4 @@ async fn mtls_not_enforced() {
     let (b, pki) = tls_broker(FakeConfig::default(), |_, _| {}).await;
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
+    c.expect_mtls = true;
