@@ -88,3 +88,4 @@ impl Default for FakeConfig {
             acl: Vec::new(),
             default_allow: true,
             max_packet_size: None,
+            max_qos: 2,
