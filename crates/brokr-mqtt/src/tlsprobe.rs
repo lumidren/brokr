@@ -21,3 +21,4 @@ pub const TLS12: u16 = 0x0303;
 pub enum SuiteClass {
     Null,
     Export,
+    Anonymous,
