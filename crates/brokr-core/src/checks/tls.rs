@@ -127,3 +127,4 @@ pub struct WeakCiphers;
 
 #[async_trait]
 impl Check for WeakCiphers {
+    fn id(&self) -> &'static str {
