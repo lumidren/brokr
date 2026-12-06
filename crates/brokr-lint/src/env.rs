@@ -82,3 +82,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
     let mut out = Vec::new();
     let mut doc = Doc::default();
     for v in vars {
+        if !valid_name(&v.name) {
