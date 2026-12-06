@@ -304,3 +304,4 @@ pub fn filter_covered(pattern: &str, filter: &str) -> bool {
         match *part {
             "#" => return !(i == 0 && filter.starts_with('$')),
             "+" => match f.get(i) {
+                Some(&"#") | None => return false,
