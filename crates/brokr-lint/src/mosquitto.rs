@@ -224,3 +224,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                 Finding::new("BRK-LINT-003")
                     .severity(brokr_core::Severity::Info)
                     .evidence(format!("acl_file {path} could not be read; lint it directly with `brokr lint <file>`"))
+                    .at(file, line),
