@@ -150,3 +150,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
     }
 
     for l in &c.listeners {
+        let ws = l.get("protocol").is_some_and(|(p, _)| p == "websockets");
