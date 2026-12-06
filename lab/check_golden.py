@@ -70,3 +70,4 @@ def main(out, golden_dir):
     with open(os.path.join(out, "summary.md"), "w") as f:
         f.write(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
