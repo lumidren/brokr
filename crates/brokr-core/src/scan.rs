@@ -442,3 +442,4 @@ impl Ctx {
         let r = self
             .anon
             .get_or_init(|| async {
+                let cid = format!("brokr-anon-{}", self.nonce);
