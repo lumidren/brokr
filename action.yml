@@ -25,3 +25,4 @@ inputs:
     description: "brokr release tag to download (e.g. v0.1.0), 'latest', or 'source' to build this action's checkout with cargo."
     default: latest
   sarif:
+    description: Path of the SARIF file to write.
