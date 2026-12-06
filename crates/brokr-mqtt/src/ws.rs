@@ -34,3 +34,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
         Ok(Ok(n)) => n,
     };
     let _ = tcp.shutdown().await;
+    let text = String::from_utf8_lossy(&buf[..n]);
