@@ -217,3 +217,4 @@ async fn serve_tls(st: Arc<State>, mut tcp: TcpStream, acc: TlsAcceptor) {
         Ok(n) => n,
         Err(_) => return,
     };
+    if let Some((version, suites)) = parse_client_hello(&peek[..n]) {
