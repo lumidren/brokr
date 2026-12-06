@@ -74,3 +74,4 @@ runs:
           curl -sSfL --retry 3 -o SHA256SUMS "$base/SHA256SUMS"
           grep " $asset\$" SHA256SUMS > brokr.sha256 || { echo "::error::$asset not listed in SHA256SUMS"; exit 2; }
           if command -v sha256sum >/dev/null; then sha256sum -c brokr.sha256; else shasum -a 256 -c brokr.sha256; fi
+          if [ "$ext" = zip ]; then unzip -oq "$asset" -d "$dest"; else tar -xzf "$asset" -C "$dest"; fi
