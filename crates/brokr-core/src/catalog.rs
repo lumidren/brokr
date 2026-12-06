@@ -324,3 +324,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "Add an `authentication` entry and keep `enable_authn = true` on every listener.",
         hivemq: "Remove the allow-all extension.",
         references: &[CWE306, CWE1188],
+    },
