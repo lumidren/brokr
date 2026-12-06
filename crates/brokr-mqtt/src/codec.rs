@@ -118,3 +118,4 @@ pub struct Will {
     pub qos: u8,
     pub retain: bool,
     pub properties: Properties,
+}
