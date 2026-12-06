@@ -11,3 +11,4 @@
     .bad { fill: #FF6B6B; font-weight: 700; }
     .cursor { animation: blink 1.05s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
+    .a1 { animation: up .6s ease-out both; }
