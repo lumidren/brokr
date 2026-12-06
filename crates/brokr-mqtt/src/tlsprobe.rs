@@ -113,3 +113,4 @@ pub fn version_name(v: u16) -> &'static str {
         0x0300 => "SSL 3.0",
         TLS10 => "TLS 1.0",
         TLS11 => "TLS 1.1",
+        TLS12 => "TLS 1.2",
