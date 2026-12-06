@@ -65,3 +65,4 @@
     <rect x="440" y="388" width="12" height="12" rx="2" fill="#FF6B6B"/><text x="458" y="399">high</text>
     <rect x="520" y="388" width="12" height="12" rx="2" fill="#F5C451"/><text x="538" y="399">medium</text>
     <rect x="620" y="388" width="12" height="12" rx="2" fill="#4FD1E0"/><text x="638" y="399">low</text>
+    <rect x="690" y="388" width="12" height="12" rx="2" fill="#4B5563"/><text x="708" y="399">info (ALPN, QoS policy)</text>
