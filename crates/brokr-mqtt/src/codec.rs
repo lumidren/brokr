@@ -567,3 +567,4 @@ pub fn peek_header(buf: &[u8]) -> Result<Option<(u8, usize, usize)>, Error> {
             return Ok(Some((buf[0], value, 2 + i)));
         }
         mult *= 128;
+    }
