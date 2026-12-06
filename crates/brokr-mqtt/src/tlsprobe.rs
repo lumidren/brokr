@@ -165,3 +165,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
         list.extend_from_slice(&(n.len() as u16).to_be_bytes());
         list.extend_from_slice(n);
         let mut body = (list.len() as u16).to_be_bytes().to_vec();
+        body.extend_from_slice(&list);
