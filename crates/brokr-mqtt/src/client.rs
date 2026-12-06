@@ -372,3 +372,4 @@ impl Client {
                     return PublishOutcome::Acked(reason);
                 }
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
+                Ok(Some(Packet::Disconnect(d))) => return PublishOutcome::Disconnected(Some(d)),
