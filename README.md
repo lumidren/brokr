@@ -7,3 +7,4 @@
   <a href="https://github.com/lumidren/brokr/releases"><img src="https://img.shields.io/github/v/release/lumidren/brokr?style=for-the-badge&color=38BDAE" alt="release" /></a>
   <img src="https://img.shields.io/badge/Rust-unsafe--free-0B0F14?style=for-the-badge&logo=rust&logoColor=white" alt="Rust, no unsafe" />
   <img src="https://img.shields.io/badge/SARIF-code%20scanning-0B0F14?style=for-the-badge&logo=github" alt="SARIF" />
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/lumidren/brokr?style=for-the-badge&color=0B0F14" alt="license" /></a>
