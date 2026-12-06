@@ -27,3 +27,4 @@ pub struct Conf {
 }
 
 impl Conf {
+    pub fn get(&self, k: &str) -> Option<(&str, usize)> {
