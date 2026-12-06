@@ -78,3 +78,4 @@ def build():
     products = {}
     for key, (kw, prefixes) in PRODUCTS.items():
         entries = []
+        for cve in fetch(kw):
