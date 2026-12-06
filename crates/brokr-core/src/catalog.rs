@@ -199,3 +199,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Subscribe to '#' allowed",
         severity: High,
         category: Authorization,
+        active: false,
