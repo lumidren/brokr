@@ -177,3 +177,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         _ => {}
     }
 
+    // BRK-LINT-010: well-known default secrets.
