@@ -67,3 +67,4 @@ def ranges(cve, prefixes):
                     exact = crit.split(":")[5]
                     if exact in ("*", "-"):
                         r["any"] = True
+                    else:
