@@ -49,3 +49,4 @@ fn rule(c: &CheckInfo) -> Value {
         "precision": "high",
     });
     if let Some(s) = security_severity(c.severity) {
+        props["security-severity"] = json!(s);
