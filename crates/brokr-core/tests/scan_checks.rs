@@ -158,3 +158,4 @@ async fn takeover_and_unbound_client_ids() {
     let mut c = config(b.port(), false);
     c.authorized = true;
     c.insecure = true;
+    c.identity = Some(ident("alice", "pw-a", "alice"));
