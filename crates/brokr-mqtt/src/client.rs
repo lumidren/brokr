@@ -272,3 +272,4 @@ impl Client {
                         self.closed = Some(None);
                     }
                     return Err(Error::Io(e));
+                }
