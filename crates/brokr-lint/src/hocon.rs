@@ -48,3 +48,4 @@ impl Doc {
         self.objects.iter().filter(move |(k, _)| segments_match(pattern, k)).map(|(k, l)| (k, *l))
     }
 
+    pub fn has_prefix(&self, prefix: &str) -> bool {
