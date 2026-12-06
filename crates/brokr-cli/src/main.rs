@@ -115,3 +115,4 @@ struct ScanArgs {
     password: Option<String>,
     /// Client id of identity 1. Default: brokr-<random>.
     #[arg(long)]
+    client_id: Option<String>,
