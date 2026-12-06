@@ -131,3 +131,4 @@ pub fn parse(text: &str) -> Conf {
 }
 
 fn loopback(bind: &str) -> bool {
+    bind.starts_with("127.")
