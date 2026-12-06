@@ -49,3 +49,4 @@ def cvss(cve):
                 sev = d.get("baseSeverity") or item.get("baseSeverity") or ""
                 return float(d["baseScore"]), sev.lower()
     return None, ""
+
