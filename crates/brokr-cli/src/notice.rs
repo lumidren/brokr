@@ -21,3 +21,4 @@ pub fn show_once() {
     };
     if m.exists() {
         return;
+    }
