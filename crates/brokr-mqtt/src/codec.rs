@@ -369,3 +369,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 encode_props(&mut b, &c.properties);
             }
             frame(0x20, b)
+        }
