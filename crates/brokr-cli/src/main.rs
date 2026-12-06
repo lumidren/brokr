@@ -263,3 +263,4 @@ fn read_password(env: &Option<String>, inline: &Option<String>, label: &str) -> 
         eprintln!("brokr: warning: {label} given on the command line; prefer the --*-env flag");
     }
     Ok(inline.clone().map(String::into_bytes))
+}
