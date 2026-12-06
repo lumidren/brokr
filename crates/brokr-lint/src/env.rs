@@ -134,3 +134,4 @@ services:
       EMQX_LISTENERS__SSL__DEFAULT__SSL_OPTIONS__VERSIONS: '["tlsv1.2", "tlsv1.1"]'
 ---
 env:
+  - name: EMQX_DASHBOARD__DEFAULT_PASSWORD
