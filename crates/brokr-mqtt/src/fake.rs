@@ -129,3 +129,4 @@ impl Drop for FakeBroker {
     fn drop(&mut self) {
         self.task.abort();
     }
+}
