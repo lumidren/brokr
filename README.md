@@ -30,3 +30,4 @@ scanning.
 
 One binary. Around ten seconds. No Docker, no Python, no agent.
 
+<img src="docs/assets/receipts.svg" width="100%" alt="The receipts: 18 live checks, 10 lint rules, 5 real brokers in CI, 0 high findings on hardened brokers, 15 of 20 connections per full scan, about 10 seconds per scan, 63 tests, 0 lines of unsafe Rust" />
