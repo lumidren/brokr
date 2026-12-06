@@ -41,3 +41,4 @@ def read_packet(sock):
         length += (b & 0x7F) * mult
         mult *= 128
         if not b & 0x80:
+            break
