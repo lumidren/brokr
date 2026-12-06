@@ -194,3 +194,4 @@ pub struct Unsubscribe {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Disconnect {
