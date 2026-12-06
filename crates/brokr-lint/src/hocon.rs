@@ -270,3 +270,4 @@ impl<'a> P<'a> {
                 let mut index = 0;
                 loop {
                     self.skip_ws(true);
+                    match self.peek() {
