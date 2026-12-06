@@ -345,3 +345,4 @@ pub static CATALOG: &[CheckInfo] = &[
         category: Lint,
         active: false,
         catches: "ACL lines that grant `#` (Mosquitto `topic readwrite #`, EMQX `{allow, all}` / `{allow, all, all, [\"#\"]}`), or authenticated clients with no ACL at all.",
+        fix: "Grant per-identity namespaces with placeholders and deny by default.",
