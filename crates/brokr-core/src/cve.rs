@@ -21,3 +21,4 @@ pub struct Range {
     #[serde(rename = "versionEndExcluding")]
     pub end_excluding: Option<String>,
     pub exact: Option<String>,
+    #[serde(default)]
