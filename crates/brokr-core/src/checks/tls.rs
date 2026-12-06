@@ -48,3 +48,4 @@ impl Check for PlaintextListener {
             }
             return Ok(vec![f]);
         }
+        let mut evidence = Vec::new();
