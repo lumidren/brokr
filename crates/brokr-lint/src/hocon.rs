@@ -65,3 +65,4 @@ impl Doc {
         }
         // A new scalar replaces an older object at the same path and vice versa.
         let prefix = format!("{path}.");
+        self.entries.retain(|k, _| !k.starts_with(&prefix));
