@@ -102,3 +102,4 @@ def build():
 
 
 def main():
+    data = build()
