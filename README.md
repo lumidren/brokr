@@ -4,3 +4,4 @@
 
 <p>
   <a href="https://github.com/lumidren/brokr/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/lumidren/brokr/ci.yml?branch=main&style=for-the-badge&label=CI&color=38BDAE" alt="CI" /></a>
+  <a href="https://github.com/lumidren/brokr/releases"><img src="https://img.shields.io/github/v/release/lumidren/brokr?style=for-the-badge&color=38BDAE" alt="release" /></a>
