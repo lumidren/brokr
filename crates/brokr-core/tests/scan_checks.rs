@@ -186,3 +186,4 @@ async fn secrets_only_from_retained_messages() {
     let r = scan(config(b.port(), false), &["BRK-CFG-003"]).await;
     assert!(r.passed.contains(&"BRK-CFG-003".to_string()));
 }
+
