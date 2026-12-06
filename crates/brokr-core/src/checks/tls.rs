@@ -87,3 +87,4 @@ impl Check for PlaintextListener {
         f.evidence = evidence;
         Ok(vec![f])
     }
+}
