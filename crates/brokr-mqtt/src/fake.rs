@@ -86,3 +86,4 @@ impl Default for FakeConfig {
             client_id_from_username: false,
             cross_user_takeover: true,
             acl: Vec::new(),
+            default_allow: true,
