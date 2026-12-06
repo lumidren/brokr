@@ -213,3 +213,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             if v.parse::<u64>().map(|n| n == 0 || n > 1 << 20).unwrap_or(false) {
                 out.push(Finding::new("BRK-LINT-008").evidence(format!("max_packet_size {v}")).at(file, line));
             }
+        }
