@@ -100,3 +100,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
                     .at(file, v.line),
             );
             continue;
+        }
