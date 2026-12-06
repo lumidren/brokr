@@ -100,3 +100,4 @@ pub fn parse(text: &str) -> Conf {
             Some((k, v)) => (k.to_string(), v.trim().to_string()),
             None => (line.to_string(), String::new()),
         };
+        if key == "listener" {
