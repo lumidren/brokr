@@ -138,3 +138,4 @@ impl Check for RetainedSecrets {
         let mut sev = Severity::Info;
         for m in &retained {
             for h in secrets::scan(&m.payload) {
+                if seen.insert((m.topic.clone(), h.kind, h.redacted.clone())) {
