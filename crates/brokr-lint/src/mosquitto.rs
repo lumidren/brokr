@@ -154,3 +154,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
         let tls = l.get("certfile").is_some() || l.get("psk_hint").is_some();
         let bind = l.bind.clone().or_else(|| l.get("bind_address").map(|x| x.0.to_string()));
         let where_ = bind.clone().unwrap_or_else(|| "all interfaces".into());
+        if !tls && !bind.as_deref().is_some_and(loopback) {
