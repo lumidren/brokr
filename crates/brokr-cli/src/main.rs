@@ -329,3 +329,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
             return Err("--policy-max-qos must be 0, 1 or 2".into());
         }
         c.policy_max_qos = Some(q);
+    }
