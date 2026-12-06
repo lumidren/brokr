@@ -84,3 +84,35 @@ jobs:
         if: failure()
         shell: bash
         run: grep -E "^(error|warning)" deny.log | head -20 | while IFS= read -r l; do echo "::error::$l"; done
+
+  # Exercise the reusable action from this checkout: lint the lab's deliberately bad configs and
+  # upload the SARIF to code scanning (the alerts are the lab's intentional misconfigurations).
+  action:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - id: brokr
+        uses: ./
+        with:
+          command: lint
+          files: lab/mosquitto/bad/mosquitto.conf lab/emqx/bad/emqx.conf
+          version: source
+          fail-on: none
+          category: brokr-lab-lint
+      - name: check outputs
+        shell: bash
+        run: |
+          test "${{ steps.brokr.outputs.exit-code }}" = "0"
+          python3 - <<'PY'
+          import json
+          run = json.load(open("brokr.sarif"))["runs"][0]
+          n = len(run["results"])
+          print(f"::notice::action produced {n} SARIF results")
+          assert n > 10, n
+          PY
