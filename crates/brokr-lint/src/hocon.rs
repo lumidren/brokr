@@ -73,3 +73,4 @@ impl Doc {
 pub fn segments_match(pattern: &str, path: &str) -> bool {
     let p: Vec<&str> = pattern.split('.').collect();
     let k: Vec<&str> = path.split('.').collect();
+    p.len() == k.len() && p.iter().zip(&k).all(|(a, b)| *a == "*" || a == b)
