@@ -165,3 +165,4 @@ impl Report {
         ids.dedup();
         ids
     }
+}
