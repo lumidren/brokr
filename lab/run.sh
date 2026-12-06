@@ -20,3 +20,4 @@ pw() { openssl rand -hex 12; }
 export LAB_PW_ALICE="$(pw)" LAB_PW_BOB="$(pw)" LAB_PW_SEEDER="$(pw)" LAB_PW_ADMIN="$(pw)"
 export LAB_EMQX_COOKIE="$(pw)$(pw)" LAB_EMQX_DASHBOARD="$(pw)"
 
+echo "::group::certificates and credentials"
