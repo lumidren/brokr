@@ -228,3 +228,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             );
         }
         (None, _) if plugin.is_none() => {
+            if let Some((_, line)) = c.get("password_file") {
