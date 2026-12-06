@@ -22,3 +22,4 @@ impl Severity {
             Severity::Critical => "critical",
         }
     }
+
