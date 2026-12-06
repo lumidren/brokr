@@ -399,3 +399,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "An HTTP authn/authz body template sends `${cert_pem}`; EMQX 5.8 renders it as base64 of the DER certificate without PEM armour, so a hook that only parses PEM blocks denies every client.",
         fix: "Make the hook accept both a PEM block and bare base64 DER, and test it against the real broker.",
         mosquitto: "Not applicable.",
+        emqx: "Decode `cert_pem` as PEM when it starts with `-----BEGIN`, otherwise as base64 DER.",
