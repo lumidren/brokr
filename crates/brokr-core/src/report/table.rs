@@ -44,3 +44,4 @@ pub fn render(r: &Report, color: bool) -> String {
             " {} {}  {}{}",
             paint(&sev, sev_color(f.severity), color),
             paint(&f.id, "1", color),
+            f.title,
