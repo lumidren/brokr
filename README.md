@@ -145,3 +145,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-ACL-003` | high | active | Publish into another client's namespace accepted |
 | `BRK-ACL-004` | medium | passive | `$share/...` allowed for a non-service identity |
 | `BRK-ACL-005` | high | active | Retained write on a read-only topic stored |
+| `BRK-CFG-001` | medium | active | One PUBLISH just over 1 MiB accepted |
