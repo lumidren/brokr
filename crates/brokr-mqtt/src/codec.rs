@@ -75,3 +75,4 @@ pub enum PropValue {
 #[derive(Debug, Clone, Default, PartialEq, Eq)]
 pub struct Properties(pub Vec<(u8, PropValue)>);
 
+impl Properties {
