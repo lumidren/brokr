@@ -179,3 +179,4 @@ zero highs.
 The hardened configs ([Mosquitto](lab/mosquitto/hardened/mosquitto.conf),
 [EMQX](lab/emqx/hardened/emqx.conf)) are copy-paste starting points: each passes all 18 checks, and
 the one remaining note is that neither negotiates ALPN.
+
