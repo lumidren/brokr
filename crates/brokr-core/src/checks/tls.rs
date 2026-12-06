@@ -13,3 +13,4 @@ use crate::scan::{Check, CheckResult, ConnectSummary, Ctx, Skip};
 fn need_tls(ctx: &Ctx) -> Result<(), Skip> {
     if ctx.cfg.target.tls {
         Ok(())
+    } else {
