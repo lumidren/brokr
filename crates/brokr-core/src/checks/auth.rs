@@ -12,3 +12,4 @@ use crate::scan::{CertSel, Check, CheckResult, ConnectSummary, Ctx, Skip};
 pub struct Anonymous;
 
 #[async_trait]
+impl Check for Anonymous {
