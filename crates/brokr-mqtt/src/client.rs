@@ -344,3 +344,4 @@ impl Client {
             packet_id: id,
             properties: Properties::new(),
             payload,
+        });
