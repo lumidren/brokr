@@ -10,3 +10,4 @@ use common::*;
 fn with_tls(leaf: brokr_mqtt::fake::Leaf) -> FakeConfig {
     FakeConfig { tls: Some(brokr_mqtt::fake::FakeTls::new(leaf)), ..FakeConfig::default() }
 }
+
