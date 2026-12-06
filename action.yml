@@ -70,3 +70,4 @@ runs:
           else base="https://github.com/$REPO/releases/download/$VERSION"; fi
           asset="brokr-$target.$ext"
           cd "$RUNNER_TEMP"
+          curl -sSfL --retry 3 -o "$asset" "$base/$asset"
