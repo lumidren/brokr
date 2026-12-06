@@ -144,3 +144,4 @@ pub struct ScanConfig {
     pub authorized: bool,
     pub insecure: bool,
     pub timeout: Duration,
+    pub listen: Duration,
