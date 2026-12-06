@@ -148,3 +148,4 @@ lint() {
 echo "::endgroup::"
 
 docker compose -f "$LAB/docker-compose.yml" down -v --remove-orphans >/dev/null 2>&1 || true
+python3 "$LAB/check_golden.py" "$OUT" "$LAB/golden"
