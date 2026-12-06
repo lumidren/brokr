@@ -23,3 +23,4 @@ pub fn catalog_markdown() -> String {
     }
     o
 }
+
