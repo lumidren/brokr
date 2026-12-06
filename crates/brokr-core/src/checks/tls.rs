@@ -155,3 +155,4 @@ impl Check for WeakCiphers {
                 out.push((sev, format!("TLS 1.2 ServerHello picked {name} (0x{cipher:04x}): {}", class.label())));
             }
         }
+        if out.is_empty() {
