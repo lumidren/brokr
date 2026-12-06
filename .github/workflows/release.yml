@@ -62,3 +62,4 @@ jobs:
             tar -C dist/pkg -czf dist/$name.tar.gz .
           fi
           ls -l dist
+      - uses: actions/upload-artifact@v5
