@@ -40,3 +40,4 @@ impl Kind {
         match self {
             Kind::Mosquitto => "mosquitto",
             Kind::MosquittoAcl => "mosquitto-acl",
+            Kind::Emqx => "emqx",
