@@ -166,3 +166,4 @@ impl Client {
         let connect = Packet::Connect(Connect {
             protocol: opts.protocol,
             client_id: opts.client_id.clone(),
+            clean_start: opts.clean_start,
