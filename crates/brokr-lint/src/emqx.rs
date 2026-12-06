@@ -5,3 +5,4 @@ use brokr_core::Finding;
 use crate::hocon::{segments_match, Doc, Value};
 
 /// Parse an EMQX byte size (`1MB`, `512KB`, `1048576`).
+pub fn parse_size(s: &str) -> Option<u64> {
