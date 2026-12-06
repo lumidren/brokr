@@ -87,3 +87,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
         return Some(Kind::Env);
     }
     if name.contains("emqx") || ext == "hocon" {
+        return Some(Kind::Emqx);
