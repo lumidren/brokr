@@ -29,3 +29,4 @@ pub struct Target {
     pub tls: bool,
     pub host: String,
     pub port: u16,
+}
