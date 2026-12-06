@@ -215,3 +215,4 @@ impl Client {
         let bytes = codec::encode(p, self.proto);
         self.send_raw(&bytes).await
     }
+
