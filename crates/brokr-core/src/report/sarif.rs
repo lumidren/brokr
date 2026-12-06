@@ -39,3 +39,4 @@ fn pascal(title: &str) -> String {
         .map(|w| {
             let mut c = w.chars();
             c.next().map(|f| f.to_ascii_uppercase().to_string() + c.as_str()).unwrap_or_default()
+        })
