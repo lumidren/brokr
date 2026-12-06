@@ -285,3 +285,4 @@ pub fn is_acl(text: &str) -> bool {
     let mut acl = 0;
     let mut other = 0;
     for l in text.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#')) {
+        match l.split_whitespace().next() {
