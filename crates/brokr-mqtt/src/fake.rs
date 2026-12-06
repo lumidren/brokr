@@ -390,3 +390,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 Packet::Connect(c) => {
                     proto = c.protocol;
                     *proto_cell.lock().unwrap() = proto;
+                    let code = authenticate(&st, &c);
