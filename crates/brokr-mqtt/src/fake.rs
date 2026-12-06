@@ -664,3 +664,4 @@ impl TestPki {
     }
 
     fn self_signed_with(names: &[&str], ca: bool) -> Leaf {
+        let mut params =
