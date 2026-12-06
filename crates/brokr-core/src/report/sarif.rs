@@ -191,3 +191,4 @@ mod tests {
     #[test]
     fn anchor_and_stable_fingerprints() {
         let a: Value = serde_json::from_str(&render(&report(), Some(".github/workflows/mqtt.yml"))).unwrap();
+        assert_eq!(
