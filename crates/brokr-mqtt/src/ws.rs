@@ -21,3 +21,4 @@ pub enum WsResult {
 
 pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -> Result<WsResult, Error> {
     // A fixed key is fine: the probe never completes the WebSocket handshake.
+    let req = format!(
