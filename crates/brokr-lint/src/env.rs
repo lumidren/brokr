@@ -77,3 +77,4 @@ pub fn to_path(name: &str) -> Option<String> {
     Some(rest.split("__").map(|s| s.to_ascii_lowercase()).collect::<Vec<_>>().join("."))
 }
 
+/// Run LINT-006 on every variable and the EMQX value rules on the valid ones.
