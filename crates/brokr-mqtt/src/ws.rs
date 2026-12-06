@@ -28,3 +28,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
     );
     tcp.write_all(req.as_bytes()).await?;
     let mut buf = vec![0u8; 1024];
+    let n = match timeout(wait, tcp.read(&mut buf)).await {
