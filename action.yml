@@ -42,3 +42,4 @@ outputs:
     description: Path of the SARIF file.
     value: ${{ inputs.sarif }}
 
+runs:
