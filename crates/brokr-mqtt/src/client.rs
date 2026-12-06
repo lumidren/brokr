@@ -63,3 +63,4 @@ pub enum ConnectOutcome {
     Timeout,
 }
 
+/// Outcome of a SUBSCRIBE.
