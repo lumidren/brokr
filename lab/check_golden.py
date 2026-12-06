@@ -78,3 +78,4 @@ def main(out, golden_dir):
     sys.exit(1 if failures else 0)
 
 
+if __name__ == "__main__":
