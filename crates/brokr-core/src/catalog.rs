@@ -59,3 +59,4 @@ const SP800_52: &str = "https://csrc.nist.gov/pubs/sp/800/52/r2/final";
 const IRONMESH: &str = "https://github.com/lumidren/IronMesh-IoT-security-framework";
 const CWE200: &str = "https://cwe.mitre.org/data/definitions/200.html";
 const CWE284: &str = "https://cwe.mitre.org/data/definitions/284.html";
+const CWE295: &str = "https://cwe.mitre.org/data/definitions/295.html";
