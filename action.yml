@@ -39,3 +39,4 @@ outputs:
     description: "brokr's exit code: 0 clean, 1 findings at or above fail-on, 2 tool error."
     value: ${{ steps.run.outputs.exit-code }}
   sarif:
+    description: Path of the SARIF file.
