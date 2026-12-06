@@ -405,3 +405,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-LINT-008",
+        title: "Maximum packet size unlimited or above 1 MB in config",
