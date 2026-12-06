@@ -75,3 +75,4 @@ pub struct FakeConfig {
     pub retained: Vec<(String, Vec<u8>)>,
     pub tls: Option<FakeTls>,
 }
+
