@@ -52,3 +52,4 @@ pub struct Location {
 pub struct Finding {
     pub id: String,
     pub title: String,
+    pub severity: Severity,
