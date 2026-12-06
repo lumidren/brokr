@@ -314,3 +314,4 @@ pub struct Session {
     pub handshake: Option<HandshakeInfo>,
 }
 
+pub fn random_nonce() -> String {
