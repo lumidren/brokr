@@ -286,3 +286,4 @@ pub struct ReadObs {
     pub connack: ConnAck,
     pub all: SubscribeOutcome,
     pub sys: SubscribeOutcome,
+    pub shared: Option<(String, SubscribeOutcome)>,
