@@ -181,3 +181,4 @@ pub struct Subscribe {
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct SubAck {
+    pub packet_id: u16,
