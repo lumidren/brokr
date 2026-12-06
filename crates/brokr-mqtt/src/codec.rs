@@ -724,3 +724,4 @@ pub fn decode(buf: &[u8], proto: Protocol, max_len: usize) -> Result<Option<(Pac
 pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
     if !proto.is_v5() {
         return match code {
+            0 => "accepted",
