@@ -31,3 +31,4 @@ pub struct AclRule {
     pub pattern: String,
     pub read: bool,
     pub write: bool,
+}
