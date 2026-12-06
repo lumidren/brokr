@@ -168,3 +168,4 @@ async fn takeover_and_unbound_client_ids() {
 
 #[tokio::test]
 async fn mqtt311_publish_checks_are_inconclusive_not_false_positives() {
+    let b = FakeBroker::start(open_broker()).await;
