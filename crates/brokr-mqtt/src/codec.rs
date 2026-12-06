@@ -810,3 +810,4 @@ mod tests {
             roundtrip(
                 Packet::Connect(Connect {
                     protocol: proto,
+                    client_id: "brokr-1".into(),
