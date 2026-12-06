@@ -39,3 +39,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
     }
     Some(LeafInfo {
         subject: cert.subject().to_string(),
+        issuer: cert.issuer().to_string(),
