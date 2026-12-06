@@ -246,3 +246,4 @@ impl Check for RetainedWrite {
             return Err(Skip(format!("inconclusive: {} and the topic could not be read back", o.describe(p))));
         }
         if c.closed.is_none() {
+            c.unsubscribe(&topic, t).await;
