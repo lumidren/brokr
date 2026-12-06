@@ -188,3 +188,4 @@ mod tests {
         assert_eq!(res[1]["locations"][0]["physicalLocation"]["region"]["startLine"], 3);
     }
 
+    #[test]
