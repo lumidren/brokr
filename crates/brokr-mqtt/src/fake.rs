@@ -589,3 +589,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
                 return not_auth;
             }
         }
+        Some(u) => {
