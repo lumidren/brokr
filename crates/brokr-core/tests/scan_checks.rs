@@ -101,3 +101,4 @@ async fn hardened_broker_is_clean() {
         "BRK-CFG-004",
     ] {
         assert!(r.passed.contains(&id.to_string()), "{id} did not pass: skipped {:?}", r.skipped);
+    }
