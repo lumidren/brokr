@@ -54,3 +54,4 @@ impl Check for MaxPacketSize {
         let mut f = Finding::new(self.id())
             .evidence(format!(
                 "{who} sent one PUBLISH of {} bytes (threshold {threshold}) to {topic:?}: {}",
+                threshold + 1024,
