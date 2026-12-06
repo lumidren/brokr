@@ -438,3 +438,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
         Packet::PingResp => vec![0xD0, 0],
         Packet::Disconnect(d) => {
             let mut b = Vec::new();
+            if proto.is_v5() && (d.reason != 0 || !d.properties.is_empty()) {
