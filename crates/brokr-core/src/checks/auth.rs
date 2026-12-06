@@ -27,3 +27,4 @@ impl Check for Anonymous {
             ))]),
             _ => Ok(vec![]),
         }
+    }
