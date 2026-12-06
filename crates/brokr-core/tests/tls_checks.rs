@@ -12,3 +12,4 @@ fn with_tls(leaf: brokr_mqtt::fake::Leaf) -> FakeConfig {
 }
 
 #[tokio::test]
+async fn plaintext_target_is_tls_001_and_skips_the_rest() {
