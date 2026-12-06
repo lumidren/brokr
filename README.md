@@ -104,3 +104,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - Anonymous CONNECT accepted
 - Client ids not bound to identities
 - One identity kicking another off its session
+
