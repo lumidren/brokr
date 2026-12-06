@@ -2,6 +2,8 @@
 //!
 //! Exit codes: 0 = no finding at or above `--fail-on`, 1 = findings at or above it, 2 = tool error.
 
+#![forbid(unsafe_code)]
+
 mod notice;
 
 use std::io::IsTerminal;

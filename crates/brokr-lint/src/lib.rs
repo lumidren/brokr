@@ -2,6 +2,8 @@
 //! (`emqx.conf`, `acl.conf`, `EMQX_*` environment overrides in `.env`, compose, Kubernetes and
 //! Helm files, or the current environment).
 
+#![forbid(unsafe_code)]
+
 pub mod emqx;
 pub mod env;
 pub mod hocon;

@@ -2,6 +2,8 @@
 //! surfaces every reason code, TCP/TLS transports with a recording certificate verifier, and raw
 //! ClientHello probes for legacy TLS.
 
+#![forbid(unsafe_code)]
+
 pub mod client;
 pub mod codec;
 #[cfg(feature = "fake-broker")]
