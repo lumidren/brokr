@@ -54,3 +54,4 @@ fail_logs() {
   done
 }
 trap 'fail_logs' ERR
+for p in 11883 18883 28883 31883 38883 48883 51883; do wait_port "$p"; done
