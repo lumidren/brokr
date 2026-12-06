@@ -74,3 +74,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             if doc.str(&format!("{l}.enable")).is_some_and(|(v, _)| is_false(v)) {
                 continue;
             }
+            let verify = doc.str(&format!("{l}.ssl_options.verify"));
