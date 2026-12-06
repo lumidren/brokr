@@ -327,3 +327,4 @@ mod tests {
         assert!(SuiteClass::Rc4.broken());
         assert!(!SuiteClass::StaticRsa.broken());
     }
+}
