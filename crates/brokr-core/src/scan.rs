@@ -222,3 +222,4 @@ pub trait Check: Send + Sync {
     fn id(&self) -> &'static str;
 
     fn title(&self) -> &'static str {
+        crate::catalog::get(self.id()).map(|c| c.title).unwrap_or("")
