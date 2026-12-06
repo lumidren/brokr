@@ -124,3 +124,4 @@ pub struct Will {
 pub struct Connect {
     pub protocol: Protocol,
     pub client_id: String,
+    pub clean_start: bool,
