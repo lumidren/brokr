@@ -669,3 +669,4 @@ impl TestPki {
         if ca {
             params.is_ca = rcgen::IsCa::Ca(rcgen::BasicConstraints::Unconstrained);
         }
+        params.distinguished_name.push(rcgen::DnType::CommonName, names.first().copied().unwrap_or("x"));
