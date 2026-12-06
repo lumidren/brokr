@@ -109,3 +109,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Transport,
         active: false,
+        catches: "The listener picks a NULL, EXPORT, anonymous, RC4, DES or 3DES suite (high), or a static-RSA suite without forward secrecy (medium).",
