@@ -45,3 +45,4 @@ def cvss(cve):
     for key in ("cvssMetricV31", "cvssMetricV30", "cvssMetricV40", "cvssMetricV2"):
         for item in m.get(key, []):
             d = item.get("cvssData", {})
+            if "baseScore" in d:
