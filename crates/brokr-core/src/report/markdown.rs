@@ -33,3 +33,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
         _ => return None,
     };
     let mut o = format!(
+        "# Hardening {name}\n\n\
