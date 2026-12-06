@@ -219,3 +219,4 @@ impl Check for ServerCert {
                 anon.tls_error.clone().unwrap_or_else(|| "handshake did not reach the certificate".into())
             )));
         };
+        if let Some(path) = &ctx.cfg.record_chain {
