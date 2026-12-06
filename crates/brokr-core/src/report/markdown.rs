@@ -87,3 +87,4 @@ pub fn render(r: &Report) -> String {
                 esc(&title),
                 esc(&f.evidence.join("; ")),
                 esc(&f.remediation)
+            );
