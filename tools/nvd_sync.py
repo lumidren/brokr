@@ -44,3 +44,4 @@ def cvss(cve):
     m = cve.get("metrics", {})
     for key in ("cvssMetricV31", "cvssMetricV30", "cvssMetricV40", "cvssMetricV2"):
         for item in m.get(key, []):
+            d = item.get("cvssData", {})
