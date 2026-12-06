@@ -317,3 +317,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Anonymous access enabled in config",
         severity: High,
         category: Lint,
+        active: false,
