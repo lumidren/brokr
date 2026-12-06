@@ -250,3 +250,4 @@ impl Client {
                         self.closed = Some(Some(d.clone()));
                     }
                     _ => {}
+                }
