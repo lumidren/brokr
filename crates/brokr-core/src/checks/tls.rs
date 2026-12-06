@@ -179,3 +179,4 @@ impl Check for MtlsOff {
         if !ctx.cfg.expect_mtls {
             return Err(Skip("runs only with --expect-mtls".into()));
         }
+        let anon = ctx.anon().await?;
