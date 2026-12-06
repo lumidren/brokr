@@ -25,3 +25,4 @@ impl Check for Anonymous {
                 if ctx.cfg.target.tls { " and no client certificate" } else { "" },
                 c.describe(ctx.cfg.protocol)
             ))]),
+            _ => Ok(vec![]),
