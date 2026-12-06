@@ -208,3 +208,4 @@ pub struct ServerCert;
 impl Check for ServerCert {
     fn id(&self) -> &'static str {
         "BRK-TLS-005"
+    }
