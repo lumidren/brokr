@@ -86,3 +86,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
         (None, None) => {
             let synthetic = r.target.split("://").nth(1).unwrap_or(&r.target).replace([':', '/', '[', ']'], "-");
             (format!("brokr/{synthetic}"), 1, r.target.clone())
+        }
