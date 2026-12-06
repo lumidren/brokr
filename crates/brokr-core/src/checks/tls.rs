@@ -278,3 +278,4 @@ impl Check for ServerCert {
                 out.push((Severity::High, text));
             }
         }
+        if out.is_empty() {
