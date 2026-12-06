@@ -83,3 +83,4 @@ impl Check for QosPolicy {
         let Some(policy) = ctx.cfg.policy_max_qos else {
             return Err(Skip("runs only with --policy-max-qos".into()));
         };
+        let obs = ctx.read_obs().await?;
