@@ -67,3 +67,4 @@ sha256sum --ignore-missing -c SHA256SUMS && tar xzf brokr-x86_64-unknown-linux-g
 ./brokr lint mosquitto.conf emqx.conf docker-compose.yml
 ```
 
+Rust user? `cargo install --locked --git https://github.com/lumidren/brokr brokr-cli`.
