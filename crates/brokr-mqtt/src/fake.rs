@@ -73,3 +73,4 @@ pub struct FakeConfig {
     pub shared_sub_users: Option<Vec<String>>,
     pub sys_version: Option<String>,
     pub retained: Vec<(String, Vec<u8>)>,
+    pub tls: Option<FakeTls>,
