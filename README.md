@@ -241,3 +241,4 @@ flowchart LR
   directions, so the same code powers the in-process fake broker the tests run against.
 - **TLS, twice.** rustls does the real handshake through a *recording verifier*, which runs WebPKI
   but keeps going, so a broken certificate becomes evidence instead of a crash. rustls (rightly)
+  refuses TLS 1.0/1.1 and broken suites, so those probes hand-build one ClientHello per question,
