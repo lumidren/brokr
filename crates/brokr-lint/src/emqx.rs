@@ -101,3 +101,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         let mut names: Vec<(String, usize)> =
             doc.objects_matching(&format!("listeners.{kind}.*")).map(|(k, l)| (k.clone(), l)).collect();
         for (k, (_, line)) in doc.matching(&format!("listeners.{kind}.*.*")) {
+            let parent = k.rsplit_once('.').map(|x| x.0.to_string()).unwrap_or_default();
