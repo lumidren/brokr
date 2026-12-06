@@ -8,3 +8,4 @@ use serde::Deserialize;
 
 use crate::model::Severity;
 
+static DATA: &str = include_str!("../data/cves.json");
