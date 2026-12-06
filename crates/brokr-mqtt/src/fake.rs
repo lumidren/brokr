@@ -59,6 +59,9 @@ pub struct FakeConfig {
     pub users: Vec<(String, String)>,
     /// Client id must equal the user name (anonymous clients are exempt).
     pub bind_client_id: bool,
+    /// Replace the requested client id with the user name without telling the client (EMQX
+    /// `peer_cert_as_clientid` behaves like this).
+    pub client_id_from_username: bool,
     /// A client may take over a session held by a different user.
     pub cross_user_takeover: bool,
     pub acl: Vec<AclRule>,
@@ -80,6 +83,7 @@ impl Default for FakeConfig {
             allow_anonymous: true,
             users: Vec::new(),
             bind_client_id: false,
+            client_id_from_username: false,
             cross_user_takeover: true,
             acl: Vec::new(),
             default_allow: true,
@@ -394,8 +398,12 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         );
                         break 'conn;
                     }
-                    let client_id =
-                        if c.client_id.is_empty() { format!("auto-{conn_id}") } else { c.client_id.clone() };
+                    let client_id = match (&c.username, st.cfg.client_id_from_username) {
+                        // Like EMQX `peer_cert_as_clientid`: silently replace the requested id.
+                        (Some(u), true) => u.clone(),
+                        _ if c.client_id.is_empty() => format!("auto-{conn_id}"),
+                        _ => c.client_id.clone(),
+                    };
                     // Takeover rules.
                     {
                         let mut sessions = st.sessions.lock().unwrap();
