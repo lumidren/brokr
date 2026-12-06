@@ -106,3 +106,4 @@ impl Check for QosPolicy {
                 }
             } else if let Some((_, g)) = granted.filter(|(_, g)| *g > policy) {
                 ctx.note(format!(
+                    "BRK-CFG-002: SUBACK granted QoS {g} but CONNACK caps client publishes at QoS {max}, so no delivery exceeds the policy"
