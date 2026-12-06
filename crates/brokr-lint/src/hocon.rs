@@ -230,3 +230,4 @@ impl<'a> P<'a> {
                     continue;
                 }
             }
+            let line = self.line;
