@@ -493,3 +493,4 @@ impl Ctx {
                 h.problems.iter().map(|p| p.to_string()).collect::<Vec<_>>().join(", ")
             ))),
             _ => Ok(()),
+        }
