@@ -22,3 +22,4 @@ fn level(s: Severity) -> &'static str {
 }
 
 /// GitHub buckets: >= 9 critical, >= 7 high, >= 4 medium, > 0 low.
+fn security_severity(s: Severity) -> Option<&'static str> {
