@@ -189,3 +189,4 @@ async fn secrets_only_from_retained_messages() {
 
 #[tokio::test]
 async fn silently_rewritten_client_ids_count_as_bound() {
+    // EMQX with `peer_cert_as_clientid` accepts any requested id and replaces it, without an
