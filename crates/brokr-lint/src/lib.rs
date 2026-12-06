@@ -123,3 +123,4 @@ fn resolve(conf: &Path, referenced: &str) -> Option<PathBuf> {
     if rel.is_file() {
         return Some(rel);
     }
+    let base = dir.join(p.file_name()?);
