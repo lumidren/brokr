@@ -57,3 +57,4 @@ async fn legacy_versions_and_weak_suites() {
         t.legacy_suites = vec![0xC013, 0x000A, 0x002F];
     })
     .await;
+    let mut c = config(b.port(), true);
