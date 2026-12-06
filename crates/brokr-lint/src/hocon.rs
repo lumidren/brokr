@@ -261,3 +261,4 @@ impl<'a> P<'a> {
         match self.peek() {
             Some(b'{') => {
                 self.bump();
+                doc.objects.entry(path.to_string()).or_insert(line);
