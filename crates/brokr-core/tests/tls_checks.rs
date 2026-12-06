@@ -99,3 +99,4 @@ async fn expired_and_wrong_name() {
     let b = FakeBroker::start(with_tls(leaf)).await;
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
+    let r = scan(c, &["BRK-TLS-005"]).await;
