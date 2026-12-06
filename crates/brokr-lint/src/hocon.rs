@@ -159,3 +159,4 @@ impl<'a> P<'a> {
         let mut parts = Vec::new();
         let mut cur = String::new();
         loop {
+            match self.peek()? {
