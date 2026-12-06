@@ -227,3 +227,4 @@ impl Client {
         loop {
             if let Some((p, used)) = codec::decode(&self.buf, self.proto, MAX_INCOMING)? {
                 self.buf.drain(..used);
+                match &p {
