@@ -250,3 +250,4 @@ pub async fn probe(
     sni: Option<&str>,
     wait: Duration,
 ) -> Result<HelloResult, Error> {
+    let mut random = [0u8; 32];
