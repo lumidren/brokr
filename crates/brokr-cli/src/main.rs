@@ -66,3 +66,4 @@ struct OutputArgs {
     /// Exit 1 when a finding has at least this severity (info, low, medium, high, critical, none).
     #[arg(long, default_value = "high")]
     fail_on: String,
+    /// Disable ANSI colours (also honoured: NO_COLOR).
