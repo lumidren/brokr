@@ -312,3 +312,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[CWE200, CWE1395],
     },
     // ----- config lint -----------------------------------------------------------------------
+    CheckInfo {
