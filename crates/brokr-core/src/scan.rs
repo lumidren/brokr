@@ -294,3 +294,4 @@ pub struct ReadObs {
 
 struct Budget {
     max: usize,
+    used: usize,
