@@ -160,3 +160,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
     s
 }
 
+#[cfg(test)]
