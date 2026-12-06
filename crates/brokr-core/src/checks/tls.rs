@@ -305,3 +305,4 @@ impl Check for Alpn {
             return Err(Skip("no completed TLS handshake without a client certificate".into()));
         };
         match &h.alpn {
+            Some(a) if a == b"mqtt" => Ok(vec![]),
