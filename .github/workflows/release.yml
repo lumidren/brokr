@@ -45,3 +45,4 @@ jobs:
           BROKR_CONFIG_DIR: ${{ runner.temp }}/brokr
         run: |
           bin=target/${{ matrix.target }}/release/brokr
+          "$bin" --version
