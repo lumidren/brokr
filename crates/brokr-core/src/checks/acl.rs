@@ -68,3 +68,4 @@ impl Check for SysReadable {
         Ok(vec![Finding::new(self.id()).evidence(granted).evidence(format!(
             "received {} distinct $SYS topics, e.g. {}",
             topics.len(),
+            sample.join(", ")
