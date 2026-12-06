@@ -139,3 +139,4 @@ impl Check for RetainedSecrets {
         for m in &retained {
             for h in secrets::scan(&m.payload) {
                 if seen.insert((m.topic.clone(), h.kind, h.redacted.clone())) {
+                    sev = sev.max(h.severity);
