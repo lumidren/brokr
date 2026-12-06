@@ -187,3 +187,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Authentication,
         active: true,
+        catches: "Identity 1 connects with identity 2's client id and the broker kicks identity 2's live session (MQTT takeover across identities).",
