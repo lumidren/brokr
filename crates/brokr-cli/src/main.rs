@@ -346,3 +346,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     if a.rate.is_nan() || a.rate <= 0.0 {
         return Err("--rate must be positive".into());
     }
+    c.connect_interval = Duration::from_secs_f64(1.0 / a.rate.min(20.0));
