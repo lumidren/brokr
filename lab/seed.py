@@ -71,3 +71,4 @@ def main():
     if a.tls:
         ctx = ssl.create_default_context(cafile=a.ca)
         if a.cert:
+            ctx.load_cert_chain(a.cert, a.key)
