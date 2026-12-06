@@ -213,3 +213,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Medium,
         category: Authorization,
         active: false,
+        catches: "The test identity may subscribe to `$SYS/#`: medium when $SYS messages (version, uptime, client counts, topology) arrive in the listen window, low when the grant is all that can be seen.",
