@@ -97,3 +97,4 @@ impl Default for FakeConfig {
     }
 }
 
+struct Session {
