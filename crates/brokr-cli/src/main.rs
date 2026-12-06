@@ -344,3 +344,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     }
     c.max_connections = a.max_connections.clamp(1, brokr_core::scan::MAX_CONNECTIONS);
     if a.rate.is_nan() || a.rate <= 0.0 {
+        return Err("--rate must be positive".into());
