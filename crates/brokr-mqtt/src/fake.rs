@@ -80,3 +80,4 @@ impl Default for FakeConfig {
     /// A broker with no protection at all.
     fn default() -> Self {
         Self {
+            allow_anonymous: true,
