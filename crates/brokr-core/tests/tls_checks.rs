@@ -98,3 +98,4 @@ async fn expired_and_wrong_name() {
     let leaf = pki.leaf(&["other.example"], -400, -5, false);
     let b = FakeBroker::start(with_tls(leaf)).await;
     let mut c = config(b.port(), true);
+    c.ca = vec![pki.ca_der.clone()];
