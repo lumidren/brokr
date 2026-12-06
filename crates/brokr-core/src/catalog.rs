@@ -40,3 +40,4 @@ pub struct CheckInfo {
     pub mosquitto: &'static str,
     pub emqx: &'static str,
     pub hivemq: &'static str,
+    pub references: &'static [&'static str],
