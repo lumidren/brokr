@@ -375,3 +375,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             if p.dup {
                 first |= 0x08;
             }
+            if p.retain {
