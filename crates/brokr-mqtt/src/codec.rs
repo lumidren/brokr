@@ -766,3 +766,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x98 => "administrative action",
         0x99 => "payload format invalid",
         0x9A => "retain not supported",
+        0x9B => "QoS not supported",
