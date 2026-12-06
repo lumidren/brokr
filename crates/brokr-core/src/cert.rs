@@ -103,3 +103,4 @@ pub fn chain_pem(chain: &[Vec<u8>]) -> String {
         let b = base64(der);
         for line in b.as_bytes().chunks(64) {
             s.push_str(std::str::from_utf8(line).unwrap_or(""));
+            s.push('\n');
