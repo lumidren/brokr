@@ -119,3 +119,4 @@ impl ServerCertVerifier for RecordingVerifier {
         let mut rec = self.record.lock().unwrap_or_else(|p| p.into_inner());
         rec.chain = std::iter::once(end_entity).chain(intermediates.iter()).map(|c| c.as_ref().to_vec()).collect();
         rec.problems = problems;
+        Ok(ServerCertVerified::assertion())
