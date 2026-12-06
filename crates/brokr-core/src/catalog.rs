@@ -481,3 +481,4 @@ mod tests {
     }
 
     #[test]
+    fn globbing() {
