@@ -30,3 +30,4 @@ COLORS = {
 
 
 def spans(line):
+    """Return (svg tspans, plain length) for one output line."""
