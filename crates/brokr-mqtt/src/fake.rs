@@ -632,3 +632,4 @@ impl TestPki {
         TestPki { ca_der: cert.der().clone(), ca_issuer: rcgen::Issuer::new(params, key) }
     }
 
+    /// Leaf for `names` valid from `not_before_days` to `not_after_days` relative to now.
