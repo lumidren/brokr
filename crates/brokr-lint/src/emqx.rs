@@ -182,3 +182,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         if v.trim_matches('"') == "emqxsecretcookie" {
             out.push(at(
                 Finding::new("BRK-LINT-010")
+                    .evidence("node.cookie is the documented default \"emqxsecretcookie\": anyone reaching the Erlang distribution port can join or control the node"),
