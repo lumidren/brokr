@@ -57,3 +57,4 @@ pub struct Finding {
     pub evidence: Vec<String>,
     pub remediation: String,
     pub references: Vec<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
