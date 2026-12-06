@@ -673,3 +673,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
                 Packet::SubAck(s)
             } else {
                 Packet::UnsubAck(s)
+            }
