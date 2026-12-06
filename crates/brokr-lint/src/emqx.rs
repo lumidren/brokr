@@ -7,3 +7,4 @@ use crate::hocon::{segments_match, Doc, Value};
 /// Parse an EMQX byte size (`1MB`, `512KB`, `1048576`).
 pub fn parse_size(s: &str) -> Option<u64> {
     let t = s.trim().trim_matches('"').to_ascii_uppercase();
+    let (num, mult) = if let Some(n) = t.strip_suffix("GB") {
