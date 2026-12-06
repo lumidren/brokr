@@ -181,3 +181,4 @@ impl std::fmt::Debug for TlsSettings {
         f.debug_struct("TlsSettings")
             .field("ca", &self.ca.len())
             .field("client_cert", &!self.client_chain.is_empty())
+            .field("server_name", &self.server_name)
