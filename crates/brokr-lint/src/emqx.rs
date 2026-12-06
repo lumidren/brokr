@@ -126,3 +126,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             };
             out.push(at(Finding::new("BRK-LINT-004").evidence(ev), bind.map(|x| x.1).unwrap_or(line.max(1))));
         }
+    }
