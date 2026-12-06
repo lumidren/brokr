@@ -128,3 +128,4 @@ pub struct Report {
 impl Report {
     pub fn new(kind: &str, target: &str) -> Report {
         Report {
+            tool: "brokr".into(),
