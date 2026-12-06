@@ -334,3 +334,4 @@ impl State {
         }
         self.cfg.default_allow
     }
+}
