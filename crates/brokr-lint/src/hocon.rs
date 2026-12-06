@@ -168,3 +168,4 @@ impl<'a> P<'a> {
                 c if c.is_ascii_alphanumeric() || matches!(c, b'_' | b'-' | b'$' | b'@') => {
                     cur.push(c as char);
                     self.bump();
+                }
