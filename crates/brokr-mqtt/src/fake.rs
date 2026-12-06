@@ -461,3 +461,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         };
                         let shared_ok = !shared
                             || match &st.cfg.shared_sub_users {
+                                None => true,
