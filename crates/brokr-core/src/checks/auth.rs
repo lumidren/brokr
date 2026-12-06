@@ -115,3 +115,4 @@ impl Check for Takeover {
         ctx.credential_gate().await?;
         let p = ctx.cfg.protocol;
         let victim = ctx.session("takeover: identity 2 session", Some(id2), &victim_id, CertSel::Two).await?;
+        let Some(mut a) = victim.client else {
