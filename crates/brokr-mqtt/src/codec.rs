@@ -575,3 +575,4 @@ fn decode_ack(r: &mut Reader<'_>, proto: Protocol) -> Result<Ack, Error> {
     let packet_id = r.u16()?;
     let mut a = Ack::new(packet_id, 0);
     if proto.is_v5() && r.remaining() > 0 {
+        a.reason = r.u8()?;
