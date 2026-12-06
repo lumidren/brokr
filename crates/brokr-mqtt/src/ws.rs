@@ -33,3 +33,4 @@ pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -
         Ok(Err(e)) => return Ok(WsResult::NoAnswer(e.to_string())),
         Ok(Ok(n)) => n,
     };
+    let _ = tcp.shutdown().await;
