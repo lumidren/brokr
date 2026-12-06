@@ -346,3 +346,4 @@ impl Ctx {
         self.budget.lock().await.used
     }
 
+    /// Reserve one connection from the budget, waiting for the rate limiter.
