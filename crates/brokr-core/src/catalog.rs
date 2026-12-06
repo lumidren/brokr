@@ -143,3 +143,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[CWE295, RFC9325],
     },
     CheckInfo {
+        id: "BRK-TLS-006",
