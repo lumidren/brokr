@@ -336,3 +336,4 @@ mod tests {
         assert!(lint("max_qos 1\nmax_packet_size 1024\n", "m.conf", None).iter().all(|x| x.id != "BRK-LINT-004"));
     }
 
+    #[test]
