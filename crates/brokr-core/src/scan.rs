@@ -191,3 +191,4 @@ impl ScanConfig {
         }
     }
 
+    pub fn server_name(&self) -> String {
