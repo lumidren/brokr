@@ -571,3 +571,4 @@ pub fn peek_header(buf: &[u8]) -> Result<Option<(u8, usize, usize)>, Error> {
     Err(Error::Malformed("remaining length longer than 4 bytes".into()))
 }
 
+fn decode_ack(r: &mut Reader<'_>, proto: Protocol) -> Result<Ack, Error> {
