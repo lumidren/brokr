@@ -151,3 +151,4 @@ jobs:
     if: github.event_name == 'push'
     strategy:
       fail-fast: false
+      matrix:
