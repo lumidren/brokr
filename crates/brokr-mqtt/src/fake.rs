@@ -369,3 +369,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
         let mut chunk = [0u8; 16 * 1024];
         let n = match rd.read(&mut chunk).await {
             Ok(0) | Err(_) => break,
+            Ok(n) => n,
