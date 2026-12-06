@@ -9,3 +9,4 @@ labels, "- " evidence, "Summary:"). The transcript must be real brokr output: th
 an excerpt of a CI lab run, not a mock-up.
 """
 import html
+import sys
