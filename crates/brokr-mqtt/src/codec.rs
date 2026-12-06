@@ -293,3 +293,4 @@ fn encode_props(out: &mut Vec<u8>, props: &Properties) {
                 put_str(&mut body, k);
                 put_str(&mut body, val);
             }
+        }
