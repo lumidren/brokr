@@ -53,3 +53,4 @@ pub struct FakeTls {
     pub legacy_suites: Vec<u16>,
 }
 
+#[derive(Clone)]
