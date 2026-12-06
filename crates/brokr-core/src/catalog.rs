@@ -337,3 +337,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`ssl_options { verify = verify_peer, fail_if_no_peer_cert = true }`.",
         hivemq: "`<client-authentication-mode>REQUIRED</client-authentication-mode>`.",
         references: &[CWE295],
+    },
