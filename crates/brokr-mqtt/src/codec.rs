@@ -404,3 +404,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 b.push(if proto.is_v5() { *opts } else { *opts & 3 });
             }
             frame(0x82, b)
+        }
