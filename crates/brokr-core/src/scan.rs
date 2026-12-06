@@ -532,3 +532,4 @@ impl Ctx {
         let Some(mut client) = s.client else {
             return Err(Skip(format!("{who} could not connect: {}", s.outcome.describe(self.cfg.protocol))));
         };
+        let connack = client.connack.clone().unwrap_or(ConnAck {
