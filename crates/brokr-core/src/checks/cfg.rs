@@ -96,3 +96,4 @@ impl Check for QosPolicy {
             // and deliveries never exceed the publish QoS. A SUBACK granting more is harmless then.
             let advertised = obs.connack.properties.num(prop::MAXIMUM_QOS);
             let max = advertised.unwrap_or(2);
+            if max > u32::from(policy) {
