@@ -98,3 +98,4 @@ pub static CATALOG: &[CheckInfo] = &[
         active: false,
         catches: "The TLS listener completes a ServerHello for TLS 1.0 or TLS 1.1.",
         fix: "Allow only TLS 1.2 and 1.3 (RFC 8996 deprecates TLS 1.0 and 1.1).",
+        mosquitto: "`tls_version tlsv1.2` on every TLS listener (Mosquitto 2.x defaults to 1.2+; remove any `tls_version tlsv1.1`).",
