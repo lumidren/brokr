@@ -166,3 +166,4 @@ impl<'a> P<'a> {
                     parts.push(std::mem::take(&mut cur));
                 }
                 c if c.is_ascii_alphanumeric() || matches!(c, b'_' | b'-' | b'$' | b'@') => {
+                    cur.push(c as char);
