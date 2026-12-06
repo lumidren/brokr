@@ -96,3 +96,4 @@ impl<'a> P<'a> {
         Some(c)
     }
 
+    fn starts(&self, t: &str) -> bool {
