@@ -55,3 +55,4 @@ pub fn generated() -> &'static str {
 pub fn cmp_versions(a: &str, b: &str) -> Ordering {
     let parts = |s: &str| -> Vec<(u64, String)> {
         s.split(['.', '-'])
+            .map(|p| {
