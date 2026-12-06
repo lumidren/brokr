@@ -14,3 +14,4 @@
     @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
   </style>
   <rect width="1200" height="420" rx="14" fill="#0B0F14"/>
+  <rect x=".5" y=".5" width="1199" height="419" rx="14" fill="none" stroke="#1F2933"/>
