@@ -126,3 +126,4 @@ pub struct Connect {
     pub client_id: String,
     pub clean_start: bool,
     pub keep_alive: u16,
+    pub username: Option<String>,
