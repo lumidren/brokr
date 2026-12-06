@@ -169,3 +169,4 @@ impl Ack {
     pub fn new(packet_id: u16, reason: u8) -> Self {
         Self { packet_id, reason, properties: Properties::new() }
     }
+}
