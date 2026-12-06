@@ -22,3 +22,4 @@
 | `BRK-LINT-002` | medium | lint | Mosquitto TLS listener without `require_certificate true`; EMQX SSL listener with `verify = verify_none` or without `fail_if_no_peer_cert = true`. | Require client certificates on device listeners. |
 | `BRK-LINT-003` | high | lint | ACL lines that grant `#` (Mosquitto `topic readwrite #`, EMQX `{allow, all}` / `{allow, all, all, ["#"]}`), or authenticated clients with no ACL at all. | Grant per-identity namespaces with placeholders and deny by default. |
 | `BRK-LINT-004` | high | lint | A listener without TLS bound to a non-loopback address (Mosquitto `listener 1883`, EMQX `listeners.tcp` / `listeners.ws` enabled). | Disable plaintext listeners or bind them to 127.0.0.1. |
+| `BRK-LINT-005` | high | lint | Mosquitto `tls_version tlsv1` / `tlsv1.1`; EMQX `versions` containing `tlsv1` or `tlsv1.1`; `@SECLEVEL=0` in a cipher string. | Allow TLS 1.2 and 1.3 only. |
