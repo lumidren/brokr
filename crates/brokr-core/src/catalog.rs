@@ -216,3 +216,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "The test identity may subscribe to `$SYS/#`: medium when $SYS messages (version, uptime, client counts, topology) arrive in the listen window, low when the grant is all that can be seen.",
         fix: "Deny `$SYS/#` to device and user identities; allow it only to monitoring accounts.",
         mosquitto: "Do not grant `$SYS/#` in `acl_file` (users get only what is listed); dynsec: no `subscribePattern $SYS/#` in device roles.",
+        emqx: "Keep `{deny, all, subscribe, [\"$SYS/#\"]}` in `acl.conf` and allow it only for the monitoring user.",
