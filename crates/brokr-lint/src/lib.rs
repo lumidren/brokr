@@ -269,3 +269,4 @@ mod tests {
     fn hardened_lab_configs_are_clean() {
         let r = lint(&[lab("emqx/hardened/emqx.conf"), lab("mosquitto/hardened/mosquitto.conf")], None, false);
         assert!(r.findings.is_empty(), "{:#?}", r.findings);
+        assert!(r.passed.contains(&"BRK-LINT-001".to_string()));
