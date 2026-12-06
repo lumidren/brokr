@@ -173,3 +173,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     push_ext(&mut ext, 0x000B, &[1, 0]); // ec_point_formats: uncompressed
     if version >= TLS12 {
         // signature_algorithms: rsa_pss_rsae_sha256, rsa_pkcs1_sha256, ecdsa_secp256r1_sha256,
+        // rsa_pkcs1_sha384, ecdsa_secp384r1_sha384, rsa_pkcs1_sha1, ecdsa_sha1
