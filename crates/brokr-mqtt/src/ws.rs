@@ -19,3 +19,4 @@ pub enum WsResult {
     NoAnswer(String),
 }
 
+pub async fn probe(mut tcp: TcpStream, host: &str, path: &str, wait: Duration) -> Result<WsResult, Error> {
