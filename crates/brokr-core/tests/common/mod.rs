@@ -48,3 +48,4 @@ pub async fn tls_broker(mut base: FakeConfig, tweak: impl FnOnce(&mut FakeTls, &
     (FakeBroker::start(base).await, pki)
 }
 
+/// A locked-down broker configuration (users a/b, namespaces devices/%u/#, read-only config/%u).
