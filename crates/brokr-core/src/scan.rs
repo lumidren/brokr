@@ -464,3 +464,4 @@ impl Ctx {
                 if let Some(c) = s.client {
                     c.disconnect().await;
                 }
+                Ok(probe)
