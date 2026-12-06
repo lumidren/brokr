@@ -100,3 +100,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
             continue;
         }
         let t = m.as_str();
+        let classes = [
