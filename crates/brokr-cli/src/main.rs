@@ -211,3 +211,4 @@ struct LintArgs {
     env: bool,
     #[command(flatten)]
     out: OutputArgs,
+}
