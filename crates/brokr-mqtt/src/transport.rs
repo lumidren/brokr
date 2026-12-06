@@ -81,3 +81,4 @@ pub struct HandshakeInfo {
     pub client_cert_sent: bool,
 }
 
+impl HandshakeInfo {
