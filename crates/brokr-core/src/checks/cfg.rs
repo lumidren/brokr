@@ -35,3 +35,4 @@ impl Check for MaxPacketSize {
         let wait = ctx.cfg.timeout.max(Duration::from_secs(5)) * 2;
         let o = c.publish(&topic, payload, 1, false, wait).await;
         let accepted = match &o {
+            PublishOutcome::Acked(_) => true,
