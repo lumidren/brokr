@@ -482,3 +482,4 @@ impl Ctx {
             if has_password {
                 return Err(Skip(
                     "refusing to send a password over plaintext MQTT; pass --insecure to override".into(),
+                ));
