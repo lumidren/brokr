@@ -99,3 +99,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
         if covered.iter().any(|(s, e)| m.start() < *e && *s < m.end()) {
             continue;
         }
+        let t = m.as_str();
