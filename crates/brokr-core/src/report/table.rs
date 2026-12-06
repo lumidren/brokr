@@ -23,3 +23,4 @@ fn sev_color(s: Severity) -> &'static str {
 }
 
 pub fn render(r: &Report, color: bool) -> String {
+    let mut o = String::new();
