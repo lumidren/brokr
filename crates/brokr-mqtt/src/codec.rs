@@ -695,3 +695,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             } else {
                 Packet::Auth(d)
             }
+        }
