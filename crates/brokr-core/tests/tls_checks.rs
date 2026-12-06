@@ -95,3 +95,4 @@ async fn mtls_not_enforced() {
 #[tokio::test]
 async fn expired_and_wrong_name() {
     let pki = TestPki::new();
+    let leaf = pki.leaf(&["other.example"], -400, -5, false);
