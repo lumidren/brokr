@@ -56,3 +56,4 @@ $ brokr lint docker-compose.yml          # IronMesh, before the fix
 
 ```sh
 # 1. grab the binary (Linux x64 shown; macOS, Windows and arm64 builds are on the release page)
+curl -sSfLO https://github.com/lumidren/brokr/releases/latest/download/brokr-x86_64-unknown-linux-gnu.tar.gz
