@@ -79,3 +79,4 @@ def main(src, dst):
         t = TYPE_S + 0.6 + STEP_S * i
         css.append(
             f"@keyframes l{i}{{0%,{pct(t)}{{opacity:0}}{pct(t + 0.12)},{pct(total - 0.4)}{{opacity:1}}100%{{opacity:0}}}}"
+            f".l{i}{{opacity:0;animation:l{i} {total:.2f}s linear infinite}}"
