@@ -210,3 +210,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
 
 #[tokio::test]
 async fn sys_grant_without_messages_is_low() {
+    let b = FakeBroker::start(FakeConfig::default()).await;
