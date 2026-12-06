@@ -182,3 +182,4 @@ impl Check for VersionExposed {
         let mut hits = cve::matching(product, &version);
         hits.sort_by(|a, b| b.0.cvss.partial_cmp(&a.0.cvss).unwrap_or(std::cmp::Ordering::Equal));
         let mut sev = Severity::Low;
+        for (c, _) in &hits {
