@@ -162,3 +162,4 @@ env:
     }
 
     #[test]
+    fn paths() {
