@@ -81,3 +81,4 @@ pub fn format_unix(ts: i64) -> String {
 }
 
 const B64: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+
