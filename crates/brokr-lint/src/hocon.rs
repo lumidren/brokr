@@ -161,3 +161,4 @@ impl<'a> P<'a> {
         loop {
             match self.peek()? {
                 b'"' => cur.push_str(&self.quoted()),
+                b'.' => {
