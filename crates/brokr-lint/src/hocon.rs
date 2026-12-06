@@ -76,3 +76,4 @@ pub fn segments_match(pattern: &str, path: &str) -> bool {
     p.len() == k.len() && p.iter().zip(&k).all(|(a, b)| *a == "*" || a == b)
 }
 
+struct P<'a> {
