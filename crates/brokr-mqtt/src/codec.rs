@@ -545,3 +545,4 @@ impl<'a> Reader<'a> {
                 other => return Err(Error::Malformed(format!("unknown property 0x{other:02x}"))),
             };
             out.0.push((id, v));
+        }
