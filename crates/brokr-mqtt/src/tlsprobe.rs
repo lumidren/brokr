@@ -273,3 +273,4 @@ pub async fn probe(
                 buf.extend_from_slice(&chunk[..n]);
                 if buf.len() > 64 * 1024 {
                     return Ok(HelloResult::Rejected("oversized server flight".into()));
+                }
