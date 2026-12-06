@@ -504,3 +504,4 @@ impl Ctx {
                 let s = self.session(purpose, Some(id), &self.client_id(), CertSel::One).await?;
                 Ok((s, format!("identity 1 ({})", id.label())))
             }
+            None if self.cfg.has_client_cert() => {
