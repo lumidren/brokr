@@ -10,3 +10,4 @@ use crate::scan::Check;
 /// Every scan check, in catalogue order.
 pub fn all() -> Vec<Box<dyn Check>> {
     vec![
+        Box::new(tls::PlaintextListener),
