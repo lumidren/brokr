@@ -14,3 +14,4 @@ import sys
 
 
 def varint(n):
+    out = bytearray()
