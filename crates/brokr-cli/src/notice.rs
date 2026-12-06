@@ -25,3 +25,4 @@ pub fn show_once() {
     eprintln!("{NOTICE}");
     if let Some(dir) = m.parent() {
         let _ = std::fs::create_dir_all(dir);
+    }
