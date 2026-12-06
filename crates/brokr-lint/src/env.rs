@@ -28,3 +28,4 @@ fn assign_re() -> &'static Regex {
             .expect("regex")
     })
 }
+
