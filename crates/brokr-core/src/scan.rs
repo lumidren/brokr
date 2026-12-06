@@ -586,3 +586,4 @@ impl Ctx {
                 client.unsubscribe(f, t).await;
             }
         }
+        messages.append(&mut client.inbox);
