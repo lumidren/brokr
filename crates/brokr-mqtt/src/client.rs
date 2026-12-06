@@ -311,3 +311,4 @@ impl Client {
         let p = Packet::Unsubscribe(Unsubscribe {
             packet_id: id,
             properties: Properties::new(),
+            filters: vec![filter.to_string()],
