@@ -618,3 +618,4 @@ pub struct Leaf {
 impl Default for TestPki {
     fn default() -> Self {
         Self::new()
+    }
