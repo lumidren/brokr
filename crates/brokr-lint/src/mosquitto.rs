@@ -163,3 +163,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                 )
             } else {
                 format!(
+                    "listener {} ({}) on {where_} has no certfile",
