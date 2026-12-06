@@ -84,3 +84,4 @@ async fn mtls_not_enforced() {
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
     c.expect_mtls = true;
+    let r = scan(c.clone(), &["BRK-TLS-004"]).await;
