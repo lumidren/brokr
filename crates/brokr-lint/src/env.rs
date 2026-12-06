@@ -159,3 +159,4 @@ env:
         let bad = f.iter().find(|x| x.id == "BRK-LINT-006").unwrap();
         assert!(bad.remediation.starts_with("Override the whole map in one valid variable: EMQX_AUTHENTICATION__1__HEADERS='{\"x-ironmesh-hook-token\""), "{}", bad.remediation);
         assert_eq!(bad.location.as_ref().unwrap().line, 6);
+    }
