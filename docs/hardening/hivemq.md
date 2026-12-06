@@ -1,0 +1,1 @@
+# Hardening HiveMQ Community Edition
