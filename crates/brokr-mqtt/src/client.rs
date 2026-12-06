@@ -375,3 +375,4 @@ impl Client {
                 Ok(Some(Packet::Disconnect(d))) => return PublishOutcome::Disconnected(Some(d)),
                 Ok(Some(_)) => {}
                 Ok(None) => return PublishOutcome::Timeout,
+                Err(_) => return PublishOutcome::Disconnected(self.closed.clone().flatten()),
