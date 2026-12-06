@@ -6,3 +6,4 @@ use brokr_core::Finding;
 pub struct Listener {
     pub port: String,
     pub bind: Option<String>,
+    pub line: usize,
