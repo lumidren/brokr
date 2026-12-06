@@ -240,3 +240,4 @@ pub trait Check: Send + Sync {
 #[derive(Debug, Clone)]
 pub enum ConnectSummary {
     Accepted(ConnAck),
+    Refused(ConnAck),
