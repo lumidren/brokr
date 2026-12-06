@@ -340,3 +340,4 @@ authentication = [
     secret = "x" }
 ]
 authorization { no_match: allow
+  sources = [{type = file, path = "etc/acl.conf"}] }
