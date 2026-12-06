@@ -577,3 +577,4 @@ fn decode_ack(r: &mut Reader<'_>, proto: Protocol) -> Result<Ack, Error> {
     if proto.is_v5() && r.remaining() > 0 {
         a.reason = r.u8()?;
         if r.remaining() > 0 {
+            a.properties = r.props()?;
