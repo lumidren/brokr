@@ -17,3 +17,4 @@ pub struct LeafInfo {
     pub self_issued: bool,
     pub sha256: String,
 }
+
