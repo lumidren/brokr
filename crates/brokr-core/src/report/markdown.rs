@@ -63,3 +63,4 @@ pub fn render(r: &Report) -> String {
     let _ = writeln!(
         o,
         "**{}** findings: {} critical, {} high, {} medium, {} low, {} info. {} checks passed, {} skipped.\n",
+        r.findings.len(),
