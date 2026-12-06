@@ -40,3 +40,4 @@ wait_port() {
   done
   echo "::error::port $1 did not open"
   return 1
+}
