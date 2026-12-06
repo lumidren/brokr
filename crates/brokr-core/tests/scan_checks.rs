@@ -187,3 +187,4 @@ async fn secrets_only_from_retained_messages() {
     assert!(r.passed.contains(&"BRK-CFG-003".to_string()));
 }
 
+#[tokio::test]
