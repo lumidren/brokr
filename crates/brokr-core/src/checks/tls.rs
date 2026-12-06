@@ -157,3 +157,4 @@ impl Check for WeakCiphers {
         }
         if out.is_empty() {
             return Ok(vec![]);
+        }
