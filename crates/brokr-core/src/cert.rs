@@ -11,3 +11,4 @@ pub struct LeafInfo {
     pub subject: String,
     pub issuer: String,
     pub not_before: i64,
+    pub not_after: i64,
