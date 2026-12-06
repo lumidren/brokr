@@ -324,3 +324,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
     match p {
         Packet::Connect(c) => {
             let mut b = Vec::new();
+            put_str(&mut b, "MQTT");
