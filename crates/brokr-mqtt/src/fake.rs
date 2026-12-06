@@ -364,3 +364,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
     let mut buf = Vec::new();
     let mut proto = Protocol::V311;
     let mut client: Option<(String, Option<String>)> = None;
+    let limit = st.cfg.max_packet_size.map(|m| m as usize).unwrap_or(16 * 1024 * 1024);
