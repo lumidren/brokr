@@ -32,3 +32,4 @@ def main(out, golden_dir):
         r = json.load(open(path))
         got = ids(r)
         want = sorted(golden["scan"])
+        sev = {}
