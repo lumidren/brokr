@@ -90,3 +90,4 @@ impl Default for FakeConfig {
             max_packet_size: None,
             max_qos: 2,
             shared_sub_users: None,
+            sys_version: None,
