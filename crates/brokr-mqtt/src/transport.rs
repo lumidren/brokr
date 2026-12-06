@@ -48,3 +48,4 @@ impl std::fmt::Display for CertProblem {
             CertProblem::Other(s) => write!(f, "{s}"),
         }
     }
+}
