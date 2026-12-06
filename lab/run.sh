@@ -50,3 +50,4 @@ fail_logs() {
     case "$state" in running*) continue ;; esac
     echo "::error title=$s::container $state"
     docker logs --tail 60 "$id" 2>&1 | grep -viE "chown|read-only file system" | tail -8 |
+      while IFS= read -r l; do echo "::error title=$s log::$l"; done
