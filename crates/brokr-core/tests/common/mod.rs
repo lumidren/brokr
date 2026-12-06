@@ -62,3 +62,4 @@ pub fn hardened() -> FakeConfig {
         max_packet_size: Some(64 * 1024),
         max_qos: 1,
         shared_sub_users: Some(vec!["ingest".into()]),
+        sys_version: Some("mosquitto version 2.0.22".into()),
