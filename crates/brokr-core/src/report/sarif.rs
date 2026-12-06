@@ -66,3 +66,4 @@ fn rule(c: &CheckInfo) -> Value {
         "id": c.id,
         "name": pascal(c.title),
         "shortDescription": { "text": c.title },
+        "fullDescription": { "text": c.catches },
