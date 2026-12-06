@@ -36,3 +36,4 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Cmd {
+    /// Scan a live broker.
