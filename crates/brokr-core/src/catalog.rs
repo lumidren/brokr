@@ -355,3 +355,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-LINT-004",
         title: "Plaintext listener in config",
         severity: High,
+        category: Lint,
