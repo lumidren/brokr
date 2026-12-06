@@ -54,3 +54,4 @@ pub fn sha256_hex(b: &[u8]) -> String {
 }
 
 /// RFC 6125 style match against subjectAltName only (as WebPKI does): exact DNS name, a
+/// left-most `*.` wildcard covering exactly one label, or an IP address entry.
