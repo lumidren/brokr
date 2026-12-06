@@ -141,3 +141,4 @@ fn alert_text(desc: u8) -> &'static str {
         112 => "unrecognized_name",
         _ => "other",
     }
+}
