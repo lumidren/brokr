@@ -9,3 +9,4 @@
     .side { fill: #8B98A5; font-size: 15px; }
     .val { fill: #F2F5F7; font-size: 15px; font-weight: 700; }
     .bad { fill: #FF6B6B; font-weight: 700; }
+    .cursor { animation: blink 1.05s steps(1) infinite; }
