@@ -85,3 +85,4 @@ Exit codes: `0` clean, `1` something at or above `--fail-on` (default `high`), `
 `brokr checks` lists the catalogue, `brokr lint --env` lints the `EMQX_*` variables of your
 current shell, and `brokr docs` regenerates the hardening guides.
 
+</details>
