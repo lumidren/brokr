@@ -80,3 +80,4 @@ brokr scan mqtts://broker.example.com:8883 --ca ca.pem --expect-mtls \
   --namespace-template 'devices/{username}/#' --read-only-topic config/alice --policy-max-qos 1 \
   --i-am-authorized --write sarif=brokr.sarif --write markdown=brokr.md --write json=brokr.json
 ```
+
