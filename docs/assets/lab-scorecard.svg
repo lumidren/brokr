@@ -7,3 +7,4 @@
     .cfg { fill: #6B7785; font-size: 12.5px; }
     .num { fill: #C9D1D9; font-size: 14px; }
     .ok { fill: #38BDAE; font-size: 14px; font-weight: 700; }
+    .leg { fill: #8B98A5; font-size: 12.5px; }
