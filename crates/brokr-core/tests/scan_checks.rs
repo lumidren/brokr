@@ -68,3 +68,4 @@ async fn open_broker_trips_every_check() {
     assert!(v.severity >= Severity::High);
 
     let retained = finding(&r, "BRK-ACL-005");
+    assert!(retained.evidence.iter().any(|e| e.contains("original retained value")), "{:?}", retained.evidence);
