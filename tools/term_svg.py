@@ -89,3 +89,4 @@ def main(src, dst):
 <style>{''.join(css)}</style>
 <defs><clipPath id="typed"><rect class="type" x="{PAD_X}" y="{TOP - 16}" height="22" width="0"/></clipPath></defs>
 <rect width="{width}" height="{height}" rx="10" fill="#0d1117"/>
+<rect width="{width}" height="30" rx="10" fill="#161b22"/><rect y="20" width="{width}" height="10" fill="#161b22"/>
