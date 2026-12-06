@@ -159,3 +159,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
     s.push('\n');
     s
 }
+
