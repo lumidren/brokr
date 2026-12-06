@@ -214,3 +214,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
                 report.findings.extend(f);
             }
             Err(e) => {
+                report.error = Some(e.clone());
