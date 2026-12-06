@@ -239,3 +239,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
 }
 
 #[cfg(test)]
+mod tests {
