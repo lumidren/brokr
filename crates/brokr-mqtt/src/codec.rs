@@ -440,3 +440,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             let mut b = Vec::new();
             if proto.is_v5() && (d.reason != 0 || !d.properties.is_empty()) {
                 b.push(d.reason);
+                encode_props(&mut b, &d.properties);
