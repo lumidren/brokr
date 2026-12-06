@@ -99,3 +99,4 @@ impl Properties {
         }
     }
 
+    pub fn str(&self, id: u8) -> Option<&str> {
