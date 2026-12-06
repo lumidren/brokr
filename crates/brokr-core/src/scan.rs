@@ -551,3 +551,4 @@ impl Ctx {
                     match s2.client {
                         Some(c) => client = c,
                         None => return Err(Skip(format!("{who} could not reconnect"))),
+                    }
