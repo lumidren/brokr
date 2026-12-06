@@ -265,3 +265,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Medium,
         category: Hygiene,
         active: true,
+        catches: "One PUBLISH just over the limit (default 1 MiB) is accepted instead of rejected; large packets let one client exhaust broker memory.",
