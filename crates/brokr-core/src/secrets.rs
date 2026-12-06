@@ -60,3 +60,4 @@ pub fn entropy(s: &str) -> f64 {
     let n = s.len() as f64;
     counts
         .iter()
+        .filter(|c| **c > 0)
