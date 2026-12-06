@@ -245,3 +245,4 @@ impl<'a> P<'a> {
                     self.value(&path, line, doc, depth);
                 }
                 Some(b'{') => {
+                    self.bump();
