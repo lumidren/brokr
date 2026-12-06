@@ -147,3 +147,4 @@ struct ScanArgs {
     /// Topic filter for the shared-subscription probe (default: the victim namespace, else '#').
     #[arg(long)]
     shared_topic: Option<String>,
+    /// Extra topic filters to read during the scan (for secret detection), comma separated.
