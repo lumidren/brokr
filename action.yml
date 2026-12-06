@@ -107,3 +107,4 @@ runs:
           *) echo "::error::command must be scan or lint"; exit 2 ;;
         esac
         [ -f "$RUNNER_TEMP/brokr.md" ] && cat "$RUNNER_TEMP/brokr.md" >> "$GITHUB_STEP_SUMMARY"
+        echo "exit-code=$code" >> "$GITHUB_OUTPUT"
