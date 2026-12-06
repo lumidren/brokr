@@ -104,3 +104,4 @@ pub fn parse(text: &str) -> Conf {
             let mut parts = val.split_whitespace();
             c.listeners.push(Listener {
                 port: parts.next().unwrap_or("").to_string(),
+                bind: parts.next().map(str::to_string),
