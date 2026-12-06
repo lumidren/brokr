@@ -329,3 +329,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             let mut flags = 0u8;
             if c.clean_start {
                 flags |= 0x02;
+            }
