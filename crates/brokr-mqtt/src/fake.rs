@@ -94,3 +94,4 @@ impl Default for FakeConfig {
             retained: Vec::new(),
             tls: None,
         }
+    }
