@@ -112,3 +112,4 @@ impl Properties {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Will {
