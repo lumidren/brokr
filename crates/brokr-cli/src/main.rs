@@ -106,3 +106,4 @@ struct ScanArgs {
     protocol: String,
     /// User name of test identity 1 (low privilege).
     #[arg(long, short = 'u')]
+    username: Option<String>,
