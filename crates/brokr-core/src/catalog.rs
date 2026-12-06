@@ -259,3 +259,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "File RBAC `<activity>SUBSCRIBE</activity>` for the topic, without PUBLISH.",
         references: &[CWE862, MQTT5],
     },
+    CheckInfo {
