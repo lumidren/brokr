@@ -55,3 +55,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
 /// A report as Markdown.
 pub fn render(r: &Report) -> String {
     let mut o = String::new();
+    let _ = writeln!(o, "## brokr {}: `{}`\n", r.kind, r.target);
