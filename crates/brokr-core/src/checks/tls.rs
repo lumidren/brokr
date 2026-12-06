@@ -53,3 +53,4 @@ impl Check for PlaintextListener {
             if port == t.port {
                 continue;
             }
+            let Ok(tcp) = ctx.tcp(port, "plaintext MQTT probe").await else { continue };
