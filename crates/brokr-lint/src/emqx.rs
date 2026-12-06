@@ -62,3 +62,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     }
     for (k, (v, line)) in doc.matching("listeners.*.*.enable_authn") {
         if v.as_str().is_some_and(is_false) {
+            out.push(at(Finding::new("BRK-LINT-001").evidence(format!("{k} = false")), *line));
