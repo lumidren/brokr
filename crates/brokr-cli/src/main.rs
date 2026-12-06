@@ -78,3 +78,4 @@ struct OutputArgs {
 }
 
 #[derive(Args)]
+struct ScanArgs {
