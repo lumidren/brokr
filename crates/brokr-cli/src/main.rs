@@ -53,3 +53,4 @@ struct OutputArgs {
     format: String,
     /// Shorthand for --format json.
     #[arg(long, conflicts_with_all = ["sarif", "markdown"])]
+    json: bool,
