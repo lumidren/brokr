@@ -84,3 +84,4 @@ pub struct HandshakeInfo {
 impl HandshakeInfo {
     pub fn verified(&self) -> bool {
         self.problems.is_empty() && !self.chain.is_empty()
+    }
