@@ -228,3 +228,4 @@ impl Client {
             if let Some((p, used)) = codec::decode(&self.buf, self.proto, MAX_INCOMING)? {
                 self.buf.drain(..used);
                 match &p {
+                    Packet::Publish(pb) if pb.qos == 1 => {
