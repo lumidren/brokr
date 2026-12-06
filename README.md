@@ -10,3 +10,4 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/lumidren/brokr?style=for-the-badge&color=0B0F14" alt="license" /></a>
 </p>
 
+<img src="docs/assets/scan.svg" width="100%" alt="brokr tearing through a deliberately misconfigured Mosquitto 2.0.15 in the CI lab (excerpt of real output)" />
