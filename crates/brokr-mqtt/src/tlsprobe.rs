@@ -159,3 +159,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     hello.extend_from_slice(&[1, 0]); // compression: null only
 
     let mut ext = Vec::new();
+    if let Some(name) = sni {
