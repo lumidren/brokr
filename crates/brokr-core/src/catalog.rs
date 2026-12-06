@@ -311,3 +311,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Upgrade to the latest HiveMQ CE release.",
         references: &[CWE200, CWE1395],
     },
+    // ----- config lint -----------------------------------------------------------------------
