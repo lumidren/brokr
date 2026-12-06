@@ -26,3 +26,4 @@ pub struct Conf {
     pub listeners: Vec<Listener>,
 }
 
+impl Conf {
