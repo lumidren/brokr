@@ -534,3 +534,4 @@ impl<'a> Reader<'a> {
         while r.remaining() > 0 {
             let id = r.varint()?;
             let id = u8::try_from(id).map_err(|_| Error::Malformed(format!("property id {id}")))?;
+            let v = match id {
