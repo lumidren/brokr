@@ -103,3 +103,4 @@ pub fn suites_of(classes: &[SuiteClass]) -> Vec<u16> {
     SUITES.iter().filter(|(_, _, c)| classes.contains(c)).map(|(i, _, _)| *i).collect()
 }
 
+/// Suites a TLS 1.0 / 1.1 server would normally pick: everything CBC-capable we know.
