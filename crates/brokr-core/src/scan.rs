@@ -522,3 +522,4 @@ impl Ctx {
     }
 
     /// The shared read session (cached): subscribe '#', '$SYS/#', extra topics; listen; then
+    /// the shared-subscription and QoS probes; unsubscribe everything; disconnect.
