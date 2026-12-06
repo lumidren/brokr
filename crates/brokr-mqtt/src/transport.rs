@@ -222,3 +222,4 @@ pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Res
         info.alpn = conn.alpn_protocol().map(|a| a.to_vec());
     }
     (res, info)
+}
