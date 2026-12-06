@@ -42,3 +42,4 @@ pub mod prop {
     pub const AUTH_METHOD: u8 = 0x15;
     pub const AUTH_DATA: u8 = 0x16;
     pub const REQUEST_PROBLEM_INFO: u8 = 0x17;
+    pub const WILL_DELAY: u8 = 0x18;
