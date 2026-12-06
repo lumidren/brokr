@@ -249,3 +249,4 @@ impl Client {
                     Packet::Disconnect(d) => {
                         self.closed = Some(Some(d.clone()));
                     }
+                    _ => {}
