@@ -589,3 +589,4 @@ impl Ctx {
         messages.append(&mut client.inbox);
         client.disconnect().await;
         if reconnects > 0 {
+            self.note(format!(
