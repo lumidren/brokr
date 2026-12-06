@@ -13,3 +13,4 @@ pub enum Category {
     Lint,
 }
 
+impl Category {
