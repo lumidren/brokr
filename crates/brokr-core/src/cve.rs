@@ -35,3 +35,4 @@ pub struct Cve {
     pub source: String,
 }
 
+#[derive(Debug, Deserialize)]
