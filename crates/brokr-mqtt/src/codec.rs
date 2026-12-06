@@ -370,3 +370,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             }
             frame(0x20, b)
         }
+        Packet::Publish(p) => {
