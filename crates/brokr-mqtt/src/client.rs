@@ -127,3 +127,4 @@ impl PublishOutcome {
             PublishOutcome::Timeout => "no acknowledgement before timeout".into(),
         }
     }
+}
