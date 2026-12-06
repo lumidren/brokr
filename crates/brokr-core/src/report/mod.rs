@@ -17,3 +17,4 @@ pub enum Format {
 }
 
 impl Format {
+    pub fn parse(s: &str) -> Option<Format> {
