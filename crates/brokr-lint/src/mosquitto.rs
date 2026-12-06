@@ -138,3 +138,4 @@ fn loopback(bind: &str) -> bool {
         || bind.starts_with('/')
 }
 
+/// Lint `mosquitto.conf`. `acl` is the content of the referenced `acl_file`, if it was readable.
