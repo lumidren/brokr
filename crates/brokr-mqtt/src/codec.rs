@@ -226,3 +226,4 @@ impl Packet {
             Packet::Publish(_) => "PUBLISH",
             Packet::PubAck(_) => "PUBACK",
             Packet::PubRec(_) => "PUBREC",
+            Packet::PubRel(_) => "PUBREL",
