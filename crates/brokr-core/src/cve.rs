@@ -66,3 +66,4 @@ pub fn cmp_versions(a: &str, b: &str) -> Ordering {
         let x = pa.get(i).cloned().unwrap_or((0, String::new()));
         let y = pb.get(i).cloned().unwrap_or((0, String::new()));
         match x.0.cmp(&y.0).then_with(|| x.1.cmp(&y.1)) {
+            Ordering::Equal => continue,
