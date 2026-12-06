@@ -157,3 +157,4 @@ async fn connection_budget_is_a_hard_limit() {
 async fn openssl_style_self_signed_ca_is_not_called_trusted() {
     // `openssl req -x509` marks the certificate CA:TRUE; WebPKI rejects it as CaUsedAsEndEntity.
     let b = FakeBroker::start(with_tls(TestPki::self_signed_ca(&["wrong.example"]))).await;
+    let r = scan(config(b.port(), true), &["BRK-TLS-005"]).await;
