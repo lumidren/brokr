@@ -38,3 +38,4 @@ wait_port() {
     if (exec 3<>"/dev/tcp/127.0.0.1/$1") 2>/dev/null; then return 0; fi
     sleep 1
   done
+  echo "::error::port $1 did not open"
