@@ -56,3 +56,4 @@ pub fn render(r: &Report, color: bool) -> String {
     let count = |s: Severity| r.findings.iter().filter(|f| f.severity == s).count();
     let _ = writeln!(
         o,
+        "Summary: {} critical, {} high, {} medium, {} low, {} info | {} passed | {} skipped",
