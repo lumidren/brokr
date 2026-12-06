@@ -146,3 +146,4 @@ impl ConnAck {
     }
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
