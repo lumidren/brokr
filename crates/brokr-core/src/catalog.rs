@@ -119,3 +119,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-TLS-004",
         title: "Client certificate not required (mTLS off)",
+        severity: High,
