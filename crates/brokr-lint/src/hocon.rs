@@ -274,3 +274,4 @@ impl<'a> P<'a> {
                         None => break,
                         Some(b']') => {
                             self.bump();
+                            break;
