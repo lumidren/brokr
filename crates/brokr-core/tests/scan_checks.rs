@@ -81,3 +81,4 @@ async fn hardened_broker_is_clean() {
     let mut c = active(config(b.port(), false));
     c.identity = Some(ident("alice", "pw-a", "alice"));
     c.identity2 = Some(ident("bob", "pw-b", "bob"));
+    c.probe_prefix = "devices/alice/brokr".into();
