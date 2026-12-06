@@ -289,3 +289,4 @@ Hardening guides, generated from the same catalogue: [Mosquitto](docs/hardening/
 [EMQX](docs/hardening/emqx.md) · [HiveMQ CE](docs/hardening/hivemq.md).
 
 <div align="center">
+<sub>Apache-2.0 · CVE data from the <a href="https://nvd.nist.gov/developers">NVD API</a>
