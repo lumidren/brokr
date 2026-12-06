@@ -108,3 +108,4 @@ fn codes_text(code: u8, proto: Protocol) -> &'static str {
 #[derive(Debug, Clone)]
 pub enum PublishOutcome {
     /// QoS 0: written to the socket, nothing to wait for.
+    Sent,
