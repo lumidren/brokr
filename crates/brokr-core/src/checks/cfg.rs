@@ -41,3 +41,4 @@ impl Check for MaxPacketSize {
                 // No PUBACK: if the connection is still alive the broker swallowed the packet.
                 c.closed.is_none() && c.ping(ctx.cfg.timeout).await
             }
+        };
