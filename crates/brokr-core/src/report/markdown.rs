@@ -85,3 +85,4 @@ pub fn render(r: &Report) -> String {
                 f.severity,
                 f.id,
                 esc(&title),
+                esc(&f.evidence.join("; ")),
