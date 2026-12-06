@@ -280,3 +280,4 @@ impl<'a> P<'a> {
                             index += 1;
                             let p = format!("{path}.{index}");
                             let l = self.line;
+                            self.bump();
