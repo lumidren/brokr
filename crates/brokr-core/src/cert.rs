@@ -26,3 +26,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
         for n in &san.value.general_names {
             match n {
                 GeneralName::DNSName(d) => dns_names.push(d.to_string()),
+                GeneralName::IPAddress(b) => {
