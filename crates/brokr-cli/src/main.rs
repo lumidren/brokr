@@ -127,3 +127,4 @@ struct ScanArgs {
     password2: Option<String>,
     /// Client id of identity 2 (required for the takeover test).
     #[arg(long)]
+    client_id2: Option<String>,
