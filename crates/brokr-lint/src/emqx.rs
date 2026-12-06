@@ -145,3 +145,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     }
     for (k, (v, line)) in doc.matching("listeners.*.*.ssl_options.ciphers") {
         let text = match v {
+            Value::Scalar(s) => s.clone(),
