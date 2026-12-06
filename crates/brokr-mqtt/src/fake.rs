@@ -454,3 +454,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let (cid, user) = client.clone().unwrap();
                     let mut codes = Vec::new();
                     let mut granted = Vec::new();
+                    for (filter, opts) in &s.filters {
