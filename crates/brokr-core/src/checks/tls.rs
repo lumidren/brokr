@@ -259,3 +259,4 @@ impl Check for ServerCert {
         if leaf.self_issued && h.chain.len() == 1 {
             if verified {
                 out.push((Severity::Medium, "self-signed leaf (trusted only because it is pinned with --ca)".into()));
+            } else {
