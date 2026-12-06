@@ -105,3 +105,4 @@ impl Check for Takeover {
         "BRK-AUTH-003"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
