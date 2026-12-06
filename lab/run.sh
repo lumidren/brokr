@@ -42,10 +42,15 @@ wait_port() {
   return 1
 }
 fail_logs() {
+  # GitHub keeps 10 annotations per type and step: report only containers that are not running.
   docker compose -f "$LAB/docker-compose.yml" ps -a || true
   for s in mosquitto-bad mosquitto-hardened emqx-bad emqx-hardened hivemq; do
-    docker compose -f "$LAB/docker-compose.yml" logs --no-color --tail 40 "$s" 2>&1 | tail -15 |
-      while IFS= read -r l; do echo "::warning title=$s log::$l"; done
+    id="$(docker compose -f "$LAB/docker-compose.yml" ps -aq "$s")"
+    state="$(docker inspect -f '{{.State.Status}} exit={{.State.ExitCode}}' "$id" 2>/dev/null || echo missing)"
+    case "$state" in running*) continue ;; esac
+    echo "::error title=$s::container $state"
+    docker logs --tail 60 "$id" 2>&1 | grep -viE "chown|read-only file system" | tail -8 |
+      while IFS= read -r l; do echo "::error title=$s log::$l"; done
   done
 }
 trap 'fail_logs' ERR
