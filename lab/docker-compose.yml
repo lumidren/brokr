@@ -31,3 +31,4 @@ services:
     image: emqx/emqx:5.8.9
     environment:
       EMQX_NODE__COOKIE: ${LAB_EMQX_COOKIE:?}
+      EMQX_DASHBOARD__DEFAULT_PASSWORD: ${LAB_EMQX_DASHBOARD:?}
