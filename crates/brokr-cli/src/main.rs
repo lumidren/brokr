@@ -105,3 +105,4 @@ struct ScanArgs {
     #[arg(long, default_value = "5")]
     protocol: String,
     /// User name of test identity 1 (low privilege).
+    #[arg(long, short = 'u')]
