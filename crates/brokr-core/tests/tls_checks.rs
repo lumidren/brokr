@@ -130,3 +130,4 @@ async fn self_signed_untrusted() {
     let f = finding(&r, "BRK-TLS-005");
     assert_eq!(f.severity, Severity::High);
     assert!(f.evidence.iter().any(|e| e.starts_with("self-signed")), "{:?}", f.evidence);
+}
