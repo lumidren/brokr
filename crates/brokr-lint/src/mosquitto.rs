@@ -165,3 +165,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                 format!(
                     "listener {} ({}) on {where_} has no certfile",
                     l.port,
+                    if ws { "MQTT over WebSocket" } else { "MQTT" }
