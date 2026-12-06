@@ -302,3 +302,4 @@ mod tests {
         v.sort();
         v.dedup();
         v
+    }
