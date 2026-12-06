@@ -98,3 +98,4 @@ runs:
         eval "extra=($EXTRA)"
         out=(--sarif-anchor "$anchor" --write "sarif=$SARIF" --write "markdown=$RUNNER_TEMP/brokr.md" --fail-on "$FAIL_ON" --no-color)
         case "$CMD" in
+          scan)
