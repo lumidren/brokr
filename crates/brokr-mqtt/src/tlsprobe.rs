@@ -316,3 +316,4 @@ mod tests {
         assert!(parse_server_flight(&sh[..20], TLS11).is_none());
         let alert = [0x15, 0x03, 0x03, 0, 2, 2, 70];
         assert_eq!(
+            parse_server_flight(&alert, TLS10),
