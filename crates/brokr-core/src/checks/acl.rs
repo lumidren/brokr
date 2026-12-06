@@ -219,3 +219,4 @@ impl Check for RetainedWrite {
                 }
             }
         }
+        let mut out = vec![];
