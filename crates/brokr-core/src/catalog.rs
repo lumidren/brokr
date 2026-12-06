@@ -107,3 +107,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-TLS-003",
         title: "Weak TLS cipher suites accepted",
         severity: High,
+        category: Transport,
