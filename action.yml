@@ -18,3 +18,4 @@ inputs:
   args:
     description: "Extra brokr arguments, e.g. '--ca ca.pem --username ci-probe --password-env BROKR_PASSWORD'. Put secrets in env, never here."
     default: ""
+  fail-on:
