@@ -79,3 +79,4 @@ fn looks_benign(v: &str) -> bool {
         || l.chars().all(|c| c == '*' || c == 'x')
         || l.starts_with("${")
 }
+
