@@ -161,3 +161,4 @@ env:
         assert_eq!(bad.location.as_ref().unwrap().line, 6);
     }
 
+    #[test]
