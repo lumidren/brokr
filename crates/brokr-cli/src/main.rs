@@ -48,3 +48,4 @@ enum Cmd {
 
 #[derive(Args)]
 struct OutputArgs {
+    /// Output format: table, json, sarif, markdown.
