@@ -36,3 +36,4 @@ jobs:
         with:
           targets: ${{ matrix.target }}
       - name: build
+        shell: bash
