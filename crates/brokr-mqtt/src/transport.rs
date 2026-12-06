@@ -157,3 +157,4 @@ impl ResolvesClientCert for RecordingClientCert {
         rec.requested = true;
         rec.sent = self.key.is_some();
         self.key.clone()
+    }
