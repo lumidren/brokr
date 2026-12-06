@@ -260,3 +260,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
                     Some((a, t)) if matches!(a, "read" | "write" | "readwrite" | "deny" | "subscribe") => (a, t.trim()),
                     _ => ("readwrite", rest),
                 };
+                if access == "deny" || topic != "#" {
