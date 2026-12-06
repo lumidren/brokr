@@ -151,3 +151,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "The client offered ALPN `mqtt` and the server did not select it (matters when MQTT shares port 443 with HTTPS behind a load balancer).",
         fix: "If MQTT shares a port or load balancer with other protocols, negotiate ALPN `mqtt` on the TLS terminator; otherwise no change is needed.",
         mosquitto: "Mosquitto does not select ALPN; terminate TLS on a proxy or load balancer that does if you need it.",
+        emqx: "Configure ALPN on the TLS terminator in front of EMQX when MQTT shares port 443.",
