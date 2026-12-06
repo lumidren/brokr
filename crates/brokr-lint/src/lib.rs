@@ -90,3 +90,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
         return Some(Kind::Emqx);
     }
     let trimmed: Vec<&str> =
+        text.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#') && !l.starts_with('%')).collect();
