@@ -87,3 +87,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                     Some((v, _)) => format!("{l}.ssl_options.verify = {v}"),
                     None => format!("{l}.ssl_options.verify not set (default verify_none)"),
                 });
+                if !fail_ok {
