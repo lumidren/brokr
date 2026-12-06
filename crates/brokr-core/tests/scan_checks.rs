@@ -63,3 +63,4 @@ async fn open_broker_trips_every_check() {
     assert!(!text.contains("Hunter2-Factory"), "secret leaked: {text}");
 
     let v = finding(&r, "BRK-CFG-004");
+    assert!(v.evidence[0].contains("mosquitto 2.0.15"));
