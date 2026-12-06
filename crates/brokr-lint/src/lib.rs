@@ -140,3 +140,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
     let name = display(path);
     let findings = match kind {
         Kind::Mosquitto => {
+            let conf = mosquitto::parse(&text);
