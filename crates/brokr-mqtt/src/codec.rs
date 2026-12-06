@@ -480,3 +480,4 @@ impl<'a> Reader<'a> {
         let s = self.take(2)?;
         Ok(u16::from_be_bytes([s[0], s[1]]))
     }
+
