@@ -580,3 +580,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
 
 fn authenticate(st: &State, c: &codec::Connect) -> u8 {
     let v5 = c.protocol.is_v5();
+    let bad_creds = if v5 { 0x86 } else { 4 };
