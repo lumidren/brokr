@@ -228,3 +228,4 @@ pub trait Check: Send + Sync {
     fn severity(&self) -> crate::model::Severity {
         crate::catalog::get(self.id()).map(|c| c.severity).unwrap_or(crate::model::Severity::Info)
     }
+
