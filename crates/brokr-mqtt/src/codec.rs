@@ -296,3 +296,4 @@ fn encode_props(out: &mut Vec<u8>, props: &Properties) {
         }
     }
     put_varint(out, body.len() as u32);
+    out.extend_from_slice(&body);
