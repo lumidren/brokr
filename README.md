@@ -61,3 +61,4 @@ curl -sSfLO https://github.com/lumidren/brokr/releases/latest/download/SHA256SUM
 sha256sum --ignore-missing -c SHA256SUMS && tar xzf brokr-x86_64-unknown-linux-gnu.tar.gz
 
 # 2. passive scan: connects, subscribes, reads. Writes nothing.
+./brokr scan mqtts://broker.example.com:8883 --ca ca.pem
