@@ -67,3 +67,4 @@ impl Doc {
         let prefix = format!("{path}.");
         self.entries.retain(|k, _| !k.starts_with(&prefix));
         self.entries.insert(path.to_string(), (v, line));
+    }
