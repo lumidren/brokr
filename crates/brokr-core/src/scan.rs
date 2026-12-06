@@ -330,3 +330,4 @@ impl Ctx {
             budget: Mutex::new(Budget { max, used: 0, last: None }),
             notes: std::sync::Mutex::new(Vec::new()),
             anon: OnceCell::new(),
+            read: OnceCell::new(),
