@@ -300,3 +300,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.server_name = a.server_name.clone();
     if let Some(p) = &a.ca {
         c.ca = load_certs(p)?;
+    }
