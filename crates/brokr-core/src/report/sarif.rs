@@ -119,3 +119,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
     let rules: Vec<Value> = CATALOG.iter().map(rule).collect();
     let results: Vec<Value> = r
         .findings
+        .iter()
