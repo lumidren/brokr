@@ -28,3 +28,4 @@ docker run --rm --user 1883:1883 -v "$OUT/mosquitto-hardened:/work" eclipse-mosq
   mosquitto_ctrl dynsec init /work/dynamic-security.json admin "$LAB_PW_ADMIN"
 printf 'user_id,password,is_superuser\nalice,%s,false\nbob,%s,false\nseeder,%s,false\n' \
   "$LAB_PW_ALICE" "$LAB_PW_BOB" "$LAB_PW_SEEDER" > "$OUT/emqx-hardened/lab-users.csv"
+chmod 644 "$OUT/emqx-hardened/lab-users.csv"
