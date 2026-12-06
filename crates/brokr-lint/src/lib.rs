@@ -213,3 +213,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
                 applicable.extend(k.rules());
                 report.findings.extend(f);
             }
+            Err(e) => {
