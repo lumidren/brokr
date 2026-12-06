@@ -54,3 +54,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
         }
         let Some(c) = assign_re().captures(l) else { continue };
         let name = c[1].to_string();
+        let is_k8s_name = l.contains("name:");
