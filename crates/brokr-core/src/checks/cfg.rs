@@ -142,3 +142,4 @@ impl Check for RetainedSecrets {
                     sev = sev.max(h.severity);
                     evidence.push(format!("retained on {:?}: {} {}", m.topic, h.kind, h.redacted));
                 }
+            }
