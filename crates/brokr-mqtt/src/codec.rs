@@ -358,3 +358,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             if let Some(u) = &c.username {
                 put_str(&mut b, u);
             }
+            if let Some(pw) = &c.password {
