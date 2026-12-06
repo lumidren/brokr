@@ -278,3 +278,4 @@ fn load_certs(path: &PathBuf) -> Result<Vec<CertificateDer<'static>>, String> {
 type CertPair = (Vec<CertificateDer<'static>>, Arc<PrivateKeyDer<'static>>);
 
 fn load_pair(cert: &Option<PathBuf>, key: &Option<PathBuf>, what: &str) -> Result<Option<CertPair>, String> {
+    match (cert, key) {
