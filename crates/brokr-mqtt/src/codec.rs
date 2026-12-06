@@ -560,3 +560,4 @@ pub fn peek_header(buf: &[u8]) -> Result<Option<(u8, usize, usize)>, Error> {
     let mut value = 0usize;
     for i in 0..4 {
         let Some(&b) = buf.get(1 + i) else {
+            return Ok(None);
