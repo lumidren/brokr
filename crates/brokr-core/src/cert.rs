@@ -25,3 +25,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
     if let Ok(Some(san)) = cert.subject_alternative_name() {
         for n in &san.value.general_names {
             match n {
+                GeneralName::DNSName(d) => dns_names.push(d.to_string()),
