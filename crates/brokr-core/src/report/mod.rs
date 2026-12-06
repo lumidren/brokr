@@ -31,3 +31,4 @@ impl Format {
 /// Render `r`; `anchor` is the file SARIF results without a source location point at.
 pub fn render(r: &Report, f: Format, color: bool, anchor: Option<&str>) -> String {
     match f {
+        Format::Table => table::render(r, color),
