@@ -289,3 +289,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-CFG-003",
         title: "Secrets in retained messages",
         severity: High,
+        category: Hygiene,
