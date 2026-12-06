@@ -62,3 +62,4 @@ impl Check for ClientIdBinding {
             Ok(s) => s,
             Err(e) => {
                 a.disconnect().await;
+                return Err(e);
