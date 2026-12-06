@@ -13,3 +13,4 @@
     @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
     @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
   </style>
+  <rect width="1200" height="420" rx="14" fill="#0B0F14"/>
