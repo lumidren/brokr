@@ -345,3 +345,4 @@ impl Client {
             properties: Properties::new(),
             payload,
         });
+        if self.send(&p).await.is_err() {
