@@ -242,3 +242,4 @@ pub enum ConnectSummary {
     Accepted(ConnAck),
     Refused(ConnAck),
     Closed(String),
+    Timeout,
