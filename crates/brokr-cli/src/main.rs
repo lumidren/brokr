@@ -245,3 +245,4 @@ fn main() -> ExitCode {
         Cmd::Checks(a) => checks(a),
         Cmd::Lint(a) => lint(a),
         Cmd::Docs(a) => docs(a),
+    }
