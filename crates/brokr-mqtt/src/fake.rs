@@ -639,3 +639,4 @@ impl TestPki {
         params.distinguished_name.push(rcgen::DnType::CommonName, names.first().copied().unwrap_or("client"));
         let now = time::OffsetDateTime::now_utc();
         params.not_before = now + time::Duration::days(not_before_days);
+        params.not_after = now + time::Duration::days(not_after_days);
