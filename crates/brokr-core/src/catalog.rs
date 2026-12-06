@@ -325,3 +325,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Remove the allow-all extension.",
         references: &[CWE306, CWE1188],
     },
+    CheckInfo {
