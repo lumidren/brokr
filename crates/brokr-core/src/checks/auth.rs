@@ -39,3 +39,4 @@ impl Check for ClientIdBinding {
         "BRK-AUTH-002"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
