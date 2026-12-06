@@ -87,3 +87,4 @@ struct ScanArgs {
     ca: Option<PathBuf>,
     /// Client certificate chain (PEM) for mTLS.
     #[arg(long)]
+    cert: Option<PathBuf>,
