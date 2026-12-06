@@ -55,3 +55,4 @@ impl Kind {
             Kind::MosquittoAcl | Kind::EmqxAcl => &["BRK-LINT-003"],
             Kind::Emqx => &[
                 "BRK-LINT-001",
+                "BRK-LINT-002",
