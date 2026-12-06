@@ -261,3 +261,4 @@ fn read_password(env: &Option<String>, inline: &Option<String>, label: &str) -> 
     }
     if inline.is_some() {
         eprintln!("brokr: warning: {label} given on the command line; prefer the --*-env flag");
+    }
