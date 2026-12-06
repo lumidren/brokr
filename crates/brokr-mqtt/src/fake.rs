@@ -425,3 +425,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 let _ = old.tx.send(Out::Packet(Packet::Disconnect(Disconnect {
                                     reason: 0x8E,
                                     properties: Properties::new(),
+                                })));
