@@ -189,3 +189,4 @@ struct ScanArgs {
     #[arg(long, default_value_t = 4.0)]
     rate: f64,
     /// Run only these check ids (globs, comma separated), e.g. 'BRK-TLS-*'.
+    #[arg(long, value_delimiter = ',')]
