@@ -104,3 +104,4 @@ struct ScanArgs {
     /// MQTT protocol version: 5 or 3.1.1.
     #[arg(long, default_value = "5")]
     protocol: String,
+    /// User name of test identity 1 (low privilege).
