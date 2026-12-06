@@ -38,3 +38,4 @@ pub fn render(r: &Report, color: bool) -> String {
     }
     for f in &r.findings {
         let sev = format!("{:<8}", f.severity.as_str().to_uppercase());
+        let loc = f.location.as_ref().map(|l| format!("  {}:{}", l.file, l.line)).unwrap_or_default();
