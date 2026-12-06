@@ -16,3 +16,4 @@
   "notes": {
     "BRK-ACL-002": "HiveMQ CE's allow-all extension grants $SYS/# too; CE publishes no $SYS tree, so the finding is the low-severity grant only.",
     "BRK-CFG-004": "no $SYS tree, so no version is exposed over MQTT."
+  }
