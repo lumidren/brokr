@@ -129,3 +129,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "In `<tls>`: `<client-authentication-mode>REQUIRED</client-authentication-mode>` with a `<truststore>`.",
         references: &[CWE295, MOSQ_CONF, EMQX_TLS],
     },
+    CheckInfo {
