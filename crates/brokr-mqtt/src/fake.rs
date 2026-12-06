@@ -24,3 +24,4 @@ use crate::tlsprobe;
 
 /// One ACL rule; the first rule whose user and pattern match decides.
 #[derive(Debug, Clone)]
+pub struct AclRule {
