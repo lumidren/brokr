@@ -147,3 +147,4 @@ impl Client {
         self.proto
     }
 
+    /// Send CONNECT on `stream` and wait for CONNACK.
