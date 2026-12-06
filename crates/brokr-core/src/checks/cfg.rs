@@ -156,3 +156,4 @@ impl Check for RetainedSecrets {
             evidence.push(format!("... and {} more", total - 10));
         }
         evidence.push(format!("{} retained messages examined; values redacted", retained.len()));
+        let mut f = Finding::new(self.id()).severity(sev);
