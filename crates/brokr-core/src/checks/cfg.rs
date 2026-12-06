@@ -191,3 +191,4 @@ impl Check for VersionExposed {
             f = f.evidence(format!(
                 "{} known CVEs affect {product} {version} (bundled NVD extract of {}):",
                 hits.len(),
+                cve::generated()
