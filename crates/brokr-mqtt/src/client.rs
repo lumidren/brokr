@@ -367,3 +367,4 @@ impl Client {
                                 Packet::Publish(p) => self.stash(p),
                                 _ => {}
                             }
+                        }
