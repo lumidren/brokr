@@ -5,3 +5,4 @@
     .src { fill: #6B7785; font-size: 12px; }
     .big { fill: #38BDAE; font-size: 40px; font-weight: 800; letter-spacing: -1px; }
     .lbl { fill: #C9D1D9; font-size: 13.5px; }
+    .sub { fill: #6B7785; font-size: 11.5px; }
