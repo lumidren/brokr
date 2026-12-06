@@ -185,3 +185,4 @@ pub fn lint_process_env() -> Vec<Finding> {
                 name: k,
                 value: Some(v.to_string_lossy().into_owned()),
                 line: 0,
+            })
