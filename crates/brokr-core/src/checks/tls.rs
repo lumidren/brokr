@@ -75,3 +75,4 @@ impl Check for PlaintextListener {
             let Ok(tcp) = ctx.tcp(port, "plaintext WebSocket probe").await else { continue };
             if let Ok(WsResult::Upgraded(status)) = ws::probe(tcp, &t.host, &ctx.cfg.ws_path, ctx.cfg.timeout).await {
                 evidence.push(format!(
+                    "{}:{port}{} upgrades to MQTT over plaintext WebSocket ({status})",
