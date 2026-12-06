@@ -71,3 +71,4 @@ fn rule(c: &CheckInfo) -> Value {
         "helpUri": c.references.first().copied().unwrap_or("https://github.com/lumidren/brokr"),
         "defaultConfiguration": { "level": level(c.severity) },
         "properties": props,
+    })
