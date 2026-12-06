@@ -43,3 +43,4 @@ fn pascal(title: &str) -> String {
         .collect()
 }
 
+fn rule(c: &CheckInfo) -> Value {
