@@ -379,3 +379,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
     };
     let color = fmt == Format::Table
         && o.output.is_none()
+        && !o.no_color
