@@ -143,3 +143,4 @@ impl Check for WeakCiphers {
             SuiteClass::TripleDes,
         ];
         let mut out = Vec::new();
+        // One ClientHello per class group; the server picks its preferred suite from what is offered.
