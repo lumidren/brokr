@@ -235,3 +235,4 @@ fn main() -> ExitCode {
     notice::show_once();
     let rt = match tokio::runtime::Builder::new_multi_thread().worker_threads(2).enable_all().build() {
         Ok(rt) => rt,
+        Err(e) => {
