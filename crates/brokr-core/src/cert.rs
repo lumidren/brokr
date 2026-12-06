@@ -123,3 +123,4 @@ mod tests {
             dns_names: dns.iter().map(|s| s.to_string()).collect(),
             ip_addrs: ips.iter().map(|s| s.parse().unwrap()).collect(),
             self_issued: false,
+            sha256: String::new(),
