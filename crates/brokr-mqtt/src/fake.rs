@@ -643,3 +643,4 @@ impl TestPki {
         params.extended_key_usages = vec![if client {
             rcgen::ExtendedKeyUsagePurpose::ClientAuth
         } else {
+            rcgen::ExtendedKeyUsagePurpose::ServerAuth
