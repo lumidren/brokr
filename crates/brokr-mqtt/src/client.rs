@@ -319,3 +319,4 @@ impl Client {
         let deadline = Instant::now() + wait;
         loop {
             match self.recv_until(deadline).await {
+                Ok(Some(Packet::UnsubAck(s))) if s.packet_id == id => return true,
