@@ -180,3 +180,4 @@ impl std::fmt::Debug for TlsSettings {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         f.debug_struct("TlsSettings")
             .field("ca", &self.ca.len())
+            .field("client_cert", &!self.client_chain.is_empty())
