@@ -607,3 +607,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
     let password = if flags & 0x40 != 0 { Some(r.bin()?) } else { None };
     Ok(Connect {
         protocol,
+        client_id,
