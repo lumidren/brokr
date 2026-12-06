@@ -111,3 +111,4 @@ impl Properties {
     }
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
