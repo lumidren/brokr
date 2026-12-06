@@ -538,3 +538,4 @@ impl Ctx {
             properties: Properties::new(),
         });
         let t = self.cfg.timeout;
+        let mut reconnects = 0;
