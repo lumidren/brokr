@@ -354,3 +354,4 @@ impl Ctx {
         }
         if let Some(last) = b.last {
             let next = last + self.cfg.connect_interval;
+            let now = Instant::now();
