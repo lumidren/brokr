@@ -45,3 +45,4 @@ impl SuiteClass {
         }
     }
 
+    /// Broken classes: practical attacks or no confidentiality at all.
