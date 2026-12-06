@@ -160,3 +160,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         .filter_map(|(k, (v, l))| v.as_str().map(|s| (k.clone(), s.to_string(), *l)))
         .collect();
     for (k, v, line) in sizes {
+        if parse_size(&v).is_some_and(|n| n > 1 << 20) {
