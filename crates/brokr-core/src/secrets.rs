@@ -91,3 +91,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
             if looks_benign(m.as_str()) {
                 continue;
             }
+            covered.push((m.start(), m.end()));
