@@ -41,3 +41,4 @@ impl ConnectOptions {
             password: None,
             keep_alive: 30,
             clean_start: true,
+            properties: Properties::new(),
