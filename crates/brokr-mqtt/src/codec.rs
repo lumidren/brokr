@@ -697,3 +697,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             }
         }
         other => return Err(Error::Malformed(format!("reserved packet type {other}"))),
+    };
