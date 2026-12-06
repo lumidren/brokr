@@ -257,3 +257,4 @@ impl Client {
             if now >= deadline {
                 return Ok(None);
             }
+            let mut chunk = [0u8; 16 * 1024];
