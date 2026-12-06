@@ -18,3 +18,4 @@ impl Category {
         match self {
             Category::Transport => "Transport / TLS",
             Category::Authentication => "Authentication",
+            Category::Authorization => "Authorization",
