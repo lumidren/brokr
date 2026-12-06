@@ -184,3 +184,4 @@ impl Check for VersionExposed {
         let mut sev = Severity::Low;
         for (c, _) in &hits {
             sev = sev.max(cve::cvss_severity(c.cvss));
+        }
