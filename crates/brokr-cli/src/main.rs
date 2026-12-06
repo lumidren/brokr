@@ -116,6 +116,12 @@ struct ScanArgs {
     /// Client id of identity 2 (required for the takeover test).
     #[arg(long)]
     client_id2: Option<String>,
+    /// Client certificate chain (PEM) of identity 2.
+    #[arg(long)]
+    cert2: Option<PathBuf>,
+    /// Client private key (PEM) of identity 2.
+    #[arg(long)]
+    key2: Option<PathBuf>,
 
     /// Topic namespace template of a client, e.g. 'devices/{username}/#'.
     #[arg(long)]
@@ -231,6 +237,20 @@ fn load_certs(path: &PathBuf) -> Result<Vec<CertificateDer<'static>>, String> {
     Ok(certs)
 }
 
+type CertPair = (Vec<CertificateDer<'static>>, Arc<PrivateKeyDer<'static>>);
+
+fn load_pair(cert: &Option<PathBuf>, key: &Option<PathBuf>, what: &str) -> Result<Option<CertPair>, String> {
+    match (cert, key) {
+        (Some(cert), Some(key)) => {
+            let chain = load_certs(cert)?;
+            let key = PrivateKeyDer::from_pem_file(key).map_err(|e| format!("{}: {e}", key.display()))?;
+            Ok(Some((chain, Arc::new(key))))
+        }
+        (None, None) => Ok(None),
+        _ => Err(format!("{what} go together")),
+    }
+}
+
 fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     let target = Target::parse(&a.target)?;
     let mut c = ScanConfig::new(target);
@@ -243,14 +263,13 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     if let Some(p) = &a.ca {
         c.ca = load_certs(p)?;
     }
-    match (&a.cert, &a.key) {
-        (Some(cert), Some(key)) => {
-            c.client_chain = load_certs(cert)?;
-            c.client_key =
-                Some(Arc::new(PrivateKeyDer::from_pem_file(key).map_err(|e| format!("{}: {e}", key.display()))?));
-        }
-        (None, None) => {}
-        _ => return Err("--cert and --key go together".into()),
+    if let Some((chain, key)) = load_pair(&a.cert, &a.key, "--cert and --key")? {
+        c.client_chain = chain;
+        c.client_key = Some(key);
+    }
+    if let Some((chain, key)) = load_pair(&a.cert2, &a.key2, "--cert2 and --key2")? {
+        c.client2_chain = chain;
+        c.client2_key = Some(key);
     }
     c.expect_mtls = a.expect_mtls;
     c.record_chain = a.record_chain.clone();
