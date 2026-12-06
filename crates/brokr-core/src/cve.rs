@@ -60,3 +60,4 @@ pub fn cmp_versions(a: &str, b: &str) -> Ordering {
                 (digits.parse().unwrap_or(0), p[digits.len()..].to_string())
             })
             .collect()
+    };
