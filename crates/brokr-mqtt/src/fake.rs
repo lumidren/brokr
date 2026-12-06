@@ -56,3 +56,4 @@ pub struct FakeTls {
 #[derive(Clone)]
 pub struct FakeConfig {
     pub allow_anonymous: bool,
+    pub users: Vec<(String, String)>,
