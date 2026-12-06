@@ -42,3 +42,4 @@ def main(out, golden_dir):
               f"{r['connections']} connections, {r['duration_ms'] / 1000:.1f}s, high+critical={high}")
         if r.get("error"):
             failures.append(f"{b}: tool error {r['error']}")
+        if r["connections"] > 20:
