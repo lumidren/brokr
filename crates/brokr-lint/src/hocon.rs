@@ -69,3 +69,4 @@ impl Doc {
         self.entries.insert(path.to_string(), (v, line));
     }
 }
+
