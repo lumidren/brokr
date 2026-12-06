@@ -277,3 +277,4 @@ impl Check for ServerCert {
                 };
                 out.push((Severity::High, text));
             }
+        }
