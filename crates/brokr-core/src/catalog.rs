@@ -333,3 +333,4 @@ pub static CATALOG: &[CheckInfo] = &[
         active: false,
         catches: "Mosquitto TLS listener without `require_certificate true`; EMQX SSL listener with `verify = verify_none` or without `fail_if_no_peer_cert = true`.",
         fix: "Require client certificates on device listeners.",
+        mosquitto: "`require_certificate true` + `cafile`.",
