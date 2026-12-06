@@ -7,3 +7,4 @@ services:
     image: eclipse-mosquitto:2.0.15
     volumes:
       - ./mosquitto/bad/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./out/mosquitto-bad/passwd:/mosquitto/config/passwd:ro
