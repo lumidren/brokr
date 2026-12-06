@@ -295,3 +295,4 @@ pub fn topic_matches(filter: &str, topic: &str) -> bool {
     }
     f.len() == t.len()
 }
+
