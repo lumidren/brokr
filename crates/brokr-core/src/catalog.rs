@@ -442,3 +442,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Not applicable.",
         references: &[CWE798, CWE1188],
     },
+];
