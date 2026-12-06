@@ -53,3 +53,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             out.push(at(
                 Finding::new("BRK-LINT-001").evidence(if any {
                     "every authenticator is disabled (enable = false): EMQX admits every client"
+                } else {
