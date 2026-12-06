@@ -160,3 +160,4 @@ impl Client {
             next_id: 1,
             inbox: Vec::new(),
             closed: None,
+            connack: None,
