@@ -43,3 +43,4 @@ def read_packet(sock):
         if not b & 0x80:
             break
     body = b""
+    while len(body) < length:
