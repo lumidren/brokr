@@ -304,3 +304,4 @@ mod tests {
         hs.extend_from_slice(&body);
         let mut rec = vec![0x16, 0x03, 0x03];
         rec.extend_from_slice(&(hs.len() as u16).to_be_bytes());
+        rec.extend_from_slice(&hs);
