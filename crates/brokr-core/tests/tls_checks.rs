@@ -119,3 +119,4 @@ async fn expiring_soon_is_medium_and_chain_recorded() {
     assert_eq!(f.severity, Severity::Medium);
     assert!(f.evidence[0].starts_with("expires in"));
     let pem = std::fs::read_to_string(&path).unwrap();
+    assert_eq!(pem.matches("BEGIN CERTIFICATE").count(), 2);
