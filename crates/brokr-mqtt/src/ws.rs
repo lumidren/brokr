@@ -15,3 +15,4 @@ pub enum WsResult {
     Upgraded(String),
     /// Some other HTTP answer (status line).
     Http(String),
+    /// Not HTTP, or no answer.
