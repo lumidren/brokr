@@ -3,3 +3,4 @@
     .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace; }
     .h { fill: #F2F5F7; font-size: 15px; font-weight: 700; letter-spacing: 2px; }
     .src { fill: #6B7785; font-size: 12px; }
+    .name { fill: #F2F5F7; font-size: 15px; font-weight: 700; }
