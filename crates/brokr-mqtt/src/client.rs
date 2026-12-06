@@ -26,3 +26,4 @@ pub struct ConnectOptions {
     pub protocol: Protocol,
     pub client_id: String,
     pub username: Option<String>,
+    pub password: Option<Vec<u8>>,
