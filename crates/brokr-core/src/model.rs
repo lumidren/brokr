@@ -142,3 +142,4 @@ impl Report {
             error: None,
         }
     }
+
