@@ -60,3 +60,4 @@ echo "::endgroup::"
 
 echo "::group::users, ACLs and retained messages"
 ctl() {
+  docker compose -f "$LAB/docker-compose.yml" exec -T mosquitto-hardened \
