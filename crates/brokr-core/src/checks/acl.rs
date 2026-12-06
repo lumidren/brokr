@@ -226,3 +226,4 @@ impl Check for RetainedWrite {
                 c.disconnect().await;
                 c = writer(ctx).await?.0;
             }
+            let restore = original.clone().unwrap_or_default();
