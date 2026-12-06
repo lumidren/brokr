@@ -65,3 +65,4 @@ impl Check for PlaintextListener {
                     "{}:{port} speaks plaintext MQTT (anonymous CONNECT: {})",
                     t.host,
                     s.describe(ctx.cfg.protocol)
+                ));
