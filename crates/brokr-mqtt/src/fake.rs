@@ -607,3 +607,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
 pub struct TestPki {
     pub ca_der: CertificateDer<'static>,
     ca_issuer: rcgen::Issuer<'static, rcgen::KeyPair>,
+}
