@@ -50,3 +50,4 @@ pub struct FakeTls {
     /// Versions answered with a ServerHello by the legacy responder.
     pub legacy_versions: Vec<u16>,
     /// Suites the legacy responder picks from (first offered match wins).
+    pub legacy_suites: Vec<u16>,
