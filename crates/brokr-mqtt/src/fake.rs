@@ -404,3 +404,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         _ if c.client_id.is_empty() => format!("auto-{conn_id}"),
                         _ => c.client_id.clone(),
                     };
+                    // Takeover rules.
