@@ -131,3 +131,4 @@ pub struct Connect {
     pub will: Option<Will>,
     pub properties: Properties,
 }
+
