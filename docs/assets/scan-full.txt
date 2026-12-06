@@ -63,3 +63,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           fix: Require and verify client certificates on the device listener.
 
  HIGH     BRK-TLS-005  Server certificate problem
+          - not valid for "localhost"; subjectAltName: [wrong.example]
