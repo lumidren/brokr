@@ -495,3 +495,4 @@ impl<'a> Reader<'a> {
         Ok(s)
     }
 
+    fn bin(&mut self) -> Result<Vec<u8>, Error> {
