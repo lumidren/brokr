@@ -487,3 +487,4 @@ impl<'a> Reader<'a> {
     }
 
     fn take(&mut self, n: usize) -> Result<&'a [u8], Error> {
+        if self.remaining() < n {
