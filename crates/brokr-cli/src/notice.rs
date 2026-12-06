@@ -19,3 +19,4 @@ pub fn show_once() {
         eprintln!("{NOTICE}");
         return;
     };
+    if m.exists() {
