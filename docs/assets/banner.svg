@@ -36,3 +36,4 @@
   <g class="a1"><text x="56" y="92" class="mono prompt">$ brokr scan mqtts://your-broker:8883 --i-am-authorized</text></g>
   <g class="a2"><text x="50" y="182" class="mono name">brokr<tspan class="cursor" fill="#38BDAE">_</tspan></text></g>
   <g class="a3">
+    <text x="56" y="230" class="mono tag">Your broker says it's secure. brokr <tspan class="hl">asks it</tspan>.</text>
