@@ -674,3 +674,4 @@ impl TestPki {
         let cert = params.self_signed(&key).expect("self-signed");
         Leaf {
             chain: vec![cert.der().clone()],
+            key: Arc::new(PrivateKeyDer::Pkcs8(PrivatePkcs8KeyDer::from(key.serialize_der()))),
