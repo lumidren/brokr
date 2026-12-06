@@ -74,3 +74,4 @@ pub fn redact(s: &str) -> String {
 }
 
 fn looks_benign(v: &str) -> bool {
+    let l = v.to_ascii_lowercase();
