@@ -229,3 +229,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "With `--namespace-template`: the test identity may publish into the topic namespace of another client (for example `devices/<victim>/cmd`).",
         fix: "Scope write ACLs with the identity placeholder (`%u`, `%c`, `${username}`, `${clientid}`) instead of a wildcard.",
         mosquitto: "`pattern write devices/%u/#` (and no `topic write devices/#`).",
+        emqx: "`{allow, all, publish, [\"devices/${username}/#\"]}` followed by `{deny, all}`.",
