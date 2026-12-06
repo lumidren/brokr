@@ -137,3 +137,4 @@ env:
   - name: EMQX_DASHBOARD__DEFAULT_PASSWORD
     value: "public"
   - name: EMQX_AUTHENTICATION__1__HEADERS
+    value: '{"x-ironmesh-hook-token": "s3cr3t"}'
