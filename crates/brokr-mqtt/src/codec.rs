@@ -376,3 +376,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 first |= 0x08;
             }
             if p.retain {
+                first |= 0x01;
