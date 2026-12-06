@@ -12,3 +12,4 @@
     .r2 { animation-delay: .12s } .r3 { animation-delay: .24s } .r4 { animation-delay: .36s } .r5 { animation-delay: .48s }
     @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
     @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+  </style>
