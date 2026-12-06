@@ -82,3 +82,4 @@ impl Check for SharedSubscription {
         "BRK-ACL-004"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
