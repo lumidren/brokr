@@ -104,3 +104,4 @@ runs:
           lint)
             read -r -a files <<< "$FILES"
             brokr lint ${files[@]+"${files[@]}"} ${extra[@]+"${extra[@]}"} "${out[@]}"; code=$? ;;
+          *) echo "::error::command must be scan or lint"; exit 2 ;;
