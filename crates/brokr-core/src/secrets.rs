@@ -120,3 +120,4 @@ mod tests {
     #[test]
     fn finds_and_redacts() {
         let h = scan(br#"{"wifi":{"ssid":"plant","password":"hunter2-Factory!"}}"#);
+        assert_eq!(h.len(), 1);
