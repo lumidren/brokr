@@ -44,3 +44,4 @@ pub mod prop {
     pub const REQUEST_PROBLEM_INFO: u8 = 0x17;
     pub const WILL_DELAY: u8 = 0x18;
     pub const REQUEST_RESPONSE_INFO: u8 = 0x19;
+    pub const RESPONSE_INFO: u8 = 0x1A;
