@@ -38,3 +38,4 @@ pub struct Cve {
 #[derive(Debug, Deserialize)]
 struct Db {
     generated: String,
+    products: std::collections::HashMap<String, Vec<Cve>>,
