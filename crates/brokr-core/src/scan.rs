@@ -45,3 +45,4 @@ impl Target {
         } else {
             (true, s)
         };
+        let rest = rest.trim_end_matches('/');
