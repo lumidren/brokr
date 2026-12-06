@@ -128,3 +128,4 @@ async fn password_never_sent_in_cleartext_without_insecure() {
     c.identity = Some(ident("alice", "pw-a", "alice"));
     let r = scan(c, &["BRK-AUTH-002", "BRK-ACL-001"]).await;
     for id in ["BRK-AUTH-002", "BRK-ACL-001"] {
+        let s = r.skipped.iter().find(|s| s.id == id).unwrap_or_else(|| panic!("{id} ran: {:?}", r.findings));
