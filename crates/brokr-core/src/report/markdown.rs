@@ -2,3 +2,4 @@
 //! the per-broker hardening guides, all generated from the catalogue.
 
 use std::fmt::Write;
+
