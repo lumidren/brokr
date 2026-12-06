@@ -290,3 +290,4 @@ pub struct ReadObs {
     pub qos_probe: Option<(String, SubscribeOutcome)>,
     pub extra: Vec<(String, SubscribeOutcome)>,
     pub messages: Vec<Publish>,
+}
