@@ -492,3 +492,4 @@ impl Ctx {
                 "server certificate did not verify ({}); credentials withheld, pass --insecure to send them anyway",
                 h.problems.iter().map(|p| p.to_string()).collect::<Vec<_>>().join(", ")
             ))),
+            _ => Ok(()),
