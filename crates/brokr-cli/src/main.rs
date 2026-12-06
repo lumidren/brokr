@@ -383,3 +383,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         && std::env::var_os("NO_COLOR").is_none()
         && std::io::stdout().is_terminal();
     let anchor = o.sarif_anchor.as_deref();
+    for w in &o.write {
