@@ -237,3 +237,4 @@ impl Check for RetainedWrite {
                 "{who} published a retained message to read-only topic {topic:?}: {}",
                 o.describe(p)
             ));
+            if readback.as_deref() == Some(&probe[..]) {
