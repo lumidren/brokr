@@ -59,3 +59,4 @@ pub mod prop {
     pub const SHARED_SUB_AVAILABLE: u8 = 0x2A;
 }
 
+/// One MQTT 5 property value.
