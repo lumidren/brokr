@@ -198,3 +198,4 @@ impl Check for VersionExposed {
                 f = f.evidence(format!("{} ({score}, {}): {}", c.cve, r.describe(), c.source));
             }
             if hits.len() > 8 {
+                f = f.evidence(format!("... and {} more", hits.len() - 8));
