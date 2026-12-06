@@ -27,3 +27,4 @@ pub fn show_once() {
         let _ = std::fs::create_dir_all(dir);
     }
     let _ = std::fs::write(&m, "1\n");
+}
