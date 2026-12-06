@@ -21,3 +21,4 @@ inputs:
   fail-on:
     description: "Fail the job when a finding has at least this severity (info, low, medium, high, critical, none)."
     default: high
+  version:
