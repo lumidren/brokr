@@ -39,3 +39,4 @@ async fn hardened_tls_has_no_findings() {
         t.alpn = vec![b"mqtt".to_vec()];
         t.client_ca = Some(vec![pki.ca_der.clone()]);
     })
+    .await;
