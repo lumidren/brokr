@@ -525,3 +525,4 @@ impl<'a> Reader<'a> {
         self.pos = self.buf.len();
         s
     }
+
