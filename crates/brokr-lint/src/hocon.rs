@@ -141,3 +141,4 @@ impl<'a> P<'a> {
         let mut out = Vec::new();
         while let Some(c) = self.bump() {
             match c {
+                b'"' => break,
