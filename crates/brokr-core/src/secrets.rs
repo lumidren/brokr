@@ -1,3 +1,4 @@
 //! Secret detection in retained payloads: named patterns plus a Shannon-entropy fallback.
 //! Matches are reported redacted: the first four characters and the length, never the value.
 
+use std::sync::OnceLock;
