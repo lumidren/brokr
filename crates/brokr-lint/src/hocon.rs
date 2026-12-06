@@ -224,3 +224,4 @@ impl<'a> P<'a> {
                 _ => {}
             }
             if self.starts("include") {
+                let after = self.s.get(self.i + 7).copied();
