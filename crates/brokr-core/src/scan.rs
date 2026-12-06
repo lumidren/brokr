@@ -121,3 +121,4 @@ pub struct ScanConfig {
     pub server_name: Option<String>,
     pub ca: Vec<CertificateDer<'static>>,
     pub client_chain: Vec<CertificateDer<'static>>,
+    pub client_key: Option<Arc<PrivateKeyDer<'static>>>,
