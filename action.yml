@@ -116,3 +116,4 @@ runs:
       with:
         sarif_file: ${{ inputs.sarif }}
         category: ${{ inputs.category }}
+
