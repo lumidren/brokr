@@ -306,3 +306,4 @@ impl Check for Alpn {
         };
         match &h.alpn {
             Some(a) if a == b"mqtt" => Ok(vec![]),
+            Some(a) => Ok(vec![Finding::new(self.id())
