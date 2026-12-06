@@ -1,0 +1,129 @@
+name: brokr MQTT broker audit
+description: Audit an MQTT broker you own (or lint its config) and upload the findings to GitHub code scanning as SARIF.
+author: lumidren
+branding:
+  icon: shield
+  color: blue
+
+inputs:
+  command:
+    description: "scan (live broker) or lint (config files)."
+    default: scan
+  target:
+    description: "Broker URL for scan, e.g. mqtts://broker.example.com:8883."
+    default: ""
+  files:
+    description: "Space-separated config files for lint (mosquitto.conf, emqx.conf, acl files, .env, compose/Kubernetes YAML)."
+    default: ""
+  args:
+    description: "Extra brokr arguments, e.g. '--ca ca.pem --username ci-probe --password-env BROKR_PASSWORD'. Put secrets in env, never here."
+    default: ""
+  fail-on:
+    description: "Fail the job when a finding has at least this severity (info, low, medium, high, critical, none)."
+    default: high
+  version:
+    description: "brokr release tag to download (e.g. v0.1.0), 'latest', or 'source' to build this action's checkout with cargo."
+    default: latest
+  sarif:
+    description: Path of the SARIF file to write.
+    default: brokr.sarif
+  upload-sarif:
+    description: Upload the SARIF file to GitHub code scanning (needs permissions security-events write).
+    default: "true"
+  category:
+    description: Code scanning category, to keep several brokers apart.
+    default: brokr
+
+outputs:
+  exit-code:
+    description: "brokr's exit code: 0 clean, 1 findings at or above fail-on, 2 tool error."
+    value: ${{ steps.run.outputs.exit-code }}
+  sarif:
+    description: Path of the SARIF file.
+    value: ${{ inputs.sarif }}
+
+runs:
+  using: composite
+  steps:
+    - name: Install brokr
+      shell: bash
+      env:
+        VERSION: ${{ inputs.version }}
+        REPO: lumidren/brokr
+      run: |
+        set -euo pipefail
+        dest="$RUNNER_TEMP/brokr-bin"
+        mkdir -p "$dest"
+        if [ "$VERSION" = "source" ]; then
+          cargo install --locked --quiet --path "$GITHUB_ACTION_PATH/crates/brokr-cli" --root "$RUNNER_TEMP/brokr-src"
+          cp "$RUNNER_TEMP/brokr-src/bin/"brokr* "$dest/"
+        else
+          case "$RUNNER_OS-$RUNNER_ARCH" in
+            Linux-X64) target=x86_64-unknown-linux-gnu; ext=tar.gz ;;
+            Linux-ARM64) target=aarch64-unknown-linux-gnu; ext=tar.gz ;;
+            macOS-ARM64) target=aarch64-apple-darwin; ext=tar.gz ;;
+            macOS-X64) target=x86_64-apple-darwin; ext=tar.gz ;;
+            Windows-X64) target=x86_64-pc-windows-msvc; ext=zip ;;
+            *) echo "::error::no brokr binary for $RUNNER_OS-$RUNNER_ARCH; use version: source"; exit 2 ;;
+          esac
+          if [ "$VERSION" = "latest" ]; then base="https://github.com/$REPO/releases/latest/download"
+          else base="https://github.com/$REPO/releases/download/$VERSION"; fi
+          asset="brokr-$target.$ext"
+          cd "$RUNNER_TEMP"
+          curl -sSfL --retry 3 -o "$asset" "$base/$asset"
+          curl -sSfL --retry 3 -o SHA256SUMS "$base/SHA256SUMS"
+          grep " $asset\$" SHA256SUMS > brokr.sha256 || { echo "::error::$asset not listed in SHA256SUMS"; exit 2; }
+          if command -v sha256sum >/dev/null; then sha256sum -c brokr.sha256; else shasum -a 256 -c brokr.sha256; fi
+          if [ "$ext" = zip ]; then unzip -oq "$asset" -d "$dest"; else tar -xzf "$asset" -C "$dest"; fi
+        fi
+        echo "$dest" >> "$GITHUB_PATH"
+
+    - name: Run brokr
+      id: run
+      shell: bash
+      env:
+        CMD: ${{ inputs.command }}
+        TARGET: ${{ inputs.target }}
+        FILES: ${{ inputs.files }}
+        EXTRA: ${{ inputs.args }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        SARIF: ${{ inputs.sarif }}
+        WORKFLOW_REF: ${{ github.workflow_ref }}
+        REPOSITORY: ${{ github.repository }}
+      run: |
+        set -uo pipefail
+        # Results without a source line (live scan) point at the workflow file that ran the scan.
+        anchor="${WORKFLOW_REF#"$REPOSITORY"/}"
+        anchor="${anchor%%@*}"
+        eval "extra=($EXTRA)"
+        out=(--sarif-anchor "$anchor" --write "sarif=$SARIF" --write "markdown=$RUNNER_TEMP/brokr.md" --fail-on "$FAIL_ON" --no-color)
+        case "$CMD" in
+          scan)
+            [ -n "$TARGET" ] || { echo "::error::input 'target' is required for scan"; exit 2; }
+            brokr scan "$TARGET" ${extra[@]+"${extra[@]}"} "${out[@]}"; code=$? ;;
+          lint)
+            read -r -a files <<< "$FILES"
+            brokr lint ${files[@]+"${files[@]}"} ${extra[@]+"${extra[@]}"} "${out[@]}"; code=$? ;;
+          *) echo "::error::command must be scan or lint"; exit 2 ;;
+        esac
+        [ -f "$RUNNER_TEMP/brokr.md" ] && cat "$RUNNER_TEMP/brokr.md" >> "$GITHUB_STEP_SUMMARY"
+        echo "exit-code=$code" >> "$GITHUB_OUTPUT"
+        exit 0
+
+    - name: Upload SARIF
+      if: ${{ always() && inputs.upload-sarif == 'true' && hashFiles(inputs.sarif) != '' }}
+      uses: github/codeql-action/upload-sarif@v3
+      with:
+        sarif_file: ${{ inputs.sarif }}
+        category: ${{ inputs.category }}
+
+    - name: Apply fail-on
+      shell: bash
+      env:
+        CODE: ${{ steps.run.outputs.exit-code }}
+      run: |
+        case "$CODE" in
+          0) echo "brokr: no finding at or above the fail-on threshold" ;;
+          1) echo "::error::brokr found issues at or above the fail-on threshold"; exit 1 ;;
+          *) echo "::error::brokr could not complete (exit $CODE)"; exit 2 ;;
+        esac
