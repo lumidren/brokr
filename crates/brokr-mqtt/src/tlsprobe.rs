@@ -171,3 +171,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     // supported_groups: x25519, secp256r1, secp384r1, ffdhe2048
     push_ext(&mut ext, 0x000A, &[0, 8, 0x00, 0x1D, 0x00, 0x17, 0x00, 0x18, 0x01, 0x00]);
     push_ext(&mut ext, 0x000B, &[1, 0]); // ec_point_formats: uncompressed
+    if version >= TLS12 {
