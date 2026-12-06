@@ -152,3 +152,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
                 "startTimeUtc": r.started,
                 "toolExecutionNotifications": notifications,
             }],
+            "results": results,
