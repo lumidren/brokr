@@ -60,3 +60,4 @@ fn rule(c: &CheckInfo) -> Value {
         c.mosquitto.replace('|', "\\|"),
         c.emqx.replace('|', "\\|"),
         c.hivemq.replace('|', "\\|"),
+        refs.join("\n")
