@@ -260,3 +260,4 @@ fn put_bin(out: &mut Vec<u8>, b: &[u8]) {
 }
 
 fn put_str(out: &mut Vec<u8>, s: &str) {
+    put_bin(out, s.as_bytes());
