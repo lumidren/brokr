@@ -131,3 +131,4 @@ fn alert_text(desc: u8) -> &'static str {
     match desc {
         0 => "close_notify",
         10 => "unexpected_message",
+        40 => "handshake_failure",
