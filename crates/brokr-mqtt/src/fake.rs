@@ -594,3 +594,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
             let ok = st.cfg.users.iter().any(|(name, p)| name == u && p.as_bytes() == pw);
             if !ok {
                 return bad_creds;
+            }
