@@ -146,3 +146,4 @@ struct ScanArgs {
     read_only_topic: Option<String>,
     /// Topic filter for the shared-subscription probe (default: the victim namespace, else '#').
     #[arg(long)]
+    shared_topic: Option<String>,
