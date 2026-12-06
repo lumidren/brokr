@@ -50,3 +50,4 @@ const EMQX_AUTHZ: &str = "https://docs.emqx.com/en/emqx/latest/access-control/au
 const EMQX_TLS: &str = "https://docs.emqx.com/en/emqx/latest/network/emqx-mqtt-tls.html";
 const EMQX_CONF: &str = "https://docs.emqx.com/en/emqx/latest/configuration/configuration.html";
 const HIVEMQ_CE: &str = "https://github.com/hivemq/hivemq-community-edition";
+const HIVEMQ_RBAC: &str = "https://github.com/hivemq/hivemq-file-rbac-extension";
