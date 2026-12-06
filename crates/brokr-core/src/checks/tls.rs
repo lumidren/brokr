@@ -63,3 +63,4 @@ impl Check for PlaintextListener {
                 let s = if a.accepted() { ConnectSummary::Accepted(a) } else { ConnectSummary::Refused(a) };
                 evidence.push(format!(
                     "{}:{port} speaks plaintext MQTT (anonymous CONNECT: {})",
+                    t.host,
