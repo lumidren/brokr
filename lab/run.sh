@@ -17,3 +17,4 @@ chmod 777 "$OUT/mosquitto-bad" "$OUT/mosquitto-hardened"
 export BROKR_CONFIG_DIR="$OUT/.brokr"
 
 pw() { openssl rand -hex 12; }
+export LAB_PW_ALICE="$(pw)" LAB_PW_BOB="$(pw)" LAB_PW_SEEDER="$(pw)" LAB_PW_ADMIN="$(pw)"
