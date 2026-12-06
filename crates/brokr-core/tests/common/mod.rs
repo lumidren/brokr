@@ -60,3 +60,4 @@ pub fn hardened() -> FakeConfig {
         acl: vec![AclRule::new(None, "devices/%u/#", true, true), AclRule::new(None, "config/%u", true, false)],
         default_allow: false,
         max_packet_size: Some(64 * 1024),
+        max_qos: 1,
