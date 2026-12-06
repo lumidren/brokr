@@ -22,3 +22,4 @@ pub enum Error {
     #[error("connection closed by peer")]
     Closed,
     #[error("timed out: {0}")]
+    Timeout(String),
