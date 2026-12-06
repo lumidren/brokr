@@ -97,3 +97,4 @@ impl<'a> P<'a> {
     }
 
     fn starts(&self, t: &str) -> bool {
+        self.s[self.i..].starts_with(t.as_bytes())
