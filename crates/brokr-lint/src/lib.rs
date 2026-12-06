@@ -249,3 +249,4 @@ mod tests {
     #[test]
     fn detects_kinds() {
         assert_eq!(detect(Path::new("emqx.conf"), "node {}"), Some(Kind::Emqx));
+        assert_eq!(detect(Path::new("x.conf"), "listener 1883\nallow_anonymous false"), Some(Kind::Mosquitto));
