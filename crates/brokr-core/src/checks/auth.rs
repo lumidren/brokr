@@ -53,3 +53,4 @@ impl Check for ClientIdBinding {
         // below lands on the same id and takes A over, which proves the binding.
         let own = ctx.session("client id binding: own id", Some(id), &ctx.client_id(), CertSel::One).await?;
         let Some(mut a) = own.client else {
+            return Err(Skip(format!("identity 1 could not connect: {}", own.outcome.describe(p))));
