@@ -68,3 +68,4 @@ pub fn name_matches(info: &LeafInfo, name: &str) -> bool {
                 None => false,
             }
         } else {
+            d == name
