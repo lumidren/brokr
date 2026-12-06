@@ -47,3 +47,4 @@ enum Cmd {
 }
 
 #[derive(Args)]
+struct OutputArgs {
