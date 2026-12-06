@@ -69,3 +69,4 @@ fn classify(e: &rustls::Error) -> CertProblem {
 #[derive(Debug, Clone, Default)]
 pub struct HandshakeInfo {
     /// Server chain as sent, leaf first (DER).
+    pub chain: Vec<Vec<u8>>,
