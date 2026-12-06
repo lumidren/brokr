@@ -142,3 +142,4 @@ pub struct Client {
     inbox_limit: usize,
 }
 
+impl Client {
