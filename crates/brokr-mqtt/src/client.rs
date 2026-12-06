@@ -163,3 +163,4 @@ impl Client {
             connack: None,
             inbox_limit: 5000,
         };
+        let connect = Packet::Connect(Connect {
