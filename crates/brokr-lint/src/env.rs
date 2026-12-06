@@ -16,3 +16,4 @@ use crate::hocon::{Doc, Value};
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct EnvVar {
     pub name: String,
+    pub value: Option<String>,
