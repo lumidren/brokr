@@ -326,3 +326,4 @@ impl State {
                     continue;
                 }
             }
+            let pat = r.pattern.replace("%u", user.unwrap_or("")).replace("%c", client_id);
