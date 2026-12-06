@@ -167,3 +167,4 @@ mod tests {
     }
 
     #[test]
+    fn bundled_data_matches() {
