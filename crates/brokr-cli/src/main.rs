@@ -28,3 +28,4 @@ use rustls_pki_types::{CertificateDer, PrivateKeyDer};
                   Passive checks run by default. Active checks (publish, oversize packet, session takeover) \
                   need --i-am-authorized. brokr never guesses credentials, opens at most 20 connections per \
                   scan and cleans up what it writes."
+)]
