@@ -96,3 +96,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - Plaintext MQTT or WebSocket listening next to TLS
 - TLS 1.0 / 1.1 still accepted
 - NULL, EXPORT, anon, RC4, DES, 3DES or no-PFS suites
+- Client certs optional when you expect mTLS
