@@ -181,3 +181,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Use an authenticator extension that rejects a client id that does not belong to the authenticated user.",
         references: &[CWE639, MOSQ_DYNSEC, EMQX_AUTHN],
     },
+    CheckInfo {
