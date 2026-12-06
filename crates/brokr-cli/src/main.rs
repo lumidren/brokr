@@ -210,3 +210,4 @@ struct LintArgs {
     #[arg(long)]
     env: bool,
     #[command(flatten)]
+    out: OutputArgs,
