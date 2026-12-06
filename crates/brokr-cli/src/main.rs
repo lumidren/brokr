@@ -153,3 +153,4 @@ struct ScanArgs {
     /// Highest QoS your policy allows (enables BRK-CFG-002).
     #[arg(long)]
     policy_max_qos: Option<u8>,
+    /// Packet size the oversize probe must exceed, in bytes.
