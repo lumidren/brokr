@@ -114,3 +114,4 @@ pub fn matching(product: &str, version: &str) -> Vec<(&'static Cve, &'static Ran
     list.iter().filter_map(|c| c.affected.iter().find(|r| r.contains(version)).map(|r| (c, r))).collect()
 }
 
+pub fn cvss_severity(score: Option<f64>) -> Severity {
