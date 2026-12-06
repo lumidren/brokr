@@ -125,3 +125,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "With `--expect-mtls`: a client without a certificate completes the TLS handshake and gets a CONNACK.",
         fix: "Require and verify client certificates on the device listener.",
         mosquitto: "`cafile /path/ca.pem` + `require_certificate true` (optionally `use_identity_as_username true`).",
+        emqx: "`listeners.ssl.default.ssl_options { verify = verify_peer, fail_if_no_peer_cert = true, cacertfile = \"...\" }`.",
