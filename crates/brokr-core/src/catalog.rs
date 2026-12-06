@@ -353,3 +353,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-LINT-004",
+        title: "Plaintext listener in config",
