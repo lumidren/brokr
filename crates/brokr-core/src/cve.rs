@@ -130,3 +130,4 @@ pub fn detect(topic: &str, payload: &[u8]) -> Option<(&'static str, String)> {
     let text = text.trim();
     let version_of = |s: &str| -> Option<String> {
         s.split_whitespace()
+            .map(|w| w.trim_start_matches(['v', 'V']))
