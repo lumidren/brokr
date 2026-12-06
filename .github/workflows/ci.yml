@@ -19,3 +19,4 @@ env:
 
 jobs:
   fmt:
+    runs-on: ubuntu-latest
