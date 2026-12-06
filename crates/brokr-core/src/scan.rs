@@ -618,3 +618,4 @@ impl Ctx {
 
 pub fn fill_template(tpl: &str, victim: &str) -> String {
     tpl.replace("{username}", victim).replace("{client_id}", victim).replace("{clientid}", victim)
+}
