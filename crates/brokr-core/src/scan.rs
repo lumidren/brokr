@@ -352,3 +352,4 @@ impl Ctx {
         if b.used >= b.max {
             return Err(Skip(format!("connection budget of {} exhausted before {purpose}", b.max)));
         }
+        if let Some(last) = b.last {
