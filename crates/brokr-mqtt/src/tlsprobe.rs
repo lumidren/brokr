@@ -33,3 +33,4 @@ pub enum SuiteClass {
 
 impl SuiteClass {
     pub fn label(self) -> &'static str {
+        match self {
