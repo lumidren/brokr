@@ -283,3 +283,4 @@ mod tests {
                 "BRK-LINT-010"
             ]
         );
+        assert!(f.iter().all(|x| x.location.is_some()));
