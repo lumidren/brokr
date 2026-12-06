@@ -41,3 +41,4 @@ def fetch(keyword):
 
 
 def cvss(cve):
+    m = cve.get("metrics", {})
