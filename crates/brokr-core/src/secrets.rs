@@ -106,3 +106,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
             t.bytes().any(|b| b.is_ascii_digit()),
         ];
         // Mixed-class strings with high entropy: keys and tokens, not words or hex counters.
+        if classes.iter().filter(|x| **x).count() >= 3 && entropy(t) >= 4.3 {
