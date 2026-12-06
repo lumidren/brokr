@@ -196,3 +196,4 @@ fn server_config(t: &FakeTls) -> ServerConfig {
     let builder = match &t.client_ca {
         Some(cas) => {
             let mut roots = RootCertStore::empty();
+            for c in cas {
