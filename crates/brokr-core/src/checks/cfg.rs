@@ -152,3 +152,4 @@ impl Check for RetainedSecrets {
         }
         let total = evidence.len();
         evidence.truncate(10);
+        if total > 10 {
