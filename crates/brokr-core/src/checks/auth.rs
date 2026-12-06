@@ -47,3 +47,4 @@ impl Check for ClientIdBinding {
             return Err(Skip("needs test identity 1 with a user name or client certificate".into()));
         }
         ctx.credential_gate().await?;
+        let p = ctx.cfg.protocol;
