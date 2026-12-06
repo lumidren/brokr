@@ -167,3 +167,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "Configure at least one authenticator (`authentication = [{mechanism = password_based, backend = built_in_database}]`); with none, EMQX lets everyone in.",
         hivemq: "Remove `extensions/hivemq-allow-all-extension` and install an authentication extension such as File RBAC.",
         references: &[CWE306, EMQX_AUTHN, HIVEMQ_CE, HIVEMQ_RBAC],
+    },
