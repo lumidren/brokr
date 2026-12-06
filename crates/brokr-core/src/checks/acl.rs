@@ -28,3 +28,4 @@ impl Check for WildcardSubscribe {
         let topics: BTreeSet<&str> =
             obs.messages.iter().filter(|m| !m.topic.starts_with('$')).map(|m| m.topic.as_str()).collect();
         let n = obs.messages.iter().filter(|m| !m.topic.starts_with('$')).count();
+        Ok(vec![Finding::new(self.id())
