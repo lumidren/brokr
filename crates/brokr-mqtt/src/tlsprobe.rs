@@ -195,3 +195,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
     rec.extend_from_slice(&hs);
     rec
 }
+
