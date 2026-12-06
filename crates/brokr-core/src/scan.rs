@@ -600,3 +600,4 @@ impl Ctx {
     pub fn shared_topic(&self) -> String {
         if let Some(t) = &self.cfg.shared_topic {
             return t.clone();
+        }
