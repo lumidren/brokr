@@ -160,3 +160,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
                     v.as_str().map(str::to_string)
                 })
                 .collect();
+            for p in files {
