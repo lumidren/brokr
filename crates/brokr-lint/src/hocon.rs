@@ -202,3 +202,4 @@ impl<'a> P<'a> {
             if rest.is_empty() {
                 s
             } else {
+                format!("{s}{rest}")
