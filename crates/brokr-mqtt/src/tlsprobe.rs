@@ -223,3 +223,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
     if hs.len() < 39 {
         return None;
     }
+    if hs[0] != 2 {
