@@ -553,3 +553,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 properties: Properties::new(),
                                 payload: p.payload.clone(),
                             })));
+                        }
