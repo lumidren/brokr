@@ -240,3 +240,4 @@ impl<'a> P<'a> {
             self.skip_ws(false);
             match self.peek() {
                 Some(b'=' | b':') => {
+                    self.bump();
