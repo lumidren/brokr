@@ -89,3 +89,4 @@ impl Properties {
         self.0.iter().find(|(i, _)| *i == id).map(|(_, v)| v)
     }
 
+    /// Numeric value of a byte / u16 / u32 / varint property.
