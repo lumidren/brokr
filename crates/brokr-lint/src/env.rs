@@ -49,3 +49,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
     let lines: Vec<&str> = text.lines().collect();
     let mut out = Vec::new();
     for (i, l) in lines.iter().enumerate() {
+        if l.trim_start().starts_with('#') {
