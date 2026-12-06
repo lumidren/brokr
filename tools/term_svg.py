@@ -61,3 +61,4 @@ def main(src, dst):
     cmd, out = lines[0], lines[1:]
     width_chars = max(len(l) for l in lines) + 2
     width = int(PAD_X * 2 + width_chars * CHAR_W)
+    height = TOP + LINE * (len(out) + 1) + 18
