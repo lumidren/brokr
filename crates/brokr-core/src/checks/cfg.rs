@@ -26,3 +26,4 @@ impl Check for MaxPacketSize {
         let p = ctx.cfg.protocol;
         let threshold = ctx.cfg.max_packet_threshold;
         let (s, who) = ctx.reader_session("packet size probe").await?;
+        let Some(mut c) = s.client else {
