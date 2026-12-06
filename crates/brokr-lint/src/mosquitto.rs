@@ -190,3 +190,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             }
         }
         if let Some((v, line)) = l.get("ciphers") {
+            if v.contains("@SECLEVEL=0") {
