@@ -444,3 +444,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
 ];
 
+pub fn get(id: &str) -> Option<&'static CheckInfo> {
