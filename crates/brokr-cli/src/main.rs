@@ -257,3 +257,4 @@ fn read_password(env: &Option<String>, inline: &Option<String>, label: &str) -> 
     if let Some(var) = env {
         return std::env::var(var)
             .map(|v| Some(v.into_bytes()))
+            .map_err(|_| format!("{label}: environment variable {var} is not set"));
