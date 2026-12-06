@@ -80,3 +80,4 @@ ctl createClient seeder -c seeder -p "$LAB_PW_SEEDER"
 ctl addClientRole seeder seeder
 
 SECRET='{"ssid": "plant-3", "password": "Hunter2-Factory!"}'
+CONFIG='{"interval": 30}'
