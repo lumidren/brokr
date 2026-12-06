@@ -276,3 +276,4 @@ The authorized-use rules live in code, not in a disclaimer.
 | Reports leak secrets | Matches shown as first 4 characters + length | Topic names appear in evidence and uploaded SARIF |
 | Supply chain | `Cargo.lock`, `cargo audit` + `cargo deny` in CI, checksummed releases verified by the action | Artifacts aren't signed yet |
 | Misuse against others | Authorization flag, notice, no guessing; client ids start with `brokr-`, so operators can spot it in their logs | Forks exist |
+
