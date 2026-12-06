@@ -258,3 +258,4 @@ async fn tls_inner(
 
     let mut cfg = ClientConfig::builder_with_provider(provider)
         .with_protocol_versions(&[&rustls::version::TLS13, &rustls::version::TLS12])
+        .map_err(|e| Error::Config(e.to_string()))?
