@@ -388,3 +388,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
             buf.drain(..used);
             match packet {
                 Packet::Connect(c) => {
+                    proto = c.protocol;
