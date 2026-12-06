@@ -29,3 +29,4 @@ pub enum SuiteClass {
     StaticRsa,
     /// Anything else (used for the legacy-version probes).
     Modern,
+}
