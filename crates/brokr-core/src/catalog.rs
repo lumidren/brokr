@@ -193,3 +193,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`mqtt.peer_cert_as_clientid = cn` with mTLS so a client id can only be presented with its own certificate.",
         hivemq: "Reject foreign client ids in an authenticator extension.",
         references: &[CWE384, MQTT5],
+    },
