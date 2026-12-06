@@ -82,3 +82,4 @@ pub struct HandshakeInfo {
 }
 
 impl HandshakeInfo {
+    pub fn verified(&self) -> bool {
