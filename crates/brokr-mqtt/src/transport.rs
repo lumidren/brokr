@@ -156,3 +156,4 @@ impl ResolvesClientCert for RecordingClientCert {
         let mut rec = self.record.lock().unwrap_or_else(|p| p.into_inner());
         rec.requested = true;
         rec.sent = self.key.is_some();
+        self.key.clone()
