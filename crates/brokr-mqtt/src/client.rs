@@ -287,3 +287,4 @@ impl Client {
         let id = self.packet_id();
         let sub = Packet::Subscribe(Subscribe {
             packet_id: id,
+            properties: Properties::new(),
