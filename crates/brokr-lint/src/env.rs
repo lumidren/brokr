@@ -115,3 +115,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
             };
             doc.set(&path, value, v.line);
         }
+    }
