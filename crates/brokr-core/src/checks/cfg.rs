@@ -91,3 +91,4 @@ impl Check for QosPolicy {
             }
             _ => None,
         };
+        if ctx.cfg.protocol == Protocol::V5 {
