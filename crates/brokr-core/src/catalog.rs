@@ -282,3 +282,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Cap the maximum QoS at the broker so clients cannot opt into more expensive delivery than planned.",
         mosquitto: "`max_qos 1`.",
         emqx: "`mqtt.max_qos_allowed = 1`.",
+        hivemq: "`<mqtt><quality-of-service><max-qos>1</max-qos></quality-of-service></mqtt>`.",
