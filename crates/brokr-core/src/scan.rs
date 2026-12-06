@@ -174,3 +174,4 @@ impl ScanConfig {
             namespace_template: None,
             victim: None,
             read_only_topic: None,
+            shared_topic: None,
