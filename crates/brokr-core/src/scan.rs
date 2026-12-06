@@ -211,3 +211,4 @@ pub enum CertSel {
 }
 
 /// A check result that is neither a pass nor findings.
+#[derive(Debug, Clone)]
