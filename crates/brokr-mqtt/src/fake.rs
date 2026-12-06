@@ -434,3 +434,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             Session { user: c.username.clone(), proto, tx: tx.clone(), subs: Vec::new(), conn_id },
                         );
                     }
+                    let mut props = Properties::new();
