@@ -174,3 +174,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: Medium,
         category: Authentication,
         active: false,
+        catches: "The test identity may connect with an arbitrary client id and the broker keeps it, so any identity can claim another device's client id. A requested id the broker silently rewrites to the identity's own counts as bound.",
