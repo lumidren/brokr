@@ -407,3 +407,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     // Takeover rules.
                     {
                         let mut sessions = st.sessions.lock().unwrap();
+                        if let Some(old) = sessions.get(&client_id) {
