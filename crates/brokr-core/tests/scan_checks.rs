@@ -4,3 +4,4 @@ mod common;
 
 use brokr_core::{ScanConfig, Severity};
 use brokr_mqtt::fake::{FakeBroker, FakeConfig};
+use brokr_mqtt::Protocol;
