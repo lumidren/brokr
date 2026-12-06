@@ -375,3 +375,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         s => match Severity::parse(s) {
             Some(s) => Some(s),
             None => return fail(format!("unknown --fail-on {s:?}")),
+        },
