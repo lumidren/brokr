@@ -56,3 +56,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
         let name = c[1].to_string();
         let is_k8s_name = l.contains("name:");
         let value = if is_k8s_name {
+            lines.get(i + 1).and_then(|n| value_re().captures(n)).map(|v| unquote(&v[1]))
