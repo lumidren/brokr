@@ -430,3 +430,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             let _ = old.tx.send(Out::Close);
                         }
                         sessions.insert(
+                            client_id.clone(),
