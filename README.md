@@ -184,3 +184,4 @@ the one remaining note is that neither negotiates ALPN.
 <summary><b>What real brokers taught the tool</b></summary>
 
 - **EMQX rewrites client ids behind your back.** With `peer_cert_as_clientid = cn` it accepts any
+  id, swaps in the certificate CN and never says so. A naive check calls that "unbound". brokr now
