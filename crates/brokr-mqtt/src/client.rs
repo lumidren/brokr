@@ -211,3 +211,4 @@ impl Client {
         id
     }
 
+    pub async fn send(&mut self, p: &Packet) -> Result<(), Error> {
