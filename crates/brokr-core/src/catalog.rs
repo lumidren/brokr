@@ -55,3 +55,4 @@ const MQTT5: &str = "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.
 const RFC8996: &str = "https://www.rfc-editor.org/rfc/rfc8996";
 const RFC9325: &str = "https://www.rfc-editor.org/rfc/rfc9325";
 const RFC7301: &str = "https://www.rfc-editor.org/rfc/rfc7301";
+const SP800_52: &str = "https://csrc.nist.gov/pubs/sp/800/52/r2/final";
