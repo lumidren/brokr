@@ -28,3 +28,4 @@ services:
     ports: ["31883:1883", "38083:8083", "38883:8883"]
 
   emqx-hardened:
+    image: emqx/emqx:5.8.9
