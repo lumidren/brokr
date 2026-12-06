@@ -247,3 +247,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
     let mut user: Option<String> = None;
     for (i, raw) in text.lines().enumerate() {
         let line = raw.trim();
+        if line.is_empty() || line.starts_with('#') {
