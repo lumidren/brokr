@@ -201,3 +201,4 @@ mod tests {
         assert_eq!(
             a["runs"][0]["results"][0]["partialFingerprints"],
             b["runs"][0]["results"][0]["partialFingerprints"]
+        );
