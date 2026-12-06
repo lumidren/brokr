@@ -59,3 +59,4 @@ impl Target {
             (rest.to_string(), None)
         };
         if host.is_empty() {
+            return Err("missing host".into());
