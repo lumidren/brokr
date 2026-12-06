@@ -302,3 +302,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-CFG-004",
         title: "Broker version exposed",
         severity: Low,
+        category: Hygiene,
