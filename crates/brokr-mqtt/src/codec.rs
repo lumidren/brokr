@@ -788,3 +788,4 @@ mod tests {
         assert_eq!(used, bytes.len());
         assert_eq!(back, p);
     }
+
