@@ -100,3 +100,4 @@ impl Check for QosPolicy {
                 evidence.push(format!(
                     "CONNACK Maximum QoS = {max}{} (policy: {policy})",
                     if advertised.is_none() { " (property absent)" } else { "" }
+                ));
