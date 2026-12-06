@@ -95,3 +95,4 @@ def build():
         entries.sort(key=lambda e: e["cve"])
         products[key] = entries
     return {
+        "source": "NVD CVE API 2.0 (https://services.nvd.nist.gov/rest/json/cves/2.0), CPE configurations",
