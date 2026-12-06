@@ -221,3 +221,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
 
 /// EMQX `acl.conf` (Erlang terms): rules that grant everything.
 pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
+    let mut out = Vec::new();
