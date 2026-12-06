@@ -382,3 +382,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             put_str(&mut b, &p.topic);
             if p.qos > 0 {
                 put_u16(&mut b, p.packet_id.unwrap_or(1));
+            }
