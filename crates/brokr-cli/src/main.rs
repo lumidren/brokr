@@ -450,3 +450,4 @@ fn lint(a: LintArgs) -> ExitCode {
     };
     let report = brokr_lint::lint(&a.files, kind, a.env);
     emit(&report, &a.out)
+}
