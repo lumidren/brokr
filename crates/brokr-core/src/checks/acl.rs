@@ -77,3 +77,4 @@ impl Check for SysReadable {
 pub struct SharedSubscription;
 
 #[async_trait]
+impl Check for SharedSubscription {
