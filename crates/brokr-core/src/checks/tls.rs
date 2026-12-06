@@ -212,3 +212,4 @@ impl Check for ServerCert {
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         need_tls(ctx)?;
+        let anon = ctx.anon().await?;
