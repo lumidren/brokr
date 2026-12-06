@@ -207,3 +207,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
         None => out.push(
             Finding::new("BRK-LINT-008")
                 .evidence("max_packet_size not set: Mosquitto accepts packets up to 256 MB")
+                .at(file, 1),
