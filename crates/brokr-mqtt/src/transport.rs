@@ -70,3 +70,4 @@ fn classify(e: &rustls::Error) -> CertProblem {
 pub struct HandshakeInfo {
     /// Server chain as sent, leaf first (DER).
     pub chain: Vec<Vec<u8>>,
+    /// All problems WebPKI found; empty means the chain verified for the requested name.
