@@ -65,3 +65,4 @@ pub fn render(r: &Report, color: bool) -> String {
         r.passed.len(),
         r.skipped.len()
     );
+    if !r.skipped.is_empty() {
