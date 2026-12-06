@@ -62,3 +62,4 @@ def main(out, golden_dir):
             if lg != sorted(golden["lint"]):
                 failures.append(f"{b}: lint ids {lg} != golden {sorted(golden['lint'])}")
 
+    md = ["| Broker | Findings | High+ | Medium | Low | Info | Passed | Skipped | Connections | Duration |",
