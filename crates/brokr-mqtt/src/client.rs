@@ -331,3 +331,4 @@ impl Client {
         &mut self,
         topic: &str,
         payload: Vec<u8>,
+        qos: u8,
