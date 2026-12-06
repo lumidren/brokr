@@ -550,3 +550,4 @@ impl<'a> Reader<'a> {
     }
 }
 
+/// Read the fixed header. Returns `(first_byte, remaining_length, header_len)` or `None` when
