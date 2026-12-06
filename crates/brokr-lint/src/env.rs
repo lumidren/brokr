@@ -111,3 +111,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
                         .collect(),
                 )
             } else {
+                Value::Scalar(val.clone())
