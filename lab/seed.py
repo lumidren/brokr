@@ -75,3 +75,4 @@ def main():
         sock = ctx.wrap_socket(sock, server_hostname=a.server_name)
 
     flags = 0x02
+    payload = s(a.client_id.encode())
