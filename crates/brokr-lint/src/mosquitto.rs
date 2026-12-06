@@ -49,3 +49,4 @@ const GLOBAL: &[&str] = &[
     "max_packet_size",
     "sys_interval",
     "persistence",
+];
