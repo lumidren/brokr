@@ -248,3 +248,4 @@ impl Check for ServerCert {
             out.push((
                 Severity::High,
                 format!(
+                    "not valid for {name:?}; subjectAltName: [{}]",
