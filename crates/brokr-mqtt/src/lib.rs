@@ -26,3 +26,4 @@ pub enum Error {
     #[error("malformed packet: {0}")]
     Malformed(String),
     #[error("incoming packet of {0} bytes exceeds the client limit")]
+    TooLarge(usize),
