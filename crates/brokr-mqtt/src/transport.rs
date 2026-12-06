@@ -78,3 +78,4 @@ pub struct HandshakeInfo {
     /// The server sent a CertificateRequest.
     pub client_cert_requested: bool,
     /// A client certificate was available and offered.
+    pub client_cert_sent: bool,
