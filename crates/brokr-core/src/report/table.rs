@@ -72,3 +72,4 @@ pub fn render(r: &Report, color: bool) -> String {
         }
     }
     if !r.notes.is_empty() {
+        o.push_str("\nNotes:\n");
