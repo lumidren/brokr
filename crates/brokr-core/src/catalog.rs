@@ -17,3 +17,4 @@ impl Category {
     pub fn label(self) -> &'static str {
         match self {
             Category::Transport => "Transport / TLS",
+            Category::Authentication => "Authentication",
