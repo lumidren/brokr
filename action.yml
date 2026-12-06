@@ -1,2 +1,3 @@
 name: brokr MQTT broker audit
 description: Audit an MQTT broker you own (or lint its config) and upload the findings to GitHub code scanning as SARIF.
+author: lumidren
