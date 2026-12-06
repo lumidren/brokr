@@ -179,3 +179,4 @@ pub struct TlsSettings {
 impl std::fmt::Debug for TlsSettings {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         f.debug_struct("TlsSettings")
+            .field("ca", &self.ca.len())
