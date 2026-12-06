@@ -57,3 +57,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           fix: Offer only ECDHE suites with AEAD ciphers (AES-GCM, ChaCha20-Poly1305) for TLS 1.2; TLS 1.3 suites are all fine.
 
  HIGH     BRK-TLS-004  Client certificate not required (mTLS off)
+          - TLS session established without a client certificate
