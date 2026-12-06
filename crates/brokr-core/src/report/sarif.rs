@@ -116,3 +116,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
 
 /// Render a report as SARIF 2.1.0.
 pub fn render(r: &Report, anchor: Option<&str>) -> String {
+    let rules: Vec<Value> = CATALOG.iter().map(rule).collect();
