@@ -46,3 +46,4 @@ pub async fn tls_broker(mut base: FakeConfig, tweak: impl FnOnce(&mut FakeTls, &
     tweak(&mut t, &pki);
     base.tls = Some(t);
     (FakeBroker::start(base).await, pki)
+}
