@@ -685,3 +685,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             Packet::Unsubscribe(Unsubscribe { packet_id, properties, filters })
         }
         12 => Packet::PingReq,
+        13 => Packet::PingResp,
