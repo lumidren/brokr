@@ -870,3 +870,4 @@ mod tests {
     }
 
     #[test]
+    fn v5_acks_and_disconnect() {
