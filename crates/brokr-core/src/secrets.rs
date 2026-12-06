@@ -142,3 +142,4 @@ mod tests {
         assert!(scan(br#"{"password": "********"}"#).is_empty());
         assert!(scan(b"sensor/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa").is_empty());
     }
+}
