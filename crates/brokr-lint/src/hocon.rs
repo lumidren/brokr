@@ -234,3 +234,4 @@ impl<'a> P<'a> {
             let Some(k) = self.key() else {
                 // Unparseable character: skip it to stay lenient.
                 self.bump();
+                continue;
