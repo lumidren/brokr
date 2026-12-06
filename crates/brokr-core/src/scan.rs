@@ -364,3 +364,4 @@ impl Ctx {
         Ok(())
     }
 
+    /// Open a raw TCP connection to `port` on the target host (budgeted and rate limited).
