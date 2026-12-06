@@ -77,3 +77,4 @@ impl Check for PlaintextListener {
                 evidence.push(format!(
                     "{}:{port}{} upgrades to MQTT over plaintext WebSocket ({status})",
                     t.host, ctx.cfg.ws_path
+                ));
