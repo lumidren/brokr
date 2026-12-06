@@ -6,3 +6,4 @@
 #   alice, bob, seeder         client certificates, CN = user name
 set -euo pipefail
 d="${1:-$(dirname "$0")/certs}"
+mkdir -p "$d"
