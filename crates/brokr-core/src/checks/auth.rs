@@ -56,3 +56,4 @@ impl Check for ClientIdBinding {
             return Err(Skip(format!("identity 1 could not connect: {}", own.outcome.describe(p))));
         };
         // Session B on a random id: it cannot collide with a real client, so it never kicks one.
+        let foreign = format!("brokr-foreign-{}", ctx.nonce);
