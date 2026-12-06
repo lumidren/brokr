@@ -362,3 +362,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "`listener 1883 127.0.0.1` or remove the listener.",
         emqx: "`listeners.tcp.default.enable = false`, `listeners.ws.default.enable = false`.",
         hivemq: "Use TLS listeners only.",
+        references: &[CWE319],
