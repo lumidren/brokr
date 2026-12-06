@@ -278,3 +278,4 @@ pub fn put_varint(out: &mut Vec<u8>, mut v: u32) {
     }
 }
 
+fn encode_props(out: &mut Vec<u8>, props: &Properties) {
