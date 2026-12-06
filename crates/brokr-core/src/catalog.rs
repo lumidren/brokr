@@ -31,3 +31,4 @@ pub struct CheckInfo {
     pub title: &'static str,
     pub severity: Severity,
     pub category: Category,
+    /// Writes to the broker or disturbs a session: needs `--i-am-authorized`.
