@@ -26,3 +26,4 @@ async fn plaintext_listener_next_to_tls() {
     let plain = FakeBroker::start(FakeConfig::default()).await;
     let (b, pki) = tls_broker(FakeConfig::default(), |_, _| {}).await;
     let mut c = config(b.port(), true);
+    c.ca = vec![pki.ca_der.clone()];
