@@ -50,3 +50,4 @@ def spans(line):
     if stripped.startswith("fix:"):
         return f'{html.escape(lead)}<tspan fill="#3fb950">fix:</tspan>{html.escape(stripped[4:])}', len(line)
     if stripped.startswith("Summary:"):
+        return f'<tspan font-weight="700">{html.escape(line)}</tspan>', len(line)
