@@ -600,3 +600,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
         let topic = r.str()?;
         let payload = r.bin()?;
         Some(Will { topic, payload, qos: (flags >> 3) & 3, retain: flags & 0x20 != 0, properties: wprops })
+    } else {
