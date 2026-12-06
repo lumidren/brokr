@@ -853,3 +853,4 @@ mod tests {
                     payload: b"hello".to_vec(),
                 }),
                 proto,
+            );
