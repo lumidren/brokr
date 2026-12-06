@@ -139,3 +139,4 @@ mod tests {
     fn entropy_fallback_and_benign() {
         assert!(scan(b"k=Zx9qL2mN8vB4cT7wR1yH6jK3pF0sD5gA").iter().any(|h| h.kind == "high-entropy string"));
         assert!(scan(br#"{"temperature": 21.5, "unit": "C", "status": "ok"}"#).is_empty());
+        assert!(scan(br#"{"password": "********"}"#).is_empty());
