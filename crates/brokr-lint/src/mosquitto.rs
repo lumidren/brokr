@@ -103,3 +103,4 @@ pub fn parse(text: &str) -> Conf {
         if key == "listener" {
             let mut parts = val.split_whitespace();
             c.listeners.push(Listener {
+                port: parts.next().unwrap_or("").to_string(),
