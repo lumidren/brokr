@@ -736,3 +736,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
     match code {
         0x00 => "success",
         0x01 => "granted QoS 1",
+        0x02 => "granted QoS 2",
