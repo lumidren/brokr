@@ -151,3 +151,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
                 "executionSuccessful": r.error.is_none(),
                 "startTimeUtc": r.started,
                 "toolExecutionNotifications": notifications,
+            }],
