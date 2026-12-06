@@ -107,3 +107,4 @@ def main():
     if "--check" in sys.argv:
         with open("crates/brokr-core/data/cves.json", encoding="utf-8") as f:
             old = json.load(f)
+        old["generated"] = data["generated"]
