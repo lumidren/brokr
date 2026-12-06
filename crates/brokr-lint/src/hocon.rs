@@ -72,3 +72,4 @@ impl Doc {
 
 pub fn segments_match(pattern: &str, path: &str) -> bool {
     let p: Vec<&str> = pattern.split('.').collect();
+    let k: Vec<&str> = path.split('.').collect();
