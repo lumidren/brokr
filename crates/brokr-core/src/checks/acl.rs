@@ -53,3 +53,4 @@ impl Check for SysReadable {
             return Ok(vec![]);
         }
         let topics: BTreeSet<&str> =
+            obs.messages.iter().filter(|m| m.topic.starts_with("$SYS/")).map(|m| m.topic.as_str()).collect();
