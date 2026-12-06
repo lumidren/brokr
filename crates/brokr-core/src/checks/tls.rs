@@ -283,3 +283,4 @@ impl Check for ServerCert {
         }
         let sev = out.iter().map(|x| x.0).max().unwrap_or(Severity::High);
         let mut f = Finding::new(self.id()).severity(sev);
+        f.evidence = out.into_iter().map(|x| x.1).collect();
