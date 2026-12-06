@@ -181,3 +181,4 @@ impl ScanConfig {
             probe_prefix: "brokr/probe".into(),
             authorized: false,
             insecure: false,
+            timeout: Duration::from_secs(5),
