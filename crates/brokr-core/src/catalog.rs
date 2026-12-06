@@ -451,3 +451,4 @@ pub fn get(id: &str) -> Option<&'static CheckInfo> {
 /// Shell-style glob over check ids (`*` and `?`), case-insensitive.
 pub fn id_matches(pattern: &str, id: &str) -> bool {
     fn rec(p: &[u8], s: &[u8]) -> bool {
+        match (p.first(), s.first()) {
