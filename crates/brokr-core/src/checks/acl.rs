@@ -14,3 +14,4 @@ use crate::scan::{fill_template, Check, CheckResult, Ctx, Skip};
 /// BRK-ACL-001: subscribe to '#'.
 pub struct WildcardSubscribe;
 
+#[async_trait]
