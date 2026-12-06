@@ -53,3 +53,4 @@ impl std::fmt::Display for CertProblem {
 fn classify(e: &rustls::Error) -> CertProblem {
     match e {
         rustls::Error::InvalidCertificate(c) => match c {
+            CertificateError::Expired | CertificateError::ExpiredContext { .. } => CertProblem::Expired,
