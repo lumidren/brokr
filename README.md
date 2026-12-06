@@ -141,3 +141,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-AUTH-002` | medium | passive | Arbitrary client id accepted and kept (silent rewrites to your own id count as bound) |
 | `BRK-AUTH-003` | high | active | Identity 1 takes over identity 2's live session |
 | `BRK-ACL-001` | high | passive | `#` granted |
+| `BRK-ACL-002` | medium | passive | `$SYS/#` readable: medium with content, low for a bare grant |
