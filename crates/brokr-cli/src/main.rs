@@ -361,3 +361,4 @@ fn output_format(o: &OutputArgs) -> Result<Format, String> {
     }
     if o.markdown {
         return Ok(Format::Markdown);
+    }
