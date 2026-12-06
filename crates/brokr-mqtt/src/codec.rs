@@ -572,3 +572,4 @@ pub fn peek_header(buf: &[u8]) -> Result<Option<(u8, usize, usize)>, Error> {
 }
 
 fn decode_ack(r: &mut Reader<'_>, proto: Protocol) -> Result<Ack, Error> {
+    let packet_id = r.u16()?;
