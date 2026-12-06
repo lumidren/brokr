@@ -444,3 +444,4 @@ fn lint(a: LintArgs) -> ExitCode {
         return fail("nothing to lint: give files and/or --env");
     }
     let kind = match a.kind.as_deref().map(|k| (k, brokr_lint::Kind::parse(k))) {
+        Some((k, None)) => return fail(format!("unknown --kind {k:?}")),
