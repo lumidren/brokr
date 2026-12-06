@@ -57,3 +57,4 @@ def ranges(cve, prefixes):
         for node in conf.get("nodes", []):
             for m in node.get("cpeMatch", []):
                 crit = m.get("criteria", "")
+                if not m.get("vulnerable") or not any(crit.startswith(p) for p in prefixes):
