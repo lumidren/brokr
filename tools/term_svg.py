@@ -10,3 +10,4 @@ an excerpt of a CI lab run, not a mock-up.
 """
 import html
 import sys
+
