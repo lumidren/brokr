@@ -87,3 +87,4 @@ impl Default for FakeConfig {
             cross_user_takeover: true,
             acl: Vec::new(),
             default_allow: true,
+            max_packet_size: None,
