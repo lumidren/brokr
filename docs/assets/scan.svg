@@ -14,3 +14,4 @@
 <text class="l5" x="18" y="164"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-ACL-001  Subscribe to &#x27;#&#x27; allowed</text>
 <text class="l6" x="18" y="183"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-ACL-003  Publish into another client&#x27;s namespace</text>
 <text class="l7" x="18" y="202"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-ACL-005  Retained write on a read-only topic</text>
+<text class="l8" x="18" y="221"><tspan class="dim">          - cleanup: original retained value (16 bytes) restored</tspan></text>
