@@ -188,3 +188,4 @@ async fn secrets_only_from_retained_messages() {
 }
 
 #[tokio::test]
+async fn silently_rewritten_client_ids_count_as_bound() {
