@@ -349,3 +349,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
         while let Some(o) = rx.recv().await {
             match o {
                 Out::Packet(p) => {
+                    let proto = *pc.lock().unwrap();
