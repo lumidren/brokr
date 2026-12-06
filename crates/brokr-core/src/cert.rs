@@ -126,3 +126,4 @@ mod tests {
             sha256: String::new(),
         }
     }
+
