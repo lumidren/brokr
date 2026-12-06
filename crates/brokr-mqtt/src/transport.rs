@@ -162,3 +162,4 @@ impl ResolvesClientCert for RecordingClientCert {
     fn has_certs(&self) -> bool {
         // Always true so rustls asks the resolver, which is how a CertificateRequest is observed.
         true
+    }
