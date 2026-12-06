@@ -190,3 +190,4 @@ struct ScanArgs {
     rate: f64,
     /// Run only these check ids (globs, comma separated), e.g. 'BRK-TLS-*'.
     #[arg(long, value_delimiter = ',')]
+    only: Vec<String>,
