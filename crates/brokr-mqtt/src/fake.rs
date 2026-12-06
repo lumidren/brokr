@@ -115,3 +115,4 @@ struct State {
     sessions: Mutex<HashMap<String, Session>>,
     retained: Mutex<HashMap<String, Vec<u8>>>,
     connections: AtomicUsize,
+    next_conn: AtomicUsize,
