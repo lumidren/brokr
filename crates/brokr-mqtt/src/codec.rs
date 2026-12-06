@@ -152,3 +152,4 @@ pub struct Publish {
     pub qos: u8,
     pub retain: bool,
     pub topic: String,
+    pub packet_id: Option<u16>,
