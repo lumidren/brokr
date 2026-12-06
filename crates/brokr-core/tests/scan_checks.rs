@@ -214,3 +214,4 @@ async fn sys_grant_without_messages_is_low() {
     let r = scan(config(b.port(), false), &["BRK-ACL-002"]).await;
     let f = finding(&r, "BRK-ACL-002");
     assert_eq!(f.severity, Severity::Low);
+    assert!(f.evidence[1].starts_with("no $SYS message arrived"));
