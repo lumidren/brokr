@@ -123,3 +123,4 @@ pub fn cvss_severity(score: Option<f64>) -> Severity {
         _ => Severity::Info,
     }
 }
+
