@@ -297,3 +297,4 @@ struct Budget {
     used: usize,
     last: Option<Instant>,
 }
+
