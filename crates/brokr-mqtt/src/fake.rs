@@ -566,3 +566,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 Packet::Disconnect(_) => break 'conn,
                 _ => {}
             }
+        }
