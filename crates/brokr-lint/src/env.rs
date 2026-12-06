@@ -110,3 +110,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
                         .filter(|s| !s.is_empty())
                         .collect(),
                 )
+            } else {
