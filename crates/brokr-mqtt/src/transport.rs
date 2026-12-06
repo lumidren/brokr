@@ -264,3 +264,4 @@ async fn tls_inner(
         .with_client_cert_resolver(resolver);
     cfg.alpn_protocols = settings.alpn.clone();
     let connector = TlsConnector::from(Arc::new(cfg));
+    let name = ServerName::try_from(settings.server_name.clone())
