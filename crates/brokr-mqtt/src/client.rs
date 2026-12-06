@@ -176,3 +176,4 @@ impl Client {
         if let Err(e) = c.send(&connect).await {
             return (None, ConnectOutcome::Closed(e.to_string()));
         }
+        let deadline = Instant::now() + wait;
