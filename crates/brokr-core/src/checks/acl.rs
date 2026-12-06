@@ -58,3 +58,4 @@ impl Check for SysReadable {
         if topics.is_empty() {
             // The grant itself is over-broad; content depends on the broker (EMQX publishes $SYS
             // every 30-60 s and does not retain it, HiveMQ CE has no $SYS tree).
+            return Ok(vec![Finding::new(self.id()).severity(Severity::Low).evidence(granted).evidence(format!(
