@@ -233,3 +233,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                     Finding::new("BRK-LINT-003")
                         .evidence("password_file without acl_file or an auth plugin: every authenticated client may read and write every topic")
                         .at(file, line),
+                );
