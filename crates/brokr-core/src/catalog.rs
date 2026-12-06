@@ -439,3 +439,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Set a long random node cookie and dashboard password, and keep the distribution port off the network.",
         mosquitto: "Not applicable.",
         emqx: "`EMQX_NODE__COOKIE` and `EMQX_DASHBOARD__DEFAULT_PASSWORD` from a secret store.",
+        hivemq: "Not applicable.",
