@@ -215,3 +215,4 @@ pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Res
         ..HandshakeInfo::default()
     };
     drop(rec);
+    if let Ok(stream) = &res {
