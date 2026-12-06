@@ -43,3 +43,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
         if text == "Not applicable." {
             continue;
         }
+        if current != Some(c.category) {
