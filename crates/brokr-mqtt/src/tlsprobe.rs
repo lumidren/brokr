@@ -256,3 +256,4 @@ pub async fn probe(
     tcp.write_all(&hello).await.map_err(Error::Io)?;
     let deadline = Instant::now() + wait;
     let mut buf = Vec::new();
+    loop {
