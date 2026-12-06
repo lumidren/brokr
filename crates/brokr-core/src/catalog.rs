@@ -94,3 +94,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-TLS-002",
         title: "TLS older than 1.2 accepted",
         severity: High,
+        category: Transport,
