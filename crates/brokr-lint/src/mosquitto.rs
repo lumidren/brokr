@@ -269,3 +269,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
                     (None, _) => "anonymous clients".to_string(),
                 };
                 out.push(
+                    Finding::new("BRK-LINT-003")
