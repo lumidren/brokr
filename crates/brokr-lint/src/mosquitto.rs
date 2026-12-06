@@ -181,3 +181,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             }
         }
         if let Some((v, line)) = l.get("tls_version") {
+            if matches!(v, "tlsv1" | "tlsv1.1") {
