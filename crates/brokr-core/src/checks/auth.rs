@@ -92,3 +92,4 @@ impl Check for ClientIdBinding {
             c.disconnect().await;
         }
         a.disconnect().await;
+        Ok(out)
