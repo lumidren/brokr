@@ -67,3 +67,4 @@ runs:
             *) echo "::error::no brokr binary for $RUNNER_OS-$RUNNER_ARCH; use version: source"; exit 2 ;;
           esac
           if [ "$VERSION" = "latest" ]; then base="https://github.com/$REPO/releases/latest/download"
+          else base="https://github.com/$REPO/releases/download/$VERSION"; fi
