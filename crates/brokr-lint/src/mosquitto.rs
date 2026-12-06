@@ -337,3 +337,4 @@ mod tests {
     }
 
     #[test]
+    fn acl_wildcards() {
