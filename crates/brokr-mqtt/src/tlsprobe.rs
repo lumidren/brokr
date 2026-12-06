@@ -198,3 +198,4 @@ pub fn client_hello(version: u16, suites: &[u16], sni: Option<&str>, random: [u8
 
 fn push_ext(out: &mut Vec<u8>, ty: u16, body: &[u8]) {
     out.extend_from_slice(&ty.to_be_bytes());
+    out.extend_from_slice(&(body.len() as u16).to_be_bytes());
