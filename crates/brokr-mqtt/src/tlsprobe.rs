@@ -271,3 +271,4 @@ pub async fn probe(
             Ok(Ok(0)) => return Ok(HelloResult::Rejected("connection closed".into())),
             Ok(Ok(n)) => {
                 buf.extend_from_slice(&chunk[..n]);
+                if buf.len() > 64 * 1024 {
