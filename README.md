@@ -160,3 +160,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-LINT-009` | medium | lint | EMQX `authorization.no_match = allow` |
 | `BRK-LINT-010` | high | lint | `node.cookie = emqxsecretcookie`, `dashboard.default_password = public` |
 
+Per-broker fixes and references: [docs/checks.md](docs/checks.md). The table, the docs, the SARIF
