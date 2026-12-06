@@ -842,3 +842,4 @@ mod tests {
     #[test]
     fn publish_subscribe_roundtrip() {
         for proto in [Protocol::V311, Protocol::V5] {
+            roundtrip(
