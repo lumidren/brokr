@@ -30,3 +30,4 @@ inputs:
   upload-sarif:
     description: Upload the SARIF file to GitHub code scanning (needs permissions security-events write).
     default: "true"
+  category:
