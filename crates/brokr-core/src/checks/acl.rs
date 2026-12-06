@@ -64,3 +64,4 @@ impl Check for SysReadable {
                 ctx.cfg.listen.as_secs_f64()
             ))]);
         }
+        let sample: Vec<&str> = topics.iter().take(5).copied().collect();
