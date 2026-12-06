@@ -66,3 +66,4 @@ runs:
             Windows-X64) target=x86_64-pc-windows-msvc; ext=zip ;;
             *) echo "::error::no brokr binary for $RUNNER_OS-$RUNNER_ARCH; use version: source"; exit 2 ;;
           esac
+          if [ "$VERSION" = "latest" ]; then base="https://github.com/$REPO/releases/latest/download"
