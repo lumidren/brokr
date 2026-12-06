@@ -542,3 +542,4 @@ impl Ctx {
         let mut granted: Vec<String> = Vec::new();
         let mut messages: Vec<Publish> = Vec::new();
 
+        macro_rules! sub {
