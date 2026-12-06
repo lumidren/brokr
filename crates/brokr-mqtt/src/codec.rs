@@ -761,3 +761,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
         0x93 => "receive maximum exceeded",
         0x94 => "topic alias invalid",
         0x95 => "packet too large",
+        0x96 => "message rate too high",
