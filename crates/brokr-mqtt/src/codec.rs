@@ -336,3 +336,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                     flags |= 0x20;
                 }
             }
+            if c.password.is_some() {
