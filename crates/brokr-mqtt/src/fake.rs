@@ -646,3 +646,4 @@ impl TestPki {
             rcgen::ExtendedKeyUsagePurpose::ServerAuth
         }];
         let key = rcgen::KeyPair::generate().expect("key");
+        let cert = params.signed_by(&key, &self.ca_issuer).expect("sign");
