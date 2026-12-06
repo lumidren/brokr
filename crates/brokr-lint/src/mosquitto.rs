@@ -209,3 +209,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                 .evidence("max_packet_size not set: Mosquitto accepts packets up to 256 MB")
                 .at(file, 1),
         ),
+        Some((v, line)) => {
