@@ -132,3 +132,4 @@ impl Drop for FakeBroker {
 }
 
 impl FakeBroker {
+    pub async fn start(cfg: FakeConfig) -> FakeBroker {
