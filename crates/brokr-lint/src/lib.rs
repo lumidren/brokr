@@ -226,3 +226,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
     for c in CATALOG.iter().filter(|c| c.category == Category::Lint) {
         if report.findings.iter().any(|f| f.id == c.id) {
             continue;
+        }
