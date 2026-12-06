@@ -147,3 +147,4 @@ impl Check for ForeignNamespace {
         };
         let Some(victim) = ctx.victim() else {
             return Err(Skip("needs a victim: --victim or identity 2 (--username2)".into()));
+        };
