@@ -134,3 +134,4 @@ impl Check for WeakCiphers {
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         need_tls(ctx)?;
         let sni = sni(ctx);
+        let broken = [
