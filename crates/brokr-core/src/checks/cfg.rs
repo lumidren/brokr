@@ -22,3 +22,4 @@ impl Check for MaxPacketSize {
         "BRK-CFG-001"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
