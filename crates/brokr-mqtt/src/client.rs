@@ -149,3 +149,4 @@ impl Client {
 
     /// Send CONNECT on `stream` and wait for CONNACK.
     pub async fn connect(
+        stream: Box<dyn Stream>,
