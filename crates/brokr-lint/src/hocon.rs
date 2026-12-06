@@ -227,3 +227,4 @@ impl<'a> P<'a> {
                 let after = self.s.get(self.i + 7).copied();
                 if matches!(after, Some(b' ' | b'\t' | b'"')) {
                     self.skip_comment();
+                    continue;
