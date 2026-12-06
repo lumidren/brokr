@@ -294,3 +294,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "Retained payloads read during the scan contain credentials, keys or tokens (pattern match or high entropy). Output is redacted.",
         fix: "Never publish secrets over MQTT; rotate what was exposed and clear the retained message (publish an empty retained payload).",
         mosquitto: "Clear with an empty retained publish; restrict who can read the topic in `acl_file`.",
+        emqx: "Clear with an empty retained publish or the retainer API (`DELETE /api/v5/mqtt/retainer/message/{topic}`); restrict reads in authorization.",
