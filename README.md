@@ -214,3 +214,4 @@ steps:
     with: { command: lint, files: deploy/mosquitto.conf deploy/emqx.conf }
 ```
 
+The action downloads the release binary, **verifies it against `SHA256SUMS`**, runs it, writes a
