@@ -38,3 +38,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           fix: Only the owner of a client id may take over its session: bind client ids to identities (see BRK-AUTH-002).
 
  HIGH     BRK-CFG-003  Secrets in retained messages
+          - retained on "site/3/wifi": password or key field Hunt... (16 chars)
