@@ -136,3 +136,4 @@ async fn self_signed_untrusted() {
 async fn alpn_missing_is_info() {
     let (b, pki) = tls_broker(FakeConfig::default(), |_, _| {}).await;
     let mut c = config(b.port(), true);
+    c.ca = vec![pki.ca_der.clone()];
