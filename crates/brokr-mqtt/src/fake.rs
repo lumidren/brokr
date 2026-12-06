@@ -381,3 +381,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         send(&tx, Packet::Disconnect(Disconnect { reason: 0x95, properties: Properties::new() }));
                     }
                     break 'conn;
+                }
