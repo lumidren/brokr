@@ -46,3 +46,4 @@ async fn hardened_tls_has_no_findings() {
     let r = scan(c, &["BRK-TLS-*"]).await;
     assert!(r.findings.is_empty(), "{:#?}", r.findings);
     for id in ["BRK-TLS-001", "BRK-TLS-002", "BRK-TLS-003", "BRK-TLS-004"] {
+        assert!(r.passed.contains(&id.to_string()), "{id} not passed: {:?} {:?}", r.passed, r.skipped);
