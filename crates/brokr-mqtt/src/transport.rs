@@ -38,3 +38,4 @@ pub enum CertProblem {
     Other(String),
 }
 
+impl std::fmt::Display for CertProblem {
