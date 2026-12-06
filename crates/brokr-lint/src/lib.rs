@@ -161,3 +161,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
                 })
                 .collect();
             for p in files {
+                if let Some(acl) = resolve(path, p.trim_matches('"')) {
