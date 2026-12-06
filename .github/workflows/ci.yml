@@ -64,3 +64,4 @@ jobs:
         run: |
           set -o pipefail
           cargo test --locked --workspace --features brokr-mqtt/fake-broker 2>&1 | tee test.log
+      - name: annotate
