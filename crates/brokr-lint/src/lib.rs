@@ -256,3 +256,4 @@ mod tests {
         assert_eq!(detect(Path::new(".env"), "EMQX_A=1"), Some(Kind::Env));
     }
 
+    #[test]
