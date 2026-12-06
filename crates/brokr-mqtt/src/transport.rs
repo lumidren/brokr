@@ -149,3 +149,4 @@ impl ServerCertVerifier for RecordingVerifier {
 struct RecordingClientCert {
     key: Option<Arc<CertifiedKey>>,
     record: Arc<Mutex<Record>>,
+}
