@@ -565,3 +565,4 @@ pub fn peek_header(buf: &[u8]) -> Result<Option<(u8, usize, usize)>, Error> {
         value += usize::from(b & 0x7F) * mult;
         if b & 0x80 == 0 {
             return Ok(Some((buf[0], value, 2 + i)));
+        }
