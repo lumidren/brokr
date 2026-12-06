@@ -521,3 +521,4 @@ impl<'a> Reader<'a> {
     }
 
     fn rest(&mut self) -> &'a [u8] {
+        let s = &self.buf[self.pos..];
