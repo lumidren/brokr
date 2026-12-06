@@ -26,3 +26,4 @@ pub enum SuiteClass {
     Des,
     TripleDes,
     /// Static RSA key exchange: no forward secrecy.
+    StaticRsa,
