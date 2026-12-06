@@ -274,3 +274,4 @@ fn load_certs(path: &PathBuf) -> Result<Vec<CertificateDer<'static>>, String> {
     }
     Ok(certs)
 }
+
