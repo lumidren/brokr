@@ -85,3 +85,4 @@ jobs:
         run: |
           cd dist
           sha256sum brokr-* > SHA256SUMS
+          cat SHA256SUMS
