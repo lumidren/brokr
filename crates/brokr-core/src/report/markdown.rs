@@ -1,0 +1,1 @@
+//! Markdown: scan/lint reports (for PR comments and job summaries), the check catalogue table and
