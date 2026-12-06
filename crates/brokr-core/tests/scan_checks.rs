@@ -123,3 +123,4 @@ async fn passive_mode_never_writes() {
 
 #[tokio::test]
 async fn password_never_sent_in_cleartext_without_insecure() {
+    let b = FakeBroker::start(open_broker()).await;
