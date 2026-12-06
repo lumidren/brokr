@@ -224,3 +224,4 @@ impl Packet {
             Packet::Connect(_) => "CONNECT",
             Packet::ConnAck(_) => "CONNACK",
             Packet::Publish(_) => "PUBLISH",
+            Packet::PubAck(_) => "PUBACK",
