@@ -230,3 +230,4 @@ impl Client {
                 match &p {
                     Packet::Publish(pb) if pb.qos == 1 => {
                         if let Some(id) = pb.packet_id {
+                            self.send(&Packet::PubAck(Ack::new(id, 0))).await?;
