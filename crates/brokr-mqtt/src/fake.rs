@@ -340,3 +340,4 @@ fn send(tx: &mpsc::UnboundedSender<Out>, p: Packet) {
     let _ = tx.send(Out::Packet(p));
 }
 
+async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
