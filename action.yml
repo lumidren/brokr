@@ -110,3 +110,4 @@ runs:
         echo "exit-code=$code" >> "$GITHUB_OUTPUT"
         exit 0
 
+    - name: Upload SARIF
