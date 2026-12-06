@@ -117,3 +117,4 @@ async fn writer(ctx: &Ctx) -> Result<(Client, String), Skip> {
     }
 }
 
+/// Topic inside the victim's namespace, with wildcard levels replaced.
