@@ -200,3 +200,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Authorization,
         active: false,
+        catches: "The test identity may subscribe to the multi-level wildcard '#' and read every topic.",
