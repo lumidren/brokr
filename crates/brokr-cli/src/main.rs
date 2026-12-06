@@ -353,3 +353,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
 }
 
 fn output_format(o: &OutputArgs) -> Result<Format, String> {
+    if o.json {
