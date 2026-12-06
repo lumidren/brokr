@@ -270,3 +270,4 @@ pub fn put_varint(out: &mut Vec<u8>, mut v: u32) {
         v /= 128;
         if v > 0 {
             byte |= 0x80;
+        }
