@@ -302,3 +302,4 @@ fn encode_props(out: &mut Vec<u8>, props: &Properties) {
 fn frame(first: u8, body: Vec<u8>) -> Vec<u8> {
     let mut out = Vec::with_capacity(body.len() + 5);
     out.push(first);
+    put_varint(&mut out, body.len() as u32);
