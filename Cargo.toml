@@ -17,3 +17,4 @@ tokio = { version = "1.40", features = ["net", "io-util", "time", "rt-multi-thre
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
 tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
 rustls-pki-types = { version = "1.10", features = ["std"] }
+webpki-roots = "1"
