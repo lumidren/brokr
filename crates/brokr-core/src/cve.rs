@@ -76,3 +76,4 @@ pub fn cmp_versions(a: &str, b: &str) -> Ordering {
 impl Range {
     pub fn contains(&self, v: &str) -> bool {
         if self.any {
+            return true;
