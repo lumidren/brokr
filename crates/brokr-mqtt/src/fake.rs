@@ -693,3 +693,4 @@ impl FakeTls {
 }
 
 #[cfg(test)]
+mod tests {
