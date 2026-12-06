@@ -43,3 +43,4 @@ outputs:
     value: ${{ inputs.sarif }}
 
 runs:
+  using: composite
