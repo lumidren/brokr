@@ -192,3 +192,4 @@ impl Check for MtlsOff {
         let f = Finding::new(self.id())
             .evidence("TLS session established without a client certificate")
             .evidence(if requested {
+                "server sent a CertificateRequest but accepted an empty certificate (optional client auth)"
