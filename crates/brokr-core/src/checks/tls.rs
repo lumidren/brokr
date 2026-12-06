@@ -280,3 +280,4 @@ impl Check for ServerCert {
         }
         if out.is_empty() {
             return Ok(vec![]);
+        }
