@@ -139,3 +139,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Serve a certificate from a CA your clients pin, with the broker's DNS name in subjectAltName, and automate renewal well before expiry.",
         mosquitto: "Point `certfile` at the full chain for the broker's DNS name and reload Mosquitto (SIGHUP) after renewal.",
         emqx: "Update `listeners.ssl.default.ssl_options.certfile` / `keyfile`; EMQX re-reads the files on listener restart (`emqx ctl listeners restart ssl:default`).",
+        hivemq: "Replace the keystore referenced by `<tls><keystore>`; HiveMQ reloads keystores on change.",
