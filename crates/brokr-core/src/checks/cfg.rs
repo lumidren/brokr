@@ -150,3 +150,4 @@ impl Check for RetainedSecrets {
             }
             return Ok(vec![]);
         }
+        let total = evidence.len();
