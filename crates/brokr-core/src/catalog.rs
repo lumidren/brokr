@@ -9,3 +9,4 @@ pub enum Category {
     Transport,
     Authentication,
     Authorization,
+    Hygiene,
