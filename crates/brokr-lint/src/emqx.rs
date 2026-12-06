@@ -91,3 +91,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                     f = f.evidence(format!("{l}.ssl_options.fail_if_no_peer_cert is not true"));
                 }
                 let line = verify.map(|x| x.1).unwrap_or(line);
+                out.push(at(f, line));
