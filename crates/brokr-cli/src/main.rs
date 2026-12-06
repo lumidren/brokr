@@ -249,3 +249,4 @@ fn main() -> ExitCode {
 }
 
 fn fail(msg: impl std::fmt::Display) -> ExitCode {
+    eprintln!("brokr: {msg}");
