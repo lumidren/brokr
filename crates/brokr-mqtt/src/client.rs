@@ -221,3 +221,4 @@ impl Client {
         self.stream.flush().await.map_err(Error::Io)
     }
 
+    /// Read the next packet, or `Ok(None)` at the deadline. Handles QoS acknowledgements and
