@@ -361,3 +361,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
     });
 
     let conn_id = st.next_conn.fetch_add(1, Ordering::SeqCst);
+    let mut buf = Vec::new();
