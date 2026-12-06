@@ -96,3 +96,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
     text.push_str("\nFix: ");
     text.push_str(&f.remediation);
     let fp = sha256_hex(
+        format!("{}|{}|{}", f.id, where_, f.evidence.first().map(|e| stable(e)).unwrap_or_default()).as_bytes(),
