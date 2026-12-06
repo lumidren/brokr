@@ -166,3 +166,4 @@ async fn takeover_and_unbound_client_ids() {
     assert!(t.evidence[2].contains("0x8e (session taken over)"), "{:?}", t.evidence);
 }
 
+#[tokio::test]
