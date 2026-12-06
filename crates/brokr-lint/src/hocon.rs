@@ -39,3 +39,4 @@ impl Doc {
         self.entries.get(path).and_then(|(v, l)| v.as_str().map(|s| (s, *l)))
     }
 
+    /// Entries whose path matches a pattern where `*` stands for exactly one path segment.
