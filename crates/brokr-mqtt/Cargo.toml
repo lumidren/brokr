@@ -8,3 +8,4 @@ repository.workspace = true
 authors.workspace = true
 
 [features]
+# In-process fake broker used by the unit tests of brokr-core. Not part of the shipped binary.
