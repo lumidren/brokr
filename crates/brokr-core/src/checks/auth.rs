@@ -154,3 +154,4 @@ impl Check for Takeover {
         if let Some(c) = attacker.client {
             c.disconnect().await;
         }
+        a.disconnect().await;
