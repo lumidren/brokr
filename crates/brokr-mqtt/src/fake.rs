@@ -280,3 +280,4 @@ pub fn topic_matches(filter: &str, topic: &str) -> bool {
     let t: Vec<&str> = topic.split('/').collect();
     for (i, part) in f.iter().enumerate() {
         match *part {
+            "#" => return true,
