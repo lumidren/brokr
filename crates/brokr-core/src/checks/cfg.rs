@@ -85,21 +85,32 @@ impl Check for QosPolicy {
         };
         let obs = ctx.read_obs().await?;
         let mut evidence = Vec::new();
+        let granted = match &obs.qos_probe {
+            Some((topic, SubscribeOutcome::Acked(s))) => {
+                s.codes.first().filter(|g| **g < 0x80).map(|g| (topic.clone(), *g))
+            }
+            _ => None,
+        };
         if ctx.cfg.protocol == Protocol::V5 {
-            let max = obs.connack.properties.num(prop::MAXIMUM_QOS).unwrap_or(2);
+            // MQTT 5: CONNACK Maximum QoS is what the broker accepts in client PUBLISH packets,
+            // and deliveries never exceed the publish QoS. A SUBACK granting more is harmless then.
+            let advertised = obs.connack.properties.num(prop::MAXIMUM_QOS);
+            let max = advertised.unwrap_or(2);
             if max > u32::from(policy) {
                 evidence.push(format!(
                     "CONNACK Maximum QoS = {max}{} (policy: {policy})",
-                    if obs.connack.properties.num(prop::MAXIMUM_QOS).is_none() { " (property absent)" } else { "" }
+                    if advertised.is_none() { " (property absent)" } else { "" }
+                ));
+                if let Some((topic, g)) = &granted {
+                    evidence.push(format!("SUBSCRIBE {topic:?} at QoS 2 was granted QoS {g}"));
+                }
+            } else if let Some((_, g)) = granted.filter(|(_, g)| *g > policy) {
+                ctx.note(format!(
+                    "BRK-CFG-002: SUBACK granted QoS {g} but CONNACK caps client publishes at QoS {max}, so no delivery exceeds the policy"
                 ));
             }
-        }
-        if let Some((topic, SubscribeOutcome::Acked(s))) = &obs.qos_probe {
-            if let Some(&g) = s.codes.first() {
-                if g < 0x80 && g > policy {
-                    evidence.push(format!("SUBSCRIBE {topic:?} at QoS 2 was granted QoS {g} (policy: {policy})"));
-                }
-            }
+        } else if let Some((topic, g)) = granted.filter(|(_, g)| *g > policy) {
+            evidence.push(format!("SUBSCRIBE {topic:?} at QoS 2 was granted QoS {g} (policy: {policy})"));
         }
         if evidence.is_empty() {
             return Ok(vec![]);
