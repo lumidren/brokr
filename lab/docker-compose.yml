@@ -24,3 +24,4 @@ services:
     volumes:
       - ./emqx/bad/emqx.conf:/opt/emqx/etc/emqx.conf:ro
       - ./emqx/bad/acl-lab.conf:/opt/emqx/etc/acl-lab.conf:ro
+      - ./certs:/certs:ro
