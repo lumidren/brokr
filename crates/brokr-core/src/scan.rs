@@ -661,3 +661,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
     report.duration_ms = started.elapsed().as_millis();
     report.sort();
     report
+}
