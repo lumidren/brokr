@@ -234,3 +234,4 @@ impl Client {
                         }
                     }
                     Packet::Publish(pb) if pb.qos == 2 => {
+                        if let Some(id) = pb.packet_id {
