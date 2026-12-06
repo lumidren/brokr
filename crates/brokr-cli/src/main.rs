@@ -43,3 +43,4 @@ enum Cmd {
     /// Lint Mosquitto / EMQX config files and EMQX_* environment overrides offline.
     Lint(LintArgs),
     /// Regenerate the check catalogue and per-broker hardening guides (Markdown).
+    Docs(DocsArgs),
