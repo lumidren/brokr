@@ -20,3 +20,4 @@ impl Value {
             Value::List(_) => None,
         }
     }
+}
