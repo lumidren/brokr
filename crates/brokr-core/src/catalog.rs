@@ -236,3 +236,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-ACL-004",
         title: "Shared subscriptions allowed for a non-service identity",
+        severity: Medium,
