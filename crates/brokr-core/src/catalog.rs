@@ -475,3 +475,4 @@ mod tests {
         assert_eq!(n, ids.len());
         for c in CATALOG {
             assert!(c.id.starts_with("BRK-"), "{}", c.id);
+            assert!(!c.references.is_empty(), "{} has no references", c.id);
