@@ -220,3 +220,4 @@ impl<'a> P<'a> {
                 Some(b'}') => {
                     self.bump();
                     return;
+                }
