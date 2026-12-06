@@ -489,3 +489,4 @@ impl<'a> Reader<'a> {
     fn take(&mut self, n: usize) -> Result<&'a [u8], Error> {
         if self.remaining() < n {
             return Err(Error::Malformed(format!("need {n} bytes, have {}", self.remaining())));
+        }
