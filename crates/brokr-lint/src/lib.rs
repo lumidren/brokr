@@ -122,3 +122,4 @@ fn resolve(conf: &Path, referenced: &str) -> Option<PathBuf> {
     let rel = dir.join(&p);
     if rel.is_file() {
         return Some(rel);
+    }
