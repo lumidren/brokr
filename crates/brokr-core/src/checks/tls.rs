@@ -58,3 +58,4 @@ impl Check for PlaintextListener {
             let (client, outcome) = Client::connect(Box::new(tcp), &opts, ctx.cfg.timeout).await;
             if let Some(c) = client {
                 c.disconnect().await;
+            }
