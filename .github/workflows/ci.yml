@@ -160,3 +160,4 @@ jobs:
         uses: ./
         with:
           command: lint
+          files: lab/mosquitto/hardened/mosquitto.conf lab/emqx/hardened/emqx.conf
