@@ -509,3 +509,4 @@ impl Ctx {
                 Ok((s, "client certificate without user name".into()))
             }
             None => {
+                let anon = self.anon().await?;
