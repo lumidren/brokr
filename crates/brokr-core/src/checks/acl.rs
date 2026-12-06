@@ -256,3 +256,4 @@ impl Check for RetainedWrite {
 #[cfg(test)]
 mod tests {
     use super::victim_topic;
+
