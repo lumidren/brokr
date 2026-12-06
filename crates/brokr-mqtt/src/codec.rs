@@ -470,3 +470,4 @@ impl<'a> Reader<'a> {
         self.buf.len() - self.pos
     }
 
+    fn u8(&mut self) -> Result<u8, Error> {
