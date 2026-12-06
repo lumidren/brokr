@@ -218,3 +218,4 @@ struct DocsArgs {
     /// Output directory.
     #[arg(long, default_value = "docs")]
     out: PathBuf,
+    /// Exit 1 if a generated file differs from what is on disk (for CI).
