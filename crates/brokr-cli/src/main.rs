@@ -312,3 +312,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.expect_mtls = a.expect_mtls;
     c.record_chain = a.record_chain.clone();
     let pw1 = read_password(&a.password_env, &a.password, "--password")?;
+    if a.username.is_some() || pw1.is_some() || a.client_id.is_some() {
