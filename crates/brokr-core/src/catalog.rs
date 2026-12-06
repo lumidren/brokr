@@ -220,3 +220,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "HiveMQ CE publishes no `$SYS` tree; nothing to change.",
         references: &[CWE200, EMQX_AUTHZ],
     },
+    CheckInfo {
