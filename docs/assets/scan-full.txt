@@ -77,3 +77,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
  MEDIUM   BRK-ACL-004  Shared subscriptions allowed for a non-service identity
           - identity 1 (user "alice") subscribed to "$share/brokrabff57c108/devices/bob/#": SUBACK 0x00 (success)
           - brokr used its own random group name, so no existing consumer group lost messages
+          fix: Allow shared subscriptions only to service identities, or disable them where nothing uses them.
