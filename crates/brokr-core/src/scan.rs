@@ -351,3 +351,4 @@ impl Ctx {
         let mut b = self.budget.lock().await;
         if b.used >= b.max {
             return Err(Skip(format!("connection budget of {} exhausted before {purpose}", b.max)));
+        }
