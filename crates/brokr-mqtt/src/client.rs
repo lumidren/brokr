@@ -285,3 +285,4 @@ impl Client {
 
     pub async fn subscribe(&mut self, filter: &str, qos: u8, wait: Duration) -> SubscribeOutcome {
         let id = self.packet_id();
+        let sub = Packet::Subscribe(Subscribe {
