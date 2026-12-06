@@ -366,3 +366,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
         Packet::ConnAck(c) => {
             let mut b = vec![u8::from(c.session_present), c.code];
             if proto.is_v5() {
+                encode_props(&mut b, &c.properties);
