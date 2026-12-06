@@ -655,8 +655,20 @@ impl TestPki {
 
     /// Self-signed server certificate for `names`.
     pub fn self_signed(names: &[&str]) -> Leaf {
+        Self::self_signed_with(names, false)
+    }
+
+    /// Self-signed certificate marked as a CA, as `openssl req -x509` produces by default.
+    pub fn self_signed_ca(names: &[&str]) -> Leaf {
+        Self::self_signed_with(names, true)
+    }
+
+    fn self_signed_with(names: &[&str], ca: bool) -> Leaf {
         let mut params =
             rcgen::CertificateParams::new(names.iter().map(|s| s.to_string()).collect::<Vec<_>>()).expect("params");
+        if ca {
+            params.is_ca = rcgen::IsCa::Ca(rcgen::BasicConstraints::Unconstrained);
+        }
         params.distinguished_name.push(rcgen::DnType::CommonName, names.first().copied().unwrap_or("x"));
         let key = rcgen::KeyPair::generate().expect("key");
         let cert = params.self_signed(&key).expect("self-signed");

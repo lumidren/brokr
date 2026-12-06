@@ -253,14 +253,16 @@ impl Check for ServerCert {
                 ),
             ));
         }
-        let untrusted = h.problems.iter().any(|p| matches!(p, CertProblem::UnknownIssuer));
+        // Anything WebPKI rejected is untrusted; validity and name problems are reported above.
+        let verified = h.problems.is_empty();
+        let unknown_issuer = h.problems.iter().any(|p| matches!(p, CertProblem::UnknownIssuer));
         if leaf.self_issued && h.chain.len() == 1 {
-            if untrusted {
-                out.push((Severity::High, "self-signed and not trusted by the given CA / Mozilla roots".into()));
-            } else {
+            if verified {
                 out.push((Severity::Medium, "self-signed leaf (trusted only because it is pinned with --ca)".into()));
+            } else {
+                out.push((Severity::High, "self-signed and not trusted by the given CA / Mozilla roots".into()));
             }
-        } else if untrusted {
+        } else if unknown_issuer {
             out.push((
                 Severity::High,
                 format!("issuer {:?} is not trusted by the given CA / Mozilla roots", leaf.issuer),
@@ -268,7 +270,12 @@ impl Check for ServerCert {
         }
         for p in &h.problems {
             if let CertProblem::Other(s) = p {
-                out.push((Severity::High, format!("verification error: {s}")));
+                let text = if s.contains("CaUsedAsEndEntity") {
+                    "the server certificate is a CA certificate (basicConstraints CA:TRUE) used as a leaf".to_string()
+                } else {
+                    format!("verification error: {s}")
+                };
+                out.push((Severity::High, text));
             }
         }
         if out.is_empty() {
