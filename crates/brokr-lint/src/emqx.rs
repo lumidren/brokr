@@ -115,3 +115,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                 continue;
             }
             let bind = doc.str(&format!("{l}.bind"));
+            if bind.is_some_and(|(b, _)| loopback(b)) {
