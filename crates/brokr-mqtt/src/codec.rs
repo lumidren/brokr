@@ -123,3 +123,4 @@ pub struct Will {
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Connect {
     pub protocol: Protocol,
+    pub client_id: String,
