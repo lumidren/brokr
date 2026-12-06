@@ -156,3 +156,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[RFC7301],
     },
     CheckInfo {
+        id: "BRK-AUTH-001",
