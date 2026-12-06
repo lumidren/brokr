@@ -416,3 +416,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "`<max-packet-size>1048576</max-packet-size>`.",
         references: &[CWE770],
     },
+    CheckInfo {
