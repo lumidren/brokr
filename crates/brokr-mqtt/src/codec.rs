@@ -618,3 +618,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
 }
 
 /// Decode one packet whose fixed header and body are fully contained in `buf`.
+///
