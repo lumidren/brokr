@@ -39,3 +39,4 @@ pub fn render(r: &Report, f: Format, color: bool, anchor: Option<&str>) -> Strin
 }
 
 pub fn json(r: &Report) -> String {
+    let mut s = serde_json::to_string_pretty(r).unwrap_or_else(|e| format!("{{\"error\": \"{e}\"}}"));
