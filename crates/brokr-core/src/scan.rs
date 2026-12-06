@@ -338,3 +338,4 @@ impl Ctx {
         self.notes.lock().unwrap_or_else(|p| p.into_inner()).push(s.into());
     }
 
+    pub fn notes(&self) -> Vec<String> {
