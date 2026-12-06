@@ -631,3 +631,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             let properties = if proto.is_v5() && r.remaining() > 0 { r.props()? } else { Properties::new() };
             Packet::ConnAck(ConnAck { session_present, code, properties })
         }
+        3 => {
