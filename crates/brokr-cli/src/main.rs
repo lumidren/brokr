@@ -170,3 +170,4 @@ struct ScanArgs {
     #[arg(long, default_value = "/mqtt")]
     ws_path: String,
 
+    /// Confirm you own the broker or have written permission to test it; enables active checks.
