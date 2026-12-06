@@ -194,3 +194,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Reject foreign client ids in an authenticator extension.",
         references: &[CWE384, MQTT5],
     },
+    CheckInfo {
