@@ -262,3 +262,4 @@ The authorized-use rules live in code, not in a disclaimer.
   vars, and refuses to send them over plaintext or unverified TLS without `--insecure`.
 - **Leaves no mess.** Probe topics are unique per scan, the original retained value is restored,
   shared-subscription probes use a random group (so no real consumer loses messages), the
+  client-id probe uses a random id (so no real device gets kicked), and the takeover test only
