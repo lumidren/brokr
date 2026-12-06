@@ -72,3 +72,4 @@ fn rule(c: &CheckInfo) -> Value {
         "defaultConfiguration": { "level": level(c.severity) },
         "properties": props,
     })
+}
