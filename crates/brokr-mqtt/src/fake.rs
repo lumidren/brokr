@@ -366,3 +366,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
     let mut client: Option<(String, Option<String>)> = None;
     let limit = st.cfg.max_packet_size.map(|m| m as usize).unwrap_or(16 * 1024 * 1024);
     'conn: loop {
+        let mut chunk = [0u8; 16 * 1024];
