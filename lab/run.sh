@@ -134,3 +134,4 @@ scan emqx-hardened mqtts://127.0.0.1:48883 "${CERTS[@]}" "${MTLS[@]}" --plain-po
 scan hivemq mqtt://127.0.0.1:51883 --insecure
 
 echo "::group::lint lab configs"
+lint() {
