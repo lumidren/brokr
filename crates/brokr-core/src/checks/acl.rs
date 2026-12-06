@@ -36,3 +36,4 @@ impl Check for WildcardSubscribe {
                 ctx.cfg.listen.as_secs_f64()
             ))])
     }
+}
