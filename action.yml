@@ -44,3 +44,4 @@ outputs:
 
 runs:
   using: composite
+  steps:
