@@ -11,3 +11,4 @@ use tokio::time::{timeout, Instant};
 use crate::codec::{
     self, Ack, ConnAck, Connect, Disconnect, Packet, Properties, Protocol, Publish, SubAck, Subscribe, Unsubscribe,
 };
+use crate::Error;
