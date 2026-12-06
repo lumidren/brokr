@@ -73,3 +73,4 @@ def main(out, golden_dir):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
             f.write("## brokr lab\n\n" + text)
     print(text)
+    for msg in failures:
