@@ -275,3 +275,4 @@ fn load_certs(path: &PathBuf) -> Result<Vec<CertificateDer<'static>>, String> {
     Ok(certs)
 }
 
+type CertPair = (Vec<CertificateDer<'static>>, Arc<PrivateKeyDer<'static>>);
