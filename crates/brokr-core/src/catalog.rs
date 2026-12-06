@@ -212,3 +212,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "$SYS topics readable",
         severity: Medium,
         category: Authorization,
+        active: false,
