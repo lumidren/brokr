@@ -304,3 +304,4 @@ impl Client {
                 Err(_) => return SubscribeOutcome::Disconnected(self.closed.clone().flatten()),
             }
         }
+    }
