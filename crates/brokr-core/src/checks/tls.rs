@@ -252,3 +252,4 @@ impl Check for ServerCert {
                     if names.is_empty() { "none".to_string() } else { names.join(", ") }
                 ),
             ));
+        }
