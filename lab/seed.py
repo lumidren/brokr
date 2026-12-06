@@ -25,3 +25,4 @@ def varint(n):
 
 def s(b):
     return struct.pack("!H", len(b)) + b
+
