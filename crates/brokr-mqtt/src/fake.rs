@@ -1,3 +1,4 @@
 //! In-process fake MQTT broker for unit tests (feature `fake-broker`).
 //!
 //! It implements just enough MQTT 3.1.1/5 to exercise every brokr check: authentication with an
+//! optional client-id binding, ACLs with `%u`/`%c` patterns, takeover rules, retained messages,
