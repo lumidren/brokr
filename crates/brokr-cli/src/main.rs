@@ -358,3 +358,4 @@ fn output_format(o: &OutputArgs) -> Result<Format, String> {
     }
     if o.sarif {
         return Ok(Format::Sarif);
+    }
