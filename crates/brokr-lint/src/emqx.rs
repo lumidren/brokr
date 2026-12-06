@@ -31,3 +31,4 @@ fn loopback(bind: &str) -> bool {
 }
 
 /// Run the EMQX rules. `partial` is true for env overrides, where absent keys say nothing.
+pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
