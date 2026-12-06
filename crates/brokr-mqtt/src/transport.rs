@@ -110,3 +110,4 @@ impl ServerCertVerifier for RecordingVerifier {
         ocsp: &[u8],
         now: UnixTime,
     ) -> Result<ServerCertVerified, rustls::Error> {
+        // WebPKI stops at the first error; brokr-core re-checks validity dates and names on the
