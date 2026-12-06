@@ -387,3 +387,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         let Some((f, path)) = w.split_once('=') else {
             return fail(format!("--write expects FORMAT=PATH, got {w:?}"));
         };
+        let Some(f) = Format::parse(f) else {
