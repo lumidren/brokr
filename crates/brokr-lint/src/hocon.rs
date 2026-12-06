@@ -347,3 +347,4 @@ dashboard.default_password = public
 body = """{"cert": "${cert_pem}"}"""
 "#,
         );
+        assert_eq!(d.str("node.cookie"), Some(("emqxsecretcookie", 4)));
