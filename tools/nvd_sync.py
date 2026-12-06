@@ -64,3 +64,4 @@ def ranges(cve, prefixes):
                     if k in m:
                         r[k] = m[k]
                 if not r:
+                    exact = crit.split(":")[5]
