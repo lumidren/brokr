@@ -280,3 +280,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
     out
 }
 
+/// Looks like a Mosquitto ACL file rather than a config file.
