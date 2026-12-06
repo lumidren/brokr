@@ -108,3 +108,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         }
         let default = format!("listeners.{kind}.default");
         if !partial && !names.iter().any(|(n, _)| *n == default) {
+            names.push((default, 0));
