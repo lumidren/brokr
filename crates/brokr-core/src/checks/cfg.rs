@@ -109,3 +109,4 @@ impl Check for QosPolicy {
                     "BRK-CFG-002: SUBACK granted QoS {g} but CONNACK caps client publishes at QoS {max}, so no delivery exceeds the policy"
                 ));
             }
+        } else if let Some((topic, g)) = granted.filter(|(_, g)| *g > policy) {
