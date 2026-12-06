@@ -139,3 +139,4 @@ pub struct ConnAck {
     pub code: u8,
     pub properties: Properties,
 }
+
