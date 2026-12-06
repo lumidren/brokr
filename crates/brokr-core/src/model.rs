@@ -53,3 +53,4 @@ pub struct Finding {
     pub id: String,
     pub title: String,
     pub severity: Severity,
+    /// Facts observed on the wire or in the file, one per entry. Secrets are redacted.
