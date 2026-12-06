@@ -51,3 +51,4 @@ pub async fn tls_broker(mut base: FakeConfig, tweak: impl FnOnce(&mut FakeTls, &
 /// A locked-down broker configuration (users a/b, namespaces devices/%u/#, read-only config/%u).
 pub fn hardened() -> FakeConfig {
     use brokr_mqtt::fake::AclRule;
+    FakeConfig {
