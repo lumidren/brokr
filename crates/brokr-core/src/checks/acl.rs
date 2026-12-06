@@ -115,3 +115,4 @@ async fn writer(ctx: &Ctx) -> Result<(Client, String), Skip> {
         Some(c) => Ok((c, who)),
         None => Err(Skip(format!("{who} could not connect: {}", s.outcome.describe(ctx.cfg.protocol)))),
     }
+}
