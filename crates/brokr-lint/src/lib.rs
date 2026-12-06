@@ -16,3 +16,4 @@ use brokr_core::catalog::{Category, CATALOG};
 use brokr_core::{Finding, Report, Skipped};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Kind {
