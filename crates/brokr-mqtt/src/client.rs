@@ -290,3 +290,4 @@ impl Client {
             properties: Properties::new(),
             filters: vec![(filter.to_string(), qos & 3)],
         });
+        if self.send(&sub).await.is_err() {
