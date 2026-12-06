@@ -66,3 +66,4 @@ impl Check for PlaintextListener {
                     t.host,
                     s.describe(ctx.cfg.protocol)
                 ));
+            }
