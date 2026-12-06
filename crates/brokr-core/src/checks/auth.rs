@@ -60,3 +60,4 @@ impl Check for ClientIdBinding {
         let s = ctx.session("client id binding: foreign id", Some(id), &foreign, CertSel::One).await;
         let s = match s {
             Ok(s) => s,
+            Err(e) => {
