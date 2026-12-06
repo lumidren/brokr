@@ -19,3 +19,4 @@ pub fn catalog_markdown() -> String {
             (_, true) => "active",
             (_, false) => "passive",
         };
+        let _ = writeln!(o, "| `{}` | {} | {} | {} | {} |", c.id, c.severity, mode, esc(c.catches), esc(c.fix));
