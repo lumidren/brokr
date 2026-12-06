@@ -213,3 +213,4 @@ struct LintArgs {
     out: OutputArgs,
 }
 
+#[derive(Args)]
