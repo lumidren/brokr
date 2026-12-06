@@ -62,3 +62,4 @@ impl Check for SysReadable {
                 "no $SYS message arrived within the {:.0}s listen window; brokers that publish $SYS periodically \
                  need a longer --listen to show what leaks",
                 ctx.cfg.listen.as_secs_f64()
+            ))]);
