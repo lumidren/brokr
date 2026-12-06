@@ -131,3 +131,4 @@ impl Check for Takeover {
         if let ConnectSummary::Accepted(_) = &attacker.outcome {
             match a.wait_closed(Duration::from_secs(3)).await {
                 Some(closed) => {
+                    let how = match closed {
