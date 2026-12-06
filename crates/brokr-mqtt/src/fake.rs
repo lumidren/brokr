@@ -266,3 +266,4 @@ fn server_hello(version: u16, cipher: u16) -> Vec<u8> {
     hs.extend_from_slice(&body);
     let mut rec = vec![0x16];
     rec.extend_from_slice(&version.to_be_bytes());
+    rec.extend_from_slice(&(hs.len() as u16).to_be_bytes());
