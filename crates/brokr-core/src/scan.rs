@@ -451,3 +451,4 @@ impl Ctx {
                     && matches!(&s.outcome, ConnectSummary::Closed(r) if r.starts_with("TLS handshake failed"));
                 let probe = AnonProbe {
                     handshake: s.handshake.clone(),
+                    tls_error: if tls_failed {
