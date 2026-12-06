@@ -696,3 +696,4 @@ impl FakeTls {
 mod tests {
     use super::*;
 
+    #[test]
