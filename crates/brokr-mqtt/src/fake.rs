@@ -698,3 +698,4 @@ mod tests {
 
     #[test]
     fn matching() {
+        assert!(topic_matches("#", "a/b"));
