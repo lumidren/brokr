@@ -20,3 +20,4 @@ pub struct EnvVar {
     pub line: usize,
 }
 
+fn assign_re() -> &'static Regex {
