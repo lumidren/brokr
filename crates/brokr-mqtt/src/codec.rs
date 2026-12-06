@@ -893,3 +893,4 @@ mod tests {
         assert!(matches!(decode(&big, Protocol::V311, 1024), Err(Error::TooLarge(_))));
         assert!(decode(&big[..10], Protocol::V311, 1 << 20).unwrap().is_none());
         assert!(decode(&[0x30, 0xFF, 0xFF, 0xFF, 0xFF, 0x01], Protocol::V311, 1 << 30).is_err());
+    }
