@@ -127,3 +127,4 @@ pub fn victim_topic(template: &str, victim: &str, leaf: &str) -> String {
             "+" => levels.push("brokr".into()),
             other => levels.push(other.to_string()),
         }
+    }
