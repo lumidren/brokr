@@ -150,3 +150,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-CFG-003` | high | passive | Secrets in retained payloads (patterns + entropy, redacted) |
 | `BRK-CFG-004` | low → CVE | passive | Version in `$SYS`; takes the severity of matching CVEs |
 | `BRK-LINT-001` | high | lint | `allow_anonymous true`, no enabled EMQX authenticator, `enable_authn = false` |
+| `BRK-LINT-002` | medium | lint | TLS listener without required client certificates |
