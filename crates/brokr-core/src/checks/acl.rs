@@ -99,3 +99,4 @@ impl Check for SharedSubscription {
 }
 
 /// Is a publish outcome an acceptance? `None` = cannot tell.
+fn accepted(o: &PublishOutcome, proto: Protocol) -> Option<bool> {
