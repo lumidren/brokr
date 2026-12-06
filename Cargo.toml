@@ -15,3 +15,4 @@ brokr-core = { path = "crates/brokr-core", version = "0.1.0" }
 brokr-lint = { path = "crates/brokr-lint", version = "0.1.0" }
 tokio = { version = "1.40", features = ["net", "io-util", "time", "rt-multi-thread", "macros", "sync"] }
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
