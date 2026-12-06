@@ -220,3 +220,4 @@ impl Check for RetainedWrite {
             }
         }
         let mut out = vec![];
+        if verdict == Some(true) {
