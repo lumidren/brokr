@@ -120,3 +120,4 @@ async fn expiring_soon_is_medium_and_chain_recorded() {
     assert!(f.evidence[0].starts_with("expires in"));
     let pem = std::fs::read_to_string(&path).unwrap();
     assert_eq!(pem.matches("BEGIN CERTIFICATE").count(), 2);
+    let _ = std::fs::remove_file(path);
