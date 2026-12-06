@@ -117,3 +117,4 @@ scan() {
   echo "::endgroup::"
   if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
     {
+      echo "<details><summary><code>brokr scan</code> $name</summary>"
