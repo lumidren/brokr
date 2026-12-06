@@ -200,3 +200,4 @@ struct ScanArgs {
 }
 
 #[derive(Args)]
+struct LintArgs {
