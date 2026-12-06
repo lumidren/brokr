@@ -50,3 +50,4 @@ impl Check for ClientIdBinding {
         let p = ctx.cfg.protocol;
         // Session A on identity 1's own client id. Some brokers (EMQX `peer_cert_as_clientid`)
         // silently replace whatever id a client asks for with the identity's own; then session B
+        // below lands on the same id and takes A over, which proves the binding.
