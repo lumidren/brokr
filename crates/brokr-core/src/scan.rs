@@ -597,3 +597,4 @@ impl Ctx {
     }
 
     /// Filter used for the shared-subscription probe.
+    pub fn shared_topic(&self) -> String {
