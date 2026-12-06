@@ -33,3 +33,4 @@ pub struct Doc {
 impl Doc {
     pub fn get(&self, path: &str) -> Option<&(Value, usize)> {
         self.entries.get(path)
+    }
