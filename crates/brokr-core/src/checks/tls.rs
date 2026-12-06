@@ -312,3 +312,4 @@ impl Check for Alpn {
                 "client offered ALPN \"mqtt\"; server selected none ({}, {})",
                 h.protocol.clone().unwrap_or_default(),
                 h.cipher.clone().unwrap_or_default()
+            ))]),
