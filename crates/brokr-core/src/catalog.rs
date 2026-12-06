@@ -435,3 +435,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Lint,
         active: false,
+        catches: "`node.cookie = emqxsecretcookie` (Erlang distribution: cluster takeover) or `dashboard.default_password = public`.",
