@@ -48,3 +48,4 @@ fn rule(c: &CheckInfo) -> Value {
         "tags": ["security", "mqtt", c.category.label()],
         "precision": "high",
     });
+    if let Some(s) = security_severity(c.severity) {
