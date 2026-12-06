@@ -172,3 +172,4 @@ mod tests {
     }
 
     #[test]
+    fn structure() {
