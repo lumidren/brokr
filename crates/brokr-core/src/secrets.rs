@@ -53,3 +53,4 @@ pub fn entropy(s: &str) -> f64 {
     if s.is_empty() {
         return 0.0;
     }
+    let mut counts = [0usize; 256];
