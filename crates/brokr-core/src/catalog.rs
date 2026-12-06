@@ -290,3 +290,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Secrets in retained messages",
         severity: High,
         category: Hygiene,
+        active: false,
