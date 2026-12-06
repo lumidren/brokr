@@ -183,3 +183,4 @@ impl ScanConfig {
             insecure: false,
             timeout: Duration::from_secs(5),
             listen: Duration::from_secs(3),
+            max_connections: MAX_CONNECTIONS,
