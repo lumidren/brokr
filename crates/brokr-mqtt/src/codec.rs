@@ -514,3 +514,4 @@ impl<'a> Reader<'a> {
             value += u32::from(b & 0x7F) * mult;
             if b & 0x80 == 0 {
                 return Ok(value);
+            }
