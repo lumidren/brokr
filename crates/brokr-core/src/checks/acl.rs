@@ -257,3 +257,4 @@ impl Check for RetainedWrite {
 mod tests {
     use super::victim_topic;
 
+    #[test]
