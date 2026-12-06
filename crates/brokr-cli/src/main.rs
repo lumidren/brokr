@@ -285,3 +285,4 @@ fn load_pair(cert: &Option<PathBuf>, key: &Option<PathBuf>, what: &str) -> Resul
             Ok(Some((chain, Arc::new(key))))
         }
         (None, None) => Ok(None),
+        _ => Err(format!("{what} go together")),
