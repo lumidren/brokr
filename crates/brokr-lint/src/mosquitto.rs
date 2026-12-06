@@ -30,3 +30,4 @@ impl Conf {
     pub fn get(&self, k: &str) -> Option<(&str, usize)> {
         let mut all = self.global.iter().chain(self.listeners.iter().flat_map(|l| l.opts.iter()));
         all.rfind(|(n, _, _)| n == k).map(|(_, v, l)| (v.as_str(), *l))
+    }
