@@ -38,3 +38,4 @@ These aren't hypotheticals. Each of these bit [IronMesh](https://github.com/lumi
 my EMQX-based IoT platform, or brokr's own lab, and each one is now a rule.
 
 | The bug | What actually happened | brokr now says |
+|---|---|---|
