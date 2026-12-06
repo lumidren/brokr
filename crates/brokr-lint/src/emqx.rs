@@ -81,3 +81,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             if verify.is_none() && fail.is_none() && partial {
                 continue;
             }
+            if !verify_ok || !fail_ok {
