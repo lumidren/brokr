@@ -588,3 +588,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
     let level = r.u8()?;
     let protocol = match (name.as_str(), level) {
         ("MQTT", 4) => Protocol::V311,
+        ("MQTT", 5) => Protocol::V5,
