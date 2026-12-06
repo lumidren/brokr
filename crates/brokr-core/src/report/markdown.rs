@@ -11,3 +11,4 @@ fn esc(s: &str) -> String {
 }
 
 /// The check catalogue as a Markdown table (README).
+pub fn catalog_markdown() -> String {
