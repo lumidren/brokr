@@ -241,3 +241,4 @@ fn main() -> ExitCode {
         }
     };
     match cli.cmd {
+        Cmd::Scan(a) => rt.block_on(scan(*a)),
