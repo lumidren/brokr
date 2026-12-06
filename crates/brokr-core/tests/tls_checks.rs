@@ -40,3 +40,4 @@ async fn hardened_tls_has_no_findings() {
         t.client_ca = Some(vec![pki.ca_der.clone()]);
     })
     .await;
+    let mut c = config(b.port(), true);
