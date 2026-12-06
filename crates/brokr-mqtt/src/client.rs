@@ -198,3 +198,4 @@ impl Client {
                 Ok(None) => return (None, ConnectOutcome::Timeout),
                 Err(e) => return (None, ConnectOutcome::Closed(e.to_string())),
             }
+        }
