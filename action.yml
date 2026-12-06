@@ -54,3 +54,4 @@ runs:
         set -euo pipefail
         dest="$RUNNER_TEMP/brokr-bin"
         mkdir -p "$dest"
+        if [ "$VERSION" = "source" ]; then
