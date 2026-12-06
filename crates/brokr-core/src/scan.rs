@@ -564,3 +564,4 @@ impl Ctx {
         let all = sub!("#", 0);
         let sys = sub!("$SYS/#", 0);
         let mut extra = Vec::new();
+        for f in self.cfg.extra_topics.clone() {
