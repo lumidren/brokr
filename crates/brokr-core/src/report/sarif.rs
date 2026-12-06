@@ -120,3 +120,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
     let results: Vec<Value> = r
         .findings
         .iter()
+        .map(|f| {
