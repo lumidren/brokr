@@ -153,3 +153,4 @@ pub struct Publish {
     pub retain: bool,
     pub topic: String,
     pub packet_id: Option<u16>,
+    pub properties: Properties,
