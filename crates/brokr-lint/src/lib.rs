@@ -277,3 +277,4 @@ mod tests {
         let r = lint(&[PathBuf::from("does/not/exist.conf")], None, false);
         assert!(r.error.is_some());
     }
+}
