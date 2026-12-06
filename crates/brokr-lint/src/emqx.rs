@@ -228,3 +228,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
         if !compact.starts_with("{allow,") {
             continue;
         }
+        let lineno = i + 1;
