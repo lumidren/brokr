@@ -88,3 +88,4 @@ def build():
                 "cve": cve["id"],
                 "cvss": score,
                 "severity": sev,
+                "summary": " ".join(desc.split())[:300],
