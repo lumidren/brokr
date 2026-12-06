@@ -234,3 +234,4 @@ flowchart LR
   CORE --> MQTT["brokr-mqtt<br/>MQTT 3.1.1/5 codec · client<br/>rustls + recording verifier<br/>raw ClientHello probes"]
   MQTT -- "≤ 20 connections, rate limited" --> B[("your broker")]
 ```
+
