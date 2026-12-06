@@ -137,3 +137,4 @@ impl Report {
             findings: Vec::new(),
             passed: Vec::new(),
             skipped: Vec::new(),
+            notes: Vec::new(),
