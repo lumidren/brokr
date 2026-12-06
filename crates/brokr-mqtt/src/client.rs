@@ -421,3 +421,4 @@ impl Client {
             match self.recv_until(deadline).await {
                 Ok(Some(Packet::PingResp)) => return true,
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
+                Ok(Some(Packet::Disconnect(_))) | Ok(None) | Err(_) => return false,
