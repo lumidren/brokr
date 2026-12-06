@@ -37,3 +37,4 @@ impl Check for MaxPacketSize {
         let accepted = match &o {
             PublishOutcome::Acked(_) => true,
             PublishOutcome::Disconnected(_) => false,
+            PublishOutcome::Timeout | PublishOutcome::Sent => {
