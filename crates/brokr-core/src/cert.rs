@@ -92,3 +92,4 @@ pub fn base64(data: &[u8]) -> String {
         out.push(if chunk.len() > 1 { B64[(n >> 6) as usize & 63] as char } else { '=' });
         out.push(if chunk.len() > 2 { B64[n as usize & 63] as char } else { '=' });
     }
+    out
