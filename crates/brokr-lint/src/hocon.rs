@@ -254,3 +254,4 @@ impl<'a> P<'a> {
                     self.skip_comment();
                 }
             }
+        }
