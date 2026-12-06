@@ -106,3 +106,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
         return Some(Kind::Emqx);
     }
     if text.lines().any(|l| l.trim_start().starts_with("EMQX_")) {
+        return Some(Kind::Env);
