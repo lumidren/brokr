@@ -212,3 +212,4 @@ struct LintArgs {
     #[command(flatten)]
     out: OutputArgs,
 }
+
