@@ -114,3 +114,4 @@ impl<'a> P<'a> {
         loop {
             match self.peek() {
                 Some(b' ' | b'\t' | b'\r') => {
+                    self.bump();
