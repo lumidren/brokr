@@ -286,3 +286,4 @@ pub fn topic_matches(filter: &str, topic: &str) -> bool {
                     return false;
                 }
             }
+            lit => {
