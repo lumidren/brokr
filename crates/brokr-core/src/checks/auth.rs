@@ -57,3 +57,4 @@ impl Check for ClientIdBinding {
         };
         // Session B on a random id: it cannot collide with a real client, so it never kicks one.
         let foreign = format!("brokr-foreign-{}", ctx.nonce);
+        let s = ctx.session("client id binding: foreign id", Some(id), &foreign, CertSel::One).await;
