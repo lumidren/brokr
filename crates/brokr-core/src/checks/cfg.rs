@@ -169,3 +169,4 @@ pub struct VersionExposed;
 impl Check for VersionExposed {
     fn id(&self) -> &'static str {
         "BRK-CFG-004"
+    }
