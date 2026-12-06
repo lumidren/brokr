@@ -99,3 +99,4 @@ impl Default for FakeConfig {
 
 struct Session {
     user: Option<String>,
+    proto: Protocol,
