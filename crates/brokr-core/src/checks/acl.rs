@@ -70,3 +70,4 @@ impl Check for SysReadable {
             topics.len(),
             sample.join(", ")
         ))])
+    }
