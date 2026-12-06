@@ -285,3 +285,4 @@ fn encode_props(out: &mut Vec<u8>, props: &Properties) {
         match v {
             PropValue::Byte(b) => body.push(*b),
             PropValue::U16(x) => put_u16(&mut body, *x),
+            PropValue::U32(x) => put_u32(&mut body, *x),
