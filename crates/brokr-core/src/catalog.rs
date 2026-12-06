@@ -478,3 +478,4 @@ mod tests {
             assert!(!c.references.is_empty(), "{} has no references", c.id);
             assert!(c.fix.ends_with('.') || c.fix.ends_with('`'), "{} fix", c.id);
         }
+    }
