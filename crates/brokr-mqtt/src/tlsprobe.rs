@@ -23,3 +23,4 @@ pub enum SuiteClass {
     Export,
     Anonymous,
     Rc4,
+    Des,
