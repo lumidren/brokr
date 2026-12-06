@@ -5,3 +5,4 @@ Rules:
 * every broker's scan must report exactly the golden finding ids;
 * hardened brokers must have no finding of severity high or critical;
 * no scan may exceed 20 connections or end with a tool error;
+* lint of each lab config must report exactly the golden lint ids.
