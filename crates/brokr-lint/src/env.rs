@@ -39,3 +39,4 @@ fn unquote(v: &str) -> String {
     let v = v.strip_suffix(',').unwrap_or(v).trim();
     if v.len() >= 2 && ((v.starts_with('"') && v.ends_with('"')) || (v.starts_with('\'') && v.ends_with('\''))) {
         v[1..v.len() - 1].to_string()
+    } else {
