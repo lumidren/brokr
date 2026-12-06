@@ -116,3 +116,4 @@ pub fn matching(product: &str, version: &str) -> Vec<(&'static Cve, &'static Ran
 
 pub fn cvss_severity(score: Option<f64>) -> Severity {
     match score {
+        Some(s) if s >= 9.0 => Severity::Critical,
