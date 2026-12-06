@@ -133,3 +133,4 @@ fn display(p: &Path) -> String {
 
 /// Lint one file. Returns the kind used and the findings.
 pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>), String> {
+    let text = std::fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))?;
