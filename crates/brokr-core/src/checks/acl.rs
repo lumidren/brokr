@@ -69,3 +69,4 @@ impl Check for SysReadable {
             "received {} distinct $SYS topics, e.g. {}",
             topics.len(),
             sample.join(", ")
+        ))])
