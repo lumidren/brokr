@@ -89,3 +89,4 @@ async fn hardened_broker_is_clean() {
     for id in [
         "BRK-AUTH-001",
         "BRK-AUTH-002",
+        "BRK-AUTH-003",
