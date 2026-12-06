@@ -326,3 +326,4 @@ impl Ctx {
         let max = cfg.max_connections.clamp(1, MAX_CONNECTIONS);
         Ctx {
             cfg,
+            nonce: random_nonce(),
