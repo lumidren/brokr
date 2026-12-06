@@ -22,3 +22,4 @@ leaf() {
     echo "extendedKeyUsage=$eku"
     if [ -n "$san" ]; then echo "subjectAltName=$san"; fi
   } > "$name.ext"
+  openssl x509 -req -sha256 -days 90 -in "$name.csr" -CA ca.pem -CAkey ca.key -CAcreateserial \
