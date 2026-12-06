@@ -47,3 +47,4 @@ impl SuiteClass {
 
     /// Broken classes: practical attacks or no confidentiality at all.
     pub fn broken(self) -> bool {
+        !matches!(self, SuiteClass::StaticRsa | SuiteClass::Modern)
