@@ -173,3 +173,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Client id not bound to identity",
         severity: Medium,
         category: Authentication,
+        active: false,
