@@ -67,3 +67,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     }
 
     // BRK-LINT-002: SSL listeners without enforced client certificates.
+    for kind in ["ssl", "wss"] {
