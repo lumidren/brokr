@@ -147,3 +147,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
         if v.eq_ignore_ascii_case("true") {
             out.push(Finding::new("BRK-LINT-001").evidence("allow_anonymous true").at(file, line));
         }
+    }
