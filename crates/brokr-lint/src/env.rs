@@ -63,3 +63,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
         out.push(EnvVar { name, value, line: i + 1 });
     }
     out
+}
