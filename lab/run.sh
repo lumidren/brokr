@@ -57,3 +57,4 @@ trap 'fail_logs' ERR
 for p in 11883 18883 28883 31883 38883 48883 51883; do wait_port "$p"; done
 sleep 5 # let EMQX finish loading authn/authz after its listeners open
 echo "::endgroup::"
+
