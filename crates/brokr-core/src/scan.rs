@@ -134,3 +134,4 @@ pub struct ScanConfig {
     /// e.g. `devices/{username}/#`; `{username}` and `{client_id}` are replaced by the victim's.
     pub namespace_template: Option<String>,
     /// Victim user name / client id for the namespace test; defaults to identity 2.
+    pub victim: Option<String>,
