@@ -113,3 +113,4 @@ impl Identity {
     }
 }
 
+#[derive(Clone)]
