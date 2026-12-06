@@ -82,3 +82,4 @@ impl Properties {
 
     pub fn with(mut self, id: u8, v: PropValue) -> Self {
         self.0.push((id, v));
+        self
