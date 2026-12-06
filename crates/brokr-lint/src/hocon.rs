@@ -285,3 +285,4 @@ impl<'a> P<'a> {
                             self.object(&p, doc, depth + 1);
                         }
                         _ => {
+                            let v = self.scalar();
