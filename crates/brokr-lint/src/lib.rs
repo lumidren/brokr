@@ -169,3 +169,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
                 }
             }
             f
+        }
