@@ -278,3 +278,4 @@ impl<'a> P<'a> {
                         }
                         Some(b'{') => {
                             index += 1;
+                            let p = format!("{path}.{index}");
