@@ -55,3 +55,4 @@ impl SuiteClass {
 pub const SUITES: &[(u16, &str, SuiteClass)] = &[
     (0x0001, "TLS_RSA_WITH_NULL_MD5", SuiteClass::Null),
     (0x0002, "TLS_RSA_WITH_NULL_SHA", SuiteClass::Null),
+    (0x003B, "TLS_RSA_WITH_NULL_SHA256", SuiteClass::Null),
