@@ -654,3 +654,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
     if let Err(Skip(e)) = ctx.anon().await {
         if e.starts_with("target unreachable") {
             report.error = Some(e);
+        }
