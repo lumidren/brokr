@@ -117,3 +117,4 @@ pub fn version_name(v: u16) -> &'static str {
         0x0304 => "TLS 1.3",
         _ => "unknown",
     }
+}
