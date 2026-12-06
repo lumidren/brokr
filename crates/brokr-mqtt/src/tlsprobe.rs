@@ -20,3 +20,4 @@ pub const TLS12: u16 = 0x0303;
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum SuiteClass {
     Null,
+    Export,
