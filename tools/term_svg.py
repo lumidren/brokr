@@ -34,3 +34,4 @@ def spans(line):
     stripped = line.lstrip()
     lead = line[: len(line) - len(stripped)]
     word = stripped.split(" ", 1)[0]
+    if word in COLORS:
