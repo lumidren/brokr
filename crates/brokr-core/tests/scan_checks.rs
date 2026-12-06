@@ -130,3 +130,4 @@ async fn password_never_sent_in_cleartext_without_insecure() {
     for id in ["BRK-AUTH-002", "BRK-ACL-001"] {
         let s = r.skipped.iter().find(|s| s.id == id).unwrap_or_else(|| panic!("{id} ran: {:?}", r.findings));
         assert!(s.reason.contains("plaintext"), "{}", s.reason);
+    }
