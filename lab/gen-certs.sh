@@ -27,3 +27,4 @@ leaf() {
   rm -f "$name.csr" "$name.ext"
 }
 
+leaf server localhost serverAuth "DNS:localhost,IP:127.0.0.1"
