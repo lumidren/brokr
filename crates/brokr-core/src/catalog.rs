@@ -231,3 +231,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "`pattern write devices/%u/#` (and no `topic write devices/#`).",
         emqx: "`{allow, all, publish, [\"devices/${username}/#\"]}` followed by `{deny, all}`.",
         hivemq: "File RBAC: `<topic>devices/${{clientid}}/#</topic>` with `<activity>PUBLISH</activity>`.",
+        references: &[CWE639, CWE862, EMQX_AUTHZ],
