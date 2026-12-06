@@ -682,3 +682,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             while r.remaining() > 0 {
                 filters.push(r.str()?);
             }
+            Packet::Unsubscribe(Unsubscribe { packet_id, properties, filters })
