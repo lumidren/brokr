@@ -157,3 +157,4 @@ impl<'a> P<'a> {
 
     fn key(&mut self) -> Option<String> {
         let mut parts = Vec::new();
+        let mut cur = String::new();
