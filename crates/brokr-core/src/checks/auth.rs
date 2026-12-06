@@ -83,3 +83,4 @@ impl Check for ClientIdBinding {
                             .evidence(format!(
                                 "its session on {:?} stayed open, so the broker kept the requested id",
                                 ctx.client_id()
+                            )),
