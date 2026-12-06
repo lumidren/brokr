@@ -17,3 +17,4 @@ pub const TLS11: u16 = 0x0302;
 pub const TLS12: u16 = 0x0303;
 
 /// Cipher suite classes the auditor reports on.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
