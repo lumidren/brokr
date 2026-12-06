@@ -66,3 +66,4 @@ pub fn name_matches(info: &LeafInfo, name: &str) -> bool {
             match name.split_once('.') {
                 Some((label, rest)) => !label.is_empty() && rest == suffix,
                 None => false,
+            }
