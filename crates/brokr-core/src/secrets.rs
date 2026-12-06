@@ -12,3 +12,4 @@ pub struct SecretHit {
     pub kind: &'static str,
     pub severity: Severity,
     pub redacted: String,
+}
