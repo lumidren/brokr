@@ -193,3 +193,4 @@ impl Check for MtlsOff {
             .evidence("TLS session established without a client certificate")
             .evidence(if requested {
                 "server sent a CertificateRequest but accepted an empty certificate (optional client auth)"
+            } else {
