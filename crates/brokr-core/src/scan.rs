@@ -46,3 +46,4 @@ impl Target {
             (true, s)
         };
         let rest = rest.trim_end_matches('/');
+        if rest.contains('/') || rest.contains('@') {
