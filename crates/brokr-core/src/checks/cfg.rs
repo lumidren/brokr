@@ -127,3 +127,4 @@ pub struct RetainedSecrets;
 #[async_trait]
 impl Check for RetainedSecrets {
     fn id(&self) -> &'static str {
+        "BRK-CFG-003"
