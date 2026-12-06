@@ -502,3 +502,4 @@ impl<'a> Reader<'a> {
 
     fn str(&mut self) -> Result<String, Error> {
         let b = self.bin()?;
+        // A broker may send invalid UTF-8; keep going with a lossy copy, it is only evidence.
