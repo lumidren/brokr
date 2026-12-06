@@ -58,3 +58,4 @@ fn rule(c: &CheckInfo) -> Value {
         c.catches,
         c.fix,
         c.mosquitto.replace('|', "\\|"),
+        c.emqx.replace('|', "\\|"),
