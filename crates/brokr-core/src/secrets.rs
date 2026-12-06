@@ -69,3 +69,4 @@ pub fn entropy(s: &str) -> f64 {
 }
 
 pub fn redact(s: &str) -> String {
+    let prefix: String = s.chars().take(4).collect();
