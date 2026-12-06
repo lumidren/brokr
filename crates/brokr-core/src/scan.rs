@@ -123,3 +123,4 @@ pub struct ScanConfig {
     pub client_chain: Vec<CertificateDer<'static>>,
     pub client_key: Option<Arc<PrivateKeyDer<'static>>>,
     /// Client certificate of identity 2 (takeover test on mTLS brokers).
+    pub client2_chain: Vec<CertificateDer<'static>>,
