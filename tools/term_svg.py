@@ -83,3 +83,4 @@ def main(src, dst):
         )
         y = TOP + LINE * (i + 1) + 4
         tsp, _ = spans(line)
+        body.append(f'<text class="l{i}" x="{PAD_X}" y="{y}">{tsp}</text>')
