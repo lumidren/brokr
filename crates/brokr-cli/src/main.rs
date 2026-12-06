@@ -280,3 +280,4 @@ type CertPair = (Vec<CertificateDer<'static>>, Arc<PrivateKeyDer<'static>>);
 fn load_pair(cert: &Option<PathBuf>, key: &Option<PathBuf>, what: &str) -> Result<Option<CertPair>, String> {
     match (cert, key) {
         (Some(cert), Some(key)) => {
+            let chain = load_certs(cert)?;
