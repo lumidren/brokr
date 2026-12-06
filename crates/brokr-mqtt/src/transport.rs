@@ -140,3 +140,4 @@ impl ServerCertVerifier for RecordingVerifier {
         self.inner.verify_tls13_signature(message, cert, dss)
     }
 
+    fn supported_verify_schemes(&self) -> Vec<SignatureScheme> {
