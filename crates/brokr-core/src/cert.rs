@@ -64,3 +64,4 @@ pub fn name_matches(info: &LeafInfo, name: &str) -> bool {
         let d = d.trim_end_matches('.').to_ascii_lowercase();
         if let Some(suffix) = d.strip_prefix("*.") {
             match name.split_once('.') {
+                Some((label, rest)) => !label.is_empty() && rest == suffix,
