@@ -22,3 +22,4 @@ pub struct Range {
     pub end_excluding: Option<String>,
     pub exact: Option<String>,
     #[serde(default)]
+    pub any: bool,
