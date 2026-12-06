@@ -642,3 +642,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
             Packet::Publish(Publish {
                 dup: first & 0x08 != 0,
                 qos,
+                retain: first & 1 == 1,
