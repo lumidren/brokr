@@ -43,3 +43,4 @@ impl ConnectOptions {
             clean_start: true,
             properties: Properties::new(),
         }
+    }
