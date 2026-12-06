@@ -251,3 +251,4 @@ fn parse_client_hello(b: &[u8]) -> Option<(u16, Vec<u16>)> {
     let suites = list
         .chunks(2)
         .map(|c| u16::from_be_bytes([c[0], c[1]]))
+        .filter(|s| *s != 0x00FF && (*s & 0x0F0F) != 0x0A0A)
