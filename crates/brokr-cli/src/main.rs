@@ -80,3 +80,4 @@ struct OutputArgs {
 #[derive(Args)]
 struct ScanArgs {
     /// Broker URL: mqtts://host:8883 or mqtt://host:1883.
+    target: String,
