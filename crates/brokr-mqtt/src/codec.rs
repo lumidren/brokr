@@ -732,3 +732,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
             5 => "not authorized",
             _ => "unknown",
         };
+    }
