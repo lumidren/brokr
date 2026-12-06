@@ -191,3 +191,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Only the owner of a client id may take over its session: bind client ids to identities (see BRK-AUTH-002).",
         mosquitto: "Bind each client id to one user with the dynamic security plugin (`setClientId`).",
         emqx: "`mqtt.peer_cert_as_clientid = cn` with mTLS so a client id can only be presented with its own certificate.",
+        hivemq: "Reject foreign client ids in an authenticator extension.",
