@@ -59,3 +59,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
             lines.get(i + 1).and_then(|n| value_re().captures(n)).map(|v| unquote(&v[1]))
         } else {
             c.get(2).map(|v| unquote(v.as_str())).filter(|v| !v.is_empty())
+        };
