@@ -250,3 +250,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
         if line.is_empty() || line.starts_with('#') {
             continue;
         }
+        let mut parts = line.splitn(2, char::is_whitespace);
