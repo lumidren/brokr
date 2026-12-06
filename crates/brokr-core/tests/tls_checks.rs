@@ -28,3 +28,4 @@ async fn plaintext_listener_next_to_tls() {
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
     c.plain_mqtt_ports = vec![plain.port()];
+    let r = scan(c, &["BRK-TLS-001"]).await;
