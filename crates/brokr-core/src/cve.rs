@@ -40,3 +40,4 @@ struct Db {
     generated: String,
     products: std::collections::HashMap<String, Vec<Cve>>,
 }
+
