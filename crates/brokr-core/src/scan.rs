@@ -576,3 +576,4 @@ impl Ctx {
         let shared = Some((shared_filter, shared_o));
         let qos_probe = if self.cfg.policy_max_qos.is_some() {
             let topic = self.probe_topic("qos");
+            let o = sub!(topic.as_str(), 2);
