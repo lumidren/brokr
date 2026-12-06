@@ -273,3 +273,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[CWE770, MOSQ_CONF],
     },
     CheckInfo {
+        id: "BRK-CFG-002",
