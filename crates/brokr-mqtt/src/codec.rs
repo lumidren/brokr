@@ -216,3 +216,4 @@ pub enum Packet {
     PingResp,
     Disconnect(Disconnect),
     Auth(Disconnect),
+}
