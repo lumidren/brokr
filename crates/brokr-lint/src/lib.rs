@@ -235,3 +235,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
     }
     report.duration_ms = started.elapsed().as_millis();
     report.sort();
+    report
