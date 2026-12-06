@@ -242,3 +242,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
     Some(HelloResult::Accepted { version, cipher })
 }
 
+/// Send one ClientHello on a fresh TCP connection and classify the answer.
