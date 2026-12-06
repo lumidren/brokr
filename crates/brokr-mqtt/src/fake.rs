@@ -301,3 +301,4 @@ pub fn filter_covered(pattern: &str, filter: &str) -> bool {
     let p: Vec<&str> = pattern.split('/').collect();
     let f: Vec<&str> = filter.split('/').collect();
     for (i, part) in p.iter().enumerate() {
+        match *part {
