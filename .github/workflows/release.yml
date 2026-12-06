@@ -47,3 +47,4 @@ jobs:
           bin=target/${{ matrix.target }}/release/brokr
           "$bin" --version
           "$bin" checks > /dev/null
+          "$bin" lint lab/mosquitto/hardened/mosquitto.conf lab/emqx/hardened/emqx.conf
