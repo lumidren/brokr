@@ -149,3 +149,4 @@ impl Check for RetainedSecrets {
                 ctx.note("BRK-CFG-003: no retained message was readable by the test identity");
             }
             return Ok(vec![]);
+        }
