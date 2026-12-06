@@ -191,3 +191,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         if v.trim_matches('"') == "public" {
             out.push(at(Finding::new("BRK-LINT-010").evidence("dashboard.default_password = public"), line));
         }
+    }
