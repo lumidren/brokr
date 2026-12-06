@@ -579,3 +579,4 @@ fn decode_ack(r: &mut Reader<'_>, proto: Protocol) -> Result<Ack, Error> {
         if r.remaining() > 0 {
             a.properties = r.props()?;
         }
+    }
