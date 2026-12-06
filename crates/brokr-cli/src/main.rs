@@ -64,3 +64,4 @@ struct OutputArgs {
     #[arg(long, short = 'o')]
     output: Option<PathBuf>,
     /// Exit 1 when a finding has at least this severity (info, low, medium, high, critical, none).
+    #[arg(long, default_value = "high")]
