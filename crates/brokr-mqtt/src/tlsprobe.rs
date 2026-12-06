@@ -66,3 +66,4 @@ pub const SUITES: &[(u16, &str, SuiteClass)] = &[
     (0x001B, "TLS_DH_anon_WITH_3DES_EDE_CBC_SHA", SuiteClass::Anonymous),
     (0x0034, "TLS_DH_anon_WITH_AES_128_CBC_SHA", SuiteClass::Anonymous),
     (0x003A, "TLS_DH_anon_WITH_AES_256_CBC_SHA", SuiteClass::Anonymous),
+    (0x006C, "TLS_DH_anon_WITH_AES_128_CBC_SHA256", SuiteClass::Anonymous),
