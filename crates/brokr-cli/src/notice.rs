@@ -13,3 +13,4 @@ fn marker() -> Option<PathBuf> {
         .or_else(|| std::env::var_os("HOME").map(|h| PathBuf::from(h).join(".config").join("brokr")))?;
     Some(base.join("notice-shown"))
 }
+
