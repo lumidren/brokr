@@ -45,3 +45,4 @@ def read_packet(sock):
     body = b""
     while len(body) < length:
         chunk = sock.recv(length - len(body))
+        if not chunk:
