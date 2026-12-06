@@ -92,3 +92,4 @@ impl<'a> P<'a> {
         self.i += 1;
         if c == b'\n' {
             self.line += 1;
+        }
