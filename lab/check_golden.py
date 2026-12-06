@@ -53,3 +53,4 @@ def main(out, golden_dir):
                     print(f"::warning title={b} {s['id']} skipped::{s['reason']}")
             for f in r["findings"]:
                 if f["id"] in extra:
+                    print(f"::warning title={b} {f['id']} evidence::{' | '.join(f['evidence'])[:900]}")
