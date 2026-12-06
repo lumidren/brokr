@@ -477,3 +477,4 @@ impl Ctx {
         }
         if !self.cfg.target.tls {
             let has_password = [&self.cfg.identity, &self.cfg.identity2]
+                .iter()
