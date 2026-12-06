@@ -104,3 +104,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
         "level": level(f.severity),
         "message": { "text": text },
         "locations": [{
+            "physicalLocation": {
