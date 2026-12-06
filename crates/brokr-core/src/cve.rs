@@ -136,3 +136,4 @@ pub fn detect(topic: &str, payload: &[u8]) -> Option<(&'static str, String)> {
     };
     if topic == "$SYS/broker/version" {
         // "mosquitto version 2.0.18"
+        let product = if text.to_ascii_lowercase().contains("mosquitto") { "mosquitto" } else { return None };
