@@ -686,3 +686,4 @@ impl FakeTls {
             key: leaf.key,
             client_ca: None,
             alpn: Vec::new(),
+            legacy_versions: Vec::new(),
