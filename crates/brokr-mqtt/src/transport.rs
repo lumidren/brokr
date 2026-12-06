@@ -201,3 +201,4 @@ pub type TlsStream = tokio_rustls::client::TlsStream<TcpStream>;
 
 /// Run a TLS handshake over `tcp`. The handshake succeeds even when the server certificate does
 /// not verify; inspect [`HandshakeInfo::problems`]. The returned info is filled as far as the
+/// handshake got, also when it failed (for example a chain seen before a client-certificate
