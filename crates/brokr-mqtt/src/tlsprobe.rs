@@ -232,3 +232,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
         return None;
     }
     let cipher = u16::from_be_bytes([hs[39 + sid_len], hs[40 + sid_len]]);
+    if version != offered {
