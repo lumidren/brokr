@@ -146,3 +146,4 @@ impl Client {
     pub fn protocol(&self) -> Protocol {
         self.proto
     }
+
