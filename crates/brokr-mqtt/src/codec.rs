@@ -391,3 +391,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
         }
         Packet::PubAck(a) => encode_ack(0x40, a, proto),
         Packet::PubRec(a) => encode_ack(0x50, a, proto),
+        Packet::PubRel(a) => encode_ack(0x62, a, proto),
