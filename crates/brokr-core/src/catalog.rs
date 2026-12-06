@@ -370,3 +370,4 @@ pub static CATALOG: &[CheckInfo] = &[
         severity: High,
         category: Lint,
         active: false,
+        catches: "Mosquitto `tls_version tlsv1` / `tlsv1.1`; EMQX `versions` containing `tlsv1` or `tlsv1.1`; `@SECLEVEL=0` in a cipher string.",
