@@ -162,3 +162,4 @@ impl Report {
     pub fn finding_ids(&self) -> Vec<String> {
         let mut ids: Vec<String> = self.findings.iter().map(|f| f.id.clone()).collect();
         ids.sort();
+        ids.dedup();
