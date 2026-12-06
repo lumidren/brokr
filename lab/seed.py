@@ -86,3 +86,4 @@ def main():
     kind, body = read_packet(sock)
     if kind >> 4 != 2 or body[1] != 0:
         sys.exit(f"CONNACK refused: {body.hex()}")
+
