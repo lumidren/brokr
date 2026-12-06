@@ -92,3 +92,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
                 continue;
             }
             covered.push((m.start(), m.end()));
+            hits.push(SecretHit { kind: p.kind, severity: p.severity, redacted: redact(m.as_str()) });
