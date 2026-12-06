@@ -42,3 +42,4 @@ jobs:
           cargo clippy --locked --workspace --all-targets --features brokr-mqtt/fake-broker -- -D warnings 2>&1 | tee clippy.log
       - name: annotate
         if: failure()
+        shell: bash
