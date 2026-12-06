@@ -38,3 +38,4 @@ impl Kind {
 
     pub fn label(self) -> &'static str {
         match self {
+            Kind::Mosquitto => "mosquitto",
