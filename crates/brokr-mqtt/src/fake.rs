@@ -653,3 +653,4 @@ impl TestPki {
         }
     }
 
+    /// Self-signed server certificate for `names`.
