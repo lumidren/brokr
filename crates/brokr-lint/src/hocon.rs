@@ -132,3 +132,4 @@ impl<'a> P<'a> {
             let start = self.i;
             while self.i < self.s.len() && !self.starts("\"\"\"") {
                 self.bump();
+            }
