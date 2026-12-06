@@ -44,3 +44,4 @@ impl Check for ClientIdBinding {
             return Err(Skip("needs test identity 1 (--username)".into()));
         };
         if id.username.is_none() && !ctx.cfg.has_client_cert() {
+            return Err(Skip("needs test identity 1 with a user name or client certificate".into()));
