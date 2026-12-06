@@ -157,3 +157,4 @@ impl FakeBroker {
                 st.connections.fetch_add(1, Ordering::SeqCst);
                 let st = st.clone();
                 let acceptor = acceptor.clone();
+                tokio::spawn(async move {
