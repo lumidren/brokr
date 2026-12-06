@@ -508,3 +508,4 @@ impl<'a> Reader<'a> {
 
     fn varint(&mut self) -> Result<u32, Error> {
         let mut mult = 1u32;
+        let mut value = 0u32;
