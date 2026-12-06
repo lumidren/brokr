@@ -56,3 +56,4 @@ impl Doc {
     pub fn set(&mut self, path: &str, v: Value, line: usize) {
         let mut acc = String::new();
         let parts: Vec<&str> = path.split('.').collect();
+        for p in &parts[..parts.len().saturating_sub(1)] {
