@@ -178,3 +178,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     }
 
     // BRK-LINT-010: well-known default secrets.
+    if let Some((v, line)) = doc.str("node.cookie") {
