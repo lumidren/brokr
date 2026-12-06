@@ -256,3 +256,4 @@ impl Client {
             let now = Instant::now();
             if now >= deadline {
                 return Ok(None);
+            }
