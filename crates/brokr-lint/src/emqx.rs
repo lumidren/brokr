@@ -201,3 +201,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
         };
         if hit {
             out.push(at(
+                Finding::new("BRK-LINT-007")
