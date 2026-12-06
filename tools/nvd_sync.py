@@ -83,3 +83,4 @@ def build():
             if not rs:
                 continue
             score, sev = cvss(cve)
+            desc = next((d["value"] for d in cve.get("descriptions", []) if d.get("lang") == "en"), "")
