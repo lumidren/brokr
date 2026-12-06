@@ -104,3 +104,4 @@ impl std::fmt::Debug for Identity {
     }
 }
 
+impl Identity {
