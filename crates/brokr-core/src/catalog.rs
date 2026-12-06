@@ -238,3 +238,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Shared subscriptions allowed for a non-service identity",
         severity: Medium,
         category: Authorization,
+        active: false,
