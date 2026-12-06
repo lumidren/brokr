@@ -249,3 +249,4 @@ impl Check for RetainedWrite {
             c.unsubscribe(&topic, t).await;
         }
         c.disconnect().await;
+        Ok(out)
