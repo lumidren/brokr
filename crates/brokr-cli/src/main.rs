@@ -363,3 +363,4 @@ fn output_format(o: &OutputArgs) -> Result<Format, String> {
         return Ok(Format::Markdown);
     }
     Format::parse(&o.format).ok_or_else(|| format!("unknown --format {:?}", o.format))
+}
