@@ -12,3 +12,4 @@ use crate::model::Report;
 pub enum Format {
     Table,
     Json,
+    Sarif,
