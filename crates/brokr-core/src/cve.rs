@@ -94,3 +94,4 @@ impl Range {
         lo_ok && hi_ok
     }
 
+    pub fn describe(&self) -> String {
