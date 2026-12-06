@@ -84,3 +84,4 @@ impl Finding {
     pub fn evidence(mut self, e: impl Into<String>) -> Self {
         self.evidence.push(e.into());
         self
+    }
