@@ -289,3 +289,4 @@ impl Check for ServerCert {
     }
 }
 
+/// BRK-TLS-006: ALPN "mqtt" not negotiated.
