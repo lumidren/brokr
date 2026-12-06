@@ -222,3 +222,4 @@ impl Client {
     }
 
     /// Read the next packet, or `Ok(None)` at the deadline. Handles QoS acknowledgements and
+    /// PINGs transparently so callers only see what matters.
