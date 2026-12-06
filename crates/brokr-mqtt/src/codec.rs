@@ -203,3 +203,4 @@ pub struct Disconnect {
 pub enum Packet {
     Connect(Connect),
     ConnAck(ConnAck),
+    Publish(Publish),
