@@ -35,3 +35,4 @@ def read_packet(sock):
     first = sock.recv(1)
     if not first:
         raise ConnectionError("closed")
+    mult, length = 1, 0
