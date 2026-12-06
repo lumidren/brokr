@@ -233,3 +233,4 @@ impl Check for RetainedWrite {
                 (Some(o), _) => format!("cleanup: original retained value ({} bytes) restored", o.len()),
                 (None, _) => "cleanup: brokr's retained message cleared (empty retained publish)".into(),
             };
+            let mut f = Finding::new(self.id()).evidence(format!(
