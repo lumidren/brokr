@@ -683,3 +683,4 @@ impl FakeTls {
     pub fn new(leaf: Leaf) -> Self {
         FakeTls {
             chain: leaf.chain,
+            key: leaf.key,
