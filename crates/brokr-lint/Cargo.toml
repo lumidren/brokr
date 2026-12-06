@@ -8,3 +8,5 @@ repository.workspace = true
 authors.workspace = true
 
 [dependencies]
+brokr-core.workspace = true
+regex.workspace = true

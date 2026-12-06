@@ -137,6 +137,7 @@ name = "brokr-cli"
 version = "0.1.0"
 dependencies = [
  "brokr-core",
+ "brokr-lint",
  "brokr-mqtt",
  "clap",
  "rustls-pki-types",
@@ -162,6 +163,10 @@ dependencies = [
 [[package]]
 name = "brokr-lint"
 version = "0.1.0"
+dependencies = [
+ "brokr-core",
+ "regex",
+]
 
 [[package]]
 name = "brokr-mqtt"
