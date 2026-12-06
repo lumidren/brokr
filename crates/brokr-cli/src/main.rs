@@ -468,3 +468,4 @@ fn docs(a: DocsArgs) -> ExitCode {
             continue;
         }
         if let Some(dir) = path.parent() {
+            if let Err(e) = std::fs::create_dir_all(dir) {
