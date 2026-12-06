@@ -30,3 +30,4 @@ pub struct AclRule {
     /// Topic filter; `%u` is the user name, `%c` the client id.
     pub pattern: String,
     pub read: bool,
+    pub write: bool,
