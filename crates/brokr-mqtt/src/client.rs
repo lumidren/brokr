@@ -80,3 +80,4 @@ impl SubscribeOutcome {
     pub fn describe(&self, proto: Protocol) -> String {
         match self {
             SubscribeOutcome::Acked(s) => {
+                let codes: Vec<String> =
