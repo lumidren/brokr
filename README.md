@@ -245,3 +245,4 @@ flowchart LR
   read the ServerHello and hang up before any key exchange.
 - **Shared observations.** One anonymous probe answers four checks, and one read session answers
   six. That's how a full 18-check scan fits in 15 connections.
+- **63 tests, zero Docker.** A fake broker with a switch for every misconfiguration (ACLs with
