@@ -883,3 +883,4 @@ mod tests {
                 dup: false,
                 qos: 0,
                 retain: false,
+                topic: "t".into(),
