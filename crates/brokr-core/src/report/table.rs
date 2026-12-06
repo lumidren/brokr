@@ -16,3 +16,4 @@ fn sev_color(s: Severity) -> &'static str {
     match s {
         Severity::Critical => "1;35",
         Severity::High => "1;31",
+        Severity::Medium => "1;33",
