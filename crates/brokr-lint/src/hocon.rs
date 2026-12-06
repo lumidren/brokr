@@ -259,3 +259,4 @@ impl<'a> P<'a> {
 
     fn value(&mut self, path: &str, line: usize, doc: &mut Doc, depth: usize) {
         match self.peek() {
+            Some(b'{') => {
