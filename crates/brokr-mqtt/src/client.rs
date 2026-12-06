@@ -347,3 +347,4 @@ impl Client {
         });
         if self.send(&p).await.is_err() {
             return PublishOutcome::Disconnected(self.closed.clone().flatten());
+        }
