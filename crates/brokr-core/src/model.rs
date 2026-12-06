@@ -129,3 +129,4 @@ impl Report {
     pub fn new(kind: &str, target: &str) -> Report {
         Report {
             tool: "brokr".into(),
+            version: env!("CARGO_PKG_VERSION").into(),
