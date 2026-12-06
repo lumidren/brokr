@@ -206,3 +206,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "Authorization source with `{deny, all, subscribe, [{eq, \"#\"}]}` and `authorization.no_match = deny`.",
         hivemq: "File RBAC permissions scoped to `devices/${{clientid}}/#` instead of `#`.",
         references: &[CWE862, EMQX_AUTHZ, MOSQ_CONF],
+    },
