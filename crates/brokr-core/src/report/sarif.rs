@@ -139,3 +139,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
         "runs": [{
             "tool": {
                 "driver": {
+                    "name": "brokr",
