@@ -18,3 +18,4 @@ pub fn show_once() {
     let Some(m) = marker() else {
         eprintln!("{NOTICE}");
         return;
+    };
