@@ -215,3 +215,4 @@ impl Check for RetainedWrite {
                 if readback.as_deref() == Some(&probe[..]) {
                     verdict = Some(true);
                 } else if verdict.is_none() {
+                    verdict = Some(false);
