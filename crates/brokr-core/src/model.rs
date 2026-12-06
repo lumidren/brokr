@@ -33,3 +33,4 @@ impl Severity {
             _ => None,
         }
     }
+}
