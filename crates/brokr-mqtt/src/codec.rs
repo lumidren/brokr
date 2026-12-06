@@ -85,3 +85,4 @@ impl Properties {
         self
     }
 
+    pub fn get(&self, id: u8) -> Option<&PropValue> {
