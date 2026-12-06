@@ -125,3 +125,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
             result(f, r, anchor, index)
         })
         .collect();
+    let mut notifications: Vec<Value> = r
