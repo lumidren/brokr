@@ -119,3 +119,4 @@ jobs:
           n = len(run["results"])
           print(f"::notice::action produced {n} SARIF results")
           assert n > 10, n
+          PY
