@@ -499,3 +499,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 packet_id: None,
                                 properties: Properties::new(),
                                 payload: p,
+                            }),
