@@ -40,3 +40,4 @@ impl Check for ClientIdBinding {
     }
 
     async fn run(&self, ctx: &Ctx) -> CheckResult {
+        let Some(id) = &ctx.cfg.identity else {
