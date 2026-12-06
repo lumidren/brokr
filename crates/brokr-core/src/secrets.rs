@@ -10,3 +10,4 @@ use crate::model::Severity;
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct SecretHit {
     pub kind: &'static str,
+    pub severity: Severity,
