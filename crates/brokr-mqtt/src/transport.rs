@@ -184,3 +184,4 @@ impl std::fmt::Debug for TlsSettings {
             .field("server_name", &self.server_name)
             .finish()
     }
+}
