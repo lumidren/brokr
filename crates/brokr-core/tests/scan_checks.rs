@@ -71,3 +71,4 @@ async fn open_broker_trips_every_check() {
     assert!(retained.evidence.iter().any(|e| e.contains("original retained value")), "{:?}", retained.evidence);
     // Clean-up restored the original value and left nothing behind under the probe prefix.
     let store = b.retained();
+    assert_eq!(store.get("config/alice").map(Vec::as_slice), Some(&b"{\"interval\": 30}"[..]));
