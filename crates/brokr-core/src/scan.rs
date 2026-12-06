@@ -666,3 +666,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
 #[cfg(test)]
 mod tests {
     use super::*;
+
