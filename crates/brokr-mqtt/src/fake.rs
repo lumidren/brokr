@@ -709,3 +709,4 @@ mod tests {
         assert!(filter_covered("#", "a/#"));
         assert!(!filter_covered("#", "$SYS/#"));
     }
+}
