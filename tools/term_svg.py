@@ -8,3 +8,4 @@ the screen holds, then the animation loops. Lines are colored by what they start
 labels, "- " evidence, "Summary:"). The transcript must be real brokr output: the README hero is
 an excerpt of a CI lab run, not a mock-up.
 """
+import html
