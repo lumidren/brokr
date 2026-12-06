@@ -128,3 +128,4 @@ scan() {
   fi
 }
 scan mosquitto-bad mqtts://127.0.0.1:18883 "${CERTS[@]}" --plain-ports 11883 --ws-ports 18083 --insecure
+scan mosquitto-hardened mqtts://127.0.0.1:28883 "${CERTS[@]}" "${MTLS[@]}" --plain-ports 21883 --ws-ports 28083
