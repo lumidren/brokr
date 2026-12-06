@@ -143,3 +143,4 @@ async fn alpn_missing_is_info() {
 
 #[tokio::test]
 async fn connection_budget_is_a_hard_limit() {
+    let (b, pki) = tls_broker(FakeConfig::default(), |_, _| {}).await;
