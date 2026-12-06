@@ -93,3 +93,4 @@ impl<'a> P<'a> {
         if c == b'\n' {
             self.line += 1;
         }
+        Some(c)
