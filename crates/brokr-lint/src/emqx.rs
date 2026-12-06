@@ -271,3 +271,4 @@ mod tests {
         let d = parse(include_str!("../../../lab/emqx/bad/emqx.conf"));
         let f = lint(&d, "emqx.conf", false);
         assert_eq!(
+            ids(&f),
