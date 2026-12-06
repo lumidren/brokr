@@ -242,3 +242,4 @@ impl Check for ServerCert {
         if leaf.not_before > now {
             out.push((Severity::High, format!("not valid before {}", cert::format_unix(leaf.not_before))));
         }
+        if !cert::name_matches(&leaf, &name) {
