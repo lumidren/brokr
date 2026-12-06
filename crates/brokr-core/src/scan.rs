@@ -261,3 +261,4 @@ impl ConnectSummary {
             ConnectSummary::Refused(a) => {
                 format!("CONNACK 0x{:02x} ({})", a.code, brokr_mqtt::codec::reason_text(a.code, proto))
             }
+            ConnectSummary::Closed(s) => format!("closed before CONNACK: {s}"),
