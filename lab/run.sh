@@ -144,3 +144,4 @@ lint() {
   lint mosquitto-bad lab/mosquitto/bad/mosquitto.conf &&
   lint mosquitto-hardened lab/mosquitto/hardened/mosquitto.conf &&
   lint emqx-bad lab/emqx/bad/emqx.conf &&
+  lint emqx-hardened lab/emqx/hardened/emqx.conf)
