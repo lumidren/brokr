@@ -24,3 +24,4 @@ PRODUCTS = {
     "hivemq": ("hivemq", ["cpe:2.3:a:hivemq:hivemq:", "cpe:2.3:a:hivemq:hivemq_community_edition:"]),
 }
 
+
