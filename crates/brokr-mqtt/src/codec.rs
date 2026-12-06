@@ -222,3 +222,4 @@ impl Packet {
     pub fn name(&self) -> &'static str {
         match self {
             Packet::Connect(_) => "CONNECT",
+            Packet::ConnAck(_) => "CONNACK",
