@@ -490,3 +490,4 @@ impl<'a> Reader<'a> {
         if self.remaining() < n {
             return Err(Error::Malformed(format!("need {n} bytes, have {}", self.remaining())));
         }
+        let s = &self.buf[self.pos..self.pos + n];
