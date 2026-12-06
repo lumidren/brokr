@@ -243,3 +243,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Allow shared subscriptions only to service identities, or disable them where nothing uses them.",
         mosquitto: "Mosquitto has no per-user switch; keep service topics out of device identities' read ACLs.",
         emqx: "Deny `$share/#` in authorization for device identities, or `mqtt.shared_subscription = false` if unused.",
+        hivemq: "`<mqtt><shared-subscriptions><enabled>false</enabled></shared-subscriptions></mqtt>` if unused, else scope with File RBAC.",
