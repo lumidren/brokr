@@ -315,3 +315,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     if a.username.is_some() || pw1.is_some() || a.client_id.is_some() {
         c.identity = Some(Identity { username: a.username.clone(), password: pw1, client_id: a.client_id.clone() });
     }
+    let pw2 = read_password(&a.password2_env, &a.password2, "--password2")?;
