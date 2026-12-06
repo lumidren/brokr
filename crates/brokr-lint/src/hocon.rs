@@ -101,3 +101,4 @@ impl<'a> P<'a> {
     }
 
     fn skip_comment(&mut self) {
+        while let Some(c) = self.peek() {
