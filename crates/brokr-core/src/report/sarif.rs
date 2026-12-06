@@ -194,3 +194,4 @@ mod tests {
         assert_eq!(
             a["runs"][0]["results"][0]["locations"][0]["physicalLocation"]["artifactLocation"]["uri"],
             ".github/workflows/mqtt.yml"
+        );
