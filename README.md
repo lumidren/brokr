@@ -98,3 +98,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - NULL, EXPORT, anon, RC4, DES, 3DES or no-PFS suites
 - Client certs optional when you expect mTLS
 - Expired, expiring, wrong-host, self-signed or CA-as-leaf certificates
+- ALPN `mqtt` missing
