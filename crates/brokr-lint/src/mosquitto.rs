@@ -86,3 +86,4 @@ fn stray_listener_options(text: &str) -> Vec<(String, usize)> {
 }
 
 pub fn parse(text: &str) -> Conf {
+    let mut c = Conf::default();
