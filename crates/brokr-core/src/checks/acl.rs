@@ -85,3 +85,4 @@ impl Check for SharedSubscription {
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         let obs = ctx.read_obs().await?;
         let Some((filter, o)) = &obs.shared else { return Ok(vec![]) };
+        if !o.granted() {
