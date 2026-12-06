@@ -316,3 +316,4 @@ fn encode_ack(first: u8, a: &Ack, proto: Protocol) -> Vec<u8> {
             encode_props(&mut b, &a.properties);
         }
     }
+    frame(first, b)
