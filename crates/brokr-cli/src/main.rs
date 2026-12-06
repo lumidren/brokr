@@ -471,3 +471,4 @@ fn docs(a: DocsArgs) -> ExitCode {
             if let Err(e) = std::fs::create_dir_all(dir) {
                 return fail(format!("{}: {e}", dir.display()));
             }
+        }
