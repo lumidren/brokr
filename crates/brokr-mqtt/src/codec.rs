@@ -45,3 +45,4 @@ pub mod prop {
     pub const WILL_DELAY: u8 = 0x18;
     pub const REQUEST_RESPONSE_INFO: u8 = 0x19;
     pub const RESPONSE_INFO: u8 = 0x1A;
+    pub const SERVER_REFERENCE: u8 = 0x1C;
