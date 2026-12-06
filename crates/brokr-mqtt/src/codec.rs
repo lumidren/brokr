@@ -144,3 +144,4 @@ impl ConnAck {
     pub fn accepted(&self) -> bool {
         self.code == 0
     }
+}
