@@ -694,3 +694,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
                 Packet::Disconnect(d)
             } else {
                 Packet::Auth(d)
+            }
