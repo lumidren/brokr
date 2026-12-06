@@ -277,3 +277,4 @@ impl Client {
         }
     }
 
+    fn stash(&mut self, p: Publish) {
