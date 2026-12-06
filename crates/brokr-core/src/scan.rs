@@ -574,3 +574,4 @@ impl Ctx {
         let shared_filter = format!("$share/brokr{}/{}", self.nonce, self.shared_topic());
         let shared_o = sub!(shared_filter.as_str(), 0);
         let shared = Some((shared_filter, shared_o));
+        let qos_probe = if self.cfg.policy_max_qos.is_some() {
