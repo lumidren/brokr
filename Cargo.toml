@@ -19,3 +19,4 @@ tokio-rustls = { version = "0.26", default-features = false, features = ["ring",
 rustls-pki-types = { version = "1.10", features = ["std"] }
 webpki-roots = "1"
 x509-parser = "0.18"
+ring = "0.17"
