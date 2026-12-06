@@ -480,3 +480,4 @@ impl Ctx {
                 .iter()
                 .any(|i| i.as_ref().is_some_and(|i| i.password.is_some()));
             if has_password {
+                return Err(Skip(
