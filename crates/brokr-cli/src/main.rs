@@ -46,3 +46,4 @@ enum Cmd {
     Docs(DocsArgs),
 }
 
+#[derive(Args)]
