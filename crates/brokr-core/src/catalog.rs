@@ -141,3 +141,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "Update `listeners.ssl.default.ssl_options.certfile` / `keyfile`; EMQX re-reads the files on listener restart (`emqx ctl listeners restart ssl:default`).",
         hivemq: "Replace the keystore referenced by `<tls><keystore>`; HiveMQ reloads keystores on change.",
         references: &[CWE295, RFC9325],
+    },
