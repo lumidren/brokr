@@ -611,3 +611,4 @@ impl Ctx {
     pub fn victim(&self) -> Option<String> {
         self.cfg
             .victim
+            .clone()
