@@ -25,3 +25,4 @@ COLORS = {
     "HIGH": "#ff6b6b",
     "MEDIUM": "#f5c451",
     "LOW": "#4fd1e0",
+    "INFO": "#8b949e",
