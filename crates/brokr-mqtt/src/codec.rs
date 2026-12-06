@@ -731,3 +731,4 @@ pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
             4 => "bad user name or password",
             5 => "not authorized",
             _ => "unknown",
+        };
