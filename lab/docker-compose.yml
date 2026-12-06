@@ -12,3 +12,4 @@ services:
     ports: ["11883:1883", "18083:8083", "18883:8883"]
 
   mosquitto-hardened:
+    image: eclipse-mosquitto:2.0.23
