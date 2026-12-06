@@ -121,3 +121,4 @@ mod tests {
             not_before: 0,
             not_after: 0,
             dns_names: dns.iter().map(|s| s.to_string()).collect(),
+            ip_addrs: ips.iter().map(|s| s.parse().unwrap()).collect(),
