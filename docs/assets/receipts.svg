@@ -25,3 +25,4 @@
     <text x="624" y="108" class="mono big">5</text><text x="624" y="132" class="mono lbl">real brokers in CI</text><text x="624" y="148" class="mono sub">every push, golden-checked</text></g>
   <g class="t t4"><rect x="890" y="58" width="278" height="100" rx="10" fill="#111821" stroke="#1F2933"/>
     <text x="910" y="108" class="mono big">0</text><text x="910" y="132" class="mono lbl">high on hardened brokers</text><text x="910" y="148" class="mono sub">Mosquitto 2.0.23 · EMQX 5.8.9</text></g>
+
