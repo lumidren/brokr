@@ -364,3 +364,4 @@ body = """{"cert": "${cert_pem}"}"""
         assert!(d.objects.contains_key("listeners.ssl.default"));
     }
 
+    #[test]
