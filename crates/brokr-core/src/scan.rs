@@ -148,3 +148,4 @@ pub struct ScanConfig {
     pub max_connections: usize,
     /// Minimum delay between two new connections.
     pub connect_interval: Duration,
+    pub only: Vec<String>,
