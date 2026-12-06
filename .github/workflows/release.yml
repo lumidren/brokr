@@ -59,3 +59,4 @@ jobs:
             (cd dist/pkg && 7z a -tzip ../$name.zip . > /dev/null)
           else
             cp target/${{ matrix.target }}/release/brokr dist/pkg/
+            tar -C dist/pkg -czf dist/$name.tar.gz .
