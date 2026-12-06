@@ -130,3 +130,4 @@ impl Drop for FakeBroker {
         self.task.abort();
     }
 }
+
