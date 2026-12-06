@@ -147,3 +147,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "ALPN \"mqtt\" not negotiated",
         severity: Info,
         category: Transport,
+        active: false,
