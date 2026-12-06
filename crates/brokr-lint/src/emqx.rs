@@ -35,3 +35,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
     let mut out = Vec::new();
     let at = |f: Finding, line: usize| f.at(file, line);
 
+    // BRK-LINT-001: no authenticator, or authn switched off on a listener.
