@@ -543,3 +543,4 @@ impl<'a> Reader<'a> {
                 0x09 | 0x16 => PropValue::Bin(r.bin()?),
                 0x26 => PropValue::Pair(r.str()?, r.str()?),
                 other => return Err(Error::Malformed(format!("unknown property 0x{other:02x}"))),
+            };
