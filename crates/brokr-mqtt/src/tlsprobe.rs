@@ -202,3 +202,4 @@ fn push_ext(out: &mut Vec<u8>, ty: u16, body: &[u8]) {
     out.extend_from_slice(body);
 }
 
+/// Parse the first server flight. Returns `None` when more bytes are needed.
