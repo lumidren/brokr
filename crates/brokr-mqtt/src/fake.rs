@@ -612,3 +612,4 @@ pub struct TestPki {
 /// A leaf certificate and its key.
 pub struct Leaf {
     pub chain: Vec<CertificateDer<'static>>,
+    pub key: Arc<PrivateKeyDer<'static>>,
