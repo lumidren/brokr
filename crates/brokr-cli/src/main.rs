@@ -40,3 +40,4 @@ enum Cmd {
     Scan(Box<ScanArgs>),
     /// List the check catalogue.
     Checks(ChecksArgs),
+    /// Lint Mosquitto / EMQX config files and EMQX_* environment overrides offline.
