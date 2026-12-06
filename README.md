@@ -249,3 +249,4 @@ flowchart LR
   `%u`/`%c`, takeover, client-id rewriting, packet limits, `$SYS`, rcgen certificates, canned
   legacy ServerHellos) runs the suite on Linux, macOS and Windows. The Docker lab then checks the
   same behaviour against the real brokers.
+
