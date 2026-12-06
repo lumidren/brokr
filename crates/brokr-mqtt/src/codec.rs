@@ -142,3 +142,4 @@ pub struct ConnAck {
 
 impl ConnAck {
     pub fn accepted(&self) -> bool {
+        self.code == 0
