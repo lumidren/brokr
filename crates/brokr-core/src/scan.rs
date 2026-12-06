@@ -645,3 +645,4 @@ pub async fn run_scan(cfg: ScanConfig, checks: Vec<Box<dyn Check>>) -> Report {
             report.skipped.push(Skipped { id: c.id().into(), reason: "active probe: needs --i-am-authorized".into() });
             continue;
         }
+        match c.run(&ctx).await {
