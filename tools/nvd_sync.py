@@ -82,3 +82,4 @@ def build():
             rs = ranges(cve, prefixes)
             if not rs:
                 continue
+            score, sev = cvss(cve)
