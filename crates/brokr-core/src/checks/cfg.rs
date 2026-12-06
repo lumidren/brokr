@@ -108,3 +108,4 @@ impl Check for QosPolicy {
                 ctx.note(format!(
                     "BRK-CFG-002: SUBACK granted QoS {g} but CONNACK caps client publishes at QoS {max}, so no delivery exceeds the policy"
                 ));
+            }
