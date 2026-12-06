@@ -60,3 +60,4 @@ curl -sSfLO https://github.com/lumidren/brokr/releases/latest/download/brokr-x86
 curl -sSfLO https://github.com/lumidren/brokr/releases/latest/download/SHA256SUMS
 sha256sum --ignore-missing -c SHA256SUMS && tar xzf brokr-x86_64-unknown-linux-gnu.tar.gz
 
+# 2. passive scan: connects, subscribes, reads. Writes nothing.
