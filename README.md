@@ -108,3 +108,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 </td><td width="50%" valign="top">
 
 **🚪 Authorization**
+- `#` subscribable
