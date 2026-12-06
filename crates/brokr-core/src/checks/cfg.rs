@@ -133,3 +133,4 @@ impl Check for RetainedSecrets {
     async fn run(&self, ctx: &Ctx) -> CheckResult {
         let obs = ctx.read_obs().await?;
         let retained: Vec<_> = obs.messages.iter().filter(|m| m.retain).collect();
+        let mut seen = BTreeSet::new();
