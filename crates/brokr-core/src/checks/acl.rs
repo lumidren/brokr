@@ -103,3 +103,4 @@ fn accepted(o: &PublishOutcome, proto: Protocol) -> Option<bool> {
     match o {
         PublishOutcome::Acked(c) if *c >= 0x80 => Some(false),
         PublishOutcome::Acked(_) if proto == Protocol::V5 => Some(true),
+        PublishOutcome::Acked(_) => None, // MQTT 3.1.1 PUBACK has no reason code
