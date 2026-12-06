@@ -3,3 +3,4 @@
 //! It encodes and decodes every control packet in both directions, so the same code serves the
 //! auditing client and the in-process fake broker used by the tests. It is deliberately strict
 //! about lengths and lenient about semantics: an auditor has to read whatever a broker sends.
+
