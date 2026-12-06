@@ -169,3 +169,4 @@ impl FakeBroker {
     }
 
     pub fn port(&self) -> u16 {
+        self.addr.port()
