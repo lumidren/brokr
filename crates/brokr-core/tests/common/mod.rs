@@ -63,3 +63,4 @@ pub fn hardened() -> FakeConfig {
         max_qos: 1,
         shared_sub_users: Some(vec!["ingest".into()]),
         sys_version: Some("mosquitto version 2.0.22".into()),
+        retained: vec![("config/alice".into(), b"{\"interval\": 30}".to_vec())],
