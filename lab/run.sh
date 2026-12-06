@@ -133,3 +133,4 @@ scan emqx-bad mqtts://127.0.0.1:38883 "${CERTS[@]}" --plain-ports 31883 --ws-por
 scan emqx-hardened mqtts://127.0.0.1:48883 "${CERTS[@]}" "${MTLS[@]}" --plain-ports 41883 --ws-ports 48083
 scan hivemq mqtt://127.0.0.1:51883 --insecure
 
+echo "::group::lint lab configs"
