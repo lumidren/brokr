@@ -108,3 +108,4 @@ impl Range {
     }
 }
 
+/// CVEs affecting `product` (mosquitto, emqx, hivemq) at `version`.
