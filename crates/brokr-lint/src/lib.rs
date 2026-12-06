@@ -182,3 +182,4 @@ pub fn lint_process_env() -> Vec<Finding> {
         .filter_map(|(k, v)| {
             let k = k.to_string_lossy().into_owned();
             k.starts_with("EMQX_").then(|| env::EnvVar {
+                name: k,
