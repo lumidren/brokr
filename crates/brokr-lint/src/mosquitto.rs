@@ -175,3 +175,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             if !req.is_some_and(|(v, _)| v.eq_ignore_ascii_case("true")) {
                 out.push(
                     Finding::new("BRK-LINT-002")
+                        .evidence(format!("TLS listener {} without require_certificate true", l.port))
