@@ -117,3 +117,4 @@ impl<'a> P<'a> {
                     self.bump();
                 }
                 Some(b'\n' | b',') if newlines => {
+                    self.bump();
