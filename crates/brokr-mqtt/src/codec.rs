@@ -609,3 +609,4 @@ fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
         protocol,
         client_id,
         clean_start: flags & 0x02 != 0,
+        keep_alive,
