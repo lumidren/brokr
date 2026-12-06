@@ -4,3 +4,4 @@ description = "Checks, finding model and reports of the brokr MQTT broker securi
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
