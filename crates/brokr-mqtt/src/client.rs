@@ -101,3 +101,4 @@ fn codes_text(code: u8, proto: Protocol) -> &'static str {
             _ => "unknown",
         };
     }
+    codec::reason_text(code, proto)
