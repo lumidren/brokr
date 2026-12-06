@@ -65,3 +65,4 @@ pub fn render(r: &Report) -> String {
         "**{}** findings: {} critical, {} high, {} medium, {} low, {} info. {} checks passed, {} skipped.\n",
         r.findings.len(),
         count(Severity::Critical),
+        count(Severity::High),
