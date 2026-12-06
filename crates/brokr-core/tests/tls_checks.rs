@@ -112,3 +112,4 @@ async fn expiring_soon_is_medium_and_chain_recorded() {
     let b = FakeBroker::start(with_tls(pki.leaf(&["localhost"], -1, 10, false))).await;
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
+    let path = std::env::temp_dir().join(format!("brokr-chain-{}.pem", b.port()));
