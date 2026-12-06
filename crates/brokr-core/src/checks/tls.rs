@@ -285,3 +285,4 @@ impl Check for ServerCert {
         let mut f = Finding::new(self.id()).severity(sev);
         f.evidence = out.into_iter().map(|x| x.1).collect();
         f.evidence.push(format!("leaf subject {:?}, SHA-256 {}", leaf.subject, leaf.sha256));
+        Ok(vec![f])
