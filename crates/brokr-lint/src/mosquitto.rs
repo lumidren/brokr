@@ -160,3 +160,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
                 format!(
                     "`{first}` above the first `listener` line configures Mosquitto's default listener: \
                      plaintext MQTT on port 1883, all interfaces (move it below a `listener` line)"
+                )
