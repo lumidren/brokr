@@ -180,3 +180,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
 pub fn lint_process_env() -> Vec<Finding> {
     let vars: Vec<env::EnvVar> = std::env::vars_os()
         .filter_map(|(k, v)| {
+            let k = k.to_string_lossy().into_owned();
