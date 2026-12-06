@@ -27,3 +27,4 @@ fn active(mut c: ScanConfig) -> ScanConfig {
     c.read_only_topic = Some("config/alice".into());
     c.policy_max_qos = Some(1);
     c.max_packet_threshold = 64 * 1024;
+    c
