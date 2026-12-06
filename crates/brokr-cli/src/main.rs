@@ -419,3 +419,4 @@ async fn scan(a: ScanArgs) -> ExitCode {
         Err(e) => return fail(e),
     };
     let report = brokr_core::run_scan(cfg, brokr_core::checks::all()).await;
+    emit(&report, &a.out)
