@@ -51,3 +51,4 @@ impl Check for MaxPacketSize {
         if !accepted {
             return Ok(vec![]);
         }
+        let mut f = Finding::new(self.id())
