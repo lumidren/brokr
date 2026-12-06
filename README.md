@@ -48,3 +48,4 @@ $ brokr lint docker-compose.yml          # IronMesh, before the fix
  MEDIUM   BRK-LINT-006  EMQX env override name is not a valid environment variable  docker-compose.yml:409
           - EMQX_AUTHENTICATION__1__HEADERS__X-IRONMESH-HOOK-TOKEN is not a valid environment variable name
             ("X-IRONMESH-HOOK-TOKEN" contains characters outside [A-Za-z0-9_]); EMQX never sees it
+          fix: Override the whole map in one valid variable:
