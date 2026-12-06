@@ -119,3 +119,4 @@ async fn writer(ctx: &Ctx) -> Result<(Client, String), Skip> {
 
 /// Topic inside the victim's namespace, with wildcard levels replaced.
 pub fn victim_topic(template: &str, victim: &str, leaf: &str) -> String {
+    let filled = fill_template(template, victim);
