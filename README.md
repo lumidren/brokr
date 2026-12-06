@@ -240,3 +240,4 @@ flowchart LR
   over`, `0x95 packet too large`). `brokr-mqtt` encodes and decodes every packet in both
   directions, so the same code powers the in-process fake broker the tests run against.
 - **TLS, twice.** rustls does the real handshake through a *recording verifier*, which runs WebPKI
+  but keeps going, so a broken certificate becomes evidence instead of a crash. rustls (rightly)
