@@ -48,3 +48,4 @@ jobs:
         env:
           BROKR_CONFIG_DIR: ${{ runner.temp }}/brokr
         run: cargo run --locked -q -p brokr-cli -- docs --check || { echo "::error::docs/ is stale; run 'brokr docs'"; exit 1; }
+
