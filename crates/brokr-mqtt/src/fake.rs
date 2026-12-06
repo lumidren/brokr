@@ -118,3 +118,4 @@ struct State {
     next_conn: AtomicUsize,
 }
 
+/// A running fake broker. Dropping it stops accepting new connections.
