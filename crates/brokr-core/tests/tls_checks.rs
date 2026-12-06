@@ -162,3 +162,4 @@ async fn openssl_style_self_signed_ca_is_not_called_trusted() {
     assert_eq!(f.severity, Severity::High);
     assert!(f.evidence.iter().any(|e| e.starts_with("self-signed and not trusted")), "{:?}", f.evidence);
     assert!(f.evidence.iter().any(|e| e.contains("CA certificate (basicConstraints CA:TRUE)")), "{:?}", f.evidence);
+    assert!(!f.evidence.iter().any(|e| e.contains("pinned")), "{:?}", f.evidence);
