@@ -25,3 +25,4 @@ use crate::model::{Finding, Report, Skipped};
 pub const MAX_CONNECTIONS: usize = 20;
 
 #[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Target {
