@@ -558,3 +558,4 @@ pub fn peek_header(buf: &[u8]) -> Result<Option<(u8, usize, usize)>, Error> {
     }
     let mut mult = 1usize;
     let mut value = 0usize;
+    for i in 0..4 {
