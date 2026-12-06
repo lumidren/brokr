@@ -159,3 +159,4 @@ async fn openssl_style_self_signed_ca_is_not_called_trusted() {
     let b = FakeBroker::start(with_tls(TestPki::self_signed_ca(&["wrong.example"]))).await;
     let r = scan(config(b.port(), true), &["BRK-TLS-005"]).await;
     let f = finding(&r, "BRK-TLS-005");
+    assert_eq!(f.severity, Severity::High);
