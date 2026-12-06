@@ -70,3 +70,4 @@ pub fn cmp_versions(a: &str, b: &str) -> Ordering {
             o => return o,
         }
     }
+    Ordering::Equal
