@@ -52,3 +52,4 @@ fn token_re() -> &'static Regex {
 pub fn entropy(s: &str) -> f64 {
     if s.is_empty() {
         return 0.0;
+    }
