@@ -569,3 +569,4 @@ impl Ctx {
             extra.push((f, o));
         }
         client.drain(self.cfg.listen, 2000).await;
+        messages.append(&mut client.inbox);
