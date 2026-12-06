@@ -44,3 +44,4 @@ impl Check for PlaintextListener {
                 "the scanned listener {t} is plaintext MQTT: credentials and payloads cross the network unencrypted"
             ));
             if let Some(c) = &anon.connect {
+                f = f.evidence(format!("anonymous CONNECT on it: {}", c.describe(ctx.cfg.protocol)));
