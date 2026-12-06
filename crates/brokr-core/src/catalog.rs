@@ -326,3 +326,4 @@ pub static CATALOG: &[CheckInfo] = &[
         references: &[CWE306, CWE1188],
     },
     CheckInfo {
+        id: "BRK-LINT-002",
