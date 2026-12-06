@@ -29,3 +29,4 @@ jobs:
           - { os: windows-latest, target: x86_64-pc-windows-msvc, ext: zip, run: true }
     runs-on: ${{ matrix.os }}
     steps:
+      - uses: actions/checkout@v5
