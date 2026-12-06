@@ -167,3 +167,4 @@ struct ScanArgs {
     #[arg(long, value_delimiter = ',', default_value = "8083")]
     ws_ports: Vec<u16>,
     /// WebSocket path for the plaintext WebSocket probe.
+    #[arg(long, default_value = "/mqtt")]
