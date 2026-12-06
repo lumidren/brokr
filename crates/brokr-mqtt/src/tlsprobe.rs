@@ -292,3 +292,4 @@ mod tests {
         assert_eq!(rec_len, h.len() - 5);
         assert_eq!(h[5], 1); // ClientHello
         assert_eq!(u16::from_be_bytes([h[9], h[10]]), TLS11);
+    }
