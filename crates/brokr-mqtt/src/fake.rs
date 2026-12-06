@@ -238,3 +238,4 @@ async fn serve_tls(st: Arc<State>, mut tcp: TcpStream, acc: TlsAcceptor) {
     }
 }
 
+fn parse_client_hello(b: &[u8]) -> Option<(u16, Vec<u16>)> {
