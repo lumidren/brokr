@@ -29,3 +29,4 @@ pub enum Error {
     TooLarge(usize),
     #[error("TLS: {0}")]
     Tls(String),
+    #[error("configuration: {0}")]
