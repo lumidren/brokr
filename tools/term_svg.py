@@ -40,3 +40,4 @@ def spans(line):
         parts = rest.split("  ", 2)
         body = html.escape(rest)
         if len(parts) >= 2 and parts[1].strip().startswith("BRK-"):
+            pad = rest[: len(rest) - len(rest.lstrip())]
