@@ -628,3 +628,4 @@ impl TestPki {
         params.distinguished_name.push(rcgen::DnType::CommonName, "brokr test CA");
         params.key_usages = vec![rcgen::KeyUsagePurpose::KeyCertSign, rcgen::KeyUsagePurpose::CrlSign];
         let key = rcgen::KeyPair::generate().expect("key");
+        let cert = params.self_signed(&key).expect("ca");
