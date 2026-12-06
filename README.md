@@ -181,3 +181,4 @@ The hardened configs ([Mosquitto](lab/mosquitto/hardened/mosquitto.conf),
 the one remaining note is that neither negotiates ALPN.
 
 <details>
+<summary><b>What real brokers taught the tool</b></summary>
