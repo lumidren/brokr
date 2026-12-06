@@ -443,3 +443,4 @@ fn lint(a: LintArgs) -> ExitCode {
     if a.files.is_empty() && !a.env {
         return fail("nothing to lint: give files and/or --env");
     }
+    let kind = match a.kind.as_deref().map(|k| (k, brokr_lint::Kind::parse(k))) {
