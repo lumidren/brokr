@@ -254,3 +254,4 @@ mod tests {
         assert_eq!(detect(Path::new("acl.conf"), "%% c\n{allow, all}.\n"), Some(Kind::EmqxAcl));
         assert_eq!(detect(Path::new("docker-compose.yml"), "services: {}"), Some(Kind::Env));
         assert_eq!(detect(Path::new(".env"), "EMQX_A=1"), Some(Kind::Env));
+    }
