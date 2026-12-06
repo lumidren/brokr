@@ -154,3 +154,4 @@ struct ScanArgs {
     #[arg(long)]
     policy_max_qos: Option<u8>,
     /// Packet size the oversize probe must exceed, in bytes.
+    #[arg(long, default_value_t = 1024 * 1024)]
