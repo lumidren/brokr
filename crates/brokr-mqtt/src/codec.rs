@@ -816,3 +816,4 @@ mod tests {
                     username: Some("u".into()),
                     password: Some(b"p".to_vec()),
                     will: None,
+                    properties: props,
