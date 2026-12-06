@@ -174,3 +174,4 @@ impl Ack {
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Subscribe {
     pub packet_id: u16,
+    pub properties: Properties,
