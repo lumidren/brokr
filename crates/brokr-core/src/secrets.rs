@@ -107,3 +107,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
         ];
         // Mixed-class strings with high entropy: keys and tokens, not words or hex counters.
         if classes.iter().filter(|x| **x).count() >= 3 && entropy(t) >= 4.3 {
+            hits.push(SecretHit { kind: "high-entropy string", severity: Severity::Medium, redacted: redact(t) });
