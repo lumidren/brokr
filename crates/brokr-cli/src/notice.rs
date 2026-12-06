@@ -9,3 +9,4 @@ fn marker() -> Option<PathBuf> {
     let base = std::env::var_os("BROKR_CONFIG_DIR")
         .map(PathBuf::from)
         .or_else(|| std::env::var_os("APPDATA").map(|a| PathBuf::from(a).join("brokr")))
+        .or_else(|| std::env::var_os("XDG_CONFIG_HOME").map(|x| PathBuf::from(x).join("brokr")))
