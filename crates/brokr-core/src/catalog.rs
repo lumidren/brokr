@@ -102,3 +102,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`listeners.ssl.default.ssl_options.versions = [\"tlsv1.3\", \"tlsv1.2\"]`.",
         hivemq: "In `<tls>`: `<protocols><protocol>TLSv1.3</protocol><protocol>TLSv1.2</protocol></protocols>`.",
         references: &[RFC8996, SP800_52, CWE326],
+    },
