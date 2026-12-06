@@ -185,3 +185,4 @@ impl Client {
                     return (if ok { Some(c) } else { None }, ConnectOutcome::Acked(ack));
                 }
                 Ok(Some(Packet::Disconnect(d))) => {
+                    return (
