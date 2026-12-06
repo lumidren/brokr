@@ -1,3 +1,4 @@
 //! A small MQTT 3.1.1 / 5.0 codec.
 //!
 //! It encodes and decodes every control packet in both directions, so the same code serves the
+//! auditing client and the in-process fake broker used by the tests. It is deliberately strict
