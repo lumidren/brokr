@@ -135,3 +135,4 @@ fn display(p: &Path) -> String {
 pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>), String> {
     let text = std::fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))?;
     let kind = kind
+        .or_else(|| detect(path, &text))
