@@ -123,3 +123,4 @@ impl Check for Takeover {
         let attacker = match attacker {
             Ok(s) => s,
             Err(e) => {
+                a.disconnect().await;
