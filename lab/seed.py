@@ -67,3 +67,4 @@ def main():
     ap.add_argument("--payload", required=True)
     a = ap.parse_args()
 
+    sock = socket.create_connection((a.host, a.port), timeout=10)
