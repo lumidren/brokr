@@ -230,3 +230,4 @@ impl Check for RetainedWrite {
             let r = c.publish(&topic, restore, 1, true, t).await;
             let cleanup = match (&original, accepted(&r, p)) {
                 (Some(_), Some(false)) | (None, Some(false)) => format!("cleanup failed: {}", r.describe(p)),
+                (Some(o), _) => format!("cleanup: original retained value ({} bytes) restored", o.len()),
