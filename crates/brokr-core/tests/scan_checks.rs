@@ -56,3 +56,4 @@ async fn open_broker_trips_every_check() {
     assert_eq!(ids(&r), expected, "skipped: {:#?}", r.skipped);
     assert!(r.connections <= 20);
 
+    let secret = finding(&r, "BRK-CFG-003");
