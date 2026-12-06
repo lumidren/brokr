@@ -155,3 +155,4 @@ impl<'a> P<'a> {
         String::from_utf8_lossy(&out).into_owned()
     }
 
+    fn key(&mut self) -> Option<String> {
