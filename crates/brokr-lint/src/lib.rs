@@ -118,3 +118,4 @@ fn resolve(conf: &Path, referenced: &str) -> Option<PathBuf> {
     if p.is_file() {
         return Some(p);
     }
+    let dir = conf.parent()?;
