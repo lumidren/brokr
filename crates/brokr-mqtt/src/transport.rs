@@ -65,3 +65,4 @@ fn classify(e: &rustls::Error) -> CertProblem {
     }
 }
 
+/// What one TLS handshake revealed.
