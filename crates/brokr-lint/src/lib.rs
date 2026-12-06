@@ -80,3 +80,4 @@ impl Kind {
 }
 
 /// Guess what a file is from its name and content.
+pub fn detect(path: &Path, text: &str) -> Option<Kind> {
