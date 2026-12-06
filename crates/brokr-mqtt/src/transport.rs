@@ -6,3 +6,4 @@
 //! whether credentials may be sent over such a connection.
 
 use std::sync::{Arc, Mutex};
+use std::time::Duration;
