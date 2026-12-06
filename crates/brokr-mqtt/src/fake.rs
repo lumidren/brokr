@@ -186,3 +186,4 @@ impl FakeBroker {
     pub fn sessions(&self) -> Vec<String> {
         self.state.sessions.lock().unwrap().keys().cloned().collect()
     }
+}
