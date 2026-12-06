@@ -27,3 +27,4 @@ impl Severity {
         match s.to_ascii_lowercase().as_str() {
             "info" | "informational" => Some(Severity::Info),
             "low" => Some(Severity::Low),
+            "medium" | "moderate" => Some(Severity::Medium),
