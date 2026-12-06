@@ -149,3 +149,4 @@ async fn credentials_withheld_when_certificate_does_not_verify() {
 
 #[tokio::test]
 async fn takeover_and_unbound_client_ids() {
+    let cfg = FakeConfig {
