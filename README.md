@@ -189,3 +189,4 @@ the one remaining note is that neither negotiates ALPN.
   and the binding holds.
 - **EMQX grants QoS 2 subscriptions while capping publishes at QoS 1.** On MQTT 5 brokr judges by
   CONNACK Maximum QoS, which is what the broker actually accepts.
+- **EMQX publishes `$SYS` every 30–60 s and doesn't retain it.** A short window can miss the
