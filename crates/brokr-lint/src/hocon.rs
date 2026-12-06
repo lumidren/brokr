@@ -42,3 +42,4 @@ impl Doc {
     /// Entries whose path matches a pattern where `*` stands for exactly one path segment.
     pub fn matching<'a>(&'a self, pattern: &'a str) -> impl Iterator<Item = (&'a String, &'a (Value, usize))> + 'a {
         self.entries.iter().filter(move |(k, _)| segments_match(pattern, k))
+    }
