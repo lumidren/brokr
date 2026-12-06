@@ -413,3 +413,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
     }
 }
 
+async fn scan(a: ScanArgs) -> ExitCode {
