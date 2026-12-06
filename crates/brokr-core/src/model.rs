@@ -21,3 +21,4 @@ impl Severity {
             Severity::High => "high",
             Severity::Critical => "critical",
         }
+    }
