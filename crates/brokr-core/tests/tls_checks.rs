@@ -146,3 +146,4 @@ async fn connection_budget_is_a_hard_limit() {
     let (b, pki) = tls_broker(FakeConfig::default(), |_, _| {}).await;
     let mut c = config(b.port(), true);
     c.ca = vec![pki.ca_der.clone()];
+    c.max_connections = 2;
