@@ -195,3 +195,4 @@ impl Client {
                     )
                 }
                 Ok(Some(_)) => continue,
+                Ok(None) => return (None, ConnectOutcome::Timeout),
