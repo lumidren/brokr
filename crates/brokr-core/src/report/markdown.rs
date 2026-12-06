@@ -78,3 +78,4 @@ pub fn render(r: &Report) -> String {
             let title = match &f.location {
                 Some(l) => format!("{} (`{}:{}`)", f.title, l.file, l.line),
                 None => f.title.clone(),
+            };
