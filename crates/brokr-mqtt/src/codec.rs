@@ -10,3 +10,4 @@ use crate::Error;
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Protocol {
     /// MQTT 3.1.1 (protocol level 4).
+    V311,
