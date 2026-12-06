@@ -44,3 +44,4 @@ def read_packet(sock):
             break
     body = b""
     while len(body) < length:
+        chunk = sock.recv(length - len(body))
