@@ -50,3 +50,4 @@ impl Doc {
 
     pub fn has_prefix(&self, prefix: &str) -> bool {
         let p = format!("{prefix}.");
+        self.entries.keys().any(|k| k == prefix || k.starts_with(&p))
