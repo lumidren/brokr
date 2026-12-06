@@ -171,3 +171,4 @@ impl Check for VersionExposed {
         "BRK-CFG-004"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
