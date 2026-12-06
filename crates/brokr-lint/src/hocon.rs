@@ -152,3 +152,4 @@ impl<'a> P<'a> {
                 o => out.push(o),
             }
         }
+        String::from_utf8_lossy(&out).into_owned()
