@@ -119,3 +119,4 @@ runs:
 
     - name: Apply fail-on
       shell: bash
+      env:
