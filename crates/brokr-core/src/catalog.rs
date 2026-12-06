@@ -400,3 +400,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Make the hook accept both a PEM block and bare base64 DER, and test it against the real broker.",
         mosquitto: "Not applicable.",
         emqx: "Decode `cert_pem` as PEM when it starts with `-----BEGIN`, otherwise as base64 DER.",
+        hivemq: "Not applicable.",
