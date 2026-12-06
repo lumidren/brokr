@@ -95,3 +95,4 @@ pub fn render(r: &Report) -> String {
         o.push_str("<details><summary>Skipped checks</summary>\n\n");
         for s in &r.skipped {
             let _ = writeln!(o, "- `{}`: {}", s.id, esc(&s.reason));
+        }
