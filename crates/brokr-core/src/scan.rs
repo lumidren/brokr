@@ -2,3 +2,4 @@
 //! budget and rate limiter, and the cached observations several checks share.
 //!
 //! Safety properties enforced here rather than in individual checks:
+//! * at most [`MAX_CONNECTIONS`] TCP connections per scan, opened no faster than the rate limit;
