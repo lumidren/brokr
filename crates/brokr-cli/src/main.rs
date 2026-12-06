@@ -44,3 +44,4 @@ enum Cmd {
     Lint(LintArgs),
     /// Regenerate the check catalogue and per-broker hardening guides (Markdown).
     Docs(DocsArgs),
+}
