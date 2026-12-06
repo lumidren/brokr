@@ -21,3 +21,4 @@ pub enum Error {
     Io(#[from] std::io::Error),
     #[error("connection closed by peer")]
     Closed,
+    #[error("timed out: {0}")]
