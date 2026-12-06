@@ -80,3 +80,4 @@ impl Properties {
         Self::default()
     }
 
+    pub fn with(mut self, id: u8, v: PropValue) -> Self {
