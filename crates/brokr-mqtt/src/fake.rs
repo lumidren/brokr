@@ -312,3 +312,4 @@ pub fn filter_covered(pattern: &str, filter: &str) -> bool {
                 if f.get(i) != Some(&lit) {
                     return false;
                 }
+            }
