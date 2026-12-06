@@ -268,3 +268,4 @@ mod tests {
 
     #[test]
     fn default_like_config_flags_everything() {
+        let d = parse(include_str!("../../../lab/emqx/bad/emqx.conf"));
