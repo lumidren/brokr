@@ -141,3 +141,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                     *line,
                 ));
             }
+        }
