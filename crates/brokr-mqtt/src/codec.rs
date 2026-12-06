@@ -18,3 +18,4 @@ pub enum Protocol {
 impl Protocol {
     pub fn level(self) -> u8 {
         match self {
+            Protocol::V311 => 4,
