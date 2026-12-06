@@ -341,3 +341,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
             }
             if c.username.is_some() {
                 flags |= 0x80;
+            }
