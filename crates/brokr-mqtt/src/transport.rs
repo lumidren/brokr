@@ -219,3 +219,4 @@ pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Res
         let (_, conn) = stream.get_ref();
         info.protocol = conn.protocol_version().map(|v| format!("{v:?}"));
         info.cipher = conn.negotiated_cipher_suite().map(|s| format!("{:?}", s.suite()));
+        info.alpn = conn.alpn_protocol().map(|a| a.to_vec());
