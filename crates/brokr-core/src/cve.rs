@@ -54,3 +54,4 @@ pub fn generated() -> &'static str {
 /// non-numeric suffix (`2.0.18a`) only breaks ties.
 pub fn cmp_versions(a: &str, b: &str) -> Ordering {
     let parts = |s: &str| -> Vec<(u64, String)> {
+        s.split(['.', '-'])
