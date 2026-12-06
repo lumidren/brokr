@@ -478,3 +478,4 @@ impl Ctx {
         if !self.cfg.target.tls {
             let has_password = [&self.cfg.identity, &self.cfg.identity2]
                 .iter()
+                .any(|i| i.as_ref().is_some_and(|i| i.password.is_some()));
