@@ -165,3 +165,4 @@ impl Check for WeakCiphers {
     }
 }
 
+/// BRK-TLS-004: client certificate not required although `--expect-mtls`.
