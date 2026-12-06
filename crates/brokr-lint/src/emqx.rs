@@ -288,3 +288,4 @@ mod tests {
     }
 
     #[test]
+    fn hardened_config_is_clean() {
