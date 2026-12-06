@@ -141,3 +141,4 @@ impl Check for ForeignNamespace {
         "BRK-ACL-003"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
