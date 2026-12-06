@@ -1,2 +1,3 @@
 //! Hygiene / DoS-surface checks (BRK-CFG-001 … 004). No flooding: the packet-size probe sends one
 //! packet; everything else reads what the shared read session already saw.
+
