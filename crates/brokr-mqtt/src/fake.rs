@@ -354,3 +354,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         break;
                     }
                 }
+                Out::Close => break,
