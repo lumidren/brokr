@@ -146,3 +146,4 @@ impl Check for ForeignNamespace {
             return Err(Skip("needs --namespace-template (e.g. 'devices/{username}/#')".into()));
         };
         let Some(victim) = ctx.victim() else {
+            return Err(Skip("needs a victim: --victim or identity 2 (--username2)".into()));
