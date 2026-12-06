@@ -62,3 +62,4 @@ const LISTENER_ONLY: &[&str] = &[
     "mount_point",
     "protocol",
     "socket_domain",
+    "use_username_as_clientid",
