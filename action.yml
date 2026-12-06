@@ -14,3 +14,4 @@ inputs:
     default: ""
   files:
     description: "Space-separated config files for lint (mosquitto.conf, emqx.conf, acl files, .env, compose/Kubernetes YAML)."
+    default: ""
