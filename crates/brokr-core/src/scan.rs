@@ -596,3 +596,4 @@ impl Ctx {
         Ok(ReadObs { who, connack, all, sys, shared, qos_probe, extra, messages })
     }
 
+    /// Filter used for the shared-subscription probe.
