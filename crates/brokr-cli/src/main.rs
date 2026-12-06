@@ -93,3 +93,4 @@ struct ScanArgs {
     key: Option<PathBuf>,
     /// TLS server name (SNI and name check). Default: the target host.
     #[arg(long)]
+    server_name: Option<String>,
