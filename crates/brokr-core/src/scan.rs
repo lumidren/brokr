@@ -168,3 +168,4 @@ impl ScanConfig {
             identity: None,
             identity2: None,
             expect_mtls: false,
+            plain_mqtt_ports: vec![1883],
