@@ -104,3 +104,4 @@ impl<'a> P<'a> {
         while let Some(c) = self.peek() {
             if c == b'\n' {
                 break;
+            }
