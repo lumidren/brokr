@@ -165,3 +165,4 @@ async fn takeover_and_unbound_client_ids() {
     let t = finding(&r, "BRK-AUTH-003");
     assert!(t.evidence[2].contains("0x8e (session taken over)"), "{:?}", t.evidence);
 }
+
