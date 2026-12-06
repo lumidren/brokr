@@ -186,3 +186,4 @@ the one remaining note is that neither negotiates ALPN.
 - **EMQX rewrites client ids behind your back.** With `peer_cert_as_clientid = cn` it accepts any
   id, swaps in the certificate CN and never says so. A naive check calls that "unbound". brokr now
   holds a session on your own id first: if the foreign-id CONNECT kicks it, the id was rewritten
+  and the binding holds.
