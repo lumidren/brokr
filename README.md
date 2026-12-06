@@ -203,3 +203,4 @@ expectation.
 
 ```yaml
 permissions: { contents: read, security-events: write }
+steps:
