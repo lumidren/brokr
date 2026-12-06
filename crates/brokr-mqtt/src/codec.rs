@@ -647,3 +647,4 @@ pub fn decode_packet(first: u8, body: &[u8], proto: Protocol) -> Result<Packet, 
                 packet_id,
                 properties,
                 payload: r.rest().to_vec(),
+            })
