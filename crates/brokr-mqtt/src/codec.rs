@@ -461,3 +461,4 @@ struct Reader<'a> {
     pos: usize,
 }
 
+impl<'a> Reader<'a> {
