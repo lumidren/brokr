@@ -151,3 +151,4 @@ impl Check for Takeover {
                 ),
             }
         }
+        if let Some(c) = attacker.client {
