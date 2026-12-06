@@ -159,3 +159,4 @@ pub static CATALOG: &[CheckInfo] = &[
         id: "BRK-AUTH-001",
         title: "Anonymous CONNECT accepted",
         severity: High,
+        category: Authentication,
