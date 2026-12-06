@@ -427,3 +427,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
         print!("{}", brokr_core::report::catalog_markdown());
         return ExitCode::SUCCESS;
     }
+    for c in brokr_core::catalog::CATALOG {
