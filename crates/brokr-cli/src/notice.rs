@@ -2,3 +2,4 @@
 
 use std::path::PathBuf;
 
+const NOTICE: &str =
