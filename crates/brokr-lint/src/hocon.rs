@@ -361,3 +361,4 @@ body = """{"cert": "${cert_pem}"}"""
         assert_eq!(d.str("dashboard.default_password").map(|x| x.0), Some("public"));
         assert!(d.str("body").unwrap().0.contains("${cert_pem}"));
         assert_eq!(d.matching("listeners.*.*.ssl_options.verify").count(), 1);
+        assert!(d.objects.contains_key("listeners.ssl.default"));
