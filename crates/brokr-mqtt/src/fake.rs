@@ -703,3 +703,4 @@ mod tests {
         assert!(topic_matches("$SYS/#", "$SYS/broker/version"));
         assert!(topic_matches("a/+/c", "a/b/c"));
         assert!(!topic_matches("a/+", "a/b/c"));
+        assert!(filter_covered("devices/u1/#", "devices/u1/x/#"));
