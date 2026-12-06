@@ -103,3 +103,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "In `<tls>`: `<protocols><protocol>TLSv1.3</protocol><protocol>TLSv1.2</protocol></protocols>`.",
         references: &[RFC8996, SP800_52, CWE326],
     },
+    CheckInfo {
