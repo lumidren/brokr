@@ -183,3 +183,4 @@ async fn mqtt311_publish_checks_are_inconclusive_not_false_positives() {
 async fn secrets_only_from_retained_messages() {
     let cfg = FakeConfig { retained: vec![("a/b".into(), b"temperature=21.5".to_vec())], ..FakeConfig::default() };
     let b = FakeBroker::start(cfg).await;
+    let r = scan(config(b.port(), false), &["BRK-CFG-003"]).await;
