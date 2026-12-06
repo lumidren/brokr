@@ -435,3 +435,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         );
                     }
                     let mut props = Properties::new();
+                    if proto.is_v5() {
