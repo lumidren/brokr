@@ -46,3 +46,4 @@ mod tests {
             .collect();
         assert_eq!(ids, scan_ids);
     }
+}
