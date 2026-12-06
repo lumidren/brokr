@@ -203,3 +203,4 @@ impl ScanConfig {
 /// Which client certificate a connection presents.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum CertSel {
+    None,
