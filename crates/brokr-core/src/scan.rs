@@ -187,3 +187,4 @@ impl ScanConfig {
             connect_interval: Duration::from_millis(250),
             only: Vec::new(),
             skip: Vec::new(),
+            record_chain: None,
