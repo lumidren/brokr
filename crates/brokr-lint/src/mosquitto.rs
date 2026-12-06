@@ -22,3 +22,4 @@ impl Listener {
 #[derive(Debug, Default)]
 pub struct Conf {
     /// Options outside any listener block.
+    pub global: Vec<(String, String, usize)>,
