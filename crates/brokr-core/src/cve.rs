@@ -170,3 +170,4 @@ mod tests {
     fn bundled_data_matches() {
         let old = matching("mosquitto", "2.0.15");
         assert!(old.iter().any(|(c, _)| c.cve == "CVE-2023-28366"));
+        assert!(old.iter().all(|(c, _)| c.source.starts_with("https://nvd.nist.gov/vuln/detail/")));
