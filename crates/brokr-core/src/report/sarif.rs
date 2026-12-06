@@ -62,3 +62,4 @@ fn rule(c: &CheckInfo) -> Value {
         c.hivemq.replace('|', "\\|"),
         refs.join("\n")
     );
+    json!({
