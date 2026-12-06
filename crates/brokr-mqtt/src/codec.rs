@@ -855,3 +855,4 @@ mod tests {
                 proto,
             );
             roundtrip(
+                Packet::Subscribe(Subscribe {
