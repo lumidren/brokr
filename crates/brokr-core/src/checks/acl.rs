@@ -138,3 +138,4 @@ pub struct ForeignNamespace;
 #[async_trait]
 impl Check for ForeignNamespace {
     fn id(&self) -> &'static str {
+        "BRK-ACL-003"
