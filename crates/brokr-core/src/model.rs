@@ -26,3 +26,4 @@ impl Severity {
     pub fn parse(s: &str) -> Option<Severity> {
         match s.to_ascii_lowercase().as_str() {
             "info" | "informational" => Some(Severity::Info),
+            "low" => Some(Severity::Low),
