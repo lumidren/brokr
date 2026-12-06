@@ -1,2 +1,3 @@
 # cargo-deny policy: https://embarkstudios.github.io/cargo-deny/
 
+[graph]
