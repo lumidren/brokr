@@ -8,3 +8,4 @@
 # 3. users, ACLs and retained seed messages  6. compare finding ids with lab/golden/*.json
 set -euo pipefail
 
+LAB="$(cd "$(dirname "$0")" && pwd)"
