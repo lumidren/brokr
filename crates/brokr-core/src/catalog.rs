@@ -101,3 +101,4 @@ pub static CATALOG: &[CheckInfo] = &[
         mosquitto: "`tls_version tlsv1.2` on every TLS listener (Mosquitto 2.x defaults to 1.2+; remove any `tls_version tlsv1.1`).",
         emqx: "`listeners.ssl.default.ssl_options.versions = [\"tlsv1.3\", \"tlsv1.2\"]`.",
         hivemq: "In `<tls>`: `<protocols><protocol>TLSv1.3</protocol><protocol>TLSv1.2</protocol></protocols>`.",
+        references: &[RFC8996, SP800_52, CWE326],
