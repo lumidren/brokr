@@ -215,3 +215,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                 out.push(f.at(file, line + l - 1).evidence(format!("in {k}")));
             }
         }
+    }
