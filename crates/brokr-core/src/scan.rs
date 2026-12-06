@@ -249,3 +249,4 @@ impl ConnectSummary {
     fn from(o: &ConnectOutcome) -> Self {
         match o {
             ConnectOutcome::Acked(a) if a.accepted() => ConnectSummary::Accepted(a.clone()),
+            ConnectOutcome::Acked(a) => ConnectSummary::Refused(a.clone()),
