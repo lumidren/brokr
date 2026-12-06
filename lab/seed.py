@@ -96,3 +96,4 @@ def main():
     print(f"seeded retained {a.topic} on port {a.port}")
 
 
+if __name__ == "__main__":
