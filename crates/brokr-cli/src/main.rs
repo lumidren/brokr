@@ -30,3 +30,4 @@ use rustls_pki_types::{CertificateDer, PrivateKeyDer};
                   scan and cleans up what it writes."
 )]
 struct Cli {
+    #[command(subcommand)]
