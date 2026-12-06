@@ -79,3 +79,4 @@ pub fn render(r: &Report) -> String {
                 Some(l) => format!("{} (`{}:{}`)", f.title, l.file, l.line),
                 None => f.title.clone(),
             };
+            let _ = writeln!(
