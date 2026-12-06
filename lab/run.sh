@@ -53,3 +53,4 @@ fail_logs() {
       while IFS= read -r l; do echo "::error title=$s log::$l"; done
   done
 }
+trap 'fail_logs' ERR
