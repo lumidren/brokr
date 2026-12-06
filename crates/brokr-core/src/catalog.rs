@@ -41,3 +41,4 @@ pub struct CheckInfo {
     pub emqx: &'static str,
     pub hivemq: &'static str,
     pub references: &'static [&'static str],
+}
