@@ -216,3 +216,4 @@ impl<'a> P<'a> {
         loop {
             self.skip_ws(true);
             match self.peek() {
+                None => return,
