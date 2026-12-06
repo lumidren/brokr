@@ -42,3 +42,4 @@ impl Check for WildcardSubscribe {
 pub struct SysReadable;
 
 #[async_trait]
+impl Check for SysReadable {
