@@ -8,3 +8,4 @@ use brokr_mqtt::fake::{FakeBroker, FakeConfig, FakeTls, TestPki};
 pub fn config(port: u16, tls: bool) -> ScanConfig {
     let mut c = ScanConfig::new(Target { tls, host: "127.0.0.1".into(), port });
     // Never touch real ports on the test machine.
+    c.plain_mqtt_ports = vec![];
