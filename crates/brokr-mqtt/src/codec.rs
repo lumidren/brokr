@@ -586,3 +586,4 @@ fn decode_ack(r: &mut Reader<'_>, proto: Protocol) -> Result<Ack, Error> {
 fn decode_connect(r: &mut Reader<'_>) -> Result<Connect, Error> {
     let name = r.str()?;
     let level = r.u8()?;
+    let protocol = match (name.as_str(), level) {
