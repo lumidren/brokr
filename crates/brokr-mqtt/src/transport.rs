@@ -74,3 +74,4 @@ pub struct HandshakeInfo {
     pub problems: Vec<CertProblem>,
     pub protocol: Option<String>,
     pub cipher: Option<String>,
+    pub alpn: Option<Vec<u8>>,
