@@ -406,3 +406,4 @@ impl Client {
                 Ok(Some(Packet::Publish(p))) => self.stash(p),
                 Ok(Some(_)) => {}
                 Ok(None) => return None,
+                Err(_) => return self.closed.clone().or(Some(None)),
