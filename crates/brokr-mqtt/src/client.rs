@@ -429,3 +429,4 @@ impl Client {
 
     /// Clean MQTT disconnect followed by a socket shutdown.
     pub async fn disconnect(mut self) {
+        if self.closed.is_none() {
