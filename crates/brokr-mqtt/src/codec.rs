@@ -477,3 +477,4 @@ impl<'a> Reader<'a> {
     }
 
     fn u16(&mut self) -> Result<u16, Error> {
+        let s = self.take(2)?;
