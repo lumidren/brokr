@@ -5,3 +5,4 @@
   "lint": [],
   "notes": {
     "BRK-AUTH-002": "peer_cert_as_clientid = cn rewrites any requested id to the certificate CN; brokr detects the rewrite because its own-id session is taken over, so the binding passes."
+  }
