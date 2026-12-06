@@ -501,3 +501,4 @@ impl Ctx {
         match &self.cfg.identity {
             Some(id) => {
                 self.credential_gate().await?;
+                let s = self.session(purpose, Some(id), &self.client_id(), CertSel::One).await?;
