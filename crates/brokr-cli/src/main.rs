@@ -347,3 +347,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
         return Err("--rate must be positive".into());
     }
     c.connect_interval = Duration::from_secs_f64(1.0 / a.rate.min(20.0));
+    c.only = a.only.clone();
