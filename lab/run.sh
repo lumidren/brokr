@@ -32,3 +32,4 @@ chmod 644 "$OUT/emqx-hardened/lab-users.csv"
 echo "::endgroup::"
 
 echo "::group::start brokers"
+docker compose -f "$LAB/docker-compose.yml" up -d --quiet-pull
