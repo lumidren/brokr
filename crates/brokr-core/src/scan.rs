@@ -489,3 +489,4 @@ impl Ctx {
         let anon = self.anon().await?;
         match &anon.handshake {
             Some(h) if !h.chain.is_empty() && !h.problems.is_empty() => Err(Skip(format!(
+                "server certificate did not verify ({}); credentials withheld, pass --insecure to send them anyway",
