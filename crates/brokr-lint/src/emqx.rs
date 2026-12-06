@@ -106,3 +106,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
                 names.push((parent, *line));
             }
         }
+        let default = format!("listeners.{kind}.default");
