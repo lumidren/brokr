@@ -39,3 +39,4 @@ impl Conf {
 }
 
 /// Options that always apply to the whole broker, wherever they appear.
+const GLOBAL: &[&str] = &[
