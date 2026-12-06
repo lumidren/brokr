@@ -14,3 +14,4 @@ concurrency:
   cancel-in-progress: true
 
 env:
+  CARGO_TERM_COLOR: never
