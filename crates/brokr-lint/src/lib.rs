@@ -272,3 +272,4 @@ mod tests {
         assert!(r.passed.contains(&"BRK-LINT-001".to_string()));
     }
 
+    #[test]
