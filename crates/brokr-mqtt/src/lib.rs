@@ -20,3 +20,4 @@ pub enum Error {
     #[error("I/O: {0}")]
     Io(#[from] std::io::Error),
     #[error("connection closed by peer")]
+    Closed,
