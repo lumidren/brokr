@@ -230,3 +230,4 @@ alert instead of duplicating it. CI tests the action's download path on Linux, m
 flowchart LR
   CLI["brokr-cli<br/>scan · lint · checks · docs"] --> CORE["brokr-core<br/>catalogue · engine · 18 checks<br/>table · JSON · SARIF · Markdown"]
   CLI --> LINT["brokr-lint<br/>HOCON reader · mosquitto.conf<br/>ACL files · EMQX_* env"]
+  LINT --> CORE
