@@ -27,3 +27,4 @@ jobs:
           components: rustfmt
       - run: cargo fmt --all --check
 
+  clippy:
