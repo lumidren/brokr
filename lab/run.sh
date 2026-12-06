@@ -44,3 +44,4 @@ wait_port() {
 fail_logs() {
   # GitHub keeps 10 annotations per type and step: report only containers that are not running.
   docker compose -f "$LAB/docker-compose.yml" ps -a || true
+  for s in mosquitto-bad mosquitto-hardened emqx-bad emqx-hardened hivemq; do
