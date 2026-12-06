@@ -31,3 +31,4 @@
   <circle cx="34" cy="30" r="6" fill="#FF5F56"/>
   <circle cx="54" cy="30" r="6" fill="#FFBD2E"/>
   <circle cx="74" cy="30" r="6" fill="#27C93F"/>
+  <text x="1166" y="35" text-anchor="end" class="mono dim">~/brokr — zsh</text>
