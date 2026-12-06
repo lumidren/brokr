@@ -43,3 +43,4 @@ def spans(line):
             pad = rest[: len(rest) - len(rest.lstrip())]
             ident = rest.lstrip().split(" ", 1)[0]
             tail = rest.lstrip()[len(ident):]
+            body = f'{html.escape(pad)}<tspan class="id">{html.escape(ident)}</tspan>{html.escape(tail)}'
