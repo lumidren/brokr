@@ -46,3 +46,4 @@ impl SuiteClass {
     }
 
     /// Broken classes: practical attacks or no confidentiality at all.
+    pub fn broken(self) -> bool {
