@@ -138,3 +138,4 @@ impl FakeBroker {
         let mut retained = HashMap::new();
         for (t, p) in &cfg.retained {
             retained.insert(t.clone(), p.clone());
+        }
