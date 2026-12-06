@@ -236,3 +236,4 @@ async fn tls_inner(
         roots.extend(webpki_roots::TLS_SERVER_ROOTS.iter().cloned());
     } else {
         for c in &settings.ca {
+            roots.add(c.clone()).map_err(|e| Error::Config(format!("CA certificate rejected: {e}")))?;
