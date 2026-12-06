@@ -3,3 +3,4 @@ description: Audit an MQTT broker you own (or lint its config) and upload the fi
 author: lumidren
 branding:
   icon: shield
+  color: blue
