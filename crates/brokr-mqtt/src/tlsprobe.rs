@@ -127,3 +127,4 @@ pub enum HelloResult {
     Rejected(String),
 }
 
+fn alert_text(desc: u8) -> &'static str {
