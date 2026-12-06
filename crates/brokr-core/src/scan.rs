@@ -515,3 +515,4 @@ impl Ctx {
                         "no test identity given (--username / --cert) and anonymous access is refused".into(),
                     ));
                 }
+                let s = self.session(purpose, None, &self.client_id(), CertSel::None).await?;
