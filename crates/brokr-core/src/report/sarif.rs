@@ -5,3 +5,4 @@
 //!   point at an anchor file (`--sarif-anchor`, the GitHub Action passes its workflow file) or at a
 //!   synthetic `brokr/<host>-<port>` path.
 //! * `partialFingerprints` are stable across runs (rule id + target/location + first evidence line
+//!   without volatile parts), so re-scans update alerts instead of duplicating them.
