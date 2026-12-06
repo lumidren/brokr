@@ -283,3 +283,4 @@ pub fn lint_acl(text: &str, file: &str) -> Vec<Finding> {
 /// Looks like a Mosquitto ACL file rather than a config file.
 pub fn is_acl(text: &str) -> bool {
     let mut acl = 0;
+    let mut other = 0;
