@@ -33,3 +33,4 @@ pub struct CheckInfo {
     pub category: Category,
     /// Writes to the broker or disturbs a session: needs `--i-am-authorized`.
     pub active: bool,
+    /// One line: what the check catches.
