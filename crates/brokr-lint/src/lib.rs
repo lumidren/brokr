@@ -36,3 +36,4 @@ impl Kind {
         }
     }
 
+    pub fn label(self) -> &'static str {
