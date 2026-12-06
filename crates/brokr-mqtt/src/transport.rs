@@ -124,3 +124,4 @@ impl ServerCertVerifier for RecordingVerifier {
 
     fn verify_tls12_signature(
         &self,
+        message: &[u8],
