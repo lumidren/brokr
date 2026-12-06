@@ -120,3 +120,4 @@ pub struct Will {
     pub properties: Properties,
 }
 
+#[derive(Debug, Clone, PartialEq, Eq)]
