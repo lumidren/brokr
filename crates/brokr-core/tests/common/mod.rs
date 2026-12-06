@@ -11,3 +11,4 @@ pub fn config(port: u16, tls: bool) -> ScanConfig {
     c.plain_mqtt_ports = vec![];
     c.plain_ws_ports = vec![];
     c.timeout = Duration::from_secs(3);
+    c.listen = Duration::from_millis(300);
