@@ -18,3 +18,4 @@ struct Pattern {
     kind: &'static str,
     severity: Severity,
     re: Regex,
+    /// Capture group holding the secret value (0 = whole match).
