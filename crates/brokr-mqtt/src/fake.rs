@@ -156,3 +156,4 @@ impl FakeBroker {
                 let Ok((tcp, _)) = listener.accept().await else { return };
                 st.connections.fetch_add(1, Ordering::SeqCst);
                 let st = st.clone();
+                let acceptor = acceptor.clone();
