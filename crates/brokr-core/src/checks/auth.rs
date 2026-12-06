@@ -17,3 +17,4 @@ impl Check for Anonymous {
         "BRK-AUTH-001"
     }
 
+    async fn run(&self, ctx: &Ctx) -> CheckResult {
