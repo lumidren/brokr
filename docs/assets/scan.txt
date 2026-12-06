@@ -12,3 +12,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
  HIGH     BRK-AUTH-003  Session takeover by another identity
           - identity 2's session ended: DISCONNECT 0x8e (session taken over)
  HIGH     BRK-CFG-003  Secrets in retained messages
+          - retained on "site/3/wifi": password or key field Hunt... (16 chars)
