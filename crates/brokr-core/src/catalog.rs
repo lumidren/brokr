@@ -132,3 +132,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-TLS-005",
         title: "Server certificate problem",
+        severity: High,
