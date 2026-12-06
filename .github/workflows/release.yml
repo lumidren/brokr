@@ -91,3 +91,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           notes=$(awk -v tag="${TAG#v}" '$0 ~ "^## \\[?"tag {f=1; next} /^## / && f {exit} f' CHANGELOG.md)
+          if gh release view "$TAG" > /dev/null 2>&1; then
