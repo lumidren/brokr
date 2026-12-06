@@ -101,3 +101,4 @@ def main(src, dst):
     print(f"{dst}: {width}x{height}, {len(out)} lines, {total:.1f}s loop")
 
 
+if __name__ == "__main__":
