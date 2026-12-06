@@ -376,3 +376,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`versions = [\"tlsv1.3\", \"tlsv1.2\"]`.",
         hivemq: "`<protocols>` with TLSv1.3 and TLSv1.2 only.",
         references: &[RFC8996],
+    },
