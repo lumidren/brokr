@@ -42,3 +42,4 @@ mod tests {
         let scan_ids: Vec<&str> = crate::catalog::CATALOG
             .iter()
             .filter(|c| c.category != crate::catalog::Category::Lint)
+            .map(|c| c.id)
