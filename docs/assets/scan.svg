@@ -22,3 +22,4 @@
 <text class="l13" x="18" y="316"><tspan class="dim">          - retained on &quot;site/3/wifi&quot;: password or key field Hunt... (16 chars)</tspan></text>
 <text class="l14" x="18" y="335"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-TLS-001  Plaintext listener reachable</text>
 <text class="l15" x="18" y="354"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-TLS-002  TLS older than 1.2 accepted</text>
+<text class="l16" x="18" y="373"> <tspan fill="#ff6b6b" font-weight="700">HIGH</tspan>     BRK-TLS-003  Weak TLS cipher suites accepted</text>
