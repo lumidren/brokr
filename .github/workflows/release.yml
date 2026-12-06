@@ -95,3 +95,4 @@ jobs:
             gh release upload "$TAG" dist/* --clobber
           else
             gh release create "$TAG" dist/* --title "brokr $TAG" --notes "${notes:-brokr $TAG}" --verify-tag
+          fi
