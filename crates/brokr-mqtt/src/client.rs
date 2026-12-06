@@ -327,3 +327,4 @@ impl Client {
         }
     }
 
+    pub async fn publish(
