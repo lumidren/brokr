@@ -17,3 +17,4 @@ pub fn parse_size(s: &str) -> Option<u64> {
         (n, 1)
     } else {
         (t.as_str(), 1)
+    };
