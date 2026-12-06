@@ -102,3 +102,4 @@ struct Session {
     proto: Protocol,
     tx: mpsc::UnboundedSender<Out>,
     subs: Vec<String>,
+    conn_id: usize,
