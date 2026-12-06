@@ -429,3 +429,4 @@ fn checks(a: ChecksArgs) -> ExitCode {
     }
     for c in brokr_core::catalog::CATALOG {
         println!(
+            "{:<13} {:<8} {:<7} {}",
