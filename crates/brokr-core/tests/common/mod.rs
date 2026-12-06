@@ -16,3 +16,4 @@ pub fn config(port: u16, tls: bool) -> ScanConfig {
     c.server_name = Some("localhost".into());
     c
 }
+
