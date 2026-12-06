@@ -61,3 +61,4 @@ def ranges(cve, prefixes):
                     continue
                 r = {}
                 for k in ("versionStartIncluding", "versionStartExcluding", "versionEndIncluding", "versionEndExcluding"):
+                    if k in m:
