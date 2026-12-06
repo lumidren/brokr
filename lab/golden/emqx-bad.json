@@ -19,3 +19,4 @@
     "BRK-CFG-003"
   ],
   "lint": [
+    "BRK-LINT-001",
