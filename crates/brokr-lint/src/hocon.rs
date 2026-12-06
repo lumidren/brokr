@@ -35,3 +35,4 @@ impl Doc {
         self.entries.get(path)
     }
 
+    pub fn str(&self, path: &str) -> Option<(&str, usize)> {
