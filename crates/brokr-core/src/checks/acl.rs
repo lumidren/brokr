@@ -108,3 +108,4 @@ fn accepted(o: &PublishOutcome, proto: Protocol) -> Option<bool> {
         PublishOutcome::Sent | PublishOutcome::Timeout => None,
     }
 }
+
