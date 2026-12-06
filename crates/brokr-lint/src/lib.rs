@@ -89,3 +89,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     if name.contains("emqx") || ext == "hocon" {
         return Some(Kind::Emqx);
     }
+    let trimmed: Vec<&str> =
