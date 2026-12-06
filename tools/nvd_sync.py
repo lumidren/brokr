@@ -35,3 +35,4 @@ def fetch(keyword):
             data = json.load(r)
         out.extend(v["cve"] for v in data.get("vulnerabilities", []))
         start += data.get("resultsPerPage", 0)
+        time.sleep(6.5)
