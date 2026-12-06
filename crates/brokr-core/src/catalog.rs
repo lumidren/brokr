@@ -2,3 +2,4 @@
 //! per-broker hardening note and references. Reports, the README table and the hardening guides
 //! are all generated from this table, so it is the single source of truth.
 
+use crate::model::Severity;
