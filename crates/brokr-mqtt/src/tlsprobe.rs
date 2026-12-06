@@ -282,3 +282,4 @@ pub async fn probe(
 
 #[cfg(test)]
 mod tests {
+    use super::*;
