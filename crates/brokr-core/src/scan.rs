@@ -302,3 +302,4 @@ pub struct Ctx {
     pub cfg: ScanConfig,
     pub nonce: String,
     budget: Mutex<Budget>,
+    notes: std::sync::Mutex<Vec<String>>,
