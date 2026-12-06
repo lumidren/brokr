@@ -148,3 +148,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
         }
         Kind::MosquittoAcl => mosquitto::lint_acl(&text, &name),
         Kind::Emqx => {
+            let doc = hocon::parse(&text);
