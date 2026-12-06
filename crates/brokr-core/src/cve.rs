@@ -95,3 +95,4 @@ impl Range {
     }
 
     pub fn describe(&self) -> String {
+        if let Some(e) = &self.end_excluding {
