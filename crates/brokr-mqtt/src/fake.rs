@@ -384,3 +384,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 }
                 Err(_) => break 'conn,
             };
+            let (packet, used) = decoded;
