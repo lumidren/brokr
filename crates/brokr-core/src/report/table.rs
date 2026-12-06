@@ -47,3 +47,4 @@ pub fn render(r: &Report, color: bool) -> String {
             f.title,
             loc
         );
+        for e in &f.evidence {
