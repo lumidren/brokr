@@ -90,3 +90,4 @@ async fn mtls_not_enforced() {
     c.expect_mtls = false;
     let r = scan(c, &["BRK-TLS-004"]).await;
     assert!(skipped(&r, "BRK-TLS-004"));
+}
