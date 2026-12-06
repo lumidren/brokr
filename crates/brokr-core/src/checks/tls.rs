@@ -120,3 +120,4 @@ impl Check for LegacyTls {
         f.evidence = evidence;
         Ok(vec![f])
     }
+}
