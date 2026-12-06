@@ -522,3 +522,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             0x9B
                         } else {
                             0x87
+                        }
