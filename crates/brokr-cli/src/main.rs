@@ -332,3 +332,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     }
     c.max_packet_threshold = a.max_packet;
     c.probe_prefix = a.probe_prefix.clone();
+    c.plain_mqtt_ports = a.plain_ports.clone();
