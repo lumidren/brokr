@@ -42,3 +42,4 @@ struct Db {
 }
 
 fn db() -> &'static Db {
+    static D: OnceLock<Db> = OnceLock::new();
