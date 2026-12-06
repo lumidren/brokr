@@ -129,3 +129,4 @@ impl PublishOutcome {
     }
 }
 
+pub struct Client {
