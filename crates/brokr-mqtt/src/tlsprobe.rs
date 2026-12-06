@@ -254,3 +254,4 @@ pub async fn probe(
     random.iter_mut().enumerate().for_each(|(i, b)| *b = (i as u8).wrapping_mul(37) ^ 0x5A);
     let hello = client_hello(version, suites, sni, random);
     tcp.write_all(&hello).await.map_err(Error::Io)?;
+    let deadline = Instant::now() + wait;
