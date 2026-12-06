@@ -397,3 +397,4 @@ impl Ctx {
         }
         let (res, info) = transport::tls(tcp, &self.tls_settings(cert), self.cfg.timeout).await;
         match res {
+            Ok(s) => Ok((Box::new(s), Some(info))),
