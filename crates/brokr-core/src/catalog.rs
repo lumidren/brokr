@@ -108,3 +108,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "Weak TLS cipher suites accepted",
         severity: High,
         category: Transport,
+        active: false,
