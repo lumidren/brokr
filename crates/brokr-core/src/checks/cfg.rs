@@ -95,3 +95,4 @@ impl Check for QosPolicy {
             // MQTT 5: CONNACK Maximum QoS is what the broker accepts in client PUBLISH packets,
             // and deliveries never exceed the publish QoS. A SUBACK granting more is harmless then.
             let advertised = obs.connack.properties.num(prop::MAXIMUM_QOS);
+            let max = advertised.unwrap_or(2);
