@@ -38,3 +38,4 @@ pub struct CheckInfo {
     /// The fix, broker-neutral.
     pub fix: &'static str,
     pub mosquitto: &'static str,
+    pub emqx: &'static str,
