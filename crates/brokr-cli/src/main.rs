@@ -113,3 +113,4 @@ struct ScanArgs {
     /// Identity 1's password (visible in shell history and process lists; prefer --password-env).
     #[arg(long)]
     password: Option<String>,
+    /// Client id of identity 1. Default: brokr-<random>.
