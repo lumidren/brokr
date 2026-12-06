@@ -186,3 +186,4 @@ impl Client {
                 }
                 Ok(Some(Packet::Disconnect(d))) => {
                     return (
+                        None,
