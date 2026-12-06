@@ -69,3 +69,4 @@ const LISTENER_ONLY: &[&str] = &[
     "tls_version",
 ];
 
+/// Lines of listener-only options that precede the first `listener` line.
