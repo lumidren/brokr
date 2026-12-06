@@ -269,3 +269,4 @@ impl<'a> P<'a> {
                 let mut scalars = Vec::new();
                 let mut index = 0;
                 loop {
+                    self.skip_ws(true);
