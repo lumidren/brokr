@@ -35,3 +35,4 @@ inputs:
     default: brokr
 
 outputs:
+  exit-code:
