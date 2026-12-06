@@ -268,3 +268,4 @@ impl ConnectSummary {
 
     pub fn got_connack(&self) -> bool {
         matches!(self, ConnectSummary::Accepted(_) | ConnectSummary::Refused(_))
+    }
