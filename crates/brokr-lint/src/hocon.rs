@@ -160,3 +160,4 @@ impl<'a> P<'a> {
         let mut cur = String::new();
         loop {
             match self.peek()? {
+                b'"' => cur.push_str(&self.quoted()),
