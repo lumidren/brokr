@@ -173,3 +173,4 @@ mod tests {
 
     #[test]
     fn structure() {
+        let v: Value = serde_json::from_str(&render(&report(), None)).unwrap();
