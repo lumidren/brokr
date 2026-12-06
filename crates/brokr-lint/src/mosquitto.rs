@@ -332,3 +332,4 @@ mod tests {
         assert_eq!(plain.len(), 1, "{f:#?}");
         assert!(plain[0].evidence[0].starts_with("`max_qos` above the first `listener` line"));
         assert_eq!(plain[0].location.as_ref().unwrap().line, 2);
+        // Without any explicit listener Mosquitto 2 is local-only: nothing to report.
