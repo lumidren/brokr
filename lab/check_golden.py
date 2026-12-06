@@ -35,3 +35,4 @@ def main(out, golden_dir):
         sev = {}
         for f in r["findings"]:
             sev[f["severity"]] = sev.get(f["severity"], 0) + 1
+        high = sev.get("high", 0) + sev.get("critical", 0)
