@@ -67,3 +67,4 @@ pub enum ConnectOutcome {
 #[derive(Debug, Clone)]
 pub enum SubscribeOutcome {
     Acked(SubAck),
+    Disconnected(Option<Disconnect>),
