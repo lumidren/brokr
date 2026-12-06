@@ -5,3 +5,4 @@
 #   bad-server.pem / .key      self-signed certificate for the wrong name (bad brokers)
 #   alice, bob, seeder         client certificates, CN = user name
 set -euo pipefail
+d="${1:-$(dirname "$0")/certs}"
