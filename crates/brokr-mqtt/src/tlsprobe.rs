@@ -102,3 +102,4 @@ pub fn suite_info(id: u16) -> Option<(&'static str, SuiteClass)> {
 pub fn suites_of(classes: &[SuiteClass]) -> Vec<u16> {
     SUITES.iter().filter(|(_, _, c)| classes.contains(c)).map(|(i, _, _)| *i).collect()
 }
+
