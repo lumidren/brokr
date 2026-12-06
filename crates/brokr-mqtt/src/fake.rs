@@ -507,3 +507,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let (cid, _) = client.clone().unwrap();
                     if let Some(sess) = st.sessions.lock().unwrap().get_mut(&cid) {
                         sess.subs.retain(|s| !u.filters.contains(s));
+                    }
