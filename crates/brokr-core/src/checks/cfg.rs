@@ -30,3 +30,4 @@ impl Check for MaxPacketSize {
             return Err(Skip(format!("{who} could not connect: {}", s.outcome.describe(p))));
         };
         let advertised = c.connack.as_ref().and_then(|a| a.properties.num(prop::MAXIMUM_PACKET_SIZE));
+        let payload = vec![b'x'; threshold + 1024];
