@@ -145,3 +145,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
                     "informationUri": "https://github.com/lumidren/brokr",
                     "rules": rules,
                 }
+            },
