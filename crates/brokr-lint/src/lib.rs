@@ -111,3 +111,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
     None
 }
 
+/// Find a file a config refers to: as written, then next to the config by base name (container
