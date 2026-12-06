@@ -221,3 +221,4 @@ impl<'a> P<'a> {
                     self.bump();
                     return;
                 }
+                _ => {}
