@@ -276,3 +276,4 @@ pub fn topic_matches(filter: &str, topic: &str) -> bool {
     if topic.starts_with('$') && (filter.starts_with('#') || filter.starts_with('+')) {
         return false;
     }
+    let f: Vec<&str> = filter.split('/').collect();
