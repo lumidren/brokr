@@ -393,3 +393,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         if let Err(e) = std::fs::write(path, report::render(r, f, false, anchor)) {
             return fail(format!("cannot write {path}: {e}"));
         }
+    }
