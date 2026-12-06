@@ -476,3 +476,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         codes.push(q);
                         granted.push(effective);
                     }
+                    send(&tx, Packet::SubAck(SubAck { packet_id: s.packet_id, properties: Properties::new(), codes }));
