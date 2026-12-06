@@ -159,3 +159,4 @@ impl ResolvesClientCert for RecordingClientCert {
         self.key.clone()
     }
 
+    fn has_certs(&self) -> bool {
