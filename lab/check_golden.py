@@ -75,3 +75,4 @@ def main(out, golden_dir):
     print(text)
     for msg in failures:
         print(f"::error title=lab golden::{msg}")
+    sys.exit(1 if failures else 0)
