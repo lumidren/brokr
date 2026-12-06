@@ -299,3 +299,4 @@ fn encode_props(out: &mut Vec<u8>, props: &Properties) {
     out.extend_from_slice(&body);
 }
 
+fn frame(first: u8, body: Vec<u8>) -> Vec<u8> {
