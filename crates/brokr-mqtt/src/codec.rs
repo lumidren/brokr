@@ -851,3 +851,4 @@ mod tests {
                     packet_id: Some(7),
                     properties: Properties::new(),
                     payload: b"hello".to_vec(),
+                }),
