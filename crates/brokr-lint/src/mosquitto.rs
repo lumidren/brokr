@@ -9,6 +9,8 @@ pub struct Listener {
     pub line: usize,
     /// Option name -> (value, line), for options that follow this `listener` line.
     pub opts: Vec<(String, String, usize)>,
+    /// Created by listener options above the first `listener` line.
+    pub implicit: bool,
 }
 
 impl Listener {
@@ -45,13 +47,50 @@ const GLOBAL: &[&str] = &[
     "auth_plugin",
     "per_listener_settings",
     "max_packet_size",
-    "max_qos",
     "sys_interval",
     "persistence",
 ];
 
+/// Options that configure a listener. Placed above the first `listener` line they configure the
+/// default listener, which Mosquitto then opens on port 1883 on every interface.
+const LISTENER_ONLY: &[&str] = &[
+    "bind_address",
+    "bind_interface",
+    "max_connections",
+    "max_qos",
+    "max_topic_alias",
+    "mount_point",
+    "protocol",
+    "socket_domain",
+    "use_username_as_clientid",
+    "require_certificate",
+    "use_identity_as_username",
+    "use_subject_as_username",
+    "tls_version",
+];
+
+/// Lines of listener-only options that precede the first `listener` line.
+fn stray_listener_options(text: &str) -> Vec<(String, usize)> {
+    let mut out = Vec::new();
+    for (i, raw) in text.lines().enumerate() {
+        let key = raw.split_whitespace().next().unwrap_or("");
+        if key == "listener" || key == "port" {
+            return out;
+        }
+        if LISTENER_ONLY.contains(&key) {
+            out.push((key.to_string(), i + 1));
+        }
+    }
+    // No explicit listener at all: Mosquitto 2 runs in local-only mode, nothing to report.
+    Vec::new()
+}
+
 pub fn parse(text: &str) -> Conf {
     let mut c = Conf::default();
+    let stray = stray_listener_options(text);
+    if let Some((_, line)) = stray.first() {
+        c.listeners.push(Listener { port: "1883".into(), bind: None, line: *line, opts: Vec::new(), implicit: true });
+    }
     for (i, raw) in text.lines().enumerate() {
         let line = raw.trim();
         if line.is_empty() || line.starts_with('#') {
@@ -68,12 +107,19 @@ pub fn parse(text: &str) -> Conf {
                 bind: parts.next().map(str::to_string),
                 line: i + 1,
                 opts: Vec::new(),
+                implicit: false,
             });
             continue;
         }
         if key == "port" {
             // Deprecated default listener.
-            c.listeners.push(Listener { port: val.clone(), bind: None, line: i + 1, opts: Vec::new() });
+            c.listeners.push(Listener {
+                port: val.clone(),
+                bind: None,
+                line: i + 1,
+                opts: Vec::new(),
+                implicit: false,
+            });
             continue;
         }
         match c.listeners.last_mut() {
@@ -109,15 +155,20 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
         let bind = l.bind.clone().or_else(|| l.get("bind_address").map(|x| x.0.to_string()));
         let where_ = bind.clone().unwrap_or_else(|| "all interfaces".into());
         if !tls && !bind.as_deref().is_some_and(loopback) {
-            out.push(
-                Finding::new("BRK-LINT-004")
-                    .evidence(format!(
-                        "listener {} ({}) on {where_} has no certfile",
-                        l.port,
-                        if ws { "MQTT over WebSocket" } else { "MQTT" }
-                    ))
-                    .at(file, l.line),
-            );
+            let ev = if l.implicit {
+                let first = l.opts.first().map(|o| o.0.as_str()).unwrap_or("a listener option");
+                format!(
+                    "`{first}` above the first `listener` line configures Mosquitto's default listener: \
+                     plaintext MQTT on port 1883, all interfaces (move it below a `listener` line)"
+                )
+            } else {
+                format!(
+                    "listener {} ({}) on {where_} has no certfile",
+                    l.port,
+                    if ws { "MQTT over WebSocket" } else { "MQTT" }
+                )
+            };
+            out.push(Finding::new("BRK-LINT-004").evidence(ev).at(file, l.line));
         }
         if l.get("certfile").is_some() {
             let req = l.get("require_certificate");
@@ -269,6 +320,20 @@ mod tests {
     fn hardened_lab_config() {
         let f = lint(include_str!("../../../lab/mosquitto/hardened/mosquitto.conf"), "mosquitto.conf", None);
         assert!(f.is_empty(), "{f:#?}");
+    }
+
+    #[test]
+    fn listener_option_above_first_listener_opens_default_listener() {
+        // The lab's first hardened config: Mosquitto 2.0.23 exited with "Address in use".
+        let conf = "allow_anonymous false\nmax_qos 1\nlistener 1883 127.0.0.1\nlistener 8883\ncertfile s.pem\n\
+                    require_certificate true\nmax_packet_size 1048576\n";
+        let f = lint(conf, "m.conf", None);
+        let plain: Vec<_> = f.iter().filter(|x| x.id == "BRK-LINT-004").collect();
+        assert_eq!(plain.len(), 1, "{f:#?}");
+        assert!(plain[0].evidence[0].starts_with("`max_qos` above the first `listener` line"));
+        assert_eq!(plain[0].location.as_ref().unwrap().line, 2);
+        // Without any explicit listener Mosquitto 2 is local-only: nothing to report.
+        assert!(lint("max_qos 1\nmax_packet_size 1024\n", "m.conf", None).iter().all(|x| x.id != "BRK-LINT-004"));
     }
 
     #[test]
