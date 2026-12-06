@@ -208,3 +208,4 @@ pub enum Packet {
     PubRec(Ack),
     PubRel(Ack),
     PubComp(Ack),
+    Subscribe(Subscribe),
