@@ -262,3 +262,4 @@ impl<'a> P<'a> {
             Some(b'{') => {
                 self.bump();
                 doc.objects.entry(path.to_string()).or_insert(line);
+                self.object(path, doc, depth + 1);
