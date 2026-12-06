@@ -24,3 +24,4 @@ pub fn parse_leaf(der: &[u8]) -> Option<LeafInfo> {
     let mut ip_addrs = Vec::new();
     if let Ok(Some(san)) = cert.subject_alternative_name() {
         for n in &san.value.general_names {
+            match n {
