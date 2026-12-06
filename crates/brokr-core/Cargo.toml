@@ -3,3 +3,4 @@ name = "brokr-core"
 description = "Checks, finding model and reports of the brokr MQTT broker security auditor"
 version.workspace = true
 edition.workspace = true
+license.workspace = true
