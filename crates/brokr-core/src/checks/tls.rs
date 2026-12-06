@@ -256,3 +256,4 @@ impl Check for ServerCert {
         // Anything WebPKI rejected is untrusted; validity and name problems are reported above.
         let verified = h.problems.is_empty();
         let unknown_issuer = h.problems.iter().any(|p| matches!(p, CertProblem::UnknownIssuer));
+        if leaf.self_issued && h.chain.len() == 1 {
