@@ -188,3 +188,4 @@ impl Check for MtlsOff {
             // TLS 1.3 servers reject a missing certificate after the handshake, on first read.
             return Ok(vec![]);
         }
+        let requested = anon.handshake.as_ref().is_some_and(|h| h.client_cert_requested);
