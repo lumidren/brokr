@@ -140,3 +140,4 @@ mod tests {
         assert!(!name_matches(&i, "evil.com"));
     }
 
+    #[test]
