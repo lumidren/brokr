@@ -23,3 +23,4 @@ impl Protocol {
         }
     }
 
+    pub fn is_v5(self) -> bool {
