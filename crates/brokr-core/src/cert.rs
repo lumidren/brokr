@@ -114,3 +114,4 @@ pub fn chain_pem(chain: &[Vec<u8>]) -> String {
 mod tests {
     use super::*;
 
+    fn info(dns: &[&str], ips: &[&str]) -> LeafInfo {
