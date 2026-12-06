@@ -68,3 +68,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - the server certificate is a CA certificate (basicConstraints CA:TRUE) used as a leaf
           - leaf subject "CN=wrong.example", SHA-256 8d6cd5a6a02615c37766e8bd2362b2dc031186e4833aa644609e966b70531daa
           fix: Serve a certificate from a CA your clients pin, with the broker's DNS name in subjectAltName, and automate renewal well before expiry.
+
