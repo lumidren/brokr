@@ -120,3 +120,4 @@ pub struct ScanConfig {
     /// SNI / name to verify; defaults to the target host.
     pub server_name: Option<String>,
     pub ca: Vec<CertificateDer<'static>>,
+    pub client_chain: Vec<CertificateDer<'static>>,
