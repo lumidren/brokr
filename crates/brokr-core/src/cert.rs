@@ -78,3 +78,4 @@ pub fn format_unix(ts: i64) -> String {
         .ok()
         .and_then(|t| t.format(&time::format_description::well_known::Rfc3339).ok())
         .unwrap_or_else(|| ts.to_string())
+}
