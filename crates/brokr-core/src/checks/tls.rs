@@ -196,3 +196,4 @@ impl Check for MtlsOff {
             } else {
                 "server never sent a CertificateRequest"
             })
+            .evidence(format!("MQTT CONNECT without certificate: {}", conn.describe(ctx.cfg.protocol)));
