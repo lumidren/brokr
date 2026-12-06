@@ -139,3 +139,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 | `BRK-TLS-006` | info | passive | ALPN `mqtt` offered, not selected |
 | `BRK-AUTH-001` | high | passive | CONNECT with no user, password or certificate accepted |
 | `BRK-AUTH-002` | medium | passive | Arbitrary client id accepted and kept (silent rewrites to your own id count as bound) |
+| `BRK-AUTH-003` | high | active | Identity 1 takes over identity 2's live session |
