@@ -36,3 +36,4 @@ jobs:
           components: clippy
       - uses: Swatinem/rust-cache@v2
       - name: clippy -D warnings
+        shell: bash
