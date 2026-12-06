@@ -848,3 +848,4 @@ mod tests {
                     qos: 1,
                     retain: true,
                     topic: "a/b".into(),
+                    packet_id: Some(7),
