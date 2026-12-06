@@ -721,3 +721,4 @@ pub fn decode(buf: &[u8], proto: Protocol, max_len: usize) -> Result<Option<(Pac
 }
 
 /// MQTT 3.1.1 CONNACK return codes and MQTT 5 reason codes, for evidence text.
+pub fn reason_text(code: u8, proto: Protocol) -> &'static str {
