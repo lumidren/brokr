@@ -351,3 +351,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.skip = a.skip.clone();
     Ok(c)
 }
+
