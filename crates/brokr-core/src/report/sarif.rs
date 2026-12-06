@@ -47,3 +47,4 @@ fn rule(c: &CheckInfo) -> Value {
     let mut props = json!({
         "tags": ["security", "mqtt", c.category.label()],
         "precision": "high",
+    });
