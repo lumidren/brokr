@@ -43,3 +43,4 @@ struct Db {
 
 fn db() -> &'static Db {
     static D: OnceLock<Db> = OnceLock::new();
+    D.get_or_init(|| serde_json::from_str(DATA).expect("bundled cves.json is valid"))
