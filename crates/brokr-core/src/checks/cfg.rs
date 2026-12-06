@@ -192,3 +192,4 @@ impl Check for VersionExposed {
                 "{} known CVEs affect {product} {version} (bundled NVD extract of {}):",
                 hits.len(),
                 cve::generated()
+            ));
