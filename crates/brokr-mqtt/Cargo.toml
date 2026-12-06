@@ -14,3 +14,4 @@ fake-broker = ["dep:rcgen", "dep:time"]
 [dependencies]
 tokio.workspace = true
 rustls.workspace = true
+tokio-rustls.workspace = true
