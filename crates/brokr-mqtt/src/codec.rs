@@ -499,3 +499,4 @@ impl<'a> Reader<'a> {
         let n = self.u16()? as usize;
         Ok(self.take(n)?.to_vec())
     }
+
