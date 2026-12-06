@@ -106,3 +106,4 @@ pub fn lint(vars: &[EnvVar], file: &str) -> Vec<Finding> {
                 Value::List(
                     val[1..val.len() - 1]
                         .split(',')
+                        .map(|s| s.trim().trim_matches('"').to_string())
