@@ -94,3 +94,4 @@ def build():
             })
         entries.sort(key=lambda e: e["cve"])
         products[key] = entries
+    return {
