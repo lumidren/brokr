@@ -50,3 +50,4 @@ def cvss(cve):
                 return float(d["baseScore"]), sev.lower()
     return None, ""
 
+
