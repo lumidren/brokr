@@ -286,3 +286,4 @@ impl<'a> P<'a> {
                         }
                         _ => {
                             let v = self.scalar();
+                            if v.is_empty() {
