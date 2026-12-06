@@ -665,3 +665,4 @@ impl TestPki {
 
     fn self_signed_with(names: &[&str], ca: bool) -> Leaf {
         let mut params =
+            rcgen::CertificateParams::new(names.iter().map(|s| s.to_string()).collect::<Vec<_>>()).expect("params");
