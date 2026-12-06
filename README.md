@@ -29,3 +29,4 @@ EMQX 5 and HiveMQ CE**, in your terminal, as JSON or Markdown, or as SARIF strai
 scanning.
 
 One binary. Around ten seconds. No Docker, no Python, no agent.
+
