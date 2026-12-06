@@ -219,3 +219,4 @@ pub fn parse_server_flight(buf: &[u8], offered: u16) -> Option<HelloResult> {
     }
     // The ServerHello is the first handshake message; only its first bytes are needed.
     let hs = &buf[5..];
+    // handshake header (4) + version (2) + random (32) + session id length (1)
