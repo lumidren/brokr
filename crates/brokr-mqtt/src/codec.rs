@@ -844,3 +844,4 @@ mod tests {
         for proto in [Protocol::V311, Protocol::V5] {
             roundtrip(
                 Packet::Publish(Publish {
+                    dup: false,
