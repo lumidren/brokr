@@ -9,3 +9,4 @@
 use std::sync::OnceLock;
 
 use brokr_core::Finding;
+use regex::Regex;
