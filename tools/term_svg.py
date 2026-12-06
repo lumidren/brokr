@@ -57,3 +57,4 @@ def spans(line):
 
 
 def main(src, dst):
+    lines = open(src, encoding="utf-8").read().rstrip("\n").split("\n")
