@@ -17,3 +17,4 @@ impl Value {
     pub fn as_str(&self) -> Option<&str> {
         match self {
             Value::Scalar(s) => Some(s),
+            Value::List(_) => None,
