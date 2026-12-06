@@ -77,3 +77,4 @@ def main():
     flags = 0x02
     payload = s(a.client_id.encode())
     if a.user:
+        flags |= 0x80
