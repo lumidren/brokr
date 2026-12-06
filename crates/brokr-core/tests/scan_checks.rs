@@ -200,3 +200,4 @@ async fn silently_rewritten_client_ids_count_as_bound() {
     let b = FakeBroker::start(cfg).await;
     let mut c = config(b.port(), false);
     c.authorized = true;
+    c.insecure = true;
