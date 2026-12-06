@@ -178,3 +178,4 @@ impl Check for VersionExposed {
         else {
             return Ok(vec![]);
         };
+        let mut f = Finding::new(self.id()).evidence(format!("{topic} reveals {product} {version}"));
