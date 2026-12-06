@@ -192,3 +192,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
         if let Some((v, line)) = l.get("ciphers") {
             if v.contains("@SECLEVEL=0") {
                 out.push(
+                    Finding::new("BRK-LINT-005")
