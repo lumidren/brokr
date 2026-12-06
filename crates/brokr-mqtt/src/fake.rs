@@ -200,3 +200,4 @@ fn server_config(t: &FakeTls) -> ServerConfig {
                 roots.add(c.clone()).expect("client ca");
             }
             let v = WebPkiClientVerifier::builder_with_provider(Arc::new(roots), provider).build().expect("verifier");
+            builder.with_client_cert_verifier(v)
