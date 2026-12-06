@@ -27,3 +27,4 @@ COLORS = {
     "LOW": "#4fd1e0",
     "INFO": "#8b949e",
 }
+
