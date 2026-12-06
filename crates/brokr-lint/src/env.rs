@@ -68,3 +68,4 @@ pub fn collect(text: &str) -> Vec<EnvVar> {
 pub fn valid_name(name: &str) -> bool {
     !name.is_empty()
         && !name.starts_with(|c: char| c.is_ascii_digit())
+        && name.chars().all(|c| c.is_ascii_alphanumeric() || c == '_')
