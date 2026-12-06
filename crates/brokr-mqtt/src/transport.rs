@@ -90,3 +90,4 @@ impl HandshakeInfo {
 #[derive(Debug, Default)]
 struct Record {
     chain: Vec<Vec<u8>>,
+    problems: Vec<CertProblem>,
