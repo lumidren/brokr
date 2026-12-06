@@ -607,3 +607,4 @@ impl Ctx {
         "#".into()
     }
 
+    /// Victim for the namespace test: `--victim`, else identity 2's user name or client id.
