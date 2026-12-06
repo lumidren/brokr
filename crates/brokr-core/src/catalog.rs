@@ -287,3 +287,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-CFG-003",
+        title: "Secrets in retained messages",
