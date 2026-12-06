@@ -115,3 +115,4 @@ async fn expiring_soon_is_medium_and_chain_recorded() {
     let path = std::env::temp_dir().join(format!("brokr-chain-{}.pem", b.port()));
     c.record_chain = Some(path.clone());
     let r = scan(c, &["BRK-TLS-005"]).await;
+    let f = finding(&r, "BRK-TLS-005");
