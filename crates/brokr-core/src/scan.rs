@@ -395,3 +395,4 @@ impl Ctx {
         if !self.cfg.target.tls {
             return Ok((Box::new(tcp), None));
         }
+        let (res, info) = transport::tls(tcp, &self.tls_settings(cert), self.cfg.timeout).await;
