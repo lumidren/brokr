@@ -876,3 +876,4 @@ mod tests {
         roundtrip(Packet::Disconnect(Disconnect { reason: 0x8E, properties: Properties::new() }), Protocol::V5);
     }
 
+    #[test]
