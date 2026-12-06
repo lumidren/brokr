@@ -3,3 +3,4 @@
 //! Supported: `key = v`, `key: v`, `key { ... }`, dotted keys, quoted keys and strings, triple-quoted
 //! strings, arrays of scalars or objects (objects flatten with a 1-based index, the same numbering
 //! EMQX uses in environment overrides), `#` and `//` comments, and `${...}` substitutions kept as
+//! text. Includes are ignored. Later definitions win, as in HOCON.
