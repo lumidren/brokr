@@ -96,3 +96,4 @@ struct Record {
 }
 
 #[derive(Debug)]
+struct RecordingVerifier {
