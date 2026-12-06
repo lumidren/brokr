@@ -69,3 +69,4 @@ impl Finding {
             id: info.id.to_string(),
             title: info.title.to_string(),
             severity: info.severity,
+            evidence: Vec::new(),
