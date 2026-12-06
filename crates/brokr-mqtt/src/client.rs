@@ -49,3 +49,4 @@ impl ConnectOptions {
         self.username = username;
         self.password = password;
         self
+    }
