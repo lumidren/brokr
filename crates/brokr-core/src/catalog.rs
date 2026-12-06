@@ -434,3 +434,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "EMQX default secret in config",
         severity: High,
         category: Lint,
+        active: false,
