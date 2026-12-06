@@ -169,3 +169,4 @@ impl Client {
             clean_start: opts.clean_start,
             keep_alive: opts.keep_alive,
             username: opts.username.clone(),
+            password: opts.password.clone(),
