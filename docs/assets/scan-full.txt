@@ -74,3 +74,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - received 51 distinct $SYS topics, e.g. $SYS/broker/bytes/received, $SYS/broker/bytes/sent, $SYS/broker/clients/active, $SYS/broker/clients/connected, $SYS/broker/clients/disconnected
           fix: Deny `$SYS/#` to device and user identities; allow it only to monitoring accounts.
 
+ MEDIUM   BRK-ACL-004  Shared subscriptions allowed for a non-service identity
