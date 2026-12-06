@@ -462,3 +462,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         let shared_ok = !shared
                             || match &st.cfg.shared_sub_users {
                                 None => true,
+                                Some(list) => user.as_ref().is_some_and(|u| list.contains(u)),
