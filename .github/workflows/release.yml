@@ -37,3 +37,4 @@ jobs:
           targets: ${{ matrix.target }}
       - name: build
         shell: bash
+        run: cargo build --locked --release -p brokr-cli --target ${{ matrix.target }}
