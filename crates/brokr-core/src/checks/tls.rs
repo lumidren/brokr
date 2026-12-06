@@ -56,3 +56,4 @@ impl Check for PlaintextListener {
             let Ok(tcp) = ctx.tcp(port, "plaintext MQTT probe").await else { continue };
             let opts = ConnectOptions::new(ctx.cfg.protocol, format!("brokr-plain-{}", ctx.nonce));
             let (client, outcome) = Client::connect(Box::new(tcp), &opts, ctx.cfg.timeout).await;
+            if let Some(c) = client {
