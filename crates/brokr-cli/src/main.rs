@@ -478,3 +478,4 @@ fn docs(a: DocsArgs) -> ExitCode {
         println!("wrote {}", path.display());
     }
     if !stale.is_empty() {
+        eprintln!("brokr: out of date (run `brokr docs`): {}", stale.join(", "));
