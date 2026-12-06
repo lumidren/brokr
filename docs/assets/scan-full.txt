@@ -83,3 +83,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - identity 1 (user "alice") connected with the unrelated client id "brokr-foreign-abff57c108"
           - CONNACK 0x00 (accepted)
           - its session on "alice" stayed open, so the broker kept the requested id
+          fix: Bind client ids to identities: derive them from the certificate CN or enforce clientid == username in the authenticator.
