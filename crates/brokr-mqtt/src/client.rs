@@ -138,3 +138,4 @@ pub struct Client {
     pub inbox: Vec<Publish>,
     /// Set once the broker sent DISCONNECT or closed the socket.
     pub closed: Option<Option<Disconnect>>,
+    pub connack: Option<ConnAck>,
