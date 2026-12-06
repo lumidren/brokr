@@ -110,3 +110,4 @@ pub fn scan(payload: &[u8]) -> Vec<SecretHit> {
             hits.push(SecretHit { kind: "high-entropy string", severity: Severity::Medium, redacted: redact(t) });
         }
     }
+    hits
