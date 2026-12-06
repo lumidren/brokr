@@ -379,3 +379,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-LINT-006",
+        title: "EMQX env override name is not a valid environment variable",
