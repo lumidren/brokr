@@ -847,3 +847,4 @@ mod tests {
                     dup: false,
                     qos: 1,
                     retain: true,
+                    topic: "a/b".into(),
