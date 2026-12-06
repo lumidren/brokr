@@ -10,3 +10,4 @@ yanked = "deny"
 [licenses]
 version = 2
 confidence-threshold = 0.9
+allow = [
