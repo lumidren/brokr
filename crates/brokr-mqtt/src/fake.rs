@@ -548,3 +548,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                                 dup: false,
                                 qos: 0,
                                 retain: false,
+                                topic: p.topic.clone(),
