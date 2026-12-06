@@ -166,3 +166,4 @@ struct ScanArgs {
     /// Plaintext WebSocket ports to probe next to a TLS target, comma separated.
     #[arg(long, value_delimiter = ',', default_value = "8083")]
     ws_ports: Vec<u16>,
+    /// WebSocket path for the plaintext WebSocket probe.
