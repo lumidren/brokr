@@ -267,3 +267,4 @@ mod tests {
     }
 
     #[test]
+    fn default_like_config_flags_everything() {
