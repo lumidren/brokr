@@ -128,3 +128,4 @@ mod tests {
 services:
   emqx:
     environment:
+      EMQX_NODE__COOKIE: emqxsecretcookie
