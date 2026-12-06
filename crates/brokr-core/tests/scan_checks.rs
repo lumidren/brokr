@@ -121,3 +121,4 @@ async fn passive_mode_never_writes() {
     assert!(finding(&r, "BRK-ACL-001").evidence[0].starts_with("anonymous client"));
 }
 
+#[tokio::test]
