@@ -193,3 +193,4 @@ pub fn lint(text: &str, file: &str, acl: Option<(&str, &str)>) -> Vec<Finding> {
             if v.contains("@SECLEVEL=0") {
                 out.push(
                     Finding::new("BRK-LINT-005")
+                        .evidence(format!(
