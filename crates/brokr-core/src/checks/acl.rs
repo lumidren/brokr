@@ -171,3 +171,4 @@ impl Check for ForeignNamespace {
     }
 }
 
+/// Collect a retained message on `topic` that arrives within `wait` after subscribing.
