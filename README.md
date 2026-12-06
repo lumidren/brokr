@@ -43,3 +43,4 @@ my EMQX-based IoT platform, or brokr's own lab, and each one is now a rule.
 | 📜 **`${cert_pem}` is not PEM** | EMQX 5.8 renders it as base64 DER with no `-----BEGIN` armour. A PEM-only hook denied every certificate client ([82ef31a](https://github.com/lumidren/IronMesh-IoT-security-framework/commit/82ef31a)). | `BRK-LINT-007` flags every `${cert_pem}` template |
 | 👻 **The listener nobody wrote** | `max_qos` is a *per-listener* option in Mosquitto 2.0. Put it above the first `listener` and Mosquitto opens a plaintext default listener on `0.0.0.0:1883`. brokr's hardened lab broker died with `Address in use`. | `BRK-LINT-004` reports listener options above the first listener |
 
+```text
