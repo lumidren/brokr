@@ -237,3 +237,4 @@ pub fn acl_conf(text: &str, file: &str) -> Vec<(Finding, usize)> {
             ));
             continue;
         }
+        let wildcard = compact.contains("[\"#\"]") || compact.contains(",\"#\"]") || compact.contains("[\"#\",");
