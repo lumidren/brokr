@@ -330,3 +330,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "TLS listener does not require client certificates",
         severity: Medium,
         category: Lint,
+        active: false,
