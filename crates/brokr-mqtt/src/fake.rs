@@ -62,3 +62,4 @@ pub struct FakeConfig {
     /// Replace the requested client id with the user name without telling the client (EMQX
     /// `peer_cert_as_clientid` behaves like this).
     pub client_id_from_username: bool,
+    /// A client may take over a session held by a different user.
