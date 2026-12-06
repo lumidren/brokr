@@ -246,3 +246,4 @@ async fn tls_inner(
 
     let key = match (&settings.client_key, settings.client_chain.is_empty()) {
         (Some(k), false) => {
+            let signer = provider
