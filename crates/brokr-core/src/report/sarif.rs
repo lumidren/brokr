@@ -42,3 +42,4 @@ fn pascal(title: &str) -> String {
         })
         .collect()
 }
+
