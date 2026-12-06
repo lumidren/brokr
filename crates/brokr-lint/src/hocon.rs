@@ -144,3 +144,4 @@ impl<'a> P<'a> {
                 b'"' => break,
                 b'\\' => match self.bump() {
                     Some(b'n') => out.push(b'\n'),
+                    Some(b't') => out.push(b'\t'),
