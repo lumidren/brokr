@@ -225,3 +225,4 @@ impl Check for RetainedWrite {
             if c.closed.is_some() {
                 c.disconnect().await;
                 c = writer(ctx).await?.0;
+            }
