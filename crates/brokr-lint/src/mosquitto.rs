@@ -305,3 +305,4 @@ mod tests {
     }
 
     #[test]
+    fn bad_lab_config() {
