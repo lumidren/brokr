@@ -30,3 +30,4 @@ fn loopback(bind: &str) -> bool {
     b.starts_with("127.") || b.starts_with("localhost") || b.starts_with("[::1]") || b.starts_with("::1")
 }
 
+/// Run the EMQX rules. `partial` is true for env overrides, where absent keys say nothing.
