@@ -210,3 +210,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
 
     // Inline file-authorization rules.
     for (k, (v, line)) in doc.matching("authorization.sources.*.rules") {
+        if let Some(text) = v.as_str() {
