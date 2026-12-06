@@ -161,3 +161,4 @@ impl Client {
             inbox: Vec::new(),
             closed: None,
             connack: None,
+            inbox_limit: 5000,
