@@ -29,3 +29,4 @@ services:
 
   emqx-hardened:
     image: emqx/emqx:5.8.9
+    environment:
