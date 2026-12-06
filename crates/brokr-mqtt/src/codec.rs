@@ -421,3 +421,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 encode_props(&mut b, &u.properties);
             }
             for f in &u.filters {
+                put_str(&mut b, f);
