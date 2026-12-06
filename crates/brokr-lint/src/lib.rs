@@ -212,3 +212,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
                 report.notes.push(format!("{}: linted as {}", display(p), k.label()));
                 applicable.extend(k.rules());
                 report.findings.extend(f);
+            }
