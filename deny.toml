@@ -20,3 +20,4 @@ allow = [
   "Unicode-3.0",
   "Unicode-DFS-2016",
   "CDLA-Permissive-2.0",
+  "Zlib",
