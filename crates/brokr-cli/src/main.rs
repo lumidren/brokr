@@ -128,3 +128,4 @@ struct ScanArgs {
     /// Client id of identity 2 (required for the takeover test).
     #[arg(long)]
     client_id2: Option<String>,
+    /// Client certificate chain (PEM) of identity 2.
