@@ -273,3 +273,4 @@ fn load_certs(path: &PathBuf) -> Result<Vec<CertificateDer<'static>>, String> {
         return Err(format!("{}: no PEM certificate found", path.display()));
     }
     Ok(certs)
+}
