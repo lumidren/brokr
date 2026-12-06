@@ -300,3 +300,4 @@ struct Budget {
 
 pub struct Ctx {
     pub cfg: ScanConfig,
+    pub nonce: String,
