@@ -105,3 +105,4 @@ pub fn lint(doc: &Doc, file: &str, partial: bool) -> Vec<Finding> {
             if !names.iter().any(|(n, _)| *n == parent) {
                 names.push((parent, *line));
             }
+        }
