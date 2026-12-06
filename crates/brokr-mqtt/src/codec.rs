@@ -475,3 +475,4 @@ impl<'a> Reader<'a> {
         self.pos += 1;
         Ok(b)
     }
+
