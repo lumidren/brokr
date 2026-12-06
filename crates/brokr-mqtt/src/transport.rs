@@ -135,3 +135,4 @@ impl ServerCertVerifier for RecordingVerifier {
         &self,
         message: &[u8],
         cert: &CertificateDer<'_>,
+        dss: &DigitallySignedStruct,
