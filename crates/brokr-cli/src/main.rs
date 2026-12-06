@@ -335,3 +335,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
     c.plain_mqtt_ports = a.plain_ports.clone();
     c.plain_ws_ports = a.ws_ports.clone();
     c.ws_path = a.ws_path.clone();
+    c.authorized = a.i_am_authorized;
