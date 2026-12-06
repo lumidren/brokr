@@ -110,3 +110,4 @@ scan() {
   local name="$1" target="$2"
   shift 2
   echo "::group::scan $name ($target)"
+  "$BROKR" scan "$target" "${COMMON[@]}" "$@" \
