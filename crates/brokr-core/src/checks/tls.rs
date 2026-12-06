@@ -135,3 +135,4 @@ impl Check for WeakCiphers {
         need_tls(ctx)?;
         let sni = sni(ctx);
         let broken = [
+            SuiteClass::Null,
