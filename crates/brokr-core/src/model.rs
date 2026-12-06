@@ -35,3 +35,4 @@ impl Severity {
     }
 }
 
+impl std::fmt::Display for Severity {
