@@ -184,3 +184,4 @@ impl Check for MtlsOff {
             // The handshake itself failed without a certificate: mTLS is enforced.
             return Ok(vec![]);
         };
+        if !conn.got_connack() {
