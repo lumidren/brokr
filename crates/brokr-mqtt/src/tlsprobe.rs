@@ -319,3 +319,4 @@ mod tests {
             parse_server_flight(&alert, TLS10),
             Some(HelloResult::Rejected("alert 70 (protocol_version)".into()))
         );
+    }
