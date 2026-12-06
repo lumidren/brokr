@@ -32,3 +32,4 @@ pub fn all() -> Vec<Box<dyn Check>> {
 }
 
 #[cfg(test)]
+mod tests {
