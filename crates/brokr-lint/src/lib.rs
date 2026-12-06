@@ -259,3 +259,4 @@ mod tests {
     #[test]
     fn emqx_conf_follows_its_acl_file() {
         let r = lint(&[lab("emqx/bad/emqx.conf")], None, false);
+        let acl: Vec<_> = r.findings.iter().filter(|f| f.id == "BRK-LINT-003").collect();
