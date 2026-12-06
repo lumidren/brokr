@@ -324,3 +324,4 @@ impl State {
             if let Some(u) = &r.user {
                 if Some(u.as_str()) != user {
                     continue;
+                }
