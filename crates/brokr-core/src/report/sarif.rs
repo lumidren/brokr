@@ -16,3 +16,4 @@ use crate::model::{Finding, Report, Severity};
 fn level(s: Severity) -> &'static str {
     match s {
         Severity::Critical | Severity::High => "error",
+        Severity::Medium => "warning",
