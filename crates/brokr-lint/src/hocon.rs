@@ -87,3 +87,4 @@ impl<'a> P<'a> {
         self.s.get(self.i).copied()
     }
 
+    fn bump(&mut self) -> Option<u8> {
