@@ -28,3 +28,4 @@ pub struct Range {
 #[derive(Debug, Clone, Deserialize)]
 pub struct Cve {
     pub cve: String,
+    pub cvss: Option<f64>,
