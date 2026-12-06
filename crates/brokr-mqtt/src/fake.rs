@@ -221,3 +221,4 @@ async fn serve_tls(st: Arc<State>, mut tcp: TcpStream, acc: TlsAcceptor) {
         let tls = st.cfg.tls.as_ref().expect("tls");
         let legacy = version < tlsprobe::TLS12 || suites.iter().all(|s| tlsprobe::suite_info(*s).is_some());
         if legacy {
+            let chosen = suites.iter().find(|s| tls.legacy_suites.contains(s));
