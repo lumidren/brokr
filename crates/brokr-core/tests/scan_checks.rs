@@ -92,3 +92,4 @@ async fn hardened_broker_is_clean() {
         "BRK-AUTH-003",
         "BRK-ACL-001",
         "BRK-ACL-002",
+        "BRK-ACL-003",
