@@ -165,3 +165,4 @@ mod tests {
     use super::*;
 
     fn report() -> Report {
+        let mut r = Report::new("scan", "mqtts://broker.example:8883");
