@@ -565,3 +565,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 Packet::PingReq => send(&tx, Packet::PingResp),
                 Packet::Disconnect(_) => break 'conn,
                 _ => {}
+            }
