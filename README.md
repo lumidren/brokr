@@ -26,3 +26,4 @@ don't speak HOCON. Pentest checklists say "check the ACLs" and leave you to work
 retained write on a read-only topic actually stick? Will a second identity kick the first one off
 its client id? Then it hands you the evidence, the severity and the exact fix for **Mosquitto,
 EMQX 5 and HiveMQ CE**, in your terminal, as JSON or Markdown, or as SARIF straight into GitHub code
+scanning.
