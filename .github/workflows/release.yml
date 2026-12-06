@@ -89,3 +89,4 @@ jobs:
       - name: release
         env:
           GH_TOKEN: ${{ github.token }}
+        run: |
