@@ -138,3 +138,4 @@ pub struct ScanConfig {
     pub read_only_topic: Option<String>,
     pub shared_topic: Option<String>,
     pub extra_topics: Vec<String>,
+    pub policy_max_qos: Option<u8>,
