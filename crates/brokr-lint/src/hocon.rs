@@ -213,3 +213,4 @@ impl<'a> P<'a> {
         if depth > 64 {
             return;
         }
+        loop {
