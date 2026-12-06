@@ -852,3 +852,4 @@ mod tests {
                     properties: Properties::new(),
                     payload: b"hello".to_vec(),
                 }),
+                proto,
