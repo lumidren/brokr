@@ -577,3 +577,4 @@ impl Ctx {
         let qos_probe = if self.cfg.policy_max_qos.is_some() {
             let topic = self.probe_topic("qos");
             let o = sub!(topic.as_str(), 2);
+            Some((topic, o))
