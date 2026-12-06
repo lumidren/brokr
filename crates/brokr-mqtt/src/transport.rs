@@ -167,3 +167,4 @@ impl ResolvesClientCert for RecordingClientCert {
 
 /// TLS settings for one connection.
 #[derive(Clone, Default)]
+pub struct TlsSettings {
