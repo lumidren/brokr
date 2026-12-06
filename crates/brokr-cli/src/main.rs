@@ -309,3 +309,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
         c.client2_chain = chain;
         c.client2_key = Some(key);
     }
+    c.expect_mtls = a.expect_mtls;
