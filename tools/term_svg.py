@@ -46,3 +46,4 @@ def spans(line):
             body = f'{html.escape(pad)}<tspan class="id">{html.escape(ident)}</tspan>{html.escape(tail)}'
         return f'{html.escape(lead)}<tspan fill="{COLORS[word]}" font-weight="700">{word}</tspan>{body}', len(line)
     if stripped.startswith("- "):
+        return f'<tspan class="dim">{html.escape(line)}</tspan>', len(line)
