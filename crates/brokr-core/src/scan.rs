@@ -616,3 +616,4 @@ impl Ctx {
     }
 }
 
+pub fn fill_template(tpl: &str, victim: &str) -> String {
