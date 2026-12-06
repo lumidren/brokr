@@ -29,3 +29,4 @@ COLORS = {
 }
 
 
+def spans(line):
