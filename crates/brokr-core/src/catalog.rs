@@ -77,3 +77,4 @@ use Category::*;
 use Severity::*;
 
 pub static CATALOG: &[CheckInfo] = &[
+    CheckInfo {
