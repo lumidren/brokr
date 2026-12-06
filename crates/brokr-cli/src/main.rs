@@ -181,3 +181,4 @@ struct ScanArgs {
     timeout: u64,
     /// Seconds to listen for messages on the read session.
     #[arg(long, default_value_t = 3)]
+    listen: u64,
