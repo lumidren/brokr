@@ -38,3 +38,4 @@ fn patterns() -> &'static [Pattern] {
                 Severity::High,
                 r#"(?i)["']?\b(?:pass(?:word|wd)?|pwd|secret|api[_-]?key|access[_-]?key|private[_-]?key|token|auth)\b["']?\s*[:=]\s*["']?([^"'\s,;}{]{6,})"#,
                 1,
+            ),
