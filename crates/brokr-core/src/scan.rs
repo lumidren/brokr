@@ -426,3 +426,4 @@ impl Ctx {
         Ok(Session { client, outcome: ConnectSummary::from(&outcome), handshake })
     }
 
+    /// Client id for identity 1.
