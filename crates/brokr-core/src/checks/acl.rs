@@ -218,3 +218,4 @@ impl Check for RetainedWrite {
                     verdict = Some(false);
                 }
             }
+        }
