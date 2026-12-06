@@ -302,3 +302,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
         c.ca = load_certs(p)?;
     }
     if let Some((chain, key)) = load_pair(&a.cert, &a.key, "--cert and --key")? {
+        c.client_chain = chain;
