@@ -103,3 +103,4 @@ fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value 
         "ruleIndex": index,
         "level": level(f.severity),
         "message": { "text": text },
+        "locations": [{
