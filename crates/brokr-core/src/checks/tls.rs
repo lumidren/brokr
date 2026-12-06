@@ -140,3 +140,4 @@ impl Check for WeakCiphers {
             SuiteClass::Anonymous,
             SuiteClass::Rc4,
             SuiteClass::Des,
+            SuiteClass::TripleDes,
