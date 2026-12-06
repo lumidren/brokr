@@ -50,3 +50,4 @@ pub fn generated() -> &'static str {
     &db().generated
 }
 
+/// Compare dotted versions numerically (`2.0.9 < 2.0.16`); a missing part counts as 0 and a
