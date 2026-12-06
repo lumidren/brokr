@@ -30,3 +30,4 @@ printf 'user_id,password,is_superuser\nalice,%s,false\nbob,%s,false\nseeder,%s,f
   "$LAB_PW_ALICE" "$LAB_PW_BOB" "$LAB_PW_SEEDER" > "$OUT/emqx-hardened/lab-users.csv"
 chmod 644 "$OUT/emqx-hardened/lab-users.csv"
 echo "::endgroup::"
+
