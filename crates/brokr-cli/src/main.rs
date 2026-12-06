@@ -412,3 +412,4 @@ fn emit(r: &Report, o: &OutputArgs) -> ExitCode {
         _ => ExitCode::SUCCESS,
     }
 }
+
