@@ -453,3 +453,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                 Packet::Subscribe(s) => {
                     let (cid, user) = client.clone().unwrap();
                     let mut codes = Vec::new();
+                    let mut granted = Vec::new();
