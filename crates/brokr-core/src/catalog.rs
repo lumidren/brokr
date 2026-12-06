@@ -262,3 +262,4 @@ pub static CATALOG: &[CheckInfo] = &[
     CheckInfo {
         id: "BRK-CFG-001",
         title: "Maximum packet size unlimited or above 1 MB",
+        severity: Medium,
