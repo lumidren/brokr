@@ -27,3 +27,4 @@ fn patterns() -> &'static [Pattern] {
     P.get_or_init(|| {
         let p = |kind, severity, re: &str, group| Pattern { kind, severity, re: Regex::new(re).expect("regex"), group };
         vec![
+            p("private key", Severity::High, r"-----BEGIN (?:RSA |EC |DSA |OPENSSH |ENCRYPTED )?PRIVATE KEY-----", 0),
