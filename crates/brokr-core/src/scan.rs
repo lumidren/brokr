@@ -141,3 +141,4 @@ pub struct ScanConfig {
     pub policy_max_qos: Option<u8>,
     pub max_packet_threshold: usize,
     pub probe_prefix: String,
+    pub authorized: bool,
