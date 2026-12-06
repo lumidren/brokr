@@ -51,3 +51,4 @@ impl Check for PlaintextListener {
         let mut evidence = Vec::new();
         for &port in &ctx.cfg.plain_mqtt_ports {
             if port == t.port {
+                continue;
