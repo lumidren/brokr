@@ -24,3 +24,4 @@ COLORS = {
     "CRITICAL": "#d77cf7",
     "HIGH": "#ff6b6b",
     "MEDIUM": "#f5c451",
+    "LOW": "#4fd1e0",
