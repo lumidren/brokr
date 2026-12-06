@@ -452,3 +452,4 @@ fn lint(a: LintArgs) -> ExitCode {
     emit(&report, &a.out)
 }
 
+fn docs(a: DocsArgs) -> ExitCode {
