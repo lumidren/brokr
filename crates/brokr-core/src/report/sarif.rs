@@ -129,3 +129,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
         .skipped
         .iter()
         .map(|s| json!({ "level": "note", "message": { "text": format!("{} skipped: {}", s.id, s.reason) } }))
+        .collect();
