@@ -38,3 +38,4 @@ services:
       - ./out/emqx-hardened/lab-users.csv:/opt/emqx/etc/lab-users.csv:ro
       - ./certs:/certs:ro
     ports: ["48883:8883"]
+
