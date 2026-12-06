@@ -74,3 +74,4 @@ impl Finding {
             references: info.references.iter().map(|s| s.to_string()).collect(),
             location: None,
         }
+    }
