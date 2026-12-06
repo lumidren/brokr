@@ -224,3 +224,4 @@ pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Res
     (res, info)
 }
 
+async fn tls_inner(
