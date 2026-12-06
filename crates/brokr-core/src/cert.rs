@@ -106,3 +106,4 @@ pub fn chain_pem(chain: &[Vec<u8>]) -> String {
             s.push('\n');
         }
         s.push_str("-----END CERTIFICATE-----\n");
+    }
