@@ -183,3 +183,4 @@ pub static CATALOG: &[CheckInfo] = &[
     },
     CheckInfo {
         id: "BRK-AUTH-003",
+        title: "Session takeover by another identity",
