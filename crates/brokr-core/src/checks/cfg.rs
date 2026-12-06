@@ -70,3 +70,4 @@ impl Check for MaxPacketSize {
     }
 }
 
+/// BRK-CFG-002: QoS above the operator's policy.
