@@ -343,3 +343,4 @@ pub static CATALOG: &[CheckInfo] = &[
         title: "ACL grants wildcard access or no ACL at all",
         severity: High,
         category: Lint,
+        active: false,
