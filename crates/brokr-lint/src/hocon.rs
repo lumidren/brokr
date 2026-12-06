@@ -315,3 +315,4 @@ pub fn parse(text: &str) -> Doc {
     doc
 }
 
+#[cfg(test)]
