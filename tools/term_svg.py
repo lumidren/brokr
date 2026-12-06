@@ -100,3 +100,4 @@ def main(src, dst):
         f.write(svg)
     print(f"{dst}: {width}x{height}, {len(out)} lines, {total:.1f}s loop")
 
+
