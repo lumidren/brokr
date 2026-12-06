@@ -831,3 +831,4 @@ mod tests {
             properties: Properties::new()
                 .with(prop::MAXIMUM_PACKET_SIZE, PropValue::U32(1024))
                 .with(prop::MAXIMUM_QOS, PropValue::Byte(1))
+                .with(prop::USER_PROPERTY, PropValue::Pair("a".into(), "b".into())),
