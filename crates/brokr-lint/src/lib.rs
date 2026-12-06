@@ -93,3 +93,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
         text.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#') && !l.starts_with('%')).collect();
     if !trimmed.is_empty() && trimmed.iter().all(|l| l.starts_with('{')) {
         return Some(Kind::EmqxAcl);
+    }
