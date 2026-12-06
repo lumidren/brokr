@@ -112,3 +112,4 @@ jobs:
       - name: check outputs
         shell: bash
         run: |
+          test "${{ steps.brokr.outputs.exit-code }}" = "0"
