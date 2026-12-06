@@ -829,3 +829,4 @@ mod tests {
             session_present: false,
             code: 0,
             properties: Properties::new()
+                .with(prop::MAXIMUM_PACKET_SIZE, PropValue::U32(1024))
