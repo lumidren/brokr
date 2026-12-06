@@ -108,3 +108,4 @@ impl ServerCertVerifier for RecordingVerifier {
         intermediates: &[CertificateDer<'_>],
         server_name: &ServerName<'_>,
         ocsp: &[u8],
+        now: UnixTime,
