@@ -99,3 +99,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - client offered ALPN "mqtt"; server selected none (TLSv1_3, TLS13_AES_256_GCM_SHA384)
           fix: If MQTT shares a port or load balancer with other protocols, negotiate ALPN `mqtt` on the TLS terminator; otherwise no change is needed.
 
+Summary: 1 critical, 11 high, 4 medium, 0 low, 2 info | 0 passed | 0 skipped
