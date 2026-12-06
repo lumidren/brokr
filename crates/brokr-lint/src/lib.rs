@@ -164,3 +164,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
                 if let Some(acl) = resolve(path, p.trim_matches('"')) {
                     if let Ok(t) = std::fs::read_to_string(&acl) {
                         let n = display(&acl);
+                        f.extend(emqx::acl_conf(&t, &n).into_iter().map(|(x, l)| x.at(&n, l)));
