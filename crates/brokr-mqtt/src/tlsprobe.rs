@@ -259,3 +259,4 @@ pub async fn probe(
     loop {
         if let Some(r) = parse_server_flight(&buf, version) {
             let _ = tcp.shutdown().await;
+            return Ok(r);
