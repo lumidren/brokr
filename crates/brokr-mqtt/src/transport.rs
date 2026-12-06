@@ -205,3 +205,4 @@ pub type TlsStream = tokio_rustls::client::TlsStream<TcpStream>;
 /// alert).
 pub async fn tls(tcp: TcpStream, settings: &TlsSettings, wait: Duration) -> (Result<TlsStream, Error>, HandshakeInfo) {
     let record = Arc::new(Mutex::new(Record::default()));
+    let res = tls_inner(tcp, settings, wait, record.clone()).await;
