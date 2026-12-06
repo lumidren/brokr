@@ -684,3 +684,4 @@ impl FakeTls {
         FakeTls {
             chain: leaf.chain,
             key: leaf.key,
+            client_ca: None,
