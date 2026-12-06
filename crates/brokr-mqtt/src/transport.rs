@@ -98,3 +98,4 @@ struct Record {
 #[derive(Debug)]
 struct RecordingVerifier {
     inner: Arc<WebPkiServerVerifier>,
+    record: Arc<Mutex<Record>>,
