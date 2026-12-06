@@ -79,3 +79,4 @@ fn stable(s: &str) -> String {
     s.chars().filter(|c| !c.is_ascii_digit()).collect()
 }
 
+fn result(f: &Finding, r: &Report, anchor: Option<&str>, index: usize) -> Value {
