@@ -341,3 +341,4 @@ fn send(tx: &mpsc::UnboundedSender<Out>, p: Packet) {
 }
 
 async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
+    let (mut rd, mut wr) = tokio::io::split(stream);
