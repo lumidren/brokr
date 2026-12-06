@@ -15,3 +15,4 @@ fn with_tls(leaf: brokr_mqtt::fake::Leaf) -> FakeConfig {
 async fn plaintext_target_is_tls_001_and_skips_the_rest() {
     let b = FakeBroker::start(FakeConfig::default()).await;
     let r = scan(config(b.port(), false), &["BRK-TLS-*"]).await;
+    assert_eq!(ids(&r), vec!["BRK-TLS-001"]);
