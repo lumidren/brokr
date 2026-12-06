@@ -272,3 +272,4 @@ mod tests {
         let f = lint(&d, "emqx.conf", false);
         assert_eq!(
             ids(&f),
+            vec![
