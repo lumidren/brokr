@@ -590,3 +590,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
             }
         }
         Some(u) => {
+            let pw = c.password.as_deref().unwrap_or(b"");
