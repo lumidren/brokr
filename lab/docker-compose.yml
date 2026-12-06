@@ -30,3 +30,4 @@ services:
   emqx-hardened:
     image: emqx/emqx:5.8.9
     environment:
+      EMQX_NODE__COOKIE: ${LAB_EMQX_COOKIE:?}
