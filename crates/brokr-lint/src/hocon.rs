@@ -189,3 +189,4 @@ impl<'a> P<'a> {
             if matches!(c, b'\n' | b',' | b'}' | b']') || c == b'#' || self.starts("//") {
                 break;
             }
+            self.bump();
