@@ -156,3 +156,4 @@ struct ScanArgs {
     /// Packet size the oversize probe must exceed, in bytes.
     #[arg(long, default_value_t = 1024 * 1024)]
     max_packet: usize,
+    /// Topic prefix the scan may write under (it appends a random per-scan segment).
