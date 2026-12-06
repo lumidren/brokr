@@ -87,3 +87,4 @@ impl HandshakeInfo {
     }
 }
 
+#[derive(Debug, Default)]
