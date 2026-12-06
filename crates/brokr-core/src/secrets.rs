@@ -72,3 +72,4 @@ pub fn redact(s: &str) -> String {
     let prefix: String = s.chars().take(4).collect();
     format!("{prefix}... ({} chars)", s.chars().count())
 }
+
