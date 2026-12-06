@@ -225,3 +225,4 @@ impl<'a> P<'a> {
             }
             if self.starts("include") {
                 let after = self.s.get(self.i + 7).copied();
+                if matches!(after, Some(b' ' | b'\t' | b'"')) {
