@@ -101,3 +101,4 @@ impl Check for QosPolicy {
                     "CONNACK Maximum QoS = {max}{} (policy: {policy})",
                     if advertised.is_none() { " (property absent)" } else { "" }
                 ));
+                if let Some((topic, g)) = &granted {
