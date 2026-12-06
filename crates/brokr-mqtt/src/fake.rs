@@ -396,3 +396,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             &tx,
                             Packet::ConnAck(ConnAck { session_present: false, code, properties: Properties::new() }),
                         );
+                        break 'conn;
