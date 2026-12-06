@@ -127,3 +127,4 @@ scan() {
     } >> "$GITHUB_STEP_SUMMARY"
   fi
 }
+scan mosquitto-bad mqtts://127.0.0.1:18883 "${CERTS[@]}" --plain-ports 11883 --ws-ports 18083 --insecure
