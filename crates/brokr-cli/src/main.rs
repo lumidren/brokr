@@ -417,3 +417,4 @@ async fn scan(a: ScanArgs) -> ExitCode {
     let cfg = match build_config(&a) {
         Ok(c) => c,
         Err(e) => return fail(e),
+    };
