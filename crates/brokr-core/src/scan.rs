@@ -33,3 +33,4 @@ pub struct Target {
 
 impl Target {
     /// Parse `mqtts://host:8883`, `mqtt://host:1883`, `ssl://`, `tls://`, `tcp://` or a bare
+    /// `host[:port]` (TLS on 8883).
