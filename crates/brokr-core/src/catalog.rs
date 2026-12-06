@@ -89,3 +89,4 @@ pub static CATALOG: &[CheckInfo] = &[
         emqx: "`listeners.tcp.default.enable = false` and `listeners.ws.default.enable = false` (env: `EMQX_LISTENERS__TCP__DEFAULT__ENABLE=false`).",
         hivemq: "Replace `<tcp-listener>` / `<websocket-listener>` in `config.xml` with `<tls-tcp-listener>` / `<tls-websocket-listener>`.",
         references: &[CWE319, MOSQ_CONF, EMQX_TLS],
+    },
