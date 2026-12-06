@@ -125,3 +125,4 @@ mod tests {
             self_issued: false,
             sha256: String::new(),
         }
+    }
