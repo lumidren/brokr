@@ -93,3 +93,4 @@ impl Check for PlaintextListener {
 pub struct LegacyTls;
 
 #[async_trait]
+impl Check for LegacyTls {
