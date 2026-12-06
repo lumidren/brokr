@@ -85,3 +85,4 @@ brokr 0.1.0 scan  mqtts://127.0.0.1:18883  (15 connections, 10.6s)
           - its session on "alice" stayed open, so the broker kept the requested id
           fix: Bind client ids to identities: derive them from the certificate CN or enforce clientid == username in the authenticator.
 
+ MEDIUM   BRK-CFG-001  Maximum packet size unlimited or above 1 MB
