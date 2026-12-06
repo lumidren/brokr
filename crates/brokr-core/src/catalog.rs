@@ -348,3 +348,4 @@ pub static CATALOG: &[CheckInfo] = &[
         fix: "Grant per-identity namespaces with placeholders and deny by default.",
         mosquitto: "`acl_file` with `pattern readwrite devices/%u/#`, no `#` grants.",
         emqx: "File source ending in `{deny, all}.` and `authorization.no_match = deny`.",
+        hivemq: "Scope File RBAC permissions to placeholders.",
