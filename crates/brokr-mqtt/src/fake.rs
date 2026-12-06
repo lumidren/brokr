@@ -584,3 +584,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
     let not_auth = if v5 { 0x87 } else { 5 };
     let bad_id = if v5 { 0x85 } else { 2 };
     match &c.username {
+        None => {
