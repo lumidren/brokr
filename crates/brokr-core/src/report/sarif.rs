@@ -168,3 +168,4 @@ mod tests {
         let mut r = Report::new("scan", "mqtts://broker.example:8883");
         r.findings.push(Finding::new("BRK-TLS-002").evidence("ServerHello for TLS 1.1 after 123 ms"));
         r.findings.push(Finding::new("BRK-LINT-001").evidence("allow_anonymous true").at("conf/mosquitto.conf", 3));
+        r
