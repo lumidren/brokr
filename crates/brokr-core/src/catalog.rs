@@ -177,3 +177,4 @@ pub static CATALOG: &[CheckInfo] = &[
         catches: "The test identity may connect with an arbitrary client id and the broker keeps it, so any identity can claim another device's client id. A requested id the broker silently rewrites to the identity's own counts as bound.",
         fix: "Bind client ids to identities: derive them from the certificate CN or enforce clientid == username in the authenticator.",
         mosquitto: "Dynamic security: `mosquitto_ctrl dynsec setClientId <username> <clientid>`; or restrict ids with `clientid_prefixes`.",
+        emqx: "`mqtt.peer_cert_as_clientid = cn` with mTLS, or reject mismatches in an HTTP authenticator.",
