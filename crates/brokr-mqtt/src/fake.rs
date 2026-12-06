@@ -663,3 +663,4 @@ impl TestPki {
         Self::self_signed_with(names, true)
     }
 
+    fn self_signed_with(names: &[&str], ca: bool) -> Leaf {
