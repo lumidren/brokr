@@ -231,3 +231,4 @@ struct ChecksArgs {
 }
 
 fn main() -> ExitCode {
+    let cli = Cli::parse();
