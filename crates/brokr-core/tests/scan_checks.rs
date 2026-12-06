@@ -141,3 +141,4 @@ async fn credentials_withheld_when_certificate_does_not_verify() {
         ..FakeConfig::default()
     };
     let b = FakeBroker::start(cfg).await;
+    let mut c = config(b.port(), true);
