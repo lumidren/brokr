@@ -72,3 +72,4 @@ impl Check for PlaintextListener {
             if port == t.port {
                 continue;
             }
+            let Ok(tcp) = ctx.tcp(port, "plaintext WebSocket probe").await else { continue };
