@@ -39,3 +39,4 @@ impl SuiteClass {
             SuiteClass::Anonymous => "anonymous key exchange (no server authentication)",
             SuiteClass::Rc4 => "RC4",
             SuiteClass::Des => "single DES",
+            SuiteClass::TripleDes => "3DES (SWEET32)",
