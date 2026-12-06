@@ -274,3 +274,4 @@ The authorized-use rules live in code, not in a disclaimer.
 | Hostile broker attacks the scanner | 4 MiB packet cap, 64 KiB TLS flight cap, timeouts on every read, bounded inboxes, payloads never stored, `#![forbid(unsafe_code)]` | A broker can still burn the scan's time |
 | The scan disturbs production | Passive by default, opt-in active probes, 20-connection ceiling, rate limit, one oversize packet, retained values restored | Subscribing to `#` on a busy broker pulls up to 2,000 messages during the listen window; a restored retained message loses its MQTT 5 properties |
 | Reports leak secrets | Matches shown as first 4 characters + length | Topic names appear in evidence and uploaded SARIF |
+| Supply chain | `Cargo.lock`, `cargo audit` + `cargo deny` in CI, checksummed releases verified by the action | Artifacts aren't signed yet |
