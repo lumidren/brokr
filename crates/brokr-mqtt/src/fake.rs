@@ -393,3 +393,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     let code = authenticate(&st, &c);
                     if code != 0 {
                         send(
+                            &tx,
