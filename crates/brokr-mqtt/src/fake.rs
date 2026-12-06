@@ -481,3 +481,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         sess.subs.extend(granted.iter().cloned());
                     }
                     let retained: Vec<(String, Vec<u8>)> = st
+                        .retained
