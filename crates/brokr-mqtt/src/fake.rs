@@ -585,3 +585,4 @@ fn authenticate(st: &State, c: &codec::Connect) -> u8 {
     let bad_id = if v5 { 0x85 } else { 2 };
     match &c.username {
         None => {
+            if !st.cfg.allow_anonymous {
