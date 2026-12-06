@@ -415,3 +415,4 @@ impl Client {
     pub async fn ping(&mut self, wait: Duration) -> bool {
         if self.send(&Packet::PingReq).await.is_err() {
             return false;
+        }
