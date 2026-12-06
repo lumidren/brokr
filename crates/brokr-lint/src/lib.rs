@@ -220,3 +220,4 @@ pub fn lint(paths: &[PathBuf], kind: Option<Kind>, process_env: bool) -> Report 
         }
     }
     if process_env {
+        applicable.extend(Kind::Env.rules());
