@@ -57,3 +57,4 @@ pub fn sha256_hex(b: &[u8]) -> String {
 /// left-most `*.` wildcard covering exactly one label, or an IP address entry.
 pub fn name_matches(info: &LeafInfo, name: &str) -> bool {
     if let Ok(ip) = name.parse::<IpAddr>() {
+        return info.ip_addrs.contains(&ip);
