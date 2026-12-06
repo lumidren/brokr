@@ -56,3 +56,4 @@ jobs:
           cp LICENSE README.md dist/pkg/
           if [ "${{ matrix.ext }}" = zip ]; then
             cp target/${{ matrix.target }}/release/brokr.exe dist/pkg/
+            (cd dist/pkg && 7z a -tzip ../$name.zip . > /dev/null)
