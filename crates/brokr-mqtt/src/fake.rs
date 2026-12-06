@@ -40,3 +40,4 @@ impl AclRule {
 }
 
 /// TLS settings of the fake broker.
+#[derive(Clone)]
