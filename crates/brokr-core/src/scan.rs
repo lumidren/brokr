@@ -175,3 +175,4 @@ impl ScanConfig {
             victim: None,
             read_only_topic: None,
             shared_topic: None,
+            extra_topics: Vec::new(),
