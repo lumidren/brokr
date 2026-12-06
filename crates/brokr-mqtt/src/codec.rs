@@ -331,3 +331,4 @@ pub fn encode(p: &Packet, proto: Protocol) -> Vec<u8> {
                 flags |= 0x02;
             }
             if let Some(w) = &c.will {
+                flags |= 0x04 | ((w.qos & 3) << 3);
