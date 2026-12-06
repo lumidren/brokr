@@ -142,3 +142,4 @@ pub fn detect(topic: &str, payload: &[u8]) -> Option<(&'static str, String)> {
     if topic.starts_with("$SYS/brokers/") && topic.ends_with("/version") {
         // EMQX: "$SYS/brokers/<node>/version" -> "5.8.0"
         return version_of(text).map(|v| ("emqx", v));
+    }
