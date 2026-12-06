@@ -298,3 +298,4 @@ fn build_config(a: &ScanArgs) -> Result<ScanConfig, String> {
         p => return Err(format!("unsupported --protocol {p:?} (use 5 or 3.1.1)")),
     };
     c.server_name = a.server_name.clone();
+    if let Some(p) = &a.ca {
