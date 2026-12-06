@@ -91,3 +91,4 @@ impl Range {
             (None, Some(e)) => cmp_versions(v, e) == Ordering::Less,
             _ => true,
         };
+        lo_ok && hi_ok
