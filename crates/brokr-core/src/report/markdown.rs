@@ -17,3 +17,4 @@ pub fn catalog_markdown() -> String {
         let mode = match (c.category, c.active) {
             (Category::Lint, _) => "lint",
             (_, true) => "active",
+            (_, false) => "passive",
