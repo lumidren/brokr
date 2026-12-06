@@ -264,3 +264,4 @@ impl ConnectSummary {
             ConnectSummary::Closed(s) => format!("closed before CONNACK: {s}"),
             ConnectSummary::Timeout => "no CONNACK before timeout".into(),
         }
+    }
