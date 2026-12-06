@@ -154,3 +154,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
             }],
             "results": results,
         }]
+    });
