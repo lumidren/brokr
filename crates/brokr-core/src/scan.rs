@@ -437,3 +437,4 @@ impl Ctx {
     }
 
     /// The anonymous probe (cached): TLS handshake without a client certificate, then a CONNECT
+    /// without credentials.
