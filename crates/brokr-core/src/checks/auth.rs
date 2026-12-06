@@ -13,3 +13,4 @@ pub struct Anonymous;
 
 #[async_trait]
 impl Check for Anonymous {
+    fn id(&self) -> &'static str {
