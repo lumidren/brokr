@@ -90,3 +90,4 @@ pub static CATALOG: &[CheckInfo] = &[
         hivemq: "Replace `<tcp-listener>` / `<websocket-listener>` in `config.xml` with `<tls-tcp-listener>` / `<tls-websocket-listener>`.",
         references: &[CWE319, MOSQ_CONF, EMQX_TLS],
     },
+    CheckInfo {
