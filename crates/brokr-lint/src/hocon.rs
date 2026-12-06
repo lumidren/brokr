@@ -26,3 +26,4 @@ impl Value {
 pub struct Doc {
     /// Leaf path -> (value, 1-based line).
     pub entries: BTreeMap<String, (Value, usize)>,
+    /// Every object path that was opened, with its line (e.g. `listeners.ssl.default`).
