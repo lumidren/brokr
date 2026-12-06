@@ -543,3 +543,4 @@ impl Ctx {
         let mut messages: Vec<Publish> = Vec::new();
 
         macro_rules! sub {
+            ($filter:expr, $qos:expr) => {{
