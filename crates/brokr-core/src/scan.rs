@@ -161,3 +161,4 @@ impl ScanConfig {
             protocol: Protocol::V5,
             server_name: None,
             ca: Vec::new(),
+            client_chain: Vec::new(),
