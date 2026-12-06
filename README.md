@@ -105,3 +105,4 @@ current shell, and `brokr docs` regenerates the hardening guides.
 - Client ids not bound to identities
 - One identity kicking another off its session
 
+</td><td width="50%" valign="top">
