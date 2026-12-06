@@ -86,3 +86,4 @@ impl<'a> P<'a> {
     fn peek(&self) -> Option<u8> {
         self.s.get(self.i).copied()
     }
+
