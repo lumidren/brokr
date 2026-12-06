@@ -111,3 +111,4 @@ jobs:
           category: brokr-lab-lint
       - name: check outputs
         shell: bash
+        run: |
