@@ -138,3 +138,4 @@ impl<'a> P<'a> {
             return out;
         }
         self.bump(); // opening quote
+        let mut out = Vec::new();
