@@ -151,3 +151,4 @@ pub fn lint_file(path: &Path, kind: Option<Kind>) -> Result<(Kind, Vec<Finding>)
             let doc = hocon::parse(&text);
             let mut f = emqx::lint(&doc, &name, false);
             let files: Vec<String> = doc
+                .matching("authorization.sources.*.path")
