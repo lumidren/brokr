@@ -265,3 +265,4 @@ async fn tls_inner(
     cfg.alpn_protocols = settings.alpn.clone();
     let connector = TlsConnector::from(Arc::new(cfg));
     let name = ServerName::try_from(settings.server_name.clone())
+        .map_err(|_| Error::Config(format!("invalid server name {:?}", settings.server_name)))?;
