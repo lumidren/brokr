@@ -22,3 +22,4 @@ impl Format {
             "table" | "human" | "text" => Some(Format::Table),
             "json" => Some(Format::Json),
             "sarif" => Some(Format::Sarif),
+            "markdown" | "md" => Some(Format::Markdown),
