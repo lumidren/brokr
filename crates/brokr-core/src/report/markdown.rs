@@ -32,3 +32,4 @@ pub fn hardening_guide(broker: &str) -> Option<String> {
         "hivemq" => ("HiveMQ Community Edition", |c| c.hivemq),
         _ => return None,
     };
+    let mut o = format!(
