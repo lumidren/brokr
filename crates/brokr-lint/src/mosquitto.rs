@@ -73,3 +73,4 @@ const LISTENER_ONLY: &[&str] = &[
 fn stray_listener_options(text: &str) -> Vec<(String, usize)> {
     let mut out = Vec::new();
     for (i, raw) in text.lines().enumerate() {
+        let key = raw.split_whitespace().next().unwrap_or("");
