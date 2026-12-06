@@ -144,3 +144,4 @@ async fn credentials_withheld_when_certificate_does_not_verify() {
     let mut c = config(b.port(), true);
     c.identity = Some(ident("alice", "pw-a", "alice"));
     let r = scan(c, &["BRK-AUTH-002"]).await;
+    assert!(r.skipped[0].reason.contains("credentials withheld"), "{:?}", r.skipped);
