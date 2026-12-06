@@ -45,3 +45,4 @@ fn patterns() -> &'static [Pattern] {
 
 fn token_re() -> &'static Regex {
     static R: OnceLock<Regex> = OnceLock::new();
+    R.get_or_init(|| Regex::new(r"[A-Za-z0-9+/=_-]{24,}").expect("regex"))
