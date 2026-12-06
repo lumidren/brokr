@@ -75,3 +75,4 @@ async fn open_broker_trips_every_check() {
     assert!(store.keys().all(|k| !k.starts_with("brokr/")), "{:?}", store.keys());
 }
 
+#[tokio::test]
