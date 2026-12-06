@@ -106,3 +106,4 @@ pub struct Skipped {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Report {
     pub tool: String,
+    pub version: String,
