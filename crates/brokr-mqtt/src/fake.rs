@@ -403,3 +403,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                         (Some(u), true) => u.clone(),
                         _ if c.client_id.is_empty() => format!("auto-{conn_id}"),
                         _ => c.client_id.clone(),
+                    };
