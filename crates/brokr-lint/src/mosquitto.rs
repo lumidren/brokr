@@ -79,3 +79,4 @@ fn stray_listener_options(text: &str) -> Vec<(String, usize)> {
         }
         if LISTENER_ONLY.contains(&key) {
             out.push((key.to_string(), i + 1));
+        }
