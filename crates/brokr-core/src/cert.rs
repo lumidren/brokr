@@ -110,3 +110,4 @@ pub fn chain_pem(chain: &[Vec<u8>]) -> String {
     s
 }
 
+#[cfg(test)]
