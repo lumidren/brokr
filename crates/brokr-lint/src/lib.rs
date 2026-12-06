@@ -115,3 +115,4 @@ pub fn detect(path: &Path, text: &str) -> Option<Kind> {
 /// paths such as `/opt/emqx/etc/acl.conf` usually point at a file mounted from the same folder).
 fn resolve(conf: &Path, referenced: &str) -> Option<PathBuf> {
     let p = PathBuf::from(referenced);
+    if p.is_file() {
