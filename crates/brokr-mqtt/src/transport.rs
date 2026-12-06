@@ -228,3 +228,4 @@ async fn tls_inner(
     tcp: TcpStream,
     settings: &TlsSettings,
     wait: Duration,
+    record: Arc<Mutex<Record>>,
