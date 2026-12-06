@@ -1,1 +1,2 @@
 //! Broker version detection from `$SYS` and matching against the bundled NVD extract
+//! (`crates/brokr-core/data/cves.json`, rebuilt by `tools/nvd_sync.py`).
