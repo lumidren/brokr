@@ -303,3 +303,4 @@ impl Client {
                 Ok(None) => return SubscribeOutcome::Timeout,
                 Err(_) => return SubscribeOutcome::Disconnected(self.closed.clone().flatten()),
             }
+        }
