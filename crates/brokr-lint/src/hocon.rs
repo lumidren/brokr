@@ -106,3 +106,4 @@ impl<'a> P<'a> {
                 break;
             }
             self.bump();
+        }
