@@ -459,3 +459,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                             Some(rest) => (rest.split_once('/').map(|x| x.1).unwrap_or("").to_string(), true),
                             None => (filter.clone(), false),
                         };
+                        let shared_ok = !shared
