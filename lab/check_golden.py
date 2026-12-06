@@ -48,3 +48,4 @@ def main(out, golden_dir):
             missing = sorted(set(want) - set(got))
             extra = sorted(set(got) - set(want))
             failures.append(f"{b}: scan ids differ; missing {missing}, unexpected {extra}")
+            for s in r["skipped"]:
