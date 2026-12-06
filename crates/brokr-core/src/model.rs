@@ -7,3 +7,4 @@ use serde::{Deserialize, Serialize};
 pub enum Severity {
     Info,
     Low,
+    Medium,
