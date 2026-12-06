@@ -141,3 +141,4 @@ mod tests {
         assert!(scan(br#"{"temperature": 21.5, "unit": "C", "status": "ok"}"#).is_empty());
         assert!(scan(br#"{"password": "********"}"#).is_empty());
         assert!(scan(b"sensor/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa").is_empty());
+    }
