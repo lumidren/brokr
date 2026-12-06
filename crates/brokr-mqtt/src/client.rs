@@ -139,3 +139,4 @@ pub struct Client {
     /// Set once the broker sent DISCONNECT or closed the socket.
     pub closed: Option<Option<Disconnect>>,
     pub connack: Option<ConnAck>,
+    inbox_limit: usize,
