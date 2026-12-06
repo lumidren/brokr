@@ -71,3 +71,4 @@ for u in alice bob; do
 done
 ctl createRole seeder
 ctl addRoleACL seeder publishClientSend "config/#" allow
+ctl addRoleACL seeder publishClientSend "site/#" allow
