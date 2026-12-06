@@ -6,3 +6,4 @@ use serde::{Deserialize, Serialize};
 #[serde(rename_all = "lowercase")]
 pub enum Severity {
     Info,
+    Low,
