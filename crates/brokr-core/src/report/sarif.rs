@@ -162,3 +162,4 @@ pub fn render(r: &Report, anchor: Option<&str>) -> String {
 
 #[cfg(test)]
 mod tests {
+    use super::*;
