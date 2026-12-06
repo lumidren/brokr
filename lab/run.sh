@@ -105,3 +105,4 @@ COMMON=(--username alice --password-env LAB_PW_ALICE --client-id alice
 CERTS=(--ca "$LAB/certs/ca.pem" --server-name localhost --expect-mtls)
 MTLS=(--cert "$LAB/certs/alice.pem" --key "$LAB/certs/alice.key"
   --cert2 "$LAB/certs/bob.pem" --key2 "$LAB/certs/bob.key" --probe-prefix devices/alice/brokr)
+
