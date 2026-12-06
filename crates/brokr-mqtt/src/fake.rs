@@ -380,3 +380,4 @@ async fn serve(st: Arc<State>, stream: Box<dyn Stream>) {
                     if proto.is_v5() {
                         send(&tx, Packet::Disconnect(Disconnect { reason: 0x95, properties: Properties::new() }));
                     }
+                    break 'conn;
