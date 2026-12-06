@@ -104,3 +104,4 @@ impl Check for QosPolicy {
                 if let Some((topic, g)) = &granted {
                     evidence.push(format!("SUBSCRIBE {topic:?} at QoS 2 was granted QoS {g}"));
                 }
+            } else if let Some((_, g)) = granted.filter(|(_, g)| *g > policy) {
