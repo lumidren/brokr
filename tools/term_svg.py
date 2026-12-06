@@ -55,3 +55,4 @@ def spans(line):
         return f'<tspan font-weight="700" fill="#e6edf3">{html.escape(line)}</tspan>', len(line)
     return html.escape(line), len(line)
 
+
