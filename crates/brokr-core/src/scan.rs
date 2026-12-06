@@ -465,3 +465,4 @@ impl Ctx {
                     c.disconnect().await;
                 }
                 Ok(probe)
+            })
